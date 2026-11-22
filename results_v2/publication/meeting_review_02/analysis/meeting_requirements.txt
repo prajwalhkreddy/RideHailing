@@ -1,0 +1,582 @@
+
+TASK:
+Prepare the next academic research meeting results package according to MASTER DOCUMENT2.docx.
+
+REPOSITORY:
+/Users/prajwalhk/Keerthi/Implementation
+
+NEW MEETING SPECIFICATION:
+MASTER DOCUMENT2.docx
+
+The document is also supplied in the current ChatGPT conversation. Locate its authoritative local copy if present; otherwise use the exact six-page requirements included below. Do not substitute MASTER DOCUMENT1 for the new meeting instructions.
+
+ORIGINAL IMPLEMENTATION SPECIFICATION:
+notebooks/plan/masterdocument/MASTER DOCUMENT1.docx
+
+EXISTING EVIDENCE:
+results_v2/publication/tables/
+  two_episode_passenger_acceptance_details.csv
+  two_episode_slot_acceptance_summary.csv
+  master_results_inventory.csv
+
+OBJECTIVE:
+Produce accurate, reproducible passenger acceptance, elasticity, pricing, supply-demand, dispatch and destination-popularity results for the upcoming research meeting.
+
+PRIMARY EXPERIMENT:
+Episode 1, Slot 1 of the authoritative two-episode master-aligned OD-DQN training run.
+
+Do not confuse this experiment with historical V3 or other March12 pilots.
+
+NO TRAINING.
+NO SIMULATION RERUNS.
+NO SCIENTIFIC CODE MODIFICATIONS.
+
+==================================================
+1. SOURCE AND EXPERIMENT VERIFICATION
+==================================================
+
+Locate the authoritative two-episode run.
+
+Verify:
+- episode identity and chronology;
+- slot numbering convention;
+- actual Episode1/Slot1 start/end timestamps;
+- source and eligible request counts;
+- pricing/sensitivity configuration;
+- fleet configuration;
+- data/provenance hashes;
+- original passenger CSV completeness.
+
+The meeting transcript mentions approximately 4,493 passengers.
+
+Use the ACTUAL recorded count, not this estimate.
+
+Preserve original request order and identity.
+
+Document:
+- experiment ID;
+- episode and slot;
+- timezone;
+- data population;
+- pricing contract;
+- calibration contract;
+- source artifact paths.
+
+==================================================
+2. TABLE A: FIRST-SLOT PASSENGER DETAILS
+==================================================
+
+Extract all Episode1/Slot1 eligible requests.
+
+Create:
+results_v2/publication/meeting_review_02/
+tables/
+  table_a_first_slot_passengers.csv
+
+Include:
+- request_id
+- episode_id
+- slot_index
+- request_time_utc
+- request_time_ny
+- origin_grid
+- destination_grid
+- trip_distance_km
+- sampled_elasticity
+- p_base_usd
+- l_base_km
+- relative_distance_difference
+- pricing_action
+- selected_pricing_factor
+- offered_price_usd
+- acceptable_price_rhs_usd
+- dataset_nyc_fare_usd
+- accepted
+- rejected
+- rejection_margin_usd
+- assigned
+- accepted_unmatched
+- successful_dispatch_reward_usd
+- source provenance
+
+Recover dataset_nyc_fare_usd only through
+verified original request/source linkage.
+
+Do not confuse source fare with offered fare.
+
+If source fare cannot be joined unambiguously,
+leave it null and report the limitation.
+
+Use the exact distance used in the actual
+passenger acceptance calculation.
+
+If TLC distance and OD-matrix distance differ,
+preserve both distinctly.
+
+Recalculate:
+Poffer = factor * Pbase
+
+Pmax = Pbase +
+       (Pbase / sampled_epsilon) *
+       ((L - Lbase) / Lbase)
+
+Accepted iff Poffer <= Pmax.
+
+Verify the recorded decision for every request.
+
+Rejection margin = Poffer - Pmax.
+
+Report:
+- total eligible requests;
+- accepted and rejected;
+- percentages;
+- mean/median rejection margin;
+- rejection-margin quantiles;
+- pricing-factor distribution;
+- distance and elasticity summaries.
+
+Do not sample new elasticities.
+
+==================================================
+3. TABLE B: DISTANCE-WISE ELASTICITY
+==================================================
+
+Use the proposed distance categories:
+[0,2), [2,5), [5,10), [10,20),
+[20,40), [40,75] km.
+
+Document the final endpoint convention and
+out-of-range requests.
+
+For each band calculate:
+- N;
+- mean epsilon;
+- population SD;
+- P10, P50, P90;
+- min/max;
+- acceptance and rejection rates.
+
+CRITICAL:
+Produce TWO clearly distinguished analyses.
+
+A. Runtime sampled passenger elasticity
+   against each request's trip distance.
+
+B. Historical distance-binned empirical
+   elasticity estimates against distance,
+   using the calibration-period population.
+
+Do not interpret A as independent evidence
+that true price sensitivity depends on distance.
+
+The current sampler is not directly
+conditioned on passenger distance.
+
+Assess B using its actual bin-level
+observation units and support weights.
+
+Where valid, show weather/time stratification
+and effective support.
+
+Do not claim monotonic increase without evidence.
+
+No new distribution fitting or calibration changes.
+
+==================================================
+4. TABLE C: GRID SUPPLY-DEMAND
+==================================================
+
+For Episode1/Slot1, obtain the documented
+grid-level supply and demand.
+
+Define the snapshot precisely:
+- pre-repositioning supply;
+- post-repositioning/pre-dispatch supply;
+- realized request demand;
+- CNN/baseline predicted demand.
+
+Do not combine snapshots from different times.
+
+For every valid grid report:
+- grid ID;
+- available idle vehicles;
+- realized eligible requests;
+- supply minus demand;
+- surplus/deficit/balanced;
+- valid neighbours;
+- geographic geometry where available.
+
+Produce a grid heatmap and summary.
+
+Calculate hop connectivity between
+surplus and deficit grids where feasible.
+
+Distinguish:
+- spatial proximity;
+- valid road/grid connectivity;
+- actual vehicle travel feasibility.
+
+Do not claim one-hop insufficiency merely
+because some deficits are two hops away.
+
+If the authoritative first-slot supply
+snapshot is unavailable, report this blocker
+rather than reconstructing supply from
+final-episode vehicle state.
+
+==================================================
+5. TABLE D: ACCEPTANCE AND DISPATCH FUNNEL
+==================================================
+
+For the same request population report:
+
+- total eligible passenger requests;
+- passenger-accepted requests;
+- passenger-rejected requests;
+- driver-price-eligible requests;
+- requests with actual driver contention;
+- requests accepted by both sides, if recorded;
+- successful assignments;
+- accepted but unmatched;
+- unserved requests;
+- successful-dispatch revenue.
+
+Define all denominators.
+
+Do not equate:
+driver eligibility,
+driver explicit acceptance,
+contention participation,
+and successful dispatch.
+
+Verify the actual driver-side minimum-price
+gate and documented decision rule.
+
+If explicit driver acceptance is not recorded,
+label it NOT OBSERVED rather than inventing it.
+
+Use existing dispatch failure codes if available.
+
+Investigate the previously observed
+low-fare accepted-unmatched concentration
+for this slot, without assuming the cause.
+
+==================================================
+6. TABLE E: DESTINATION POPULARITY
+==================================================
+
+Use January historical training OD counts.
+
+For each supported origin/destination:
+- origin grid;
+- destination grid;
+- historical count;
+- conditional P(destination|origin);
+- local destination rank;
+- global destination rank where relevant.
+
+Ensure probabilities normalize within origin.
+
+Generate:
+- rank-frequency graph;
+- origin-specific top destinations;
+- empirical-vs-Zipf assessment if a
+  statistically meaningful fit is supported.
+
+Do not treat Zipf as the approved model.
+
+Do not use protected evaluation records.
+
+==================================================
+7. TABLE F: DQN ACTION DIAGNOSTICS
+==================================================
+
+For Episode1/Slot1 report:
+- origin;
+- destination;
+- selected action;
+- pricing factor;
+- offered price;
+- request count;
+- accepted/rejected count;
+- driver eligibility where recorded;
+- assigned count;
+- OD successful-dispatch reward.
+
+Show actual action-selection frequencies.
+
+Check the recorded epsilon for this slot.
+
+Distinguish random exploration from
+greedy action selection.
+
+Do not claim learned pricing effectiveness
+from highly exploratory actions.
+
+Identify large factors and their rejection rates.
+
+Do not alter pricing actions or reward equations.
+
+==================================================
+8. GRAPHS 1–10
+==================================================
+
+Generate ALL graphs supported by evidence.
+
+PRIORITY GRAPHS:
+
+01_price_offer_vs_rhs.png
+X: passenger acceptable price (USD).
+Y: offered price (USD).
+Add y=x line; colour by acceptance.
+
+02_elasticity_by_distance.png
+Distance bands vs elasticity distributions.
+Show counts.
+
+03_mean_elasticity_by_distance.png
+Mean elasticity with labeled variability.
+Distinguish historical empirical estimates
+from sampled runtime elasticity.
+
+04_elasticity_weather_time.png
+Distance/weather/time conditioning.
+Include only supported groups.
+
+05_distance_adjustment_vs_factor.png
+Relative distance difference versus
+selected pricing factor.
+Colour by acceptance where useful.
+
+06_acceptance_by_distance.png
+Accepted/rejected stacked percentage bars.
+
+07_grid_supply_demand_balance.png
+Actual first-slot spatial grid heatmap
+with consistent surplus/deficit colour scale.
+
+SUPPORTING GRAPHS:
+
+08_destination_rank_frequency.png
+Empirical rank-frequency and optional
+validated Zipf fit.
+
+09_dqn_actions_acceptance.png
+Pricing factor selection counts and
+acceptance rates with distinct axes/panels.
+
+10_price_waiting_diagnostics.png
+Only if compatible recorded waiting-time
+and price information exists.
+
+For every graph:
+- evidence-backed numbers only;
+- title and sample population;
+- axes and units;
+- source provenance;
+- correct statistical denominator;
+- concise interpretation caption.
+
+No synthetic plot data.
+
+If any graph is impossible because original
+evidence was not retained, mark it unavailable
+and identify the exact missing input.
+
+Do not rerun the simulation.
+
+==================================================
+9. DISTANCE-ADJUSTMENT DIAGNOSTICS
+==================================================
+
+Analyze separately:
+
+A. Relative distance term in passenger
+   acceptable-price RHS.
+
+B. DQN-selected price factor.
+
+C. Actual offered fare.
+
+Determine which quantities are directly
+connected by the implementation.
+
+Do not assume the distance term directly
+multiplies the chosen DQN factor.
+
+Report high-factor/high-rejection cases.
+
+Do not implement a 1.3–1.4 universal bound.
+
+If a scaling-factor comparison can be
+performed analytically without changing
+the simulator, mark it COUNTERFACTUAL
+and do not confuse it with actual recorded
+outcomes or an approved new equation.
+
+Any new pricing formula remains pending
+methodological approval.
+
+==================================================
+10. MEETING RESULTS PACKAGE
+==================================================
+
+Create:
+results_v2/publication/meeting_review_02/
+
+Structure:
+README.md
+tables/
+figures/
+analysis/
+provenance.json
+
+The meeting README should contain:
+
+1. Executive summary.
+2. Experiment and source population.
+3. First-slot passenger acceptance.
+4. Offered price versus RHS.
+5. Distance-wise elasticity results.
+6. Distance adjustment diagnostics.
+7. Grid supply-demand analysis.
+8. Driver eligibility/dispatch funnel.
+9. Destination popularity.
+10. Pricing-action diagnostics.
+11. Scientific interpretation.
+12. Open methodological decisions.
+13. Exact supporting evidence links.
+
+Put Graphs 1–7 prominently near the top.
+
+Do not create a competing master repository
+README. This is a supporting meeting package.
+
+==================================================
+11. ROOT README
+==================================================
+
+Update the authoritative root README.md.
+
+Add:
+"Master Document 2 — Next Meeting Findings"
+
+Include:
+- a concise first-slot results summary;
+- a link to the full meeting package;
+- the seven priority investigations;
+- links to Tables A–F;
+- links to Graphs 1–10;
+- findings and unresolved decisions;
+- current research status.
+
+Document that:
+- training is paused;
+- two episodes are completed;
+- Episodes3–35 remain pending unless verified;
+- CNN underperforms baseline;
+- FedAvg is NONPRIVATE;
+- full EV/privacy comparisons are pending.
+
+Use GitHub-compatible relative links.
+
+Do not introduce unsupported research claims.
+
+==================================================
+12. RESEARCH QUESTIONS FOR REVIEW
+==================================================
+
+Prepare a concise decision table covering:
+
+1. Does empirical sensitivity justify
+   distance conditioning?
+
+2. Should any distance-pricing adjustment
+   be tested, and what is its exact equation?
+
+3. Are current seven pricing actions reasonable?
+
+4. Does supply/deficit distribution justify
+   investigating two-hop state information?
+
+5. Is historical empirical destination
+   popularity preferable to a Zipf approximation?
+
+6. Is the driver eligibility/acceptance model
+   consistent with the approved formulation?
+
+7. Which diagnostic changes, if any, should
+   be tested before additional DQN training?
+
+Record these as questions, not decisions.
+
+==================================================
+13. VALIDATION
+==================================================
+
+Add focused tests for:
+- exact first-slot filtering;
+- request count reconciliation;
+- acceptance equation;
+- price and distance units;
+- historical vs sampled elasticity separation;
+- distance-bin boundaries;
+- conditional probability normalization;
+- supply-demand snapshot alignment;
+- assignment funnel denominators;
+- revenue consistency;
+- graph-source consistency;
+- README links.
+
+Run bounded tests.
+
+Do not alter existing scientific tests.
+
+==================================================
+14. SAFETY AND TOKEN EFFICIENCY
+==================================================
+
+No model training.
+No simulation replay.
+No new elasticity calibration.
+No scientific implementation changes.
+No protected March17–31 access.
+No checkpoint mutation.
+No storage cleanup.
+
+Reuse the existing 68,845-row passenger export.
+
+Use targeted source inspection only for
+missing first-slot supply/driver evidence.
+
+No subagents.
+No broad repository rescans.
+No excessive terminal logs.
+No speculative refactoring.
+
+Prefer one coherent analysis pass.
+
+==================================================
+15. FINAL REPORT
+==================================================
+
+Return:
+
+A. Authoritative first-slot sample count.
+B. Accepted/rejected totals and percentages.
+C. Pbase/Lbase, offers and RHS reconciliation.
+D. Distance-wise elasticity findings.
+E. Distance-adjustment findings.
+F. Supply/deficit grid findings.
+G. Driver eligibility and dispatch findings.
+H. Destination-popularity results.
+I. DQN action diagnostics.
+J. Tables A–F produced.
+K. Graphs 1–10 produced/unavailable.
+L. Tests and provenance.
+M. Meeting questions requiring decisions.
+N. Exact meeting package and README paths.
+
+STOP after generating the package.
+
+DO NOT RESUME TRAINING.

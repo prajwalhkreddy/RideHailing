@@ -1,0 +1,129 @@
+Next Meeting Preparation
+Priority-wise research tasks, required graphs, result tables and discussion questions
+Prepared from the two uploaded meeting transcripts: AudioCutter Standard recording 11.pdf and AudioCutter Standard recording 11(2).pdf.
+Purpose and recommended meeting strategy
+Use this document to prepare a focused, evidence-based update. The professor's clearest immediate instruction is to analyze one episode and one time slot first, understand passenger acceptance/rejection and the RHS/acceptable-price relationship, then inspect supply-demand and related system behaviour. Do not change several modelling assumptions at once.
+Suggested order for the meeting: (1) first-slot passenger results; (2) distance-wise elasticity evidence; (3) distance-adjustment diagnostics; (4) supply-demand and driver/dispatch results; (5) destination popularity and DQN scale-up plan.
+1. Priority-wise work plan
+Priority 1 — Passenger acceptance and rejection (do this first)
+Analyze one episode and the first time slot only, using the approximately 4,493 passenger records discussed in the meeting (use the actual row count available in your output).
+Extract passenger-level distance, elasticity, base price, acceptable-price threshold (RHS), selected pricing factor, offered price and NYC price (data set)
+Recompute the passenger acceptance decision using the agreed rule: accept when offered price is no greater than the passenger's acceptable price; otherwise reject.
+Report total passengers, accepted, rejected, acceptance percentage and rejection percentage.
+For rejected passengers, quantify how far the offered price exceeded the acceptable-price threshold.
+Check whether rejection is associated with high pricing factors, distance ranges or particular elasticity values.
+Deliverable: one passenger-level result file plus a summary table for the first episode/first slot.
+Priority 2 — Diagnose distance and elasticity
+Test the professor's proposal that passenger price sensitivity may depend on trip distance, in addition to weather and time.
+Create distance bins from the observed trip-distance distribution. The suggested ranges (0–2, 2–5, 5–10, 10–20, 20–40 and 40–75 km) are starting points, not mandatory thresholds.
+For each bin, calculate sample count, mean elasticity, standard deviation and P10/P50/P90.
+Compare the distance-wise distributions across weather conditions and time periods where sufficient observations exist.
+Check whether the mean and spread actually increase with distance; treat this as a hypothesis, not an assumption.
+Do not automatically truncate elasticity to mean ± standard deviation. Compare empirical percentiles and the full distribution first.
+Deliverable: distance-wise elasticity table and evidence on whether distance, weather and time should enter the sensitivity model.
+Priority 3 — Inspect the distance-based pricing adjustment
+Investigate whether the current distance adjustment creates unrealistically high offered prices for some source-destination pairs.
+For each passenger/trip, calculate the relative distance difference: (L_gg' − L_base) / L_base.
+Compare this distance term with the resulting pricing factor and offered price.
+Identify cases where the pricing factor is unusually high and quantify the resulting passenger rejection.
+Run sensitivity checks for candidate scaling values only after the current behaviour is documented.
+Do not treat a suggested scaling factor or illustrative 1.3–1.4 pricing range in the meeting as a finalized equation or universal bound.
+Deliverable: distance-adjustment diagnostic table and a small sensitivity comparison, with the final formula marked as pending professor confirmation.
+Priority 4 — Supply-demand and vehicle distribution
+For the same first time slot, analyze supply and demand grid by grid.
+Calculate balance B_g,t = S_g,t − D_g,t for each grid.
+Identify surplus grids (positive balance), deficit grids (negative balance) and balanced grids.
+Analyze where surplus and deficit grids are located relative to each other.
+Calculate hop distance/connectivity between surplus and deficit grids where grid-neighbour data is available.
+Assess whether one-hop neighbourhood information appears insufficient; consider two-hop state information only if the analysis supports it.
+Deliverable: grid-level supply-demand table and one geographic/grid visualization or heatmap.
+Priority 5 — Driver acceptance and successful dispatch
+Separate passenger acceptance from driver acceptance and final assignment.
+Report passenger-accepted offers, driver-accepted offers and requests accepted by both sides.
+Report successful dispatches and unserved requests.
+Verify that the acceptance records refer to the same request/offer population and the same processing stage.
+Document the exact driver-side compensation threshold and acceptance rule from the approved formulation; do not infer a missing formula from the transcript.
+Deliverable: passenger/driver/dispatch funnel table and clearly defined rates.
+Priority 6 — Destination popularity and computational scope
+Analyze which destinations are actually selected from each origin grid.
+Build origin-specific destination sets and calculate P(g'|g) from historical trip counts.
+Rank destinations locally for each origin grid; compare with a global top-destination list.
+Plot rank-frequency behaviour and assess whether a Zipf-like fit is supported by the data.
+If useful, plan scalability experiments with top 10, 20, 40 and 100 destinations; these are proposed experiment settings, not final requirements.
+Deliverable: origin-destination frequency table, popularity plot and a proposed destination-selection experiment.
+Priority 7 — DQN and system performance (after diagnosis)
+Use the first-slot analysis to decide whether changes to the action space or reward are justified.
+Inspect selected pricing actions and their passenger acceptance outcomes.
+Check exploration/action-selection behaviour and reward trend when repeating the same episode.
+Only after the acceptance logic is understood, assess alternative action spacing or a simplified diagnostic reward.
+Report mean price, price variance, mean waiting time, waiting-time variance, revenue and successful dispatch.
+Extend to more slots and episodes after the first controlled experiment behaves plausibly.
+Deliverable: first-slot DQN diagnostic and a justified plan for scaling training.
+2. Graphs to prepare for the next meeting
+Prepare Graphs 1–7 first if time is limited. Graphs 8–10 are useful supporting or follow-on analyses. Use the actual first-episode/first-slot records wherever the professor asked for a controlled first experiment.
+Graph 1 — Offered price vs. passenger acceptable price
+Plot design: X-axis: passenger acceptable price (RHS). Y-axis: offered price. Add a y=x reference line; distinguish accepted and rejected observations.
+What it demonstrates: Shows which offers fall below or above the passenger threshold. This is the most important graph for explaining rejection.
+Graph 2 — Passenger elasticity distribution by distance
+Plot design: X-axis: distance category. Y-axis: elasticity. Use boxplots or violin plots; show sample counts for each bin.
+What it demonstrates: Shows whether the elasticity distribution shifts or spreads as distance increases. Do not assume a trend before seeing the data.
+Graph 3 — Mean elasticity vs. trip distance
+Plot design: X-axis: distance-bin midpoint or distance category. Y-axis: mean elasticity. Add error bars (standard deviation or confidence interval, clearly labelled).
+What it demonstrates: Directly tests the professor's hypothesis about distance-dependent mean and variability.
+Graph 4 — Elasticity distribution under weather/time conditions
+Plot design: X-axis: distance category. Y-axis: elasticity. Use separate panels or clearly labelled series for weather conditions or time periods.
+What it demonstrates: Checks whether weather/time modifies elasticity within distance categories. Avoid overcrowding; split into separate figures if needed.
+Graph 5 — Distance adjustment and selected pricing factor
+Plot design: X-axis: trip distance or relative distance term (L_gg' − L_base)/L_base. Y-axis: selected pricing factor. Optionally use colour to indicate passenger accept/reject.
+What it demonstrates: Identifies whether large distance adjustments correspond to high factors and increased rejection.
+Graph 6 — Passenger acceptance and rejection by distance bin
+Plot design: X-axis: distance category. Y-axis: percentage of passengers. Show accepted and rejected percentages as stacked bars.
+What it demonstrates: Reveals whether rejection is concentrated in particular trip-distance ranges.
+Graph 7 — Supply-demand balance by grid
+Plot design: X-axis: grid ID (or map position). Y-axis: S_g,t − D_g,t. Use a diverging bar chart or grid heatmap, with positive and negative values visible.
+What it demonstrates: Shows surplus and deficit grids for the selected time slot and supports the neighbour/hop analysis.
+Graph 8 — Destination rank-frequency (Zipf assessment)
+Plot design: X-axis: destination rank (preferably log scale if using a log-log plot). Y-axis: destination request count or probability. Plot empirical data and fitted curve if a fit is performed.
+What it demonstrates: Shows whether popularity is strongly skewed and whether a Zipf-like distribution is a defensible approximation.
+Graph 9 — DQN action selection and acceptance (diagnostic)
+Plot design: X-axis: pricing action/factor. Y-axis: number of selections or passenger acceptance rate. Show both counts and rates, or use two aligned panels.
+What it demonstrates: Shows which factors are selected and whether higher factors are associated with more rejection. Prepare only if action-level records are available.
+Graph 10 — Price and waiting-time performance (supporting)
+Plot design: X-axis: time slot (for more than one slot) or metric group. Y-axis: mean price and mean waiting time in separate panels; optionally show variance separately.
+What it demonstrates: Useful for later multi-slot evaluation. For the first meeting, prioritize the first six graphs and supply-demand visualization.
+3. Tables and output columns
+Table A — Passenger-level diagnostic
+passenger/request ID (if available) | origin grid | destination grid | distance | elasticity | base price | acceptable price (RHS) | pricing factor | offered price | accept/reject
+Table B — Distance-wise elasticity summary
+distance bin | trip count N | mean elasticity | standard deviation | P10 | P50 | P90
+Table C — Grid supply-demand summary
+time slot | grid ID | available supply | demand | balance S−D | surplus/deficit label
+Table D — Passenger/driver/dispatch funnel
+total requests | passenger accepted | driver accepted | both accepted | successful dispatch | unserved requests | clearly defined rates
+Table E — Destination popularity
+origin grid | destination grid | trip count | P(destination | origin) | local rank
+Table F — DQN action diagnostics
+episode | time slot | origin | destination | selected action/factor | offered price | passenger response | driver response | reward
+5. Final meeting checklist
+☐ First episode and first time slot isolated; actual sample count recorded.
+☐ Passenger-level offered price and RHS/acceptable price available.
+☐ Acceptance/rejection rule checked against the approved formulation.
+☐ Accepted and rejected counts and percentages calculated.
+☐ Distance bins and elasticity summary table generated.
+☐ Distance-wise elasticity and acceptance graphs prepared.
+☐ Distance adjustment and pricing-factor diagnostics prepared.
+☐ Supply-demand balance calculated for each grid.
+☐ Passenger/driver/dispatch counts separated and definitions checked.
+☐ Origin-specific destination popularity summarized.
+☐ All figures have titles, axis labels, units, sample counts and captions.
+☐ Open methodological decisions are listed for professor confirmation.
+6. Important interpretation notes
+The recordings propose distance-dependent passenger elasticity as an issue to investigate; they do not establish that elasticity necessarily increases with distance.
+The professor discusses a tunable distance factor and illustrative price-factor ranges, but the recordings do not finalize a scaling parameter, an approved equation or a universal upper bound.
+The mean ± standard deviation restriction is discussed as a possibility, not a final decision. Compare empirical percentiles and the observed distribution before truncating samples.
+Zipf is proposed as a possible model for destination popularity. Fit and assess it; use the empirical distribution if it is more appropriate.
+Two-hop neighbour information is a conditional option to investigate after measuring how surplus and deficit grids are separated.
+The precise passenger RHS equation and driver acceptance threshold should be confirmed against the approved mathematical formulation; do not infer missing terms from the transcript.
+7. Recommended minimum package if meeting time is short
+Bring: (1) a first-slot passenger acceptance summary; (2) Graph 1 offered price vs acceptable price; (3) Graphs 2–3 for distance-wise elasticity; (4) Graph 5 distance adjustment vs pricing factor; (5) Graph 7 supply-demand balance; and (6) a short list of unresolved equations/thresholds requiring confirmation.
+A good outcome for the meeting is not necessarily a fully retrained model. It is a clear diagnosis of the first-slot behaviour and agreement on the exact methodological decisions to test next.

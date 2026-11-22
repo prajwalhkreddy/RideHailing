@@ -1,0 +1,11 @@
+graph,status,source,caption
+01_price_offer_vs_rhs.png,AVAILABLE,Table A,"Episode 1 / slot 1 — 4,434 recorded requests"
+02_elasticity_by_distance.png,AVAILABLE,Table A / Table B analysis A,Runtime draws by trip distance; sampler is not distance-conditioned
+03_mean_elasticity_by_distance.png,AVAILABLE,Table B; variation bars are not confidence intervals,Distinct observation units: runtime draws versus Jan–Feb empirical bins
+04_elasticity_weather_time.png,AVAILABLE,Table B analysis B; weights and effective support in CSV,January–February supported conditioning pools (overlapping fallback pools)
+05_distance_adjustment_vs_factor.png,AVAILABLE,Table A; no direct factor multiplication by distance term,Separate quantities: distance adjusts RHS; action factor sets offered fare
+06_acceptance_by_distance.png,AVAILABLE,Tables A and B,Episode 1 / slot 1 — denominators in Table B analysis A
+07_grid_supply_demand_balance.png,UNAVAILABLE,Table C,Original first-slot idle-supply snapshot not retained; final fleet cannot substitute
+08_destination_rank_frequency.png,AVAILABLE,Table E; global ranks and within-origin probabilities are distinct,January empirical OD counts; no Zipf model selected or fitted
+09_dqn_actions_acceptance.png,AVAILABLE,Table F and pricing_factor_summary.csv; different denominators,"First-slot epsilon = 1.0: exploration, not learned pricing effectiveness"
+10_price_waiting_diagnostics.png,UNAVAILABLE,Table D,No compatible observed per-request passenger waiting-time ledger; dispatch sets wait_time=0 mechanically

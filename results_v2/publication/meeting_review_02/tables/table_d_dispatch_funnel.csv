@@ -1,0 +1,11 @@
+stage,value,denominator_or_unit,evidence_status
+eligible,4434.0,all eligible requests,RECORDED
+passenger_accepted,1306.0,eligible,RECORDED
+passenger_rejected,3128.0,eligible,RECORDED
+driver_price_eligible,NA,passenger accepted,NOT_OBSERVED: no candidate-count audit
+actual_driver_contention,NA,passenger accepted,NOT_APPLICABLE: legacy deterministic selection
+explicitly_accepted_by_both,NA,eligible,NOT_OBSERVED: no explicit driver acceptance
+successful_assignments,692.0,eligible or accepted; label explicitly,RECORDED
+accepted_unmatched,614.0,accepted,DERIVED
+unserved,3742.0,eligible,DERIVED
+successful_dispatch_revenue_usd,15727.60419844239,USD; successful assignments only,RECORDED
