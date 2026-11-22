@@ -559,6 +559,8 @@ Per-stratum denominators are in [distance](results_v2/publication/tables/two_epi
 
 ## Master Document 2 — Next Meeting Findings
 
+**Standalone meeting package:** [Portable README, Word report and companion evidence](results_v2/publication/meeting_review_02/portable/README.md).
+
 The [meeting package](results_v2/publication/meeting_review_02/README.md) follows the newly supplied MASTER DOCUMENT2 ([verified text](results_v2/publication/meeting_review_02/analysis/master_document2_text.txt)). Episode1/slot1 is March1 00:00–00:30 New York: **4,493 source rows, 4,434 eligible, 1,306 accepted (29.4542%), 3,128 rejected (70.5458%), 692 assigned, 614 accepted-unmatched; revenue 15,727.604198 USD**. Source fares and original draws were recovered without simulation.
 
 Seven investigations: (1) offer/RHS reconciliation; (2) sampled versus historical binned elasticity; (3) distance adjustment versus selected factor; (4) grid supply-demand snapshots; (5) driver eligibility versus dispatch; (6) conditional destination popularity; (7) exploratory DQN actions. All accepted-unmatched requests used the lowest fare, but candidate-level evidence cannot isolate the reason. Runtime draw means do not monotonically increase with distance. Epsilon=1.0 prevents any learned-pricing-effectiveness claim.
