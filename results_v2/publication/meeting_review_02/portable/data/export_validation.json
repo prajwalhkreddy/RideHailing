@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "source_rows": 4493,
+  "eligible_rows": 4434,
+  "excluded_rows": 59,
+  "counts": {
+    "accepted": 1306,
+    "rejected": 3128,
+    "assigned": 692,
+    "accepted_unmatched": 614
+  },
+  "exclusion_breakdown": {
+    "NONPOSITIVE_DURATION": 32,
+    "NEGATIVE_FARE": 27
+  },
+  "original_source_columns": [
+    "tpep_pickup_datetime",
+    "tpep_dropoff_datetime",
+    "PULocationID",
+    "DOLocationID",
+    "passenger_count",
+    "trip_distance",
+    "fare_amount",
+    "source_file_month",
+    "source_prepared_row",
+    "PUGridID",
+    "DOGridID",
+    "pickup_grid_id",
+    "dropoff_grid_id"
+  ],
+  "eligible_order_hash": "a0c05c2d7ab89c71940b39e694f81fa7bf12deb310053e8bb0e60f9222c76fd0",
+  "max_formula_absolute_errors": {
+    "offered_fare": 3.552713678800501e-15,
+    "acceptance_rhs": 2.2737367544323206e-13,
+    "rejection_margin": 2.842170943040401e-14
+  },
+  "source_hashes": {
+    "data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+    "results_v2/publication/meeting_review_02/tables/table_a_first_slot_passengers.csv": "24876486be18a5239c683bbedf6835cd2c3e794971a4737f484269a2a511e8e6",
+    "src/simulation/historical_request_replay.py": "de239c8810a89379ed54467af79475b8167d39f03b660fa4cbaaa9b16e7c79e1"
+  },
+  "output_hashes": {
+    "episode_01_slot_01_all_source_requests.csv": "65f15f392779b61cd84ea281bfb210a44396e9da40ff0f14f40a151bcb4743d3",
+    "episode_01_slot_01_passenger_diagnostics.csv": "9d294590b5deb1e061a40fada73a023bf4d13d590803a11b053ba782fe937511"
+  },
+  "checks": [
+    "unique identities",
+    "exact source-to-eligible sequence",
+    "saved replay order hash",
+    "grid mapping equality",
+    "source fare equality",
+    "source distance equality",
+    "pickup UTC conversion",
+    "complete outcomes",
+    "offer factor formula",
+    "acceptance RHS formula",
+    "acceptance decisions",
+    "assigned fare reward"
+  ]
+}

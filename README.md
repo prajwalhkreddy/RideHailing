@@ -559,6 +559,12 @@ Per-stratum denominators are in [distance](results_v2/publication/tables/two_epi
 
 ## Master Document 2 — Next Meeting Findings
 
+### Episode 1 / Slot 1 — complete research data
+
+[All 4,493 source requests](results_v2/publication/meeting_review_02/portable/data/episode_01_slot_01_all_source_requests.csv) · [4,434 eligible passenger diagnostics](results_v2/publication/meeting_review_02/portable/data/episode_01_slot_01_passenger_diagnostics.csv) · [Data dictionary and validation](results_v2/publication/meeting_review_02/portable/data/README.md) · [Portable meeting ZIP](results_v2/publication/meeting_review_02/Master_Document_2_Meeting_Package.zip)
+
+
+
 **Standalone meeting package:** [Portable README, Word report and companion evidence](results_v2/publication/meeting_review_02/portable/README.md).
 
 The [meeting package](results_v2/publication/meeting_review_02/README.md) follows the newly supplied MASTER DOCUMENT2 ([verified text](results_v2/publication/meeting_review_02/analysis/master_document2_text.txt)). Episode1/slot1 is March1 00:00–00:30 New York: **4,493 source rows, 4,434 eligible, 1,306 accepted (29.4542%), 3,128 rejected (70.5458%), 692 assigned, 614 accepted-unmatched; revenue 15,727.604198 USD**. Source fares and original draws were recovered without simulation.

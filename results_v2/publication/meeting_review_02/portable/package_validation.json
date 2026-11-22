@@ -3,9 +3,9 @@
   "embedded_figures": 8,
   "included_summary_tables": 6,
   "full_table_csvs": 6,
-  "total_csv_files": 15,
-  "validated_relative_link_occurrences": 51,
-  "unique_relative_targets": 39,
+  "total_csv_files": 17,
+  "validated_relative_link_occurrences": 58,
+  "unique_relative_targets": 46,
   "broken_links": [],
   "planned_pages": 10,
   "rendered_page_count": null,
@@ -17,6 +17,18 @@
   ],
   "scientific_evidence_copy_hashes_match": true,
   "link_checks": [
+    [
+      "README.md",
+      "data/episode_01_slot_01_all_source_requests.csv"
+    ],
+    [
+      "README.md",
+      "data/episode_01_slot_01_passenger_diagnostics.csv"
+    ],
+    [
+      "README.md",
+      "data/README.md"
+    ],
     [
       "README.md",
       "Master_Document_2_Meeting_Report.docx"
@@ -180,6 +192,22 @@
     [
       "README.md",
       "support/scripts/build_meeting_review_02.py"
+    ],
+    [
+      "data/README.md",
+      "episode_01_slot_01_all_source_requests.csv"
+    ],
+    [
+      "data/README.md",
+      "episode_01_slot_01_passenger_diagnostics.csv"
+    ],
+    [
+      "data/README.md",
+      "export_validation.json"
+    ],
+    [
+      "data/README.md",
+      "../README.md"
     ],
     [
       "Master_Document_2_Meeting_Report.docx",

@@ -1,5 +1,12 @@
 # Master Document 2 — portable meeting package
 
+## Complete Episode 1 / Slot 1 data
+
+- [Download all 4,493 original source requests, including 59 exclusions](data/episode_01_slot_01_all_source_requests.csv).
+- [Download all 4,434 recorded eligible passenger diagnostics](data/episode_01_slot_01_passenger_diagnostics.csv).
+- [Data dictionary, provenance and validation](data/README.md).
+
+
 [Word meeting report](Master_Document_2_Meeting_Report.docx) · [Original meeting specification](support/MASTER%20DOCUMENT2.docx)
 
 **Validation status:** Content and relative-file links are checked; DOCX page rendering and visual page QA remain **blocked**, not passed. LibreOffice and the renderer’s pdf2image dependency are unavailable, and two native Microsoft Word PDF-export attempts timed out. See [package validation](package_validation.json).
