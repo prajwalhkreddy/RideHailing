@@ -1,0 +1,42 @@
+[
+  {
+    "source_trip_id": 3000000585682,
+    "source_file_month": 3,
+    "source_prepared_row": 585682,
+    "original_pickup": "2026-03-07 02:44:37",
+    "original_dropoff": "2026-03-08 02:31:49",
+    "timezone": "America/New_York",
+    "affected_fields": [
+      "tpep_dropoff_datetime"
+    ],
+    "exclusion_reasons": [
+      "NONEXISTENT_DROPOFF_CIVIL_TIME"
+    ],
+    "temporal_policy": "AUDITED_INVALID_CIVIL_TIMESTAMP_EXCLUSION_V1",
+    "source_dataset": "/Users/prajwalhk/Keerthi/Implementation/data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet",
+    "source_sha256": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+    "episode": 19,
+    "slot": 6,
+    "exposure_sequence": 293
+  },
+  {
+    "source_trip_id": 3000000585784,
+    "source_file_month": 3,
+    "source_prepared_row": 585784,
+    "original_pickup": "2026-03-07 02:54:28",
+    "original_dropoff": "2026-03-08 02:52:34",
+    "timezone": "America/New_York",
+    "affected_fields": [
+      "tpep_dropoff_datetime"
+    ],
+    "exclusion_reasons": [
+      "NONEXISTENT_DROPOFF_CIVIL_TIME"
+    ],
+    "temporal_policy": "AUDITED_INVALID_CIVIL_TIMESTAMP_EXCLUSION_V1",
+    "source_dataset": "/Users/prajwalhk/Keerthi/Implementation/data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet",
+    "source_sha256": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+    "episode": 19,
+    "slot": 6,
+    "exposure_sequence": 293
+  }
+]

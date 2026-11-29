@@ -1,0 +1,95 @@
+{
+  "dimension": 18,
+  "features": [
+    {
+      "index": 0,
+      "name": "origin_forecast_requests",
+      "unit": "requests/slot"
+    },
+    {
+      "index": 1,
+      "name": "origin_dispatch_estimate_requests",
+      "unit": "requests/slot"
+    },
+    {
+      "index": 2,
+      "name": "incoming_vehicles",
+      "unit": "vehicles"
+    },
+    {
+      "index": 3,
+      "name": "routing_probability_0",
+      "unit": "probability"
+    },
+    {
+      "index": 4,
+      "name": "routing_probability_1",
+      "unit": "probability"
+    },
+    {
+      "index": 5,
+      "name": "routing_probability_2",
+      "unit": "probability"
+    },
+    {
+      "index": 6,
+      "name": "routing_probability_3",
+      "unit": "probability"
+    },
+    {
+      "index": 7,
+      "name": "routing_probability_4",
+      "unit": "probability"
+    },
+    {
+      "index": 8,
+      "name": "routing_probability_5",
+      "unit": "probability"
+    },
+    {
+      "index": 9,
+      "name": "routing_probability_6",
+      "unit": "probability"
+    },
+    {
+      "index": 10,
+      "name": "routing_probability_7",
+      "unit": "probability"
+    },
+    {
+      "index": 11,
+      "name": "routing_probability_8",
+      "unit": "probability"
+    },
+    {
+      "index": 12,
+      "name": "local_destination_probability",
+      "unit": "probability"
+    },
+    {
+      "index": 13,
+      "name": "january_category_median_km",
+      "unit": "km"
+    },
+    {
+      "index": 14,
+      "name": "local_hour_fraction",
+      "unit": "fraction of local day"
+    },
+    {
+      "index": 15,
+      "name": "local_weekday_fraction",
+      "unit": "weekday/6"
+    },
+    {
+      "index": 16,
+      "name": "persisted_temperature_celsius",
+      "unit": "Celsius"
+    },
+    {
+      "index": 17,
+      "name": "persisted_wind_kmh",
+      "unit": "km/h"
+    }
+  ]
+}

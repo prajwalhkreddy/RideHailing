@@ -1,0 +1,19 @@
+======================================================================
+ERROR: test_online_restore_and_continuation (tests.test_distance_episode_integration.Integration.test_online_restore_and_continuation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/tests/test_distance_episode_integration.py", line 26, in test_online_restore_and_continuation
+    h=OnlineHierarchy(contract(),updates_enabled=True);t=pd.Timestamp(h.provenance['experiment_start'])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/routing/online_provenance.py", line 37, in __init__
+    validate(provenance);self.provenance=copy.deepcopy(provenance)
+    ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/routing/online_provenance.py", line 30, in validate
+    if hashlib.sha256(Path(p).read_bytes()).hexdigest()!=h:raise ValueError('Routing source fingerprint mismatch')
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Routing source fingerprint mismatch
+
+----------------------------------------------------------------------
+Ran 24 tests in 6.126s
+
+FAILED (errors=1)

@@ -1,0 +1,19 @@
+{
+  "version": "OBSERVED_OD_DISTANCE_PRICING_V1",
+  "floor_classification": "OBSERVED_EMPIRICAL_MINIMUM",
+  "economic_validity_established": false,
+  "floors_usd": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    2.9
+  ],
+  "research_limitations": [
+    "Grouping/common references/action design development-informed; not independent March12 evaluation",
+    "TLC actual distance is a simulated quote proxy",
+    "Economic validity of observed minima not established",
+    "Temperature/wind sensitivity conditioning unresolved; existing weather groups preserved"
+  ]
+}

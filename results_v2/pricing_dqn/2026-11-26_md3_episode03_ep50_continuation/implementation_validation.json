@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "focused_tests": 21,
+  "current_contract_regressions": 3,
+  "archived_fixture_errors": 3,
+  "archived_fixture_reason": "Pre-existing stale source fingerprints rejected; original assertions rerun with current-source fixture, historical manifest preserved",
+  "actual_checkpoint_restore": "PASS",
+  "actual_cross_episode_reset_rng_equivalence": "PASS",
+  "preflight_training_steps": 0,
+  "preflight_simulation_slots": 0,
+  "source_checkpoint_preserved": true,
+  "free_GiB": 170.37291717529297,
+  "resume_checkpoint": "models/pricing_dqn/md3_episode03_ep50_seed42/exposure_0032",
+  "next_episode": 3,
+  "next_slot": 1,
+  "target_cumulative_episode": 50
+}

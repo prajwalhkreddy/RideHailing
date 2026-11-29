@@ -1,0 +1,33 @@
+{
+  "checkpoint": "models/pricing_dqn/md3_episode03_ep50_seed42/exposure_0292",
+  "checkpoint_components_verified": true,
+  "manifest_sha256": "10c4b976bf7c14300c588acefae0e14e133999f38517d7268a4e485571b867c0",
+  "previous_pid_exited": true,
+  "committed_episode": 19,
+  "committed_slot": 4,
+  "completed_slots": 292,
+  "optimizer_updates": 2336,
+  "epsilon": 0.1,
+  "next_episode": 19,
+  "next_slot": 5,
+  "failed_episode": 19,
+  "failed_slot": 6,
+  "validated_committed_continuation_partitions": 260,
+  "validated_committed_requests": 697272,
+  "max_duration_difference_minutes": 0,
+  "strict_source_timezone_roundtrip": true,
+  "ordering_and_slot_membership": true,
+  "uncommitted_partitions": [
+    "results_v2/pricing_dqn/2026-11-26_md3_episode03_ep50_continuation/passengers/episode=19/slot05.parquet"
+  ],
+  "uncommitted_rows": 2212,
+  "source_record_id": 3000000585682,
+  "raw_timestamp_policy": "FAIL_CLOSED_SOURCE_REVIEW_REQUIRED",
+  "relaunch": false,
+  "tests_passed": 16,
+  "tests_failed": 0,
+  "uncommitted_partition_quarantined": "results_v2/pricing_dqn/2026-11-26_md3_episode03_ep50_continuation/dst_incident/failed_attempt_90943/passengers/episode=19/slot05.parquet",
+  "active_uncommitted_partition_removed": true,
+  "production_source_modified": false,
+  "source_rows_modified_or_excluded": 0
+}

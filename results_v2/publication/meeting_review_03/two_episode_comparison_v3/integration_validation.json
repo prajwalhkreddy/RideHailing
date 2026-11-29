@@ -1,0 +1,20 @@
+{
+  "status": "FOCUSED_TESTS_PASSED_REAL_RUN_IN_PROGRESS",
+  "focused_tests": 25,
+  "historical_regressions": 22,
+  "git_head": "9e835fa0957fd446536ad70a0bf007636d019fd6",
+  "changes": [
+    "Version-aware revised state rebuild at physical episode reset",
+    "OnlineHierarchy restoration selected by required provenance contract",
+    "Cumulative replay boundary accounting",
+    "Float32 Bellman target cast; unchanged half-squared-error objective",
+    "Immutable mask cached per learner and replay arrays decoded once; unchanged values",
+    "Read-only minibatch/gradient diagnostics"
+  ],
+  "test_source_sha256": "b491fee23438b5b523bbdb200e7dc5ad90889dfbb796b4d016e54c14c6c7946c",
+  "historical_regression_log": "../two_episode_comparison_v2/historical_regressions.log",
+  "failed_first_test_fixture": "Stale historical routing source fingerprint rejected as designed; fresh fixture regenerates current-source identity without modifying historical artifact",
+  "failed_execution": "../two_episode_comparison_v2/blocker.json",
+  "real_cross_episode_recovery": "PASS",
+  "recovery_evidence": "recovery_validation.json"
+}

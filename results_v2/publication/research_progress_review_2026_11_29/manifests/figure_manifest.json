@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "name": "hierarchy",
+    "title": "Hierarchical research framework",
+    "caption": "Schematic of implemented contracts; arrows indicate information flow, not experimental performance. See equations and source references.",
+    "path": "diagrams/hierarchy.png",
+    "source": "src/simulation/distance_pricing_runtime.py"
+  },
+  {
+    "id": 2,
+    "name": "data_pipeline",
+    "title": "Data preparation and conservation",
+    "caption": "Schematic of implemented contracts; arrows indicate information flow, not experimental performance. See equations and source references.",
+    "path": "diagrams/data_pipeline.png",
+    "source": "src/simulation/distance_pricing_runtime.py"
+  },
+  {
+    "id": 3,
+    "name": "data_boundaries",
+    "title": "Fitting and evaluation boundaries",
+    "caption": "Schematic of implemented contracts; arrows indicate information flow, not experimental performance. See equations and source references.",
+    "path": "diagrams/data_boundaries.png",
+    "source": "src/simulation/distance_pricing_runtime.py"
+  },
+  {
+    "id": 4,
+    "name": "od_support",
+    "title": "Observed OD frequency support",
+    "caption": "9,572 January pairs. Observed support is not a road-network reachability certificate. Ordered identities in underlying local table.",
+    "path": "figures/od_support.png",
+    "source": "tables/local_destination_popularity.csv"
+  },
+  {
+    "id": 5,
+    "name": "cnn_architecture",
+    "title": "Corrected CNN architecture",
+    "caption": "Schematic of implemented contracts; arrows indicate information flow, not experimental performance. See equations and source references.",
+    "path": "diagrams/cnn_architecture.png",
+    "source": "src/simulation/distance_pricing_runtime.py"
+  },
+  {
+    "id": 6,
+    "name": "cnn_losses",
+    "title": "Corrected causal CNN learning history",
+    "caption": "One Softplus run, best epoch42, stopped52. Jan\u2013Feb training; March1\u201315 validation. No protected labels.",
+    "path": "figures/cnn_losses.png",
+    "source": "tables/cnn_training_history.csv"
+  },
+  {
+    "id": 7,
+    "name": "cnn_city",
+    "title": "City demand: CNN versus historical average",
+    "caption": "March16 development day, summed valid-grid predictions in original request units. Not a protected test.",
+    "path": "figures/cnn_city.png",
+    "source": "tables/cnn_city_series.csv"
+  },
+  {
+    "id": 8,
+    "name": "cnn_spatial",
+    "title": "Spatial demand comparison",
+    "caption": "First saved validation target (March1): all142 true3km cells, shared request-count color scale. This selection is chronological, not chosen for favorable errors.",
+    "path": "figures/cnn_spatial.png",
+    "source": "results_v2/cnn_demand/2026-11-18_softplus_causal_research_training/forecasts.parquet"
+  },
+  {
+    "id": 9,
+    "name": "cnn_high_low",
+    "title": "Low/high-demand grid forecast diagnostics",
+    "caption": "Selected by lowest/highest mean actual demand in saved validation/development predictions; descriptive selection, not training/model selection.",
+    "path": "figures/cnn_high_low.png",
+    "source": "results_v2/cnn_demand/2026-11-18_softplus_causal_research_training/forecasts.parquet"
+  },
+  {
+    "id": 10,
+    "name": "signed_accounting",
+    "title": "Signed population accounting",
+    "caption": "Jan\u2013Feb calibration; original signed values are retained diagnostically. Negative values are not converted to positive in the active MD3 sampler.",
+    "path": "figures/signed_accounting.png",
+    "source": "tables/population_reconciliation.csv"
+  },
+  {
+    "id": 11,
+    "name": "md3_f01",
+    "title": "Positive sensitivity: complete saved support",
+    "caption": "Jan\u2013Feb calibration, positive finite trip elasticity after the 5% relative-fare denominator exclusion. Bin mass, not density. Complete saved support; no arbitrary tail clipping. March1\u201315 development fit scores are tabulated, not used as new calibration data.",
+    "path": "figures/md3_f01.png",
+    "source": "tables/fit_bin_probabilities.csv"
+  },
+  {
+    "id": 12,
+    "name": "sensitivity_ecdf",
+    "title": "Empirical cumulative distributions",
+    "caption": "Jan\u2013Feb calibration; cumulative saved-bin probabilities, a binned ECDF rather than exact individual-order ECDF.",
+    "path": "figures/sensitivity_ecdf.png",
+    "source": "tables/fit_bin_probabilities.csv"
+  },
+  {
+    "id": 13,
+    "name": "md3_f02",
+    "title": "Empirical and truncated exponential",
+    "caption": "Jan\u2013Feb calibration, positive finite trip elasticity after the 5% relative-fare denominator exclusion. Bin mass, not density. Complete saved support; no arbitrary tail clipping. March1\u201315 development fit scores are tabulated, not used as new calibration data.",
+    "path": "figures/md3_f02.png",
+    "source": "tables/fit_bin_probabilities.csv"
+  },
+  {
+    "id": 14,
+    "name": "md3_f03",
+    "title": "Empirical and fitted Zipf frequency ranks",
+    "caption": "Jan\u2013Feb calibration, positive finite trip elasticity after the 5% relative-fare denominator exclusion. Bin mass, not density. Complete saved support; no arbitrary tail clipping. March1\u201315 development fit scores are tabulated, not used as new calibration data.",
+    "path": "figures/md3_f03.png",
+    "source": "tables/fit_bin_probabilities.csv"
+  },
+  {
+    "id": 15,
+    "name": "passenger_pipeline",
+    "title": "Sensitivity and offer feasibility",
+    "caption": "Schematic of implemented contracts; arrows indicate information flow, not experimental performance. See equations and source references.",
+    "path": "diagrams/passenger_pipeline.png",
+    "source": "src/simulation/distance_pricing_runtime.py"
+  },
+  {
+    "id": 16,
+    "name": "md3_f05",
+    "title": "Observed fares, offered bounds and ceiling floors",
+    "caption": "Jan\u2013Feb valid fares; full observed extrema on log axis and P1\u2013P99 on linear axis. Pbase is common, not distance-specific. Floors lack established economic validity.",
+    "path": "figures/md3_f05.png",
+    "source": "tables/fare_boundaries.csv"
+  },
+  {
+    "id": 17,
+    "name": "action_mask",
+    "title": "Exact feasible offered-price matrix",
+    "caption": "January\u2013February P1\u2013P99 support, seven common prices. Passenger ceiling floors are separate. Counts 3/2/3/4/5/6.",
+    "path": "figures/action_mask.png",
+    "source": "tables/action_feasibility.csv"
+  },
+  {
+    "id": 18,
+    "name": "md3_f04",
+    "title": "Fifty-episode acceptance and dispatch by distance",
+    "caption": "2,067,097 eligible exposures, repeated training windows. Category mapping and fallback counts remain explicit in the source table.",
+    "path": "figures/md3_f04.png",
+    "source": "tables/run_distance_summary.csv"
+  },
+  {
+    "id": 19,
+    "name": "md3_f07",
+    "title": "Global and origin-conditional popularity",
+    "caption": "January historical support; origins selected by lowest, median and highest total source counts, not outcomes. Top15 local destinations shown; full probabilities in tables.",
+    "path": "figures/md3_f07.png",
+    "source": "tables/local_destination_popularity.csv"
+  },
+  {
+    "id": 20,
+    "name": "context_distribution",
+    "title": "January OD-distance context distribution",
+    "caption": "23,818 observed supported contexts; frequency of contexts, not passenger counts.",
+    "path": "figures/context_distribution.png",
+    "source": "tables/january_contexts.csv"
+  },
+  {
+    "id": 21,
+    "name": "dqn_architecture",
+    "title": "Pricing network and learning",
+    "caption": "Schematic of implemented contracts; arrows indicate information flow, not experimental performance. See equations and source references.",
+    "path": "diagrams/dqn_architecture.png",
+    "source": "src/simulation/distance_pricing_runtime.py"
+  },
+  {
+    "id": 22,
+    "name": "slot_sequence",
+    "title": "Causal slot execution",
+    "caption": "Schematic of implemented contracts; arrows indicate information flow, not experimental performance. See equations and source references.",
+    "path": "diagrams/slot_sequence.png",
+    "source": "src/simulation/distance_pricing_runtime.py"
+  },
+  {
+    "id": 23,
+    "name": "federation",
+    "title": "Private utility and routing feedback",
+    "caption": "Schematic of implemented contracts; arrows indicate information flow, not experimental performance. See equations and source references.",
+    "path": "diagrams/federation.png",
+    "source": "src/simulation/distance_pricing_runtime.py"
+  },
+  {
+    "id": 24,
+    "name": "ev_states",
+    "title": "Mixed-fleet safety and transitions",
+    "caption": "Schematic of implemented contracts; arrows indicate information flow, not experimental performance. See equations and source references.",
+    "path": "diagrams/ev_states.png",
+    "source": "src/simulation/distance_pricing_runtime.py"
+  },
+  {
+    "id": 25,
+    "name": "routing_progression",
+    "title": "Federated routing progression",
+    "caption": "All50episodes; unavailable early routing-change fields remain missing. Nonzero change is not policy improvement.",
+    "path": "figures/routing_progression.png",
+    "source": "tables/federation_episode.csv"
+  },
+  {
+    "id": 26,
+    "name": "ev_progression",
+    "title": "Recorded EV events and movement costs",
+    "caption": "Saved event records are not completed charging cycles. Missing historical cost counters remain unavailable, not zero.",
+    "path": "figures/ev_progression.png",
+    "source": "tables/ev_episode.csv"
+  },
+  {
+    "id": 27,
+    "name": "two_episode_distance",
+    "title": "Original/revised distance outcomes",
+    "caption": "Same68,845 eligible requests; methodology comparison, not a non-learning benchmark. Complete counts and denominators in source table.",
+    "path": "figures/two_episode_distance.png",
+    "source": "tables/distance_two_episode_comparison.csv"
+  },
+  {
+    "id": 28,
+    "name": "md3_f06",
+    "title": "Reward and normalized revenue",
+    "caption": "50 episodes, 16 slots each. Mean reward is supported slot reward/16, not discounted return or gross total. No independent evaluation.",
+    "path": "figures/md3_f06.png",
+    "source": "tables/run_episode_summary.csv"
+  },
+  {
+    "id": 29,
+    "name": "training_loss",
+    "title": "Raw learning instability",
+    "caption": "800 slot summaries, each averaging 8 updates. Raw trajectories are retained; no convergence threshold is assumed.",
+    "path": "figures/training_loss.png",
+    "source": "tables/run_training_dynamics.csv"
+  },
+  {
+    "id": 30,
+    "name": "loss_distribution",
+    "title": "Loss distribution and trailing mean",
+    "caption": "Complete 800-slot training summaries; 16-slot trailing average supplements, not replaces, raw values.",
+    "path": "figures/loss_distribution.png",
+    "source": "tables/run_training_dynamics.csv"
+  },
+  {
+    "id": 31,
+    "name": "exploration_replay",
+    "title": "Exploration and replay",
+    "caption": "Frozen epsilon floor 0.1; replay capacity100,000. Evictions are the recorded slot fields, not invented cumulative totals.",
+    "path": "figures/exploration_replay.png",
+    "source": "tables/run_training_dynamics.csv"
+  },
+  {
+    "id": 32,
+    "name": "sparse_rewards",
+    "title": "Replay composition and context sparsity",
+    "caption": "6,400 optimizer batches and 800 slots. Context denominator23,818; supported reward excludes fallback revenue.",
+    "path": "figures/sparse_rewards.png",
+    "source": "tables/run_training_dynamics.csv"
+  },
+  {
+    "id": 33,
+    "name": "distance_actions",
+    "title": "Request-weighted offer distribution",
+    "caption": "50-episode supported requests only; these are request-weighted offers, not all pre-request context decisions.",
+    "path": "figures/distance_actions.png",
+    "source": "tables/run_action_summary.csv"
+  },
+  {
+    "id": 34,
+    "name": "policy_stability",
+    "title": "Identical-state milestone policy comparison",
+    "caption": "384 fixed final-replay states, six masks, 64 each. Inference only, exploration off, hashes unchanged. Biased late-training corpus, not independent performance evaluation.",
+    "path": "figures/policy_stability.png",
+    "source": "tables/policy_distance_stability.csv"
+  },
+  {
+    "id": 35,
+    "name": "md3_f08",
+    "title": "Matched repeated-window comparison",
+    "caption": "15 episode pairs / 240 slots, identical ordered eligible source identities. +23.35% descriptive revenue; learned/endogenous states and exploration differ. Not causal or held-out.",
+    "path": "figures/md3_f08.png",
+    "source": "tables/run_matched_windows.csv"
+  }
+]

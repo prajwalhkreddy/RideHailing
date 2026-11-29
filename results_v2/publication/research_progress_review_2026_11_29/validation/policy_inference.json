@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "N": 384,
+  "source": "Final training replay; first64 records of each unique mask pattern",
+  "bias": "Late-training states, not independent or representative of all training states; masks with3 actions combine two distance categories.",
+  "model_hashes_before_after": {
+    "models/pricing_dqn/md3_distance_two_episode_seed42_v2/latest_episode02_slot16/learner/online.keras": "e7816c35b2ca6c31c9331bf4d562b65e3c1f82e68183127f7547b575b7dcddee",
+    "models/pricing_dqn/md3_episode03_ep50_seed42/milestone_episode10/pricing.keras": "616f5d0ee1c27afd3d6479f517eab8cce0daf2cb9cfedb416d0f5ee3bb62862b",
+    "models/pricing_dqn/md3_episode03_ep50_seed42/milestone_episode20/pricing.keras": "f5c0fb408c3f21bfc67bc3e6ac4e1ad0f666a8ff5a69d16730e0a07e64e342d5",
+    "models/pricing_dqn/md3_episode03_ep50_seed42/milestone_episode30/pricing.keras": "7d1593af06d460ba1078c2b1a7212b56902de1b7ffd5cf7c8c63e6897461e72f",
+    "models/pricing_dqn/md3_episode03_ep50_seed42/milestone_episode40/pricing.keras": "312b380bc88cfedc73d01b59896e18860ce608978fd07e3fd2dc4d7511bfd026",
+    "models/pricing_dqn/md3_episode03_ep50_seed42/milestone_episode50/pricing.keras": "561d92b22c5744dde3aa40a7d7d4fc90a2a979ea348edeb394a61d46e8ab6507"
+  },
+  "replay_sha256": "ead3d6b227d7afadabc7cb5d7a338aaf64d0e17c79a369a6716cc5e72f17452f",
+  "optimizer_updates": 0,
+  "simulation_steps": 0
+}

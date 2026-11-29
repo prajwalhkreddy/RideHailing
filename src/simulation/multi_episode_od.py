@@ -14,6 +14,9 @@ def episode_bounds(index):
 def validate_start(start,h,evaluation=False):
     from src.routing.online_provenance import MULTI_VERSION,utc
     t=utc(start)
+    from src.routing.multipass_exposure import MultipassHierarchy
+    if type(h) is MultipassHierarchy:
+        return h.validate_episode_start(start,evaluation)
     if h.provenance['version']!=MULTI_VERSION:raise ValueError('Multi-episode routing version required')
     if evaluation:
         if h.updates_enabled or not pd.Timestamp('2026-03-13T04:00Z')<=t<pd.Timestamp('2026-03-17T04:00Z') or t<h.experience_cutoff:raise ValueError('Invalid frozen evaluation boundary')
@@ -27,9 +30,14 @@ def advance_episode(r,factory):
     from src.pricing.od_contract import od_states
     if not r.multi_episode or r.slots!=16 or r.evaluation_mode:raise ValueError('Only complete training episodes can advance')
     index=getattr(r,'episode_offset',0)//16+1
-    start,_=episode_bounds(index)
-    if r.engine.timestamp!=start:raise ValueError('Nonchronological reset')
     h=r.engine.driver_hierarchy
+    from src.routing.multipass_exposure import MultipassHierarchy,bounds
+    if type(h) is MultipassHierarchy:
+        if r.engine.timestamp!=bounds(index)[1]:raise ValueError('Incomplete historical window')
+        start=h.activate_episode(index+1)
+    else:
+        start,_=episode_bounds(index)
+        if r.engine.timestamp!=start:raise ValueError('Nonchronological reset')
     if h.round!=index*16:raise ValueError('Federation round mismatch')
     identities=fleet_identity(r)
     if not set(h._memory).issubset({x[0] for x in identities}):raise ValueError('Unknown private-memory driver')
@@ -40,7 +48,13 @@ def advance_episode(r,factory):
     new.learner=r.learner;new.provider=r.provider
     new.prior_slot_audit=(getattr(r,'prior_slot_audit',[])+r.slot_audit)[-100000:]
     new.episode_offset=index*16;new.episode=index;new.engine.routing_slot_offset=index*16
-    new.states=od_states(new.engine,new.pairs)
+    if hasattr(r, 'revised_contract'):
+        from src.pricing.distance_pricing import VERSION
+        if r.learner.contract is None or not hasattr(new, 'revised_contract'):raise ValueError('Revised reset contract mismatch')
+        new.states=new.build_states()
+        if set(new.states)!=set(r.states) or any(len(k)!=3 or v.shape!=(18,) for k,v in new.states.items()):raise ValueError('Revised reset changed context universe')
+        if not np.array_equal(new.action_masks,r.action_masks):raise ValueError('Revised reset changed action masks')
+    else:new.states=od_states(new.engine,new.pairs)
     if new.engine.passengers or new.engine.missions or new.engine.charging.vehicle_station:raise ValueError('Physical reset incomplete')
     new.reset_evidence=dict(previous_timestamp=str(r.engine.timestamp),episode=index+1,identities_unchanged=True,learner_identity_preserved=new.learner is r.learner,hierarchy_identity_preserved=new.engine.driver_hierarchy is h,provider_rng_preserved=new.provider is r.provider,censored_passengers=len(r.engine.passengers),censored_charging=len(r.engine.charging.vehicle_station),censored_missions=len(r.engine.missions))
     return new

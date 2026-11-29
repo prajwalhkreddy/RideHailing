@@ -1,6 +1,69 @@
 # Hierarchical OD Pricing and Private-Utility Repositioning for NYC Ride-Hailing
 
-## A. Research abstract and current status
+## Comprehensive research review — 29 November 2026
+
+[Standalone research review](results_v2/publication/research_progress_review_2026_11_29/README.md) · [Complete academic PDF](results_v2/publication/research_progress_review_2026_11_29/research_progress_review.pdf) · [Authoritative 50-episode run](results_v2/pricing_dqn/2026-11-26_md3_episode03_ep50_continuation/README.md) · [Scientific analysis](results_v2/publication/md3_fifty_episode_analysis/README.md).
+
+**Current status: training and post-training analysis complete. CONVERGENCE_NOT_ESTABLISHED.** The current architecture couples 18-feature OD-distance masked DQN pricing to private driver utility and next-slot equal-client routing feedback. The 50-episode run uses historical-average demand, positive distance/weather/time empirical sensitivity, January OD support, successful-dispatch rewards and NONPRIVATE federation. It does not establish deployment readiness or independent policy superiority.
+
+The review traces the feet-to-metres grid correction, CNN causal timing and output-activation corrections, historical sensitivity versions, UTC/EWMA and checkpoint contracts, MD3 distance pricing and the completed continuation. Master requirements and actual implementation differences are explicitly inventoried. The first implementation milestones available in saved documentation are used; no unrecorded inception date is invented.
+
+Bounded inference on 384 identical saved replay states gives **61.72% feasible greedy agreement between Episodes 40 and 50**, with model hashes unchanged. Late loss spikes and sparse rewards remain. Complete action-space comparisons, frozen-policy benchmarks, privacy evaluation, 20%/30% EV experiments and protected-period evaluation remain pending. The CNN underperformed its historical-average baseline. Earlier snapshots below retain their historical scope and are not current execution status.
+
+![Training reward and revenue](results_v2/publication/research_progress_review_2026_11_29/figures/md3_f06.png)
+
+![Fixed-state policy stability](results_v2/publication/research_progress_review_2026_11_29/figures/policy_stability.png)
+
+## Completed fifty-episode Master Document 3 experiment
+
+[Scientific analysis, figures, tables and validation](results_v2/publication/md3_fifty_episode_analysis/README.md): **800 slots, 6,400 pricing updates and 800 NONPRIVATE FedAvg rounds**, final epsilon 0.1. Across **2,067,097 eligible exposures** (1,443,603 unique eligible sources), **700,490 accepted**, **556,115 assigned**, **144,375 accepted-unmatched**; gross dispatch revenue **USD 12,526,438.39**. Supported learning reward is USD 12,447,158.90; fallback revenue USD 79,279.49. Two audited civil-time exclusions are preserved.
+
+[Episode table](results_v2/publication/md3_fifty_episode_analysis/tables/episode_summary.csv) · [Matched windows](results_v2/publication/md3_fifty_episode_analysis/tables/matched_windows.csv) · [Final checkpoint manifest](models/pricing_dqn/md3_episode03_ep50_seed42/exposure_0800/manifest.json). Repeated windows have identical eligible source identities and 23.35% higher descriptive training revenue. Persistent loss spikes, sparse rewards, driver-price incompatibility and 2–5 km passenger rejection preclude a convergence or causal-effect claim. Historical-average demand, assumed weather persistence, empirical floors, a single 10% EV fleet and nonprivate federation remain explicit limitations. Next: frozen-policy development-window benchmarks, not protected evaluation. Historical sections below describe their original scope.
+
+## Historical two-episode methodology review — superseded execution status
+
+The revised Master Document 3 two-episode comparison is **complete**: 32 slots, 68,845 matched requests, 18,172 accepted, 17,281 assigned and USD 390,721.18 gross dispatch revenue. This is 2,447 more assignments and 19.49% more revenue than the prior experiment, with 46 fewer acceptances. [Full review package](results_v2/publication/meeting_review_03/two_episode_comparison_v3/README.md) · [Passenger CSV](results_v2/publication/meeting_review_03/two_episode_comparison_v3/data/two_episode_passenger_acceptance_details.csv) · [Comparison table](results_v2/publication/meeting_review_03/two_episode_comparison_v3/tables/previous_vs_revised_comparison.csv) · [Eight-item inventory](results_v2/publication/meeting_review_03/two_episode_comparison_v3/tables/master_document3_results_inventory.csv).
+
+The version-aware reset/restoration corrections passed 25 focused and 22 historical tests plus exact real cross-episode recovery. The dtype-failed first attempt and original blocked preflight are preserved. Final training used 256 pricing updates, 149,338 local routing updates and 32 NONPRIVATE FedAvg rounds; epsilon ended at 0.875. Most additional assignments occurred below 1.5 km under sensitivity fallback, while most revenue gain occurred within distance support. No convergence or causal improvement is claimed. Repositioning-cost totals were not recorded and remain unavailable. No Episode 3 or protected evaluation was run.
+
+![Previous versus revised development outcomes](results_v2/publication/meeting_review_03/two_episode_comparison_v3/figures/08_comparison.png)
+
+![Two-episode training progression](results_v2/publication/meeting_review_03/two_episode_comparison_v3/figures/06_training_progression.png)
+
+[Master Document 3 empirical review](results_v2/publication/meeting_review_03/README.md) · [Amendment matrix](results_v2/publication/meeting_review_03/tables/amendment_matrix.csv) · [Figures and eight-item inventory](results_v2/publication/meeting_review_03/tables/master_document3_inventory.csv)
+
+The revised distance-conditioned pricing implementation passed bounded no-training validation in the [versioned implementation package](results_v2/publication/meeting_review_03/implementation_validation_v1/README.md). The approved offer bounds are January–February P1–P99, with unchanged seven factors and masks admitting 3/2/3/4/5/6 actions. Original observed positive trip elasticities are resampled within supported distance/weather/time pools; January local destination probabilities replace global popularity.
+
+Observed passenger-ceiling floors are **OBSERVED_EMPIRICAL_MINIMUM**: $0.01 in the first five distance categories and $2.90 in [45,75] km. Economic validity is **not established**; their use is an explicitly approved experimental assumption, recorded in the [decision register](results_v2/publication/meeting_review_03/implementation_validation_v1/methodology_decision_register.json). The ceiling is $P_{bounded}=\max(P_{raw},P_{min,observed})$, with no P99 willingness-to-pay cap. Every supported feasible offer exceeds its floor; fallback invariance is checked separately.
+
+```mermaid
+flowchart LR
+    J[January observed OD-distance support] --> S[Pre-slot 18-feature states]
+    W[Available weather under 120-minute assumption] --> S
+    R[Online aggregate routing probabilities] --> S
+    S --> M[Seven-output DQN and distance masks]
+    M --> O[Frozen context offers]
+    O --> A[Arriving requests and empirical sensitivity]
+    A --> D[Unchanged passenger acceptance and FCFS dispatch]
+    D --> V[Successful-dispatch reward and masked replay]
+```
+
+The revised state has exactly 18 ordered features: (0) origin demand forecast, (1) origin dispatch estimate, (2) incoming vehicles, (3–11) nine masked routing-response probabilities, (12) local destination probability conditional on origin, (13) January category-median distance in km, (14) local hour fraction, (15) local weekday fraction, (16) persisted temperature in °C, and (17) persisted wind speed in km/h. The [machine-readable schema](results_v2/publication/meeting_review_03/implementation_validation_v1/state_schema.json) specifies units. Individual passenger sensitivity and future realized requests are not pricing-state features.
+
+The revised raw preference and acceptance rule are:
+
+$$
+P_{raw}=P_{base}+\frac{P_{base}}{\epsilon_c}\frac{L-L_{base}}{L_{base}},\qquad
+P_{bounded}=\max(P_{raw},P_{min,observed}),\qquad
+P_{offer}=aP_{base}\leq P_{bounded}.
+$$
+
+Distance-specific January–February P1–P99 masks constrain offers separately from the passenger ceiling. The common references remain USD 22.354198442390455 and 4.616983790655043 km. Gross reward is the sum of successfully assigned offered fares at assignment time; fallback revenue is reconciled separately from supported-context replay.
+
+The revised contexts number 23,818, compared with 9,572 historical OD pairs. Hidden layers remain 64–64. Four-slot March12 acceptance passed with 4,137 eligible requests, 1,171 assignments and USD 26,831.62 gross dispatch revenue; utility-routing checkpoint/resume matched exactly in that four-slot validation. The separately authorized revised two-episode experiment is complete; no 35-episode continuation has been launched. Historical implementations, models and comparative results remain preserved. The earlier sections below describe their dated validated contracts.
+
+
+## A. Historical research overview — 20 November snapshot
 
 This repository studies destination-based dispatch pricing coupled to private driver repositioning, EV charging, demand forecasting and federated routing-response estimation. A top-level deep Q-network prices supported origin–destination (OD) pairs; passengers accept or reject prices under a population sensitivity model, while drivers retain private utility-based decisions. Locally learned routing responses are aggregated and enter subsequent pricing states. The research objective is discounted revenue from successful assignments, not revenue from merely accepted requests.
 
@@ -10,7 +73,9 @@ The [readable master specification extract](results_v2/publication/master_specif
 
 **Critical qualifications:** the trained CNN underperforms a historical-average benchmark; current hierarchical training uses that benchmark rather than CNN output. Weather availability is assumption-based. Common sensitivity references and continuous-weather alignment remain provisional. Active federation is nonprivate. Final policy benchmarks, EV-penetration comparisons and protected-period evaluation remain outstanding.
 
-## Current Research Status and Next Steps
+## Historical implementation status and proposed next steps
+
+**Revised MD3 extension:** four-slot no-training acceptance and checkpoint suffix replay passed; 34 distinct tests pass. Original source metadata and final boundary guards have separate focused-test evidence. See the [implementation report](results_v2/publication/meeting_review_03/implementation_validation_v1/README.md) for execution/final-source fingerprints, limitations and the next fresh-comparison preflight. No revised training has started.
 
 Latest verified experiment evidence: **20 November 2026**, from the [two-episode validation](results_v2/pricing_dqn/2026-11-20_multi_episode_orchestration/validation.json). Status below describes bounded engineering evidence, not scientific superiority or complete master compliance.
 

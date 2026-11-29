@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checkpoint": "models/pricing_dqn/md3_episode03_ep50_seed42/exposure_0292",
+  "cursor": {
+    "episode": 19,
+    "slot": 4,
+    "round": 292
+  },
+  "next_episode": 19,
+  "next_slot": 5,
+  "optimizer_updates": 2336,
+  "epsilon": 0.1,
+  "checkpoint_components_verified": true,
+  "source_migration": "exact exposure_0292 manifest and checkpoint/runner hashes only",
+  "archived_uncommitted_sha256": "2d29dd7928d8f430081e14c817a28bc483839a83a65822b870791226864b3965",
+  "free_GiB": 151.53490447998047,
+  "committed_request_validation_reused": "dst_incident/validation.json",
+  "committed_requests_unchanged": 697272
+}

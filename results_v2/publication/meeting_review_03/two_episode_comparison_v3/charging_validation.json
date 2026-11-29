@@ -1,0 +1,19 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "travel_events": 3,
+      "admissions": 0,
+      "remaining_active_or_queued": 0,
+      "completed_cycles": 0
+    },
+    {
+      "episode": 2,
+      "travel_events": 2,
+      "admissions": 1,
+      "remaining_active_or_queued": 1,
+      "completed_cycles": 0
+    }
+  ],
+  "basis": "Empty episode-start infrastructure; every station admission is recorded; stations.py removes vehicle_station entries only on completion; no within-episode reset."
+}

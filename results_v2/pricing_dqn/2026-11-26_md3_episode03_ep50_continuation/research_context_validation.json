@@ -1,0 +1,58 @@
+{
+  "status": "CONTEXT_RECORDED_LAUNCH_GATES_INCOMPLETE",
+  "training_started": false,
+  "master_documents": {
+    "/Users/prajwalhk/Keerthi/Implementation/notebooks/plan/masterdocument/MASTER DOCUMENT1.docx": "17ca4a5f8ad8181bb59eec418fb696e9aabd78fd3dcf32247c0627641a0b07dd",
+    "/Users/prajwalhk/Keerthi/Implementation/notebooks/plan/masterdocument/MASTER DOCUMENT3.docx": "2cf262d6edc539e73fa25221e7f1f1e232171f8b1cba666b58d4689e67dcdd00"
+  },
+  "checkpoint_component_checks": {
+    "runtime.json": true,
+    "learner/replay.npz": true,
+    "learner/checkpoint.json": true,
+    "learner/target.keras": true,
+    "learner/online.keras": true,
+    "inactive_engine_learner/replay.npz": true,
+    "inactive_engine_learner/checkpoint.json": true,
+    "inactive_engine_learner/target.keras": true,
+    "inactive_engine_learner/online.keras": true
+  },
+  "checkpoint_source_checks": {
+    "src/simulation/multi_episode_od.py": true,
+    "src/simulation/multi_episode_rng.py": true,
+    "src/routing/online_provenance.py": true,
+    "src/routing/research_hierarchy.py": true,
+    "src/pricing/distance_pricing.py": true,
+    "src/pricing/distance_request.py": true,
+    "src/rl/distance_pricing_dqn.py": true,
+    "src/simulation/distance_pricing_runtime.py": true,
+    "src/simulation/distance_pricing_checkpoint.py": true,
+    "src/simulation/od_pricing_runtime.py": true,
+    "src/simulation/final_production.py": true,
+    "src/dispatch/dispatch.py": true
+  },
+  "checkpoint_metadata_updates": 256,
+  "retained_replay": 100000,
+  "last_saved_episode": 2,
+  "last_saved_slot": 16,
+  "federation_round": 32,
+  "epsilon": 0.875,
+  "traceability_rows": 18,
+  "relative_links_checked": 17,
+  "missing_links": [],
+  "schedule_rows": 50,
+  "full_runtime_restore_performed": false,
+  "new_training_tests_run": false,
+  "remaining_gates": [
+    "multi-pass runtime integration",
+    "checkpoint migration and deterministic resume",
+    "storage/evidence atomic retention",
+    "independent launcher startup"
+  ],
+  "outputs": {
+    "RESEARCH_CONTEXT.md": "f53a54eeedf90ecbf0e7050ffa52623a12fe1560a5d73bcde9b18a679b90519b",
+    "master_requirement_traceability.csv": "36b9a2ea34d1b9c318de07a02e5bea2615178813b1933fd7b5d9f399f198a24f",
+    "episode_schedule.csv": "3dfa1bbbe1d0f8b6fa79510e593c6a78e459dde3b6ba0a7709d5941854af299f"
+  },
+  "traceability_source_paths_verified": 18,
+  "traceability_evidence_paths_verified": 18
+}

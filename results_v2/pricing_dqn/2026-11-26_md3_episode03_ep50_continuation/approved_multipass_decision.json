@@ -1,0 +1,18 @@
+{
+  "version": "MULTIPASS_TRAINING_EXPOSURE_V1",
+  "status": "APPROVED_DECISION_NOT_RUNTIME_INTEGRATED",
+  "classification": "MULTIPASS_DEVELOPMENT_TRAINING",
+  "previously_encountered_later_source_memories_eligible": true,
+  "prospective_historical_claim": false,
+  "schedule": "Episodes 1-35 chronological; Episodes 36-50 repeat windows 1-15",
+  "preserve_source_event_timestamps": true,
+  "monotonic_identity": [
+    "episode",
+    "exposure_slot",
+    "federation_round",
+    "optimizer_updates"
+  ],
+  "within_exposure_future_outcomes_forbidden": true,
+  "calibration_cutoff": "2026-03-01T05:00:00Z",
+  "protected_period_access": false
+}

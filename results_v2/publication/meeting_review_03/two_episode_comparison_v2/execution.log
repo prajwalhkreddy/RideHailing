@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/run_distance_two_episode.py", line 96, in <module>
+    try:main()
+        ^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/run_distance_two_episode.py", line 78, in main
+    rows,d=step(r);metrics.append(d)
+           ^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/run_distance_two_episode.py", line 51, in step
+    loss.append(r.learner.train_step());batches.append(r.learner.last_update_diagnostics.copy())
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/rl/distance_pricing_dqn.py", line 48, in train_step
+    loss = .5 * tf.reduce_mean(tf.square(tf.stop_gradient(y)-q))
+                                         ~~~~~~~~~~~~~~~~~~~^~
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/tensorflow/python/util/traceback_utils.py", line 153, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/tensorflow/python/framework/ops.py", line 5983, in raise_from_not_ok_status
+    raise core._status_to_exception(e) from None  # pylint: disable=protected-access
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tensorflow.python.framework.errors_impl.InvalidArgumentError: cannot compute Sub as input #1(zero-based) was expected to be a double tensor but is a float tensor [Op:Sub] name: 

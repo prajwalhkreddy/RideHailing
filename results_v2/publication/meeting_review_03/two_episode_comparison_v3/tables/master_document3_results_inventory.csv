@@ -1,0 +1,9 @@
+document_item,deliverable,status,figure,table,figure_path,table_path
+1,Passenger sensitivity distribution,COMPLETE_EXISTING_EVIDENCE,01_elasticity_counts.png,signed_histogram.csv,../figures/01_elasticity_counts.png,../tables/signed_histogram.csv
+2,Empirical versus exponential,COMPLETE_EXISTING_EVIDENCE,02_exponential_fit.png,fit_comparison.csv,../figures/02_exponential_fit.png,../tables/fit_comparison.csv
+3,Zipf bin/rank comparison,COMPLETE_EXISTING_EVIDENCE,03_zipf_fit.png,fit_bin_probabilities.csv,../figures/03_zipf_fit.png,../tables/fit_bin_probabilities.csv
+4,Previous/revised acceptance and dispatch,COMPLETE_NEW_RECORDED_RESULTS,04_distance_comparison.png,distance_wise_comparison.csv,figures/04_distance_comparison.png,tables/distance_wise_comparison.csv
+5,Distance fare boundaries,COMPLETE_EXISTING_EVIDENCE,05_fare_boundaries.png,fare_boundaries.csv,../figures/05_fare_boundaries.png,../tables/fare_boundaries.csv
+6,"Two-episode progression, not convergence",COMPLETE_NEW_RECORDED_RESULTS,06_training_progression.png,replay_efficiency_summary.csv,figures/06_training_progression.png,tables/replay_efficiency_summary.csv
+7,Global/local popularity,COMPLETE_EXISTING_EVIDENCE,07_destination_popularity.png,local_destination_popularity.csv,../figures/07_destination_popularity.png,../tables/local_destination_popularity.csv
+8,Comparative development outcomes,COMPLETE_NEW_RECORDED_RESULTS,08_comparison.png,previous_vs_revised_comparison.csv,figures/08_comparison.png,tables/previous_vs_revised_comparison.csv

@@ -1,0 +1,30 @@
+{
+  "status": "BLOCKED_FINAL_SOURCE_PREFLIGHT",
+  "training_started": false,
+  "optimizer_updates": 0,
+  "simulations_run": 0,
+  "reset_fixture": {
+    "state_dimension": 13,
+    "context_key_arity": 2,
+    "required_dimension": 18,
+    "required_key_arity": 3,
+    "revised_validator_rejects": true
+  },
+  "restore_fixture": {
+    "restorer": "DriverHierarchy.restore",
+    "discarded_online_fields": [
+      "provenance",
+      "_event_times",
+      "experience_cutoff",
+      "global_version"
+    ],
+    "scope": "base-restorer field handling; no learned model or optimizer steps"
+  },
+  "sources": {
+    "src/simulation/multi_episode_od.py": "adbe3f14e4836844040bfb68e49449c40ffb1c49b3fbad68c3ef72c961059bb1",
+    "src/simulation/distance_pricing_checkpoint.py": "f755e4675c53626997e5daa854dd8a0091d483ac0d9a14883824bb4156ad93f0",
+    "src/routing/research_hierarchy.py": "9e20627da9785de217eb9bf7f5197ba4831dec23b61772d51622cd628f1aa024",
+    "src/routing/online_provenance.py": "68e8fc06c6054c1d8237f24c31e967bcad4239a46ebacf4150333abdba386526"
+  },
+  "remaining_preflight": "Not executed after confirmed correctness failures; no request-population or completed-run claims"
+}

@@ -1,0 +1,127 @@
+{
+  "status": "PENDING_ECONOMIC_VALIDITY_INTERPRETATION",
+  "implementation_complete": false,
+  "acceptance_run_executed": false,
+  "numerical_boundary_checks_passed": true,
+  "economic_validity_verified": false,
+  "reason": "Existing source_valid validates finite positive fare/distance and distance <=100 miles; no economic minimum-fare validity criterion is established in the inspected evidence.",
+  "acceptance_equivalence": "For every feasible offer O, O > observed_minimum, so O <= max(P_raw, observed_minimum) iff O <= P_raw.",
+  "categories": [
+    {
+      "category": "[0,2)",
+      "observed_minimum_usd": 0.01,
+      "offer_P01_usd": 3.7,
+      "offer_P99_usd": 43.0,
+      "action_mask": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "feasible_action_count": 3,
+      "minimum_feasible_offer_usd": 6.6000000000000005,
+      "floor_below_all_feasible_offers": true
+    },
+    {
+      "category": "[2,5)",
+      "observed_minimum_usd": 0.01,
+      "offer_P01_usd": 8.6,
+      "offer_P99_usd": 44.19,
+      "action_mask": [
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "feasible_action_count": 2,
+      "minimum_feasible_offer_usd": 21.283333333333335,
+      "floor_below_all_feasible_offers": true
+    },
+    {
+      "category": "[5,10)",
+      "observed_minimum_usd": 0.01,
+      "offer_P01_usd": 14.9,
+      "offer_P99_usd": 63.2,
+      "action_mask": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "feasible_action_count": 3,
+      "minimum_feasible_offer_usd": 21.283333333333335,
+      "floor_below_all_feasible_offers": true
+    },
+    {
+      "category": "[10,20)",
+      "observed_minimum_usd": 0.01,
+      "offer_P01_usd": 21.1,
+      "offer_P99_usd": 78.19,
+      "action_mask": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "feasible_action_count": 4,
+      "minimum_feasible_offer_usd": 21.283333333333335,
+      "floor_below_all_feasible_offers": true
+    },
+    {
+      "category": "[20,45)",
+      "observed_minimum_usd": 0.01,
+      "offer_P01_usd": 28.9644,
+      "offer_P99_usd": 122.0,
+      "action_mask": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "feasible_action_count": 5,
+      "minimum_feasible_offer_usd": 35.96666666666667,
+      "floor_below_all_feasible_offers": true
+    },
+    {
+      "category": "[45,75]",
+      "observed_minimum_usd": 2.9,
+      "offer_P01_usd": 16.5066,
+      "offer_P99_usd": 283.0,
+      "action_mask": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "feasible_action_count": 6,
+      "minimum_feasible_offer_usd": 21.283333333333335,
+      "floor_below_all_feasible_offers": true
+    }
+  ],
+  "source_sha256": {
+    "results_v2/publication/meeting_review_03/tables/fare_boundaries.csv": "d5b5a8233f800f9728c1f1f0fb395e9da38d15ea7df52a77523576e5235b0124",
+    "results/analysis/2026-11-15_source_aligned_slot_pricing_v3/methodology_contract.json": "a845c17a24d8c3a52301b85a836b27c0ad9211b2fc3db9c3bdc6eed0142276a2",
+    "scripts/analyze_meeting_review_03.py": "debce5582778a5c993bdee111fbbee0881b80162ec839176f3fa9d84d389067c",
+    "src/simulation/od_pricing_runtime.py": "01c361d9f8dcccbc2f4398fcb47fc665b2b713219afb3dc5e6c00ddc20a0636b"
+  },
+  "training_started": false,
+  "protected_period_accessed": false
+}

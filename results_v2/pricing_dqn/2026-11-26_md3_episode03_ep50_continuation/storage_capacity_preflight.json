@@ -1,0 +1,25 @@
+{
+  "status": "RESOURCE_BUDGET_REVIEW_BEFORE_IMPLEMENTATION",
+  "prior_methodological_blocker_resolved": true,
+  "training_started": false,
+  "free_GiB": 173.07648468017578,
+  "source_checkpoint_bytes": 1820813002,
+  "memory_capacity_per_driver": 1000,
+  "drivers": 5000,
+  "sample_serialized_observation_bytes": 1167,
+  "capacity_memory_only_generation_GiB": 5.434267222881317,
+  "capacity_memory_only_three_generations_GiB": 16.30280166864395,
+  "excludes": [
+    "routing weights and optimizers",
+    "event timestamps and exposure identities",
+    "DQN replay",
+    "runtime state",
+    "passenger evidence",
+    "milestones"
+  ],
+  "estimate_kind": "Capacity planning, not observed final occupancy or guaranteed realized growth",
+  "current_budget_target_GiB": 15,
+  "implementation_complete": false,
+  "resume_validated": false,
+  "schedule_checks": "50 rows; 35 original windows; final 15 match windows 1-15; all end before evaluation period; exposure slots 0-799"
+}

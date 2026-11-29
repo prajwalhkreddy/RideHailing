@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/continue_md3_training.py", line 151, in <module>
+    try:main()
+        ^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/continue_md3_training.py", line 140, in main
+    d=metric_step(r,out)
+      ^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/continue_md3_training.py", line 53, in metric_step
+    try:rows=r.run_slot()
+             ^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/simulation/distance_pricing_runtime.py", line 51, in run_slot
+    result=self._run_slot(requests,policy=policy,weather_code=weather_code)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/simulation/distance_pricing_runtime.py", line 62, in _run_slot
+    requests,demand_report=historical.realize(self.demand_state,t,self.pairs,utc_mode=self.utc_mode,fallback_contract=self.fallback_contract);demand_mode=historical.PROTOCOL
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/simulation/historical_request_replay.py", line 88, in realize
+    return replay_requests(read_slot(slot,utc_mode=utc_mode),slot,pairs,utc_mode=utc_mode,fallback_contract=fallback_contract)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/simulation/historical_request_replay.py", line 51, in replay_requests
+    f[name]=values.dt.tz_localize('America/New_York',ambiguous='raise',nonexistent='raise').dt.tz_convert('UTC') if values.dt.tz is None else values.dt.tz_convert('UTC')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/accessor.py", line 127, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/indexes/accessors.py", line 126, in _delegate_method
+    result = method(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/indexes/datetimes.py", line 543, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/arrays/_mixins.py", line 83, in method
+    return meth(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/arrays/datetimes.py", line 1107, in tz_localize
+    new_dates = tzconversion.tz_localize_to_utc(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/tslibs/tzconversion.pyx", line 440, in pandas._libs.tslibs.tzconversion.tz_localize_to_utc
+ValueError: 2026-03-08 02:31:49 is a nonexistent time due to daylight savings time. Try using the 'nonexistent' argument.

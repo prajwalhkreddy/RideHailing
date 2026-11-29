@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "slots": 800,
+  "episodes": 50,
+  "partitions": 800,
+  "unique_eligible_sources": 1443603,
+  "ordered_matched_slots": 240,
+  "acceptance_offer_reward_formulas": true,
+  "source_count_first_two_episodes": "Reconciled identical repeated windows; not an independent raw-source reread",
+  "failed_attempts_excluded": true,
+  "protected_pickups_excluded": true,
+  "duplicate_within_slot": 0
+}

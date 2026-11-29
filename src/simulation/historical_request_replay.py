@@ -37,13 +37,18 @@ def read_slot(slot, *, utc_mode=False):
         filters=[('tpep_pickup_datetime','>=',t),('tpep_pickup_datetime','<',end)])
 
 
-def replay_requests(frame, slot, pairs, *, utc_mode=False, fallback_contract=None):
+def replay_requests(frame, slot, pairs, *, utc_mode=False, fallback_contract=None, civil_time_policy=None):
     from src.pricing.unseen_od import validate
     fallback_contract=validate(fallback_contract)
     """Conserve eligible rows; unsupported OD aborts, never silently removes rows."""
     t=_time(slot,utc_mode);end=t+pd.Timedelta(minutes=30)
     if not set(COLUMNS).issubset(frame.columns): raise ValueError('Missing historical replay fields')
     f=frame[COLUMNS].copy()
+    civil_audit=[]
+    if civil_time_policy is not None:
+        from src.simulation.civil_timestamp_policy import VERSION,filter_source
+        if civil_time_policy!=VERSION or not utc_mode:raise ValueError('Invalid source timestamp policy')
+        f,civil_audit=filter_source(f)
     if utc_mode:
         from src.simulation.master_od_contract import utc
         for name in ['tpep_pickup_datetime','tpep_dropoff_datetime']:
@@ -76,7 +81,8 @@ def replay_requests(frame, slot, pairs, *, utc_mode=False, fallback_contract=Non
         request.source_file_month=int(row.source_file_month);request.source_prepared_row=int(row.source_prepared_row)
         request.observed_fare=float(row.fare_amount);request.validate(range(142),15)
         requests.append(request);identities.append(identity)
-    report=dict(source_rows=len(frame),eligible_rows=len(f),excluded_invalid_trip_rows=int((~eligible).sum()),
+    report=dict(source_rows=len(frame),eligible_rows=len(f),excluded_invalid_trip_rows=int((~eligible).sum())+len(civil_audit),
+                excluded_existing_trip_rows=int((~eligible).sum()),excluded_invalid_civil_timestamp_rows=len(civil_audit),civil_timestamp_exclusions=civil_audit,
                 realized_requests=len(requests),unsupported_pairs=len(unsupported),
                 fallback_requests=sum((r.origin_grid,r.destination_grid) not in set(pairs) for r in requests),
                 order_hash=hashlib.sha256(json.dumps(identities).encode()).hexdigest())
@@ -85,7 +91,7 @@ def replay_requests(frame, slot, pairs, *, utc_mode=False, fallback_contract=Non
 
 def realize(state, slot, pairs, *, utc_mode=False, fallback_contract=None):
     if state['protocol']!=PROTOCOL or state['next_slot']!=str(_time(slot,utc_mode)) or state['source']!=str(SOURCE): raise ValueError('Replay protocol/cursor mismatch')
-    return replay_requests(read_slot(slot,utc_mode=utc_mode),slot,pairs,utc_mode=utc_mode,fallback_contract=fallback_contract)
+    return replay_requests(read_slot(slot,utc_mode=utc_mode),slot,pairs,utc_mode=utc_mode,fallback_contract=fallback_contract,civil_time_policy=state.get('civil_time_policy'))
 
 
 def commit(state, slot, count, report, mode, *, utc_mode=False):

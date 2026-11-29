@@ -1,0 +1,13 @@
+{
+  "status": "BLOCKED_BEFORE_LAUNCH",
+  "training_started": false,
+  "reason": "Second-pass historical-window eligibility conflicts with current prospective online-routing temporal contract. Retained weights and private memories include observations later than revisited source timestamps; no approved exposure-clock eligibility rule exists.",
+  "source_checkpoint": "models/pricing_dqn/md3_distance_two_episode_seed42_v2/latest_episode02_slot16",
+  "checkpoint_component_hashes_verified": 9,
+  "checkpoint_source_hashes_verified": 12,
+  "completed_source_slots": 32,
+  "source_optimizer_updates": 256,
+  "free_GiB_at_preflight": 173.0821533203125,
+  "resume_cli_validated": false,
+  "required_decision": "Explicit repeated-exposure training provenance and local-memory eligibility across passes, preserving real source timestamps and monotonic exposure identities."
+}

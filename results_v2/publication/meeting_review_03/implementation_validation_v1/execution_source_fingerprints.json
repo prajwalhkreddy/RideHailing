@@ -1,0 +1,12 @@
+{
+  "git_head": "9e835fa0957fd446536ad70a0bf007636d019fd6",
+  "source_sha256": {
+    "src/pricing/distance_pricing.py": "9e4af51a5ed47386484ad0f787853fb6a05a88ccb2679e9192a17135c257210b",
+    "src/pricing/distance_request.py": "0d5aa312239e720fa4836231b8c0123be3ce4dd99c1a1b9586c5d31f23c163b4",
+    "src/rl/distance_pricing_dqn.py": "b152fb58822bf155f1707eaa9695c74c60eadcb0b858be3a8f7ba071536b5070",
+    "src/simulation/distance_pricing_runtime.py": "5b1721e1c8cfc4a7338527d57590b864a8d747867a7a2034c866e613d1e9d575",
+    "src/simulation/distance_pricing_checkpoint.py": "2584cf97c08cc7f2afda1b6a4928d021ecf50ca85722a7ec45c7d1a431f3b073",
+    "scripts/validate_distance_pricing.py": "2e7269347969d2b330440e52e71165b25014295af9c6c80a344533ef7e89df8a"
+  },
+  "note": "Exact source used by the bounded primary and checkpoint-resume acceptance."
+}

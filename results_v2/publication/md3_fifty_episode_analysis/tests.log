@@ -1,0 +1,26 @@
+............................E...
+======================================================================
+ERROR: test_exact_checkpoint_migration (tests.test_civil_timestamp_policy.CivilPolicyTests.test_exact_checkpoint_migration)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/tests/test_civil_timestamp_policy.py", line 48, in test_exact_checkpoint_migration
+    for name,value in CIVIL_SOURCE_HASHES.items():self.assertTrue(civil_source_compatible(p,name,value))
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/simulation/multipass_checkpoint.py", line 120, in civil_source_compatible
+    return sha(Path(path)/'manifest.json')==CIVIL_SOURCE_MANIFEST and CIVIL_SOURCE_HASHES.get(name)==expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/pricing/distance_pricing.py", line 13, in sha
+    def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+                                     ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'models/pricing_dqn/md3_episode03_ep50_seed42/exposure_0292/manifest.json'
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.461s
+
+FAILED (errors=1)
