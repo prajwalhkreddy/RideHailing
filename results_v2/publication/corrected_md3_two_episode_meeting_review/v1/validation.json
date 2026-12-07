@@ -1,0 +1,36 @@
+{
+  "source_status": "REVIEW_READY",
+  "episodes": 2,
+  "slots": 32,
+  "transitions": 762176,
+  "grids": 142,
+  "ewma_rows": 18176,
+  "supply_matrices": [
+    16,
+    142
+  ],
+  "passenger_rows": 68845,
+  "figures": 16,
+  "word_media": 16,
+  "validated_links": 75,
+  "source_hashes_verified": true,
+  "mask_fare_acceptance_reward_checks": "PASS",
+  "fleet_state_flow_reconciliation": "PASS",
+  "ewma_equations": "PASS",
+  "visual_qa": "INCOMPLETE: renderer unavailable",
+  "missing": [
+    "Per-context exploration branch",
+    "Q-values",
+    "Full individual vehicle trajectories"
+  ],
+  "transition_csv_roundtrip": "PASS: every state/next-state, mask, action, factor, price, reward and terminal",
+  "receipt_checkpoint_binding": "PASS: 32 partitions",
+  "dst_approval_hash": "PASS",
+  "figure_visual_review": "Contact sheet inspection",
+  "document_preset": "standard_business_brief; 9pt table text and 24pt title overrides",
+  "original_passenger_export_hashes": "PASS: original package manifest",
+  "copied_support_table_hashes": "PASS",
+  "calibration_V2_artifact_hash": "PASS",
+  "no_training_simulation_inference": true,
+  "original_checkpoint_unchanged": true
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "states": [
+    "NOT_STARTED",
+    "RUNNING",
+    "COMPLETE",
+    "FAILED"
+  ],
+  "binding": [
+    "checkpoint manifest SHA256",
+    "campaign identity SHA256",
+    "protocol SHA256"
+  ],
+  "interruptions_tested": [
+    "window",
+    "result",
+    "selection"
+  ],
+  "incomplete_attempts": "preserved; all three windows rerun on retry",
+  "duplicate_complete": "return existing hashed result without execution",
+  "failure_after_selection": "complete validated result already exists; idempotent selection is replayed before COMPLETE status on retry; training remains gated",
+  "incompatible_lineage": "reject",
+  "completion_receipt_corruption": "reject"
+}

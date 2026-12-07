@@ -4,6 +4,7 @@ No implicit model training at startup. Private charging preferences are required
 """
 from pathlib import Path
 from dataclasses import replace
+from src.simulation.diagnostic_capture import observer
 import json
 import numpy as np,pandas as pd,geopandas as gpd,yaml
 from src.pricing.dqn_contract import (ROOT,FEATURES,Snapshot,DispatchLedger,PricingStateBuilder,behavioural_model,artifact_snapshots,passenger_commitment,completed_request_outcomes)
@@ -213,7 +214,11 @@ class ProductionExperiment:
                     diagnostic=dict(vehicle_id=vid,vehicle_type='EV' if is_ev else 'NON_EV',current_grid=v.current_grid,destination=prior_dest[vid],energy_kwh=v.energy_level,reserve_kwh=reserve,event_timestamp=str(self.clock),guard_reason=reason)
                     raise ValueError(reason+' '+json.dumps(diagnostic,sort_keys=True))
                 if vid in self.passengers:self.passengers.pop(vid);completed+=1
-                if vid in self.missions:self._continue_charging(v)
+                if observer(self) is not None:observer(self).tick(self,"arrival",[vid])
+                if vid in self.missions:
+                    self._continue_charging(v)
+                    if observer(self) is not None:observer(self).tick(self,"charging_navigation",[vid])
+            if observer(self) is not None:observer(self).tick(self,"elapsed_transition",elapsed=delta)
             validate_fleet(self.fleet.vehicles,range(142),self.fleet_size)
         return completed
 
@@ -235,6 +240,7 @@ class ProductionExperiment:
                 decision=private_decision(self,v)
             else:
                 decision=self.routing.decide(self.operational,self.timestamp,grid=g,energy_kwh=v.energy_level,minimum_energy_kwh=self.energy.battery_capacity_kwh*self.energy.charging_trigger_soc,p_min=profile.price_preference,w_max_minutes=profile.wait_preference,h_max_minutes=profile.charging_wait_preference_minutes,energy_per_km=self.energy.consumption_rate_kwh_per_km)
+            if observer(self) is not None:observer(self).routing(self,v,decision)
             label=self.routing.label(decision,g);counts[label]+=1
             observation=LocalPolicyObservation(s.values,label,s.mask,slot_id=self.slot_index+getattr(self,"routing_slot_offset",0))
             if getattr(self,"driver_hierarchy",None) is not None:
@@ -244,10 +250,13 @@ class ProductionExperiment:
                 self.routing_experiences.append(observation)
                 self.routing_experiences_by_vehicle.setdefault(v.vehicle_id,[]).append(observation)
             if decision.branch=='CHARGING':
-                charging+=1;self.missions[v.vehicle_id]=decision.station_id;self._continue_charging(v)
+                charging+=1;self.missions[v.vehicle_id]=decision.station_id
+                if observer(self) is not None:observer(self).tick(self,"charging_navigation_start",[v.vehicle_id])
+                self._continue_charging(v)
             else:
                 self.routing.start_next_hop(v,decision,speed_kmph=self.config['routing']['speed_kmph'],energy_per_km=self.energy.consumption_rate_kwh_per_km if getattr(v,"is_ev",True) else 0.)
                 if decision.action_index:v.current_action='repositioning'
+            if observer(self) is not None:observer(self).tick(self,"route_decision",[v.vehicle_id])
         return counts,charging
 
     def run_slot(self,requests=None,*,terminal=False,train_dqn=False,routing_updates=(),routing_data_generation=False,explore_pricing=True):

@@ -1,0 +1,100 @@
+{
+  "recovered": {
+    "checkpoint_sha256": "fb161a5952ff0a57706f1b9c3b1f115f2d25fd293e85d7c4faa6ff112cd82b96",
+    "runtime_sha256": "8978fae01f0c0a70507f3da829c7a4b7e0f1e42965648460b885b3e9619e806e",
+    "boundary_idle": 3533,
+    "boundary_total": 5000,
+    "local_updates": 19342,
+    "cross_entropy_start": 10.425753275690006,
+    "cross_entropy_end": 7.058232338998753
+  },
+  "sources": {
+    "config/config.yaml": "2250d4fe4c49bb48536aea44bbb978aae579ee2e8ddcfdd1315e9376aff8f85f",
+    "data/processed/driver_preferences_seed42.parquet": "e1c41d5bacf542a58605dbd84a94effb845b33125495d591aa5c2a1a0627ecb1",
+    "data/processed/spatial_3km_jan_mar_2026/fare_bootstrap_legacy_cutoff.parquet": "ec565e225c88148963cf459a9458fe3b880b29fdbe17bd19f686bed3ef22548d",
+    "data/processed/spatial_3km_jan_mar_2026/fare_bootstrap_legacy_cutoff.metadata.json": "c3a1990598aa7959ed6407114e02b30d2d3ccec0b03c5de1301c95183d07d5ed",
+    "data/processed/spatial_3km_jan_mar_2026/neighbour_map.parquet": "7eeb6c57d95d3d2a6a733915410f5c02ad07ed6445464f02db8e4f60a509ce63",
+    "data/processed/spatial_3km_jan_mar_2026/charging_stations.parquet": "c0f8a0758962b9fef19d6611246e84b40ee61399bc9f56dd73168371bff13f77",
+    "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_december_driver_routing.py": "745a8cc22e0d8358671812b39806b2e790f522f7c2565954231063d95ea3e17f",
+    "src/routing/operational_interface.py": "800b2826cf4b5e38ddca98106c9cd14050bf142589abf387671379a983be6e81",
+    "src/fleet/research_mixed.py": "a60dccc3674871322e32d9c470f99cc970d880c026a832a08b0948ab430f09e3",
+    "src/simulation/master_operational_state.py": "323170db0029af3c10e79950462a1f3e357122302cb0ee8d703eab0a6f247d01",
+    "src/simulation/master_od_contract.py": "ca2fbb2af2f85602dd290f9ba70cf85f7f3b9ceaca58bb6d2a8028ec4481dba1"
+  },
+  "historical_source": "data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet",
+  "filtered_observation_hashes": [
+    {
+      "start": "2026-03-01 04:30:00+00:00",
+      "available_at": "2026-03-01 05:00:00+00:00",
+      "source_rows": 4623,
+      "invalid": 72,
+      "not_completed_at_cutoff": 2187,
+      "eligible": 2364,
+      "identity_sha256": "1da529e05e6e5e176cdb275975e47d7d537977c6e8169eb03f5a9dbd64bd72f9"
+    },
+    {
+      "start": "2026-03-01 05:00:00+00:00",
+      "available_at": "2026-03-01 05:30:00+00:00",
+      "source_rows": 4493,
+      "invalid": 59,
+      "not_completed_at_cutoff": 2178,
+      "eligible": 2256,
+      "identity_sha256": "6629f803d9675a24bc8ae23aef8ec7b693b40a76ce3205f0d9e49d1155b2c5f4"
+    },
+    {
+      "start": "2026-03-01 05:30:00+00:00",
+      "available_at": "2026-03-01 06:00:00+00:00",
+      "source_rows": 4098,
+      "invalid": 59,
+      "not_completed_at_cutoff": 1873,
+      "eligible": 2166,
+      "identity_sha256": "a46d2708c8b5110b517788da116c5250127b8c5729d4fbbac7433f7e9012df45"
+    }
+  ],
+  "no_protected_access": true,
+  "model_loading": false,
+  "outputs_sha256": {
+    "movement_summary.csv": "de0ad09448ee63f6e8a5501446d69567734c3be7bcec2b54f82341dda2f30956",
+    "recovered_slot3_start_supply.csv": "934bcdfe6933099b7f51d3b7390ff27a719b94e89f84dc3fc3acde66df3b9c98",
+    "ewma_trajectories.csv": "ef350375a157b83bc7c8ed743d9f455a695d7aa725c8582628015562d0ee8bee",
+    "grid_movement_counts.csv": "cf6dca18d6ac2b1e4ef18f98c2826adf240bdf9c0d228867441167db1c566262",
+    "fare_prior_support.csv": "8acdc978087aa9364be5d9b40d66b68e918ec3ccfb618de5f5e23bb7ddce6963",
+    "surplus_deficit_proxy_summary.csv": "d354111c41df066aac708ca56523b4df7965c8bf2903169579ec787fb83220a7",
+    "recovered_ewma_boundary.csv": "4f2771a96d4abd990ff3ae625328f059d700e790fb55f05391207470adc0379e",
+    "routing_probability_summary.csv": "acfed602dad89057de4ebd57b5d9eec288722843252484912206045b0c36f329",
+    "candidate_utility_examples.csv": "b31609ac2e802d9f3099196bd5724b96c3dfc38ce9bbeedcb91c2a01543457ac",
+    "historical_movement_summary.csv": "d46c5eb236e79643e3922dcaebf01a4e26cdf1a3992b86414da4bab5dc465f0f",
+    "grid_supply_matrix.csv": "18d649063c0c0784314d36afc60f0dc50f5fd3f69f44562c1e486100e9499284",
+    "routing_action_validation.csv": "2c46316b9bdfc09079ba555924e982861089da3bc90c429f398a501d17b839d5",
+    "supply_balance_summary.csv": "51796269b4d4845b59ebb95c9889e322651f5af4d8fa837a307d7ca72df23169",
+    "supply_balance.csv": "fc72a7321a595372a6426488408021a2d7f4e6385ecfaae1fe02ceb2c391b4c1",
+    "mean_utility_by_grid.csv": "872d666bd7afcd22fa82a8baa84b0e55c33cb82871efe2ab1198ef3bb2f7dd83",
+    "historical_observation_reconciliation.csv": "8a04d4e6fd563fb50dead7f8b64823343fd0db7adc10c6f7e102a035347d5d46",
+    "routing_learning_summary.csv": "ad607a6689f317625662d28daa14eb1345caea6afb1e408a9baa51cb052c486a"
+  },
+  "limitations": [
+    "No observed waits",
+    "Completion-censored trip frequency proxy",
+    "No new learning",
+    "No historical full trajectory recovered"
+  ],
+  "filtered_source_content": [
+    {
+      "start": "2026-02-28 23:30:00",
+      "filtered_source_content_sha256": "d32fb41be4a2d31eb95a906b87f64a6be49a2d594d6f4accb82ffe45dc3a3aab",
+      "rows": 4623
+    },
+    {
+      "start": "2026-03-01 00:00:00",
+      "filtered_source_content_sha256": "dd9da31eec9ca0f81c23ac03adaaffc39a96377e4e7631c611be5bce9b6f9306",
+      "rows": 4493
+    },
+    {
+      "start": "2026-03-01 00:30:00",
+      "filtered_source_content_sha256": "bc5668849677bedbad8ee1d7b52e9565515f1729075022a5f489b99e390b9657",
+      "rows": 4098
+    }
+  ],
+  "pandas_version": "3.0.5",
+  "read_window": "2026-02-28 23:30 <= local pickup < 2026-03-01 01:00"
+}

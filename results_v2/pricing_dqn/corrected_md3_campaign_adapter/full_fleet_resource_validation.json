@@ -1,0 +1,42 @@
+{
+  "status": "PASS_BOUNDED_FIRST_SLOT",
+  "fleet": 5000,
+  "EV": 500,
+  "slots": 1,
+  "requests": 4434,
+  "pricing_updates": 8,
+  "local_updates": 4431,
+  "restore_seconds": 126.71358966687694,
+  "restore_exact": true,
+  "peak_RSS_bytes": 4308451328,
+  "diagnostic_bytes": 333463,
+  "free_before_bytes": 152619606016,
+  "free_after_bytes": 151487913984,
+  "checkpoint_bytes": 1113871909,
+  "write_seconds": 20.077960666967556,
+  "sampled_peaks": {
+    "staging_bytes": 1113864699,
+    "run_bytes": 1114207355
+  },
+  "retained_role_bytes": 1114207564,
+  "role_aliases": {
+    "sequence": 1,
+    "latest": "exposure_0001",
+    "previous": "exposure_0001",
+    "milestone": "exposure_0001",
+    "best": "exposure_0001"
+  },
+  "one_frozen_evaluation_slot_requests": 2177,
+  "frozen_evaluation_training_state_rng_unchanged": true,
+  "limitation": "First-slot full-fleet checkpoint, not saturated replay/private memory or four distinct large role generations; role aliases are resource fixtures, not checkpoint selection evidence.",
+  "resource_test_aliases_removed": true,
+  "authoritative_final_roles": {
+    "sequence": 1,
+    "latest": "exposure_0001",
+    "previous": null,
+    "milestone": "exposure_0001",
+    "best": null
+  },
+  "staging_sampling_interval_seconds": 0.5,
+  "staging_peak_limitation": "Sampled lower bound; final checkpoint bytes supply the complete-payload bound."
+}

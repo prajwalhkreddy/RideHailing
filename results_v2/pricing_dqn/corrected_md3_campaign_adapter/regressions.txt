@@ -1,0 +1,29 @@
+.../Users/prajwalhk/Keerthi/Implementation/tests/test_corrected_md3_campaign.py:29: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/ks/zx55ck690yzct8xpxz06zwl40000gn/T/tmp8ert8a84/campaign.lock' mode='a+' encoding='UTF-8'>
+  c.Commits(t,'first')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+../Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/unittest/case.py:589: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/ks/zx55ck690yzct8xpxz06zwl40000gn/T/tmpcbr3dof2/campaign.lock' mode='a+' encoding='UTF-8'>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./Users/prajwalhk/Keerthi/Implementation/tests/test_corrected_md3_campaign.py:52: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/ks/zx55ck690yzct8xpxz06zwl40000gn/T/tmpyhm_4g7n/campaign.lock' mode='a+' encoding='UTF-8'>
+  store=c.Commits(t,'crash-fixture');diag=PartitionStore(Path(t)/'diagnostics',{'fixture':True})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/prajwalhk/Keerthi/Implementation/tests/test_corrected_md3_campaign.py:52: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/ks/zx55ck690yzct8xpxz06zwl40000gn/T/tmpo7uvj4ih/campaign.lock' mode='a+' encoding='UTF-8'>
+  store=c.Commits(t,'crash-fixture');diag=PartitionStore(Path(t)/'diagnostics',{'fixture':True})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/prajwalhk/Keerthi/Implementation/tests/test_corrected_md3_campaign.py:52: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/ks/zx55ck690yzct8xpxz06zwl40000gn/T/tmpm65sty1a/campaign.lock' mode='a+' encoding='UTF-8'>
+  store=c.Commits(t,'crash-fixture');diag=PartitionStore(Path(t)/'diagnostics',{'fixture':True})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/prajwalhk/Keerthi/Implementation/tests/test_corrected_md3_campaign.py:52: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/ks/zx55ck690yzct8xpxz06zwl40000gn/T/tmprcgwbr40/campaign.lock' mode='a+' encoding='UTF-8'>
+  store=c.Commits(t,'crash-fixture');diag=PartitionStore(Path(t)/'diagnostics',{'fixture':True})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/unittest/case.py:589: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/ks/zx55ck690yzct8xpxz06zwl40000gn/T/tmp22ptlc1k/campaign.lock' mode='a+' encoding='UTF-8'>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/unittest/case.py:589: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/ks/zx55ck690yzct8xpxz06zwl40000gn/T/tmpz_pb5x7e/campaign.lock' mode='a+' encoding='UTF-8'>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..........................................
+----------------------------------------------------------------------
+Ran 49 tests in 0.532s
+
+OK

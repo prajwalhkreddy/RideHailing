@@ -1,0 +1,26 @@
+{
+  "verdict": "NO_GO",
+  "training_started": false,
+  "blockers": [
+    "No fresh 50-episode entry point: historical runner restores Episode 2; MultipassHierarchy.migrate requires round32 and rejects fresh round0.",
+    "Corrected distance checkpoint restores OnlineHierarchy only; multipass hierarchy contract rejected. Historical multipass writer lacks corrected sensitivity identity and diagnostic bind/publish.",
+    "Historical continuation commits every four slots; opt-in diagnostic capture requires a commit every slot and is not enabled by that runner.",
+    "Current rolling publisher protects current/previous, not a designated full-runtime milestone or best-validation recovery role. Historical milestones are weights-only.",
+    "Frozen evaluation adapter builds legacy OD states via od_states and unmasked select_action; revised distance runtime needs 18D contexts and distance action masks. Historical 50-episode runner schedules no evaluation.",
+    "Corrected campaign fresh initialization, trained cross-episode/multipass resume, protected evaluation isolation and complete peak resource guards are not demonstrated by the existing zero-update two-slot fixture."
+  ],
+  "tests": {
+    "focused_and_regression_passed": 36,
+    "blocker_reproductions_passed": 3,
+    "failed": 0
+  },
+  "reused_evidence": {
+    "two_slot_observability_semantic_equivalence": true,
+    "checkpoint_resume_payload_equivalence": true,
+    "limitation": "zero optimizer updates; does not prove 800-slot multipass campaign"
+  },
+  "fresh_campaign_initialization_verified": false,
+  "full_campaign_checkpoint_compatibility_verified": false,
+  "launch_command_available": false,
+  "protected_labels_accessed": false
+}

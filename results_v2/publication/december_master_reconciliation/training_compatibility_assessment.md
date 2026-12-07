@@ -1,0 +1,20 @@
+# Training compatibility assessment
+
+No checkpoint, replay, model or scientific implementation was modified.
+
+| Proposed change | Modules | Semantics / compatibility | Fresh training? | Required tests | Cost/storage |
+|---|---|---|---|---|---|
+| Documentation and saved-evidence validation | this package | No state/action/reward change | No | counts, hashes, links, analytical formulas | Small CSV/figures only |
+| Weather/time binned → distance-conditioned trip proxy | pricing/distance_pricing.py | Statistical unit and transition distribution change; already versioned in MD3; old13D cannot resume as18D | New experiment identity; not Episode2 continuation under changed science | conditional PMF, support/fallback, RNG, acceptance | calibration pool memory; no extra model fitting required |
+| New truncation/bounds | same; distance_pricing_dqn.py | acceptance, mask and next-state target semantics change, even at same dimensionality | Fresh replay and explicitly initialized version | train-only support, masks, terminal targets, fallback | bounded calibration first; full training separately authorized |
+| Action count or factor meanings | pricing/slot_v3.py; rl/distance_pricing_dqn.py | outputs/action indices incompatible | Yes | action mapping, masked bootstrap, checkpoint rejection | more actions increase output/replay coverage burden |
+| Local/global/distance popularity | simulation/distance_pricing_runtime.py | state feature meaning changes even if length unchanged | Yes for scientifically comparable retraining | local normalization, chronology, state version | small preprocessing; new experiment |
+| Multi-hop observation | routing/research_feedback.py; routing/research_hierarchy.py | 169D input changes; nine movement actions need not change | Yes for routing; downstream pricing lineage/version changes | reachable masks, availability, private information boundary | more neighbor inputs and storage |
+| Independent routing experiment | routing/research_hierarchy.py | controlled utility labels and input histories; not silently reuse historical selected weights | Separate fresh routing experiment after design approval | equal-client aggregation, replay/window eligibility, private utility diagnostics | bounded isolated run first |
+| Routing classifier → routing DQN | routing/research_hierarchy.py | undefined routing reward/target; classifier cross-entropy is not Bellman loss | Blocked pending scientific definition | reward/transition/terminal/target contract | unknown; do not implement |
+| Demand floor/moving average | simulation/utc_od_inputs.py | forecast-feature semantics change; raw prediction must remain distinguishable | New state/forecast contract and training | issuance chronology, raw/adjusted labels | small feature work; experiments not approved |
+| Double DQN | rl/distance_pricing_dqn.py | target equation changes; conditional December example does not mandate it | New learner protocol | valid next-action argmax and terminal handling | similar per-update compute; no experiment now |
+
+Historical13D `FEASIBLE_OD_PRICING_V1` uses source-trip km in passenger acceptance, request-count-weighted bin draws, global destination popularity and successful-assignment rewards. Revised18D `OBSERVED_OD_DISTANCE_PRICING_V1` uses January OD×distance contexts, local popularity, calendar/weather features, distance-conditioned trip draws and masked squared Bellman targets. Source-trip distance is revealed at request processing; all supported context quotes/masks are selected beforehand. Out-of-support fallback remains explicit, not a learned new context.
+
+Both historical two-episode experiments remain complete evidence. The subsequent MD3 continuation is complete through Episode50, not an active two-episode or35-episode campaign. Exact resume is valid only under the same frozen schema, fitted artifacts, action semantics, temporal/exposure contract, private memories, optimizer/replay and RNG state. A new December methodology must never be advertised as resuming an incompatible Episode2 checkpoint. No fresh run is authorized by this packet.

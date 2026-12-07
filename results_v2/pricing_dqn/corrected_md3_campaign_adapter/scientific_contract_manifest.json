@@ -1,0 +1,21 @@
+{
+  "version": "CORRECTED_MD3_MULTIPASS_CAMPAIGN_V1",
+  "source_hashes": {
+    "src/simulation/corrected_md3_campaign.py": "df10d8746c5aadfb6d16889d85fa7eeaa8f5a7c13d765c0cb3141e7b377424a5",
+    "src/simulation/distance_pricing_checkpoint.py": "d407fdfda5d22ac82a794ce59ff20bb1a1edc52eb50848cbad5286a67f39c196",
+    "src/routing/multipass_exposure.py": "39938bacc7ac99d876dc1f86eb60131af142e23af31d5f575aa82d53bae76caa",
+    "src/simulation/diagnostic_capture.py": "67515559f303445e68a7bebccc2e9bfadedfab09581546728aadd8f0a42e7c92",
+    "scripts/validate_corrected_md3_campaign.py": "29d5767ccecd511fca3b201b5002d3efb29e5d4eca0ead8a27e1fe3ecfabce53",
+    "tests/test_corrected_md3_campaign.py": "6aa0995298e7d6843f17b05cdb216fd3cd285e49a4d2044b9088a1b58cdcfe92",
+    "tests/test_corrected_md3_launch_preflight.py": "44ee4ca9e28cc104e2ae6306191051e4ee609b7524cc1fab712a6afe2ef5fc41"
+  },
+  "sensitivity_identity": {
+    "version": "JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2",
+    "artifact_sha256": "9ce6dc81b5dc0ff1758e5bc34caf2ff004a7cb12916d39c2f739b0dea365e653"
+  },
+  "scientific_settings_changed": false,
+  "configuration": "adapter_configuration.json",
+  "routing_initialization": "fixture_002/routing_initialization.json",
+  "information_cutoffs": "fixture_002/information_contract.json",
+  "privacy": "NONPRIVATE"
+}

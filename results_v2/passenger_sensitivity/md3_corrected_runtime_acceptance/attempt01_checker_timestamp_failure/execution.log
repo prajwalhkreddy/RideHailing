@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_md3_corrected_runtime.py", line 170, in <module>
+    try: main()
+         ^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_md3_corrected_runtime.py", line 150, in main
+    rows,m=step(r); check[arm].append(digest(r)); populations[arm].append(r.demand_audit[-1])
+           ^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_md3_corrected_runtime.py", line 112, in step
+    validate_rows(r.provider, rows)
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_md3_corrected_runtime.py", line 57, in validate_rows
+    cluster, sid, reason, pool = expected_pool(s,r)
+                                 ^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_md3_corrected_runtime.py", line 44, in expected_pool
+    sid, _, _ = s.fallback.select(code, pd.Timestamp(row['slot']).tz_convert('America/New_York'))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/pricing/slot_v3.py", line 39, in select
+    t=allowed(t)
+      ^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/pricing/slot_v3.py", line 14, in allowed
+    if t.tz is not None or not pd.Timestamp('2026-03-01')<=t<pd.Timestamp('2026-03-17'):raise ValueError('V3 date outside allowed training/development')
+                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: V3 date outside allowed training/development

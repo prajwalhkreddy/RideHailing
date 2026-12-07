@@ -1,0 +1,30 @@
+{
+  "version": "CORRECTED_MD3_COMPLETE_REVIEW_EVIDENCE_V1",
+  "partition_identity": "global slot 000001..000032; episode=(sequence-1)//16+1; local slot=(sequence-1)%16+1",
+  "files": {
+    "source.parquet": "All original available TLC columns, source_trip_id, source_order, eligible_order, eligible, exclusion_reason, distance_km; source timestamps unchanged naive New York; distance miles with separate derived km",
+    "passengers.jsonl.gz": "All recorded eligible runtime rows, in runtime order: sensitivity/pool, source attributes/UTC instants, raw/bounded ceiling, selected action/factor, offer, acceptance, assignment, reward, weather/time; no re-sampling",
+    "transitions.npz": "All OD-distance contexts, lossless arrays state[N,18], next_state[N,18], masks[N,7], action, factor, offered_fare, reward, terminal, od[N,3]. Episode, slot, UTC interval, epsilon, mode, lineage inherited from manifest",
+    "grids.json.gz": "142 origin-grid rows: forecast, original source pickups, eligible realized requests, start/end statuses, actual flows/events, dispatches, imbalance, 9 routing-action counts",
+    "learning.json": "Eight pricing update results and gradient summaries, replay composition, episode reset evidence and terminal censoring counts",
+    "manifest.json": "Schema version, exact experiment/config/source/calibration/DST lineage, original passenger order digest, component hashes/counts, diagnostic public hash",
+    "complete.json": "Scientific checkpoint manifest hash and review manifest hash; published before pointer"
+  },
+  "linked_existing_diagnostics": "Same-sequence diagnostics/public.json contains all 568 EWMA observations, coefficients, units, missing flags, charging events/energy totals, local CE/update counts/FedAvg versions and flow summaries. private_candidates.json contains bounded restricted private utility/event samples. No duplicate exports.",
+  "privacy": "Review/source/passenger files and private samples restricted; do not publish raw private preferences. Public grid aggregate contains no driver IDs.",
+  "units": {
+    "fares": "USD",
+    "source_trip_distance": "miles",
+    "distance_km": "km",
+    "runtime_times": "UTC",
+    "source_times": "America/New_York civil timestamps",
+    "frequency": "successful assignments/minute",
+    "charging_wait": "minutes"
+  },
+  "limitations": [
+    "Per-context random-versus-argmax branch not recorded; exact selected action, epsilon and epsilon_greedy mode are preserved.",
+    "Actual realized demand means eligible replay arrivals; source_pickups also counts ineligible original observations.",
+    "Event/utility individual trajectories remain bounded samples; all-grid aggregates are complete.",
+    "Zero charging observations do not demonstrate a full charging cycle."
+  ]
+}

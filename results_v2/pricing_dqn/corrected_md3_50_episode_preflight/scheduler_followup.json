@@ -1,0 +1,39 @@
+{
+  "verdict": "NO_GO",
+  "scheduler": "VALIDATED",
+  "approved_evaluation_episodes": [
+    7,
+    14,
+    21,
+    28,
+    35,
+    42,
+    49,
+    50
+  ],
+  "tests_passed": 80,
+  "tests_failed": 0,
+  "full_fleet_bounded_validation": "PASS",
+  "campaign_launched": false,
+  "protected_labels_accessed": false,
+  "blockers": [
+    {
+      "id": "FRESH_FACTORY_CIVIL_TIMESTAMP_POLICY_NOT_ACTIVATED",
+      "evidence": [
+        "src/simulation/corrected_md3_campaign.py:runtime_factory",
+        "scripts/continue_md3_training.py:activate_civil_policy",
+        "src/simulation/historical_request_replay.py:realize"
+      ],
+      "description": "Fresh runtime does not activate the approved invalid-civil-timestamp exclusion policy used by historical continuation. March1 success does not validate March8 DST boundary."
+    }
+  ],
+  "limitations": [
+    "Resource measurement covers one real 5000-vehicle slot and one frozen evaluation slot, not saturated replay/private memories.",
+    "Four distinct full-size role generations were not created; role retention uses focused fixtures and measured alias ownership.",
+    "Three-window scoring/recovery tested with deterministic fixtures; no complete 48-slot scientific evaluation or campaign run."
+  ],
+  "recommended_next_action": "Integrate the existing approved civil-timestamp exclusion policy and its provenance/evidence binding in fresh/reset/recovery paths; run bounded DST preflight, then reconsider launch.",
+  "full_fleet_measurement": "full_fleet_resource_validation.json",
+  "preserves_original_no_go": true,
+  "authoritative_report": "../corrected_md3_campaign_adapter/README.md"
+}

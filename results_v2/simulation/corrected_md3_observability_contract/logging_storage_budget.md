@@ -1,0 +1,7 @@
+# Measurable evidence budget
+
+Planning ceiling: 50 episodes ×16 slots =800 slots (not authorization to run). Additional diagnostic budget **2 GiB uncompressed** excluding existing scientific checkpoints/passenger evidence; 30 GiB overall historical target remains warning-only. Measure bytes before every partition commit. Physical free-space guards remain mandatory. Exceeding the diagnostic budget must flag observability incomplete and stop at a safe committed boundary; do not silently discard required fields or corrupt scientific evidence.
+
+Per-slot planning envelope: supply+flow 142×2×700 bytes=198,800; Eq5–8 568×400=227,200; private candidates at most12×(9+16)×1000=300,000; pricing8×5000=40,000; charging aggregates/session samples≤250,000; learning+manifest≤50,000. Total≤1,066,000 bytes/slot, 852,800,000 bytes (~0.795 GiB) for800slots. Reserve >1 GiB for headers and variation. These are allocation estimates, NOT measured runtime performance. Validate actual partitions against limits. CSV serialization lengths must be measured, not assumed.
+
+No full-fleet candidate tensors, raw trajectories or extra model copies. Reduce events to exact grid/state counters online; retain only bounded session examples (12 IDs/slot) with counts/coverage. Capture deterministic IDs without RNG. No observer stored in learner/engine checkpoints: expected added scientific checkpoint bytes=0, actual integration measurement pending. Contract/source/checkpoint bindings live in external commit manifests. Prohibit retroactive truncation of committed files.

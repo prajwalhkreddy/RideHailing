@@ -107,3 +107,9 @@ The approved weighted mode is selected by passing the new versioned contract to
 within the selected pool; request distance is not a sampler input. Uniform and
 historical V3 remain explicit compatible modes. Checkpoints reject version/hash
 mixing. See [contract and limitations](../../results_v2/passenger_sensitivity/2026-11-17_request_weighted_calibration/README.md).
+
+## Corrected MD3 sensitivity identity
+
+[Weather-cluster correction](../../results_v2/passenger_sensitivity/md3_weather_cluster_correction/README.md) introduces `JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2`. Explicit `d['T']` replaces transpose access. The versioned manifest fingerprints the unchanged-source corrected pools. Full runtime checkpoints require the new sensitivity identity; historical MD3 checkpoints remain analysis evidence and cannot resume corrected training. Original pricing/reward/state contracts remain unchanged. Corrected training results have not been generated.
+
+[Corrected MD3 runtime acceptance](../../results_v2/passenger_sensitivity/md3_corrected_runtime_acceptance/README.md) passed four matched development slots with zero optimizer updates, exact independent repeat/resume and 30 focused tests. Historical results remain unchanged; no corrected training was launched.

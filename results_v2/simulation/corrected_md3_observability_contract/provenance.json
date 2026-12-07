@@ -1,0 +1,23 @@
+{
+  "source_sha256": {
+    "src/simulation/research_observability.py": "bc9eafafe065703455fe281ae323d7704c8f8acc7a2f87f2ac670e5d03465c48",
+    "tests/test_research_observability.py": "8cca9b285ff07c92db1f91f0a3eac5ed03bd0ad05db3eb5c48c55182bec1b111",
+    "src/simulation/distance_pricing_runtime.py": "f0093b9f2b4b5f336d15bce9b0fe7d777d824f771249ff172ec2b6ab8ca1d352",
+    "src/simulation/master_operational_state.py": "323170db0029af3c10e79950462a1f3e357122302cb0ee8d703eab0a6f247d01",
+    "src/simulation/master_od_contract.py": "ca2fbb2af2f85602dd290f9ba70cf85f7f3b9ceaca58bb6d2a8028ec4481dba1",
+    "src/simulation/final_production.py": "f5cb19d71f58f587e6a794ea030e41577bb98cf97f01186c6ab8092f99c78e91",
+    "src/simulation/operational_state.py": "38d803b200a07d78022abc720c9fe955abaeb7b1f53a20c371bb2f038c905e39",
+    "src/routing/operational_interface.py": "800b2826cf4b5e38ddca98106c9cd14050bf142589abf387671379a983be6e81",
+    "src/charging/timed.py": "12f8aadc33ac72314b7aa3271a9580c78177b62404a542258c71e45f7b33207e",
+    "src/simulation/distance_pricing_checkpoint.py": "504a69d291177b1714491c6de6cf7be6614a600b70e99cfbe9b77e4301cc178a",
+    "notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx": "c9598f2ed19b0523cc031d523f36cbdc1f40ce9e8393dbf0abcdd538c50a9664",
+    "results_v2/driver_routing/december_independent_validation/validation.json": "1cb45bab511dee90e222feb4eb6145348602c4e3eeece201252baf1ae7fc0300",
+    "results_v2/driver_routing/december_independent_validation/evidence_provenance.json": "d01bbfaf78c8c71992b60d85dd5e1c5a4bdfbebb0ef87e01805669fa0d99846f",
+    "results_v2/publication/december_master_reconciliation/master_source_excerpts.json": "a986d08c8c838b4db6fdd12f723e7145217402d556dcd19d56bc47ace681bf3d",
+    "data/processed/passenger_sensitivity/md3_weather_clusters_v2/contract.json": "9ce6dc81b5dc0ff1758e5bc34caf2ff004a7cb12916d39c2f739b0dea365e653"
+  },
+  "git_head": "d0d71aa1bccfa139b092df06e00abeeafaa883bc",
+  "working_tree": "Pre-existing changes retained; this task adds helper/tests/evidence and one root navigation link",
+  "historical_checkpoint_binding": "No weights loaded or changed. Saved prior evidence_provenance.json retains original checkpoint hash; future campaign must bind actual committed manifest.",
+  "master_source_hash_verified": true
+}

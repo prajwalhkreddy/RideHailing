@@ -1,0 +1,35 @@
+{
+  "validated_readme_links": 21,
+  "links": [
+    "final_launch_readiness.json",
+    "adapter_configuration.json",
+    "scientific_contract_manifest.json",
+    "state_restore_validation.json",
+    "slot_commit_recovery_validation.json",
+    "retention_validation.json",
+    "masked_evaluation_validation.json",
+    "evaluation_schedule_decision.md",
+    "resource_measurements.json",
+    "test_results.json",
+    "regressions.txt",
+    "preservation_tests.txt",
+    "provenance.json",
+    "approved_evaluation_protocol.json",
+    "scheduler_validation.json",
+    "checkpoint_selection_validation.json",
+    "evaluation_recovery_validation.json",
+    "full_fleet_resource_validation.json",
+    "scheduler_tests.log",
+    "scheduler_regressions.log",
+    "../corrected_md3_50_episode_preflight/scheduler_followup.json"
+  ],
+  "artifact_hashes": {
+    "full_fleet_resource_validation.json": "1fe4a73bb1644bcca74232f111d6b6ffbc4da49ef4b730e08925c827a2ad34c8",
+    "evaluation_recovery_validation.json": "f02c4dc939870ed260e2e70424dfdcfa7fe85a504d26656e97ed1e09631ef3d2",
+    "approved_evaluation_protocol.json": "c9d255a97f39f69cbe692488107ad282c47338812644eddc56385dbba638f1ac",
+    "scheduler_validation.json": "c5211966507d46e1b9924d338032cb4501dae28c748afd19cdfce0f4f4e276f9",
+    "checkpoint_selection_validation.json": "c99a501daa4b882a2b067fb0ecf4ad8a5917936c73696d42c2406e2649a4b869",
+    "final_launch_readiness.json": "e1a42b0b8bf4c40d460689938463efc2d5acfe8f039b849066cc42a371b8e562"
+  },
+  "historical_results_preserved": true
+}

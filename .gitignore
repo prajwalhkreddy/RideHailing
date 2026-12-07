@@ -56,3 +56,8 @@ q
 # Generated checkpoint runtime state
 /results_v2/**/runtime.json
 /results_v2/publication/meeting_review_03/data/trip_elasticity.parquet
+
+# Isolated reporting dependencies (scientific environment unchanged)
+/.runtime_dependencies/
+
+/results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/all_od_transitions.csv

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "tested_crashes": [
+    "journal before checkpoint",
+    "checkpoint/evidence published before pointer",
+    "pointer published",
+    "final slot32 checkpoint before pointer",
+    "partial review export before journal"
+  ],
+  "final_recovery_finishes_evidence_without_loading_continuable_model": true,
+  "duplicate_commits_rejected": true,
+  "incomplete_evidence_preserved": true,
+  "latest_DST_full_state_restore": true,
+  "final_fixture": "bounded_restore_003"
+}

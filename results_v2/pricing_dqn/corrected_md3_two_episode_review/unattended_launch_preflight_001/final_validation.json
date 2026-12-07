@@ -1,0 +1,86 @@
+{
+  "status": "BLOCKED",
+  "first_failed_condition": "AUTOMATIC_REVIEW_EXPORT_NOT_IMPLEMENTED",
+  "blockers": [
+    {
+      "id": "AUTOMATIC_REVIEW_EXPORT_NOT_IMPLEMENTED",
+      "requirement": "Sections 3, 15\u201317: detached process must itself generate and validate complete CSV/figures/Word/ZIP package and final reports",
+      "evidence": "scripts/run_md3_two_episode_review.py:25 calls review.run and exits; src/simulation/md3_two_episode_review.py:160\u2013166 returns store.complete with no post-run export",
+      "effect": "Training could finish without the required academic package; Codex later returning would be required, contrary to unattended execution."
+    },
+    {
+      "id": "UNATTENDED_LIFECYCLE_NOT_INTEGRATED",
+      "requirement": "Sections 3, 4, 6: independently persistent single process, PID, committed-only run_status, error/final reporting and finite validated recovery policy",
+      "evidence": "Current launcher is a foreground CLI with explicit manual --resume. It does not write run.pid, run_status.json, training.log, error.log, final_validation.json or final_report.md, or handle unattended recovery/error classification.",
+      "effect": "The requested unattended lifecycle is not validated for this controller."
+    },
+    {
+      "id": "EXISTING_DETACHED_LAUNCHER_WRONG_EXPERIMENT",
+      "requirement": "Use validated detached mechanism without launching historical/full training",
+      "evidence": "scripts/launch_md3_continuation.py:7,27,34 hard-code the historical Episode3\u201350 continuation directory, continue_md3_training.py --resume and target_episode=50",
+      "effect": "Must not execute that launcher for the two-episode run."
+    },
+    {
+      "id": "PACKAGE_READINESS_GATE_MISSING",
+      "requirement": "Sections 14\u201317: independently validated academic package before final REVIEW_READY",
+      "evidence": "src/simulation/md3_two_episode_review.py:99 sets REVIEW_READY after checkpoint/partition validation; no DOCX/CSV/figure/ZIP/media/link validation is included. Historical report scripts inspected are hard-coded to earlier datasets and comparison paths.",
+      "effect": "Existing review readiness means evidence readiness, not the expanded unattended academic-package readiness."
+    }
+  ],
+  "verified_source_and_input_fingerprints": {
+    "src/simulation/md3_two_episode_review.py": true,
+    "src/simulation/md3_review_evidence.py": true,
+    "src/simulation/distance_pricing_checkpoint.py": true,
+    "src/simulation/distance_pricing_runtime.py": true,
+    "src/simulation/diagnostic_capture.py": true,
+    "src/simulation/corrected_md3_campaign.py": true,
+    "src/simulation/corrected_md3_evaluation.py": true,
+    "scripts/run_md3_two_episode_review.py": true,
+    "scripts/validate_md3_two_episode_review.py": true,
+    "tests/test_md3_two_episode_review.py": true,
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/launch_inputs/routing_initialization.json": true,
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/launch_inputs/information_contract.json": true
+  },
+  "all_recorded_fingerprints_match": true,
+  "actual_free_disk_bytes": 149102776320,
+  "review_budget": {
+    "status": "PASS",
+    "estimated_total_bytes": 885313536,
+    "source_rows_two_episode_window": 70106,
+    "assumed_source_and_passenger_bytes_per_row": 8192,
+    "transition_bytes_per_context": 320,
+    "contexts_per_slot": 23818,
+    "diagnostic_allowance_per_slot_bytes": 2097152,
+    "budget_bytes": 2147483648,
+    "method": "Conservative uncompressed payload allowances; measured allocation guard remains authoritative; interrupted retained evidence also counts",
+    "measured_first_slot_allocated_bytes": 1150976,
+    "measured_checkpoint_bytes": 160944142,
+    "measured_peak_RSS_bytes": 2323857408
+  },
+  "existing_bounded_test_results": {
+    "status": "PASS",
+    "tests_passed": 60,
+    "tests_failed": 0,
+    "batches": [
+      {
+        "tests": 58,
+        "seconds": 7.961
+      },
+      {
+        "tests": 2,
+        "scope": "Episode1-to-2 allowed reset and final-slot loop stop"
+      }
+    ],
+    "real_data_restore": "export_validation.json",
+    "test_sources": {
+      "tests/test_md3_two_episode_review.py": "ae4aefa3c380bca79e0c36000b3ca2ebc82c52fa6a344c52ddc2230e878419e4"
+    },
+    "no_scientific_campaign_launched": true
+  },
+  "tests_rerun": false,
+  "remaining_checks": "Not certified: stop at first hard unattended-lifecycle failure. Physical total/available memory and active-process ownership not certified; sandbox sysctl denied. No launch attempted.",
+  "scientific_sources_modified": false,
+  "historical_artifacts_modified": false,
+  "protected_labels_accessed": false,
+  "next_required_work": "Integrate and bounded-test a two-episode-specific detached supervisor, committed-only status/failure handling and autonomous evidence-to-review exporter/package gate before attempting launch. Preserve frozen scientific code/contracts."
+}

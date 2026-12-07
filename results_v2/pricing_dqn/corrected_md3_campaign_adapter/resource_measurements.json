@@ -1,0 +1,269 @@
+{
+  "status": "MEASURED_SMALL_FIXTURE_NOT_5000_VEHICLE_BOUND",
+  "slots": [
+    {
+      "slot": 1,
+      "requests": 4434,
+      "assigned": 13,
+      "optimizer_updates": 8,
+      "local_updates": 9,
+      "seconds": 19.574099791934714,
+      "resource": {
+        "sequence": 1,
+        "checkpoint_bytes": 160941016,
+        "write_seconds": 6.1094124999362975,
+        "peak_RSS_bytes": 1891549184,
+        "rolling_bytes": 161219155,
+        "free_bytes": 153160151040
+      }
+    },
+    {
+      "slot": 2,
+      "requests": 4039,
+      "assigned": 10,
+      "optimizer_updates": 16,
+      "local_updates": 19,
+      "seconds": 19.983397624921054,
+      "resource": {
+        "sequence": 2,
+        "checkpoint_bytes": 188563379,
+        "write_seconds": 8.647313625086099,
+        "peak_RSS_bytes": 1957609472,
+        "rolling_bytes": 350038054,
+        "free_bytes": 152962703360
+      }
+    },
+    {
+      "slot": 3,
+      "requests": 3693,
+      "assigned": 14,
+      "optimizer_updates": 24,
+      "local_updates": 31,
+      "seconds": 22.516623750096187,
+      "resource": {
+        "sequence": 3,
+        "checkpoint_bytes": 215582804,
+        "write_seconds": 11.130937207955867,
+        "peak_RSS_bytes": 1957609472,
+        "rolling_bytes": 565889787,
+        "free_bytes": 152730312704
+      }
+    },
+    {
+      "slot": 4,
+      "requests": 3153,
+      "assigned": 16,
+      "optimizer_updates": 32,
+      "local_updates": 40,
+      "seconds": 23.89610708411783,
+      "resource": {
+        "sequence": 4,
+        "checkpoint_bytes": 240888026,
+        "write_seconds": 13.837448874954134,
+        "peak_RSS_bytes": 1957609472,
+        "rolling_bytes": 646113530,
+        "free_bytes": 152652316672
+      }
+    },
+    {
+      "slot": 5,
+      "requests": 2738,
+      "assigned": 12,
+      "optimizer_updates": 40,
+      "local_updates": 47,
+      "seconds": 25.157859583152458,
+      "resource": {
+        "sequence": 5,
+        "checkpoint_bytes": 264023312,
+        "write_seconds": 16.08310162485577,
+        "peak_RSS_bytes": 1957609472,
+        "rolling_bytes": 721838619,
+        "free_bytes": 152576495616
+      }
+    },
+    {
+      "slot": 6,
+      "requests": 2172,
+      "assigned": 14,
+      "optimizer_updates": 48,
+      "local_updates": 56,
+      "seconds": 27.32855583401397,
+      "resource": {
+        "sequence": 6,
+        "checkpoint_bytes": 285781379,
+        "write_seconds": 17.985117207979783,
+        "peak_RSS_bytes": 1957609472,
+        "rolling_bytes": 792309944,
+        "free_bytes": 152505974784
+      }
+    },
+    {
+      "slot": 7,
+      "requests": 1880,
+      "assigned": 17,
+      "optimizer_updates": 56,
+      "local_updates": 65,
+      "seconds": 28.964491000166163,
+      "resource": {
+        "sequence": 7,
+        "checkpoint_bytes": 306844664,
+        "write_seconds": 20.991706124972552,
+        "peak_RSS_bytes": 2027716608,
+        "rolling_bytes": 858540268,
+        "free_bytes": 152443121664
+      }
+    },
+    {
+      "slot": 8,
+      "requests": 1736,
+      "assigned": 17,
+      "optimizer_updates": 64,
+      "local_updates": 73,
+      "seconds": 30.846623625140637,
+      "resource": {
+        "sequence": 8,
+        "checkpoint_bytes": 327352245,
+        "write_seconds": 22.43979037506506,
+        "peak_RSS_bytes": 2027716608,
+        "rolling_bytes": 922138160,
+        "free_bytes": 152387121152
+      }
+    },
+    {
+      "slot": 9,
+      "requests": 1469,
+      "assigned": 17,
+      "optimizer_updates": 72,
+      "local_updates": 82,
+      "seconds": 31.0338589171879,
+      "resource": {
+        "sequence": 9,
+        "checkpoint_bytes": 347448478,
+        "write_seconds": 23.7864906671457,
+        "peak_RSS_bytes": 2240970752,
+        "rolling_bytes": 984072633,
+        "free_bytes": 152325005312
+      }
+    },
+    {
+      "slot": 10,
+      "requests": 975,
+      "assigned": 21,
+      "optimizer_updates": 80,
+      "local_updates": 88,
+      "seconds": 33.48013133299537,
+      "resource": {
+        "sequence": 10,
+        "checkpoint_bytes": 366151264,
+        "write_seconds": 26.47025320888497,
+        "peak_RSS_bytes": 2364309504,
+        "rolling_bytes": 1043646248,
+        "free_bytes": 152250159104
+      }
+    },
+    {
+      "slot": 11,
+      "requests": 749,
+      "assigned": 15,
+      "optimizer_updates": 88,
+      "local_updates": 95,
+      "seconds": 34.64868204202503,
+      "resource": {
+        "sequence": 11,
+        "checkpoint_bytes": 384309116,
+        "write_seconds": 28.259380833012983,
+        "peak_RSS_bytes": 2364309504,
+        "rolling_bytes": 1100868896,
+        "free_bytes": 152192888832
+      }
+    },
+    {
+      "slot": 12,
+      "requests": 570,
+      "assigned": 15,
+      "optimizer_updates": 96,
+      "local_updates": 103,
+      "seconds": 35.81748458300717,
+      "resource": {
+        "sequence": 12,
+        "checkpoint_bytes": 402038063,
+        "write_seconds": 29.810956083005294,
+        "peak_RSS_bytes": 2584870912,
+        "rolling_bytes": 1155725716,
+        "free_bytes": 152138010624
+      }
+    },
+    {
+      "slot": 13,
+      "requests": 577,
+      "assigned": 14,
+      "optimizer_updates": 104,
+      "local_updates": 117,
+      "seconds": 37.46462825010531,
+      "resource": {
+        "sequence": 13,
+        "checkpoint_bytes": 420001596,
+        "write_seconds": 31.14231462497264,
+        "peak_RSS_bytes": 2748235776,
+        "rolling_bytes": 1209845107,
+        "free_bytes": 152083693568
+      }
+    },
+    {
+      "slot": 14,
+      "requests": 666,
+      "assigned": 17,
+      "optimizer_updates": 112,
+      "local_updates": 125,
+      "seconds": 40.582627583062276,
+      "resource": {
+        "sequence": 14,
+        "checkpoint_bytes": 437965817,
+        "write_seconds": 34.059689458226785,
+        "peak_RSS_bytes": 2748235776,
+        "rolling_bytes": 1263763312,
+        "free_bytes": 152029601792
+      }
+    },
+    {
+      "slot": 15,
+      "requests": 669,
+      "assigned": 8,
+      "optimizer_updates": 120,
+      "local_updates": 139,
+      "seconds": 41.374135584104806,
+      "resource": {
+        "sequence": 15,
+        "checkpoint_bytes": 455936673,
+        "write_seconds": 35.00557879079133,
+        "peak_RSS_bytes": 2912485376,
+        "rolling_bytes": 1317939574,
+        "free_bytes": 151988932608
+      }
+    },
+    {
+      "slot": 16,
+      "requests": 839,
+      "assigned": 10,
+      "optimizer_updates": 128,
+      "local_updates": 148,
+      "seconds": 44.33467929204926,
+      "resource": {
+        "sequence": 16,
+        "checkpoint_bytes": 474291886,
+        "write_seconds": 37.60212716716342,
+        "peak_RSS_bytes": 2912485376,
+        "rolling_bytes": 1372494871,
+        "free_bytes": 151943954432
+      }
+    }
+  ],
+  "retained_bytes": 706467973,
+  "copy_amplification": "No full payload copies; retained role aliases plus one writer staging generation",
+  "peak_RSS_bytes": 4044963840,
+  "average_checkpoint_bytes": 329882482.375,
+  "max_checkpoint_bytes": 474291886,
+  "mean_write_seconds": 22.710101148375543,
+  "measured_rolling_peak_bytes": 1372494871,
+  "projection_5000_vehicles": "NOT_ESTABLISHED; use historical capacity estimate plus reserve, not linear small-fleet extrapolation"
+}

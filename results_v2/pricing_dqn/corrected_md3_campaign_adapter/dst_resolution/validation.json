@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "DST_POLICY_INTEGRATION_RESOLVED": true,
+  "tests_passed": 60,
+  "tests_failed": 0,
+  "training_started": false,
+  "simulation_started": false,
+  "source_contract": {
+    "version": "AUDITED_INVALID_CIVIL_TIMESTAMP_EXCLUSION_V1",
+    "source_dataset": "/Users/prajwalhk/Keerthi/Implementation/data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet",
+    "source_sha256": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+    "policy_sha256": "babd7c8388ed98896e4b9373f5db655fdda61a4d497dc46bf7598f565a4fdeeb",
+    "approval_manifest": "results_v2/pricing_dqn/2026-11-26_md3_episode03_ep50_continuation/civil_time_policy/policy_manifest.json",
+    "approval_manifest_sha256": "2af2702569b1a06b04166dea7c8e35633b2f5d59ad57fcc5ed803d42ff1e7169",
+    "timezone": "America/New_York",
+    "elapsed_time": "UTC",
+    "eligibility_precedence": "invalid civil timestamp first; existing numeric/duration exclusions only among resolved rows"
+  },
+  "source_hashes": {
+    "src/simulation/corrected_md3_civil.py": "0b91cb2d744b957a4d4feac73ce39ab533fcf458cb5336d37b57c7fb8efea29b",
+    "src/simulation/corrected_md3_campaign.py": "6c569fc0280ad40d01ed9d00f99f8930df2e96319e647f1792ffaf9be3de69f9",
+    "src/simulation/distance_pricing_checkpoint.py": "ad91fe70198c23184b8290f207d2386a21fcbe0aea78d2de1cd7b50556600885",
+    "src/simulation/civil_timestamp_policy.py": "babd7c8388ed98896e4b9373f5db655fdda61a4d497dc46bf7598f565a4fdeeb",
+    "src/simulation/historical_request_replay.py": "238c409787ca96687e9cef99021a61406968558370c9b05a6e87944fe93e803c",
+    "scripts/continue_md3_training.py": "d228e68581711ad236c3f31bbb965efea2ce1806a915da01a7bc818032594633",
+    "scripts/validate_corrected_md3_civil.py": "aa40f850257ee5ed9bf4491bfb6776b254963936a64bde1d68f1f60edab2121a",
+    "tests/test_corrected_md3_civil.py": "fd3d6142572238a27082d5e250d85f24d2716369b6fd360312d9e8df57d814aa"
+  },
+  "real_windows": 4,
+  "identity_and_order_match": true,
+  "protected_labels_read": false,
+  "source_fingerprint_note": "The complete existing Parquet file was hashed for identity; only the four specified source windows were decoded. No protected-label evaluation.",
+  "checkpoint_validation": "Replay state codec round-trip; actual checkpoint save/load rejection for missing/mismatched civil contract; existing atomic recovery regressions. No full scientific runtime checkpoint was newly created/restored in this no-training task.",
+  "two_episode_blockers": [],
+  "two_episode_scope": "No remaining DST integration blocker found. A fresh separately authorized run must use current source/configuration fingerprints; historical fixture checkpoints cannot be relabeled.",
+  "full_campaign_remaining_qualification": [
+    "Mature replay/private-memory and distinct retained-role resource peaks remain unmeasured.",
+    "Complete three-window real-data evaluation execution has not been run; scheduler accounting/recovery is covered by bounded fixtures.",
+    "No full campaign launch is authorized by this task."
+  ]
+}

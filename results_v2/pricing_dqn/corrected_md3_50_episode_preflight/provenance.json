@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-12-06T13:03:19.762046+00:00",
+  "git_head": "d0d71aa1bccfa139b092df06e00abeeafaa883bc",
+  "source_status": "working-tree fingerprints; historical sources preserved",
+  "new_training": false,
+  "new_simulation": false,
+  "model_loading": false,
+  "protected_data_access": false,
+  "artifact_hashes": {
+    "launch.sh": "e255fb504fcb2f78dead2a7593565bc5b0c0be61d88493abcecd5d6504f3aa19",
+    "tests.txt": "59f3025fce6b0cb26eae7f63479d0f1ec106eb51a7d2aded3254585d204b806c",
+    "checkpoint_retention_plan.md": "7526393241cbb5639e395c065e5ff9c0222690aff1ff0dfed1f9ab8683005035",
+    "blocker_tests.txt": "4db90adbdd5a33f75bec13dec13694ea2c984425f69b379b42c874b96a42d75e",
+    "README.md": "aa5e13753df9057237528bd8d4bde01db4ae185a13f9a474ac037e74466110bd",
+    "evaluation_protocol.md": "a5d4dcdb6bc3340a58b522b072e1fc424c1049b9dc69973cbd2e9bf55a42017a",
+    "frozen_campaign_config.json": "9d60d285702645fd1a00c3737054cdb01b0bebd6199c29975534b0228eb7db90",
+    "storage_and_resource_budget.json": "d4e0c1a41ab4ca9aa19d5412988118d83cf1797dee8a4327dbf9de0b1503134a",
+    "contract_fingerprints.json": "a086dd5d44a0ab63a695af9666f8bd4a83321cb40976b8c71e032c7e76de2805",
+    "launch_preflight_results.json": "441ee21087d5deae251def19a7c24f8c5ecd5ebb04392c31bbae7ee68cd1c511"
+  },
+  "validated_local_links": 10,
+  "validated_source_evidence_hashes": 22,
+  "master_review": "Targeted DOCX text check: general validation/early-stopping guidance; no resolved 50-episode checkpoint-selection cadence found."
+}

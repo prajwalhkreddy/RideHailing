@@ -1,0 +1,24 @@
+{"slot": 1, "requests": 4434, "optimizer_updates": 8, "seconds": 19.569032832980156}
+{"slot": 2, "requests": 4039, "optimizer_updates": 16, "seconds": 20.14588079089299}
+{"slot": 3, "requests": 3693, "optimizer_updates": 24, "seconds": 23.070240791887045}
+{"slot": 4, "requests": 3153, "optimizer_updates": 32, "seconds": 24.011537665966898}
+{"slot": 5, "requests": 2738, "optimizer_updates": 40, "seconds": 25.166873833164573}
+{"slot": 6, "requests": 2172, "optimizer_updates": 48, "seconds": 27.669479500036687}
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_corrected_md3_campaign.py", line 68, in <module>
+    try:main()
+        ^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_corrected_md3_campaign.py", line 34, in main
+    cp=store.commit(r,milestone=slot==15)
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/simulation/corrected_md3_campaign.py", line 68, in commit
+    rss=guard(self.root,required);start=time.monotonic()
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/simulation/distance_pricing_checkpoint.py", line 64, in save
+    capture.bind(temp/'manifest.json',p)
+  File "/Users/prajwalhk/Keerthi/Implementation/src/simulation/diagnostic_capture.py", line 319, in bind
+    self.store.bind(self.pending,manifest,path)
+  File "/Users/prajwalhk/Keerthi/Implementation/src/simulation/diagnostic_capture.py", line 122, in bind
+    if any(self.lineage['source_sha256'].get(n)!=h for n,h in manifest['sources'].items()) or manifest['information_contract']!=self.lineage['information_contract'] or manifest['sensitivity_contract']!=self.lineage['sensitivity']:raise ValueError('Checkpoint source/calibration/cutoff lineage mismatch')
+                                                                                                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Checkpoint source/calibration/cutoff lineage mismatch

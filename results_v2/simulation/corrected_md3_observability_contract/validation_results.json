@@ -1,0 +1,21 @@
+{
+  "contract": "CORRECTED_MD3_OBSERVABILITY_V1",
+  "contract_frozen": true,
+  "focused_tests_passed": 32,
+  "failed": 0,
+  "tests_log": "tests.txt",
+  "rng_preservation": "PASS_FOR_READ_ONLY_HELPERS",
+  "deterministic_serialized_fixture_restore": "PASS",
+  "campaign_logging_on_off_equivalence": "NOT_RUN_HOOKS_NOT_INTEGRATED",
+  "atomic_evidence_resume": "NOT_IMPLEMENTED",
+  "charging_cycle_coverage": "NOT_DEMONSTRATED",
+  "training_started": false,
+  "protected_data_access": false,
+  "production_decision_logic_modified": false,
+  "new_checkpoint_bytes": 0,
+  "storage_budget_bytes": 2147483648,
+  "measured_new_evidence_bytes_before_manifests": 72884,
+  "relative_links_checked": 8,
+  "training_logging_ready": false,
+  "next_task": "Opt-in event/capture/commit integration and bounded logging-on/off resume validation"
+}

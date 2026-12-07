@@ -1,0 +1,20 @@
+{
+  "arms": {
+    "A": "HISTORICAL_PRICE_ONLY_V1",
+    "B": "HISTORICAL_PRICE_FREQUENCY_V1"
+  },
+  "decision_times": [
+    "2026-03-01T05:00Z",
+    "2026-03-01T05:30Z"
+  ],
+  "end": "2026-03-01T06:00Z",
+  "fleet": 5000,
+  "EV": 500,
+  "seed": 42,
+  "optimizer_updates": 0,
+  "price_source": "verified pre-Jan25 18:30 bootstrap plus lagged completed historical trips",
+  "frequency": "delta=.3 EWMA of completed-before-boundary pickup counts/30; proxy not dispatch decisions",
+  "wait": "Unobserved; H0 prior retained, no observed zero",
+  "control": "A masks U2 explicitly; canonical frequency remains in evidence",
+  "selection": "First March development boundary, two slots only; no outcome selection"
+}

@@ -1,0 +1,7 @@
+quantity,event_definition,window,units,cutoff,zero_or_missing,limitation
+historical_completed_trip_proxy,eligible pickup and completed dropoff,preceding half-hour pickup window,trips/minute,dropoff <= decision boundary,zero count decays proxy EWMA,completion censoring; immediate availability assumed; not active simulator frequency
+simulator_successful_dispatch,accepted request successfully assigned; offered fare committed,current elapsed half-hour,assignments/minute,assignment event already occurred,zero count decays F; no fares holds mu/sigma,not completion count; generated decision fares
+driver_wait_tolerance,persisted private wait_preference,profile validity period,minutes,profile available before decision,not missing default and not observed waiting,preference not measurement
+passenger_actual_wait,actual service/pickup event minus request event,per request,minutes,both events realized,unavailable without actual pickup event,assignment delay or tolerance cannot substitute for pickup wait
+station_queue_elapsed_wait,mean current queue-entry elapsed times,slot-end station queue snapshot,minutes,queue entries realized before snapshot,empty station grid=0; no station=null,length-biased unfinished waits; not completed-session average
+completed_charging_wait,charging start minus queue entry,per completed queue episode,minutes,charging start realized,direct service=0; unfinished=null,separate from Eq8 producer

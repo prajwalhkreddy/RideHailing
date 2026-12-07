@@ -1,0 +1,98 @@
+[
+  {
+    "file": "figures/actions.png",
+    "caption": "Action counts by committed slot (1\u201316 Episode 1; 17\u201332 Episode 2)",
+    "source": "tables/action_counts.csv",
+    "source_sha256": "724a54214f5f3288a19cce4c1745b66a77af2d11da08e87bfe4bf12859fa835b"
+  },
+  {
+    "file": "figures/factors.png",
+    "caption": "Selected factors by distance category (counts)",
+    "source": "tables/factor_distance_counts.csv",
+    "source_sha256": "576111692ad680eebd7b00bcfe144f15834ebd654b1e16426be9617044e8f47e"
+  },
+  {
+    "file": "figures/masks.png",
+    "caption": "Fraction of contexts permitting each action",
+    "source": "tables/mask_distance_counts.csv",
+    "source_sha256": "52bae9fac2339a44b2f454fb04689831dc10d58034f3f21687a65108ca8be1b9"
+  },
+  {
+    "file": "figures/reward.png",
+    "caption": "Successful-dispatch reward by slot (USD)",
+    "source": "tables/slots.csv",
+    "source_sha256": "c46a0c0dd18ed352ec2ce3b95dc518841e66062047f8411d198db2ea9034e3f8"
+  },
+  {
+    "file": "figures/loss.png",
+    "caption": "Recorded pricing optimizer loss; no convergence claim",
+    "source": "tables/losses.csv",
+    "source_sha256": "2c5136d5fefb1af7e315e9c849a8c1d6f00a663efe01bc02035628b958a8d4de"
+  },
+  {
+    "file": "figures/epsilon.png",
+    "caption": "Configured epsilon at slot start; branch outcomes unavailable",
+    "source": "tables/slots.csv",
+    "source_sha256": "c46a0c0dd18ed352ec2ce3b95dc518841e66062047f8411d198db2ea9034e3f8"
+  },
+  {
+    "file": "figures/reward_composition.png",
+    "caption": "Zero versus nonzero OD-context rewards",
+    "source": "tables/reward_composition.csv",
+    "source_sha256": "daf0894ee66ca9951b449aa6c9c7302c13081cd59897539a479a2eda264b9e7a"
+  },
+  {
+    "file": "figures/grid_mu.png",
+    "caption": "Routing input mu: previous-slot estimates available to decisions",
+    "source": "tables/grid_statistics_all.csv",
+    "source_sha256": "4bcb71a9fe2f03e2e35b9739d0bab4f583563610cc744300c46f77aebe06ac39"
+  },
+  {
+    "file": "figures/grid_sigma.png",
+    "caption": "Routing input sigma: previous-slot estimates available to decisions",
+    "source": "tables/grid_statistics_all.csv",
+    "source_sha256": "4bcb71a9fe2f03e2e35b9739d0bab4f583563610cc744300c46f77aebe06ac39"
+  },
+  {
+    "file": "figures/grid_F_hat.png",
+    "caption": "Routing input F_hat: previous-slot estimates available to decisions",
+    "source": "tables/grid_statistics_all.csv",
+    "source_sha256": "4bcb71a9fe2f03e2e35b9739d0bab4f583563610cc744300c46f77aebe06ac39"
+  },
+  {
+    "file": "figures/grid_H_hat.png",
+    "caption": "Routing input H_hat: previous-slot estimates available to decisions",
+    "source": "tables/grid_statistics_all.csv",
+    "source_sha256": "4bcb71a9fe2f03e2e35b9739d0bab4f583563610cc744300c46f77aebe06ac39"
+  },
+  {
+    "file": "figures/supply_ep1.png",
+    "caption": "Episode 1: beginning-of-slot idle vehicle supply",
+    "source": "tables/episode_01_slot_start_idle_supply_matrix.csv",
+    "source_sha256": "fb2941d86db41f1edf43726118fe09baa61f69e80b6a2b69058aa5ca2f84b345"
+  },
+  {
+    "file": "figures/supply_ep2.png",
+    "caption": "Episode 2: beginning-of-slot idle vehicle supply",
+    "source": "tables/episode_02_slot_start_idle_supply_matrix.csv",
+    "source_sha256": "b29322d6532d65a3052ca81adfb0dd1167fc0ac661b50be56f307aa0b2961c1e"
+  },
+  {
+    "file": "figures/imbalance.png",
+    "caption": "Idle supply minus eligible arrivals (descriptive, different times)",
+    "source": "tables/grid_supply_demand_movement.csv",
+    "source_sha256": "1e85c70e4908e317f9c693a664d34b70f291655e157e5db021c62deb6c4e9ccc"
+  },
+  {
+    "file": "figures/supply_demand.png",
+    "caption": "Start idle supply, forecast demand and later eligible arrivals",
+    "source": "tables/grid_supply_demand_movement.csv",
+    "source_sha256": "1e85c70e4908e317f9c693a664d34b70f291655e157e5db021c62deb6c4e9ccc"
+  },
+  {
+    "file": "figures/movement.png",
+    "caption": "Recorded grid inflows/outflows; not reconstructed trajectories",
+    "source": "tables/grid_supply_demand_movement.csv",
+    "source_sha256": "1e85c70e4908e317f9c693a664d34b70f291655e157e5db021c62deb6c4e9ccc"
+  }
+]

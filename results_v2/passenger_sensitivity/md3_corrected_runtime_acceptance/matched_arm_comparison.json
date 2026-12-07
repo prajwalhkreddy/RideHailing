@@ -1,0 +1,35 @@
+{
+  "corrected": {
+    "requests": 4137,
+    "accepted": 1156,
+    "rejected": 2981,
+    "assigned": 1143,
+    "revenue": 25472.15,
+    "epsilon_mean": 2.247519247106048,
+    "epsilon_SD": 2.500484428057332,
+    "mean_ceiling": 22.844835150823577,
+    "selected_pools": {
+      "T1_G1": 3382,
+      "OUTSIDE_DISTANCE_SUPPORT": 753,
+      "DISTANCE_POOLED": 2
+    },
+    "floor_changes": 0
+  },
+  "historical": {
+    "requests": 4137,
+    "accepted": 1181,
+    "rejected": 2956,
+    "assigned": 1171,
+    "revenue": 26831.61666666667,
+    "epsilon_mean": 2.1894778415538254,
+    "epsilon_SD": 2.533448462689449,
+    "mean_ceiling": 23.386623093971064,
+    "selected_pools": {
+      "RAW_1": 2301,
+      "RAW_3": 1081,
+      "OUTSIDE_DISTANCE_SUPPORT": 753,
+      "DISTANCE_POOLED": 2
+    },
+    "floor_changes": 0
+  }
+}

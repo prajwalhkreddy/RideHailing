@@ -1,5 +1,6 @@
 """Separate revised checkpoint; no compatibility with historical pricing weights."""
 import copy,json,os,tempfile
+from src.simulation.diagnostic_capture import observer
 from pathlib import Path
 import numpy as np,pandas as pd
 from src.simulation.v3_checkpoint import ENGINE_EXTERNAL,rng_bundle,restore_rng,write_json,software
@@ -9,11 +10,17 @@ from src.simulation.operational_state import OperationalGridState
 from src.simulation.master_operational_state import MasterOperationalGridState
 from src.simulation.final_production import ProductionExperiment
 from src.simulation.distance_pricing_runtime import DistancePricingRuntime
-from src.pricing.distance_pricing import VERSION,OUT,DIM,DistanceSensitivity,sha
+from src.pricing.distance_pricing import VERSION,OUT,DIM,DistanceSensitivity,sha,sensitivity_identity,require_sensitivity_identity
 from src.rl.distance_pricing_dqn import DistancePricingDQN
 from src.rl.pricing_dqn import PricingDQN
 SOURCES=['src/simulation/multi_episode_od.py','src/simulation/multi_episode_rng.py','src/routing/online_provenance.py','src/routing/research_hierarchy.py','src/pricing/distance_pricing.py','src/pricing/distance_request.py','src/rl/distance_pricing_dqn.py','src/simulation/distance_pricing_runtime.py','src/simulation/distance_pricing_checkpoint.py','src/simulation/od_pricing_runtime.py','src/simulation/final_production.py','src/dispatch/dispatch.py']
+SOURCES += ['src/routing/multipass_exposure.py','src/simulation/corrected_md3_campaign.py','src/simulation/corrected_md3_evaluation.py','src/simulation/corrected_md3_civil.py','src/simulation/civil_timestamp_policy.py','src/simulation/historical_request_replay.py']
 def restore_hierarchy(snapshot, expected):
+ from src.routing.multipass_exposure import MultipassHierarchy,VERSION as EXPOSURE
+ if expected.get('exposure_version')==EXPOSURE:
+  h=MultipassHierarchy.restore(snapshot)
+  if h.contract()!=expected:raise ValueError('Hierarchy contract mismatch')
+  return h
  from src.routing.research_hierarchy import DriverHierarchy
  from src.routing.online_provenance import OnlineHierarchy
  if 'online_provenance_sha256' in expected:
@@ -36,6 +43,15 @@ def boundary(r):
   if row['accepted']!=(row['P_offer']<=row['P_max']) or row['reward_contribution']!=(row['P_offer'] if row['dispatch_outcome']=='ACCEPTED_AND_ASSIGNED' else 0):raise ValueError('Reward/acceptance mismatch')
 
 def save(r,path):
+ civil=None
+ if hasattr(r,'campaign_identity'):
+  from src.simulation.corrected_md3_civil import validate
+  civil=validate(r)
+ identity=sensitivity_identity()
+ if r.provider.VERSION!=identity['version'] or r.provider.calibration_hash!=identity['artifact_sha256']:raise ValueError('Sampler/checkpoint contract mismatch')
+ if hasattr(r,'review_contract'):
+  from src.simulation.md3_two_episode_review import check
+  check(r)
  boundary(r);p=Path(path)
  if p.exists():raise FileExistsError(p)
  temp=Path(tempfile.mkdtemp(dir=p.parent,prefix='.distance_'))
@@ -47,10 +63,22 @@ def save(r,path):
  write_json(temp/'runtime.json',encode(adapt(dict(runtime=runtime,engine=engine,rng=rng_bundle()))))
  r.learner.save(temp/'learner');r.engine.dqn.save(temp/'inactive_engine_learner')
  m=dict(hierarchy=r.engine.driver_hierarchy.contract(),action_masks_sha256=__import__('hashlib').sha256(r.action_masks.tobytes()).hexdigest(),version=VERSION,state_dimension=DIM,software=software(),contract_sha256=sha(OUT/'methodology_contract.json'),sources={s:sha(s) for s in SOURCES},information_contract=r.information_contract,components={str(f.relative_to(temp)):sha(f) for f in temp.rglob('*') if f.is_file()})
- write_json(temp/'manifest.json',m);os.rename(temp,p)
+ m['sensitivity_contract']=identity
+ if civil is not None:m['civil_time_contract']=civil
+ if hasattr(r,'review_contract'):
+  m.update(review_contract=r.review_contract,review_manifest_sha256=r.review_manifest_sha256)
+  m['sources'].update({s:sha(s) for s in ['src/simulation/md3_two_episode_review.py','src/simulation/md3_review_evidence.py']})
+ write_json(temp/'manifest.json',m)
+ capture=observer(r)
+ if capture is not None:
+  if capture.pending!=f'{getattr(r,"episode_offset",0)+r.slots:06d}':raise ValueError('Diagnostic checkpoint pointer mismatch')
+  capture.bind(temp/'manifest.json',p)
+ os.rename(temp,p)
+ if capture is not None:capture.publish(p)
 
 def load(path):
  p=Path(path);m=json.loads((p/'manifest.json').read_text())
+ require_sensitivity_identity(m)
  if m.get('version')!=VERSION or m.get('state_dimension')!=DIM or m.get('contract_sha256')!=sha(OUT/'methodology_contract.json') or m.get('software')!=software():raise ValueError('Incompatible revised checkpoint')
  for name,h in m['sources'].items():
   if sha(name)!=h:raise ValueError('Changed checkpoint source')
@@ -66,6 +94,14 @@ def load(path):
  try:
   payload=adapt(decode(json.loads((p/'runtime.json').read_text())),restore=True)
   r=object.__new__(DistancePricingRuntime);r.__dict__.update(payload['runtime'])
+  if hasattr(r,'review_contract'):
+   from src.simulation.md3_two_episode_review import check
+   check(r,continuing=True)
+   if m.get('review_contract')!=r.review_contract or m.get('review_manifest_sha256')!=r.review_manifest_sha256:raise ValueError('Review checkpoint identity mismatch')
+  if hasattr(r,'campaign_identity'):
+   from src.simulation.corrected_md3_civil import validate
+   if not isinstance(m.get('civil_time_contract'),dict):raise ValueError('Missing campaign civil checkpoint contract')
+   validate(r,m['civil_time_contract'])
   e=object.__new__(ProductionExperiment);e.__dict__.update(payload['engine']);r.engine=e;e.operational.__class__=MasterOperationalGridState
   e.driver_hierarchy=restore_hierarchy(e.driver_hierarchy,m['hierarchy'])
   if hasattr(e.driver_hierarchy,'provenance') and e.driver_hierarchy.provenance!=json.loads(Path(r.routing_checkpoint_path).read_text()):raise ValueError('Routing lineage mismatch')

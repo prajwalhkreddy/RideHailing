@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "synthetic_32_partition_completion": true,
+  "missing_or_corrupt_evidence_rejected": true,
+  "stale_ready_status_cleared": true,
+  "TRAINING_COMPLETE": false,
+  "REVIEW_EVIDENCE_COMPLETE": false,
+  "REVIEW_READY": false,
+  "actual_run_launched": false,
+  "explanation": "These three false values describe the unlaunched scientific review run, not the successful synthetic completeness-gate tests."
+}

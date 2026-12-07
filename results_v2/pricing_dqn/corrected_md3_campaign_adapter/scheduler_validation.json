@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "tests": 80,
+  "new_scheduler_and_adapter_tests": 18,
+  "bounded_regressions": 62,
+  "logs": [
+    "scheduler_tests.log",
+    "scheduler_regressions.log"
+  ],
+  "gate": "train_slot, advance, and commit reject any outstanding scheduled evaluation; training capped at 800 slots",
+  "source_hashes": {
+    "src/simulation/corrected_md3_campaign.py": "5fca455f61eb69b48514fffc94901d9bfaa1323590dc226819f5f75d198877de",
+    "src/simulation/corrected_md3_evaluation.py": "2ed63406f006d15bb9b957f427462fdaf4466bbc38bbf1167eaec5ee29c4184f",
+    "src/simulation/distance_pricing_checkpoint.py": "be74cb5a693737f910d9c68e07863bc9addf4e46fbf833535e0475335c5b7ded",
+    "scripts/validate_corrected_md3_full_fleet.py": "bd2bc7e264a82ebd19703b8cf6991946791579d88287a386e361abef614e778d",
+    "tests/test_corrected_md3_evaluation.py": "448de5128f16958331e84ed1bfb4946ba7e2cc63a30a6ece46ad2627bf905d7e"
+  },
+  "approval_sha256": "d994715dd07c25d3cca1e428c90c8e3858e13a8d0865b85e76ea3aac0bb58b0f",
+  "historical_protocol_sha256": "19ef1e3e4e45727235e87679ae5916ce738deb383daedadfdda808d593f62530",
+  "resource_script_post_run_change": "Clear temporary resource-test role aliases after measurement; applied to the completed fixture. No scientific runtime changes."
+}

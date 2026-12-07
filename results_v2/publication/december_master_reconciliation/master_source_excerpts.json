@@ -1,0 +1,218 @@
+{
+  "source": "notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx",
+  "sha256": "c9598f2ed19b0523cc031d523f36cbdc1f40ce9e8393dbf0abcdd538c50a9664",
+  "paragraph_count": 1313,
+  "citation_convention": "one-based word/document.xml w:p order including empty paragraphs; search anchors can include illustrative passages",
+  "excerpts": [
+    {
+      "id": "D01",
+      "paragraph": 1254,
+      "text": "Generate empirical elasticity distributions for each distance category."
+    },
+    {
+      "id": "D01",
+      "paragraph": 1294,
+      "text": "1. Observed versus generated elasticity distribution: compare empirical PMF with generated passenger PMF for each distance category."
+    },
+    {
+      "id": "D01",
+      "paragraph": 1297,
+      "text": "3. Feasible pricing factors by distance: show lower and upper pricing bounds for each distance category."
+    },
+    {
+      "id": "D02",
+      "paragraph": 751,
+      "text": "\u2610 Calculate empirical passenger elasticity using distance bins; inspect positive support, skewness, counts and population percentages."
+    },
+    {
+      "id": "D02",
+      "paragraph": 919,
+      "text": "Confirm distance bins, time-of-day groups, weather groups and the rule for handling sparse groups."
+    },
+    {
+      "id": "D02",
+      "paragraph": 968,
+      "text": "Distance bins, distance caps, feasible destination sets and action masks require empirical support and supervisor confirmation."
+    },
+    {
+      "id": "D03",
+      "paragraph": 1009,
+      "text": "The professor also discusses restricting very large elasticity values, for example by considering values around the mean plus or minus one standard deviation. A possible rule is \u03bc \u2212 \u03c3 \u2264 \u03b5 \u2264 \u03bc + \u03c3, where \u03bc is the observed mean, \u03c3 is the standard deviation and \u03b5 is generated elasticity. This is a candidate truncation rule, not a fully finalized rule. The empirical distribution and its tails should also be inspected."
+    },
+    {
+      "id": "D04",
+      "paragraph": 1051,
+      "text": "The mask must also be applied when calculating the next-state action in the DQN target. Otherwise, the target calculation may assign value to an infeasible next action. In a Double DQN implementation, select the next action using the online network among valid next-state actions, then evaluate it using the target network. For terminal states, do not add a future-value term."
+    },
+    {
+      "id": "D05",
+      "paragraph": 1067,
+      "text": "0.05"
+    },
+    {
+      "id": "D05",
+      "paragraph": 1071,
+      "text": "A larger interval gives fewer actions and can make exploration simpler, but provides less pricing precision. A smaller interval provides finer control but increases the action count and may slow learning. A reasonable experiment is to begin with a 0.10 interval if it is consistent with the empirical bounds, then compare with 0.05. This is a recommendation for experimentation, not a fixed requirement stated by the professor."
+    },
+    {
+      "id": "D05",
+      "paragraph": 1266,
+      "text": "Compare action intervals of 0.20, 0.10 and 0.05."
+    },
+    {
+      "id": "D06",
+      "paragraph": 1180,
+      "text": "Validate independently first"
+    },
+    {
+      "id": "D06",
+      "paragraph": 1269,
+      "text": "Priority 3 \u2014 Validate routing independently"
+    },
+    {
+      "id": "D06",
+      "paragraph": 1272,
+      "text": "Train routing DQN independently."
+    },
+    {
+      "id": "D07",
+      "paragraph": 863,
+      "text": "The recording describes a best-case experiment. Assume every feasible grid has a vehicle present and generate one routing experience for each feasible grid. Each reference vehicle has its own price-response preference and waiting-time preference, including the relevant dispatch/waiting and charging preferences described in the paper. This creates broad experience coverage across the feasible grid set."
+    },
+    {
+      "id": "D08",
+      "paragraph": 960,
+      "text": "Routing behaviour: Vehicle movement map or grid-to-grid transition plot; mean utility by grid; candidate utility table for sample vehicles; one-hop/two-hop/three-hop observation comparison if needed."
+    },
+    {
+      "id": "D08",
+      "paragraph": 982,
+      "text": "Inspect routing utility, movement, replay-buffer transitions and vehicle supply matrices."
+    },
+    {
+      "id": "D08",
+      "paragraph": 1041,
+      "text": "The exact conversion from elasticity to acceptable fare depends on the customer acceptance or utility equation already defined in the implementation. The recordings do not provide a complete new equation for that conversion; therefore, use the established model equation rather than inventing a replacement."
+    },
+    {
+      "id": "D09",
+      "paragraph": 1145,
+      "text": "Compare routing convergence, vehicle distribution, movement frequency, demand-supply imbalance, waiting time and revenue to determine whether additional hops improve behaviour."
+    },
+    {
+      "id": "D09",
+      "paragraph": 1286,
+      "text": "Provide routing probabilities, supply and demand to pricing DQN."
+    },
+    {
+      "id": "D09",
+      "paragraph": 1303,
+      "text": "8. Supply-demand imbalance: show whether routing improves vehicle distribution."
+    },
+    {
+      "id": "D10",
+      "paragraph": 945,
+      "text": "Evaluate the exact paper equations 5\u20138 using their actual definitions and plot their outputs over iterations."
+    },
+    {
+      "id": "D10",
+      "paragraph": 965,
+      "text": "Convergence: Training reward/return and loss curves, plus actual outputs of equations 5\u20138 using their paper definitions."
+    },
+    {
+      "id": "D10",
+      "paragraph": 972,
+      "text": "The full equations 5\u20138 are not reproduced in the meeting transcript; use the source paper's equations and notation."
+    },
+    {
+      "id": "D11",
+      "paragraph": 1120,
+      "text": "Price + waiting time + multiple hops"
+    },
+    {
+      "id": "D12",
+      "paragraph": 953,
+      "text": "Compare grid-based and distance-based popularity under controlled conditions."
+    },
+    {
+      "id": "D12",
+      "paragraph": 1072,
+      "text": "Part 7. Distance-based pricing rather than independent OD pricing"
+    },
+    {
+      "id": "D12",
+      "paragraph": 1158,
+      "text": "10.5 Distance-based demand as an alternative"
+    },
+    {
+      "id": "D13",
+      "paragraph": 1155,
+      "text": "This is one possible implementation of the discussion. Validate the moving-average window and minimum threshold using historical demand. A threshold-adjusted input is a decision-layer treatment; it should not be presented as the raw CNN prediction."
+    },
+    {
+      "id": "D14",
+      "paragraph": 1272,
+      "text": "Train routing DQN independently."
+    },
+    {
+      "id": "D15",
+      "paragraph": 1051,
+      "text": "The mask must also be applied when calculating the next-state action in the DQN target. Otherwise, the target calculation may assign value to an infeasible next action. In a Double DQN implementation, select the next action using the online network among valid next-state actions, then evaluate it using the target network. For terminal states, do not add a future-value term."
+    },
+    {
+      "id": "D16",
+      "paragraph": 1101,
+      "text": "The professor gives an example of a maximum modelled distance of 75 km. A 105 km request can be mapped to the upper boundary rather than creating a new pricing decision outside the modelled range. Likewise, distances below the minimum can be mapped to the lower boundary."
+    },
+    {
+      "id": "D17",
+      "paragraph": 1232,
+      "text": "Waiting-time input"
+    },
+    {
+      "id": "D17",
+      "paragraph": 1274,
+      "text": "Compare price-only and price-plus-waiting-time inputs."
+    },
+    {
+      "id": "D17",
+      "paragraph": 1307,
+      "text": "11. Average waiting time versus episodes."
+    },
+    {
+      "id": "D18",
+      "paragraph": 960,
+      "text": "Routing behaviour: Vehicle movement map or grid-to-grid transition plot; mean utility by grid; candidate utility table for sample vehicles; one-hop/two-hop/three-hop observation comparison if needed."
+    },
+    {
+      "id": "D18",
+      "paragraph": 961,
+      "text": "Replay buffer: A small table of state, action, reward, next state and done flag for selected transitions, with episode/slot/vehicle identifiers."
+    },
+    {
+      "id": "D18",
+      "paragraph": 982,
+      "text": "Inspect routing utility, movement, replay-buffer transitions and vehicle supply matrices."
+    },
+    {
+      "id": "D19",
+      "paragraph": 1199,
+      "text": "weather"
+    },
+    {
+      "id": "D19",
+      "paragraph": 1200,
+      "text": "Weather category"
+    },
+    {
+      "id": "D19",
+      "paragraph": 1258,
+      "text": "Repeat for relevant time slots and weather conditions."
+    },
+    {
+      "id": "D20",
+      "paragraph": 975,
+      "text": "Demand-greater-than-supply leading to higher pricing and supply-greater-than-demand leading to lower pricing are behavioural tendencies to inspect, not hard constraints."
+    }
+  ]
+}

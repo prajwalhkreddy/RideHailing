@@ -20,6 +20,7 @@ from src.rl.distance_pricing_dqn import DistancePricingDQN
 from src.pricing.distance_request import DistanceRequest
 from src.simulation.od_pricing_runtime import ODPricingRuntime,_utc_commitment,_utc_outcomes
 import json
+from src.simulation.diagnostic_capture import observer
 
 class DistancePricingRuntime(ODPricingRuntime):
  def __init__(self,*,decision_weather,**kwargs):
@@ -45,8 +46,13 @@ class DistancePricingRuntime(ODPricingRuntime):
    result[(o,d,c)]=validate_state([*a,r.representative_km,(local.hour+local.minute/60)/24,local.dayofweek/6,weather['Temperature'],weather['WindSpeed']])
   return result
  def run_slot(self,requests=None,*,policy=None,weather_code=None):
+  if hasattr(self,"review_contract"):
+   from src.simulation.md3_two_episode_review import check
+   check(self,continuing=True)
   if self.slots>=16:raise ValueError("Episode finished")
   if self.checkpoint_phase not in {"FRESH_START","OD_POST_SLOT_COMMIT"}:raise ValueError("Incomplete OD slot")
+  capture=observer(self)
+  if capture is not None:capture.begin(self)
   self.checkpoint_phase="IN_SLOT"
   result=self._run_slot(requests,policy=policy,weather_code=weather_code)
   self.checkpoint_phase="OD_POST_SLOT_COMMIT"
@@ -94,6 +100,7 @@ class DistancePricingRuntime(ODPricingRuntime):
      if r.status is RequestStatus.ASSIGNED:
       if r.assigned_vehicle_id in e.passengers or r.assigned_vehicle_id in e.missions:raise ValueError('Duplicate assignment')
       c=passenger_commitment(r,t) if not self.utc_mode else _utc_commitment(r,e.clock);e.passengers[r.assigned_vehicle_id]=replace(c,committed_at=e.clock,dropoff_at=e.clock+pd.Timedelta(minutes=r.trip_duration_minutes));times[r.request_id]=e.clock;outcome='ACCEPTED_AND_ASSIGNED';contribution=offer
+      if observer(e) is not None:observer(e).tick(e,"dispatch_assignment",[r.assigned_vehicle_id])
       if not fallback:reward[d]+=offer
     else:r.status=RequestStatus.UNSERVED
     # Separate pricing taxonomy preserves the frozen dispatch lifecycle enum.
@@ -124,6 +131,7 @@ class DistancePricingRuntime(ODPricingRuntime):
   historical.commit(self.demand_state,t,len(rows),demand_report,demand_mode,utc_mode=self.utc_mode)
   self.demand_audit.append(dict(slot=str(t),protocol=demand_mode,**demand_report))
   self.states=next_states;self.slots+=1;self.audit.extend(rows);validate_fleet(e.fleet.vehicles,range(142),e.fleet_size)
+  if observer(self) is not None:observer(self).finish(self,rows,actions)
   return rows
 
 

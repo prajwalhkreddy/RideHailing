@@ -1,0 +1,115 @@
+{
+  "start_utc": "2026-03-12 04:00:00+00:00",
+  "end_exclusive_utc": "2026-03-12 06:00:00+00:00",
+  "local_interval": "2026-03-12 00:00\u201302:00 America/New_York",
+  "slots": 4,
+  "selection_criterion": "Reuse March12 acceptance window: T1 codes 1/3 exercise restored T1_G1; selected before arm outcomes",
+  "weather": {
+    "2026-03-12 04:00:00+00:00": 1,
+    "2026-03-12 04:30:00+00:00": 1,
+    "2026-03-12 05:00:00+00:00": 3,
+    "2026-03-12 05:30:00+00:00": 3,
+    "2026-03-12 06:00:00+00:00": 7
+  },
+  "fleet": 5000,
+  "EV": 500,
+  "seed": 42,
+  "primary_sampler_seed": 43,
+  "fallback_sampler_seed": 43,
+  "pricing_updates": 0,
+  "routing_updates": 0,
+  "privacy": "NONPRIVATE",
+  "routing": "FRESH_UNTRAINED_GLOBAL",
+  "pricing_architecture": [
+    18,
+    64,
+    64,
+    7
+  ],
+  "action_masks": [
+    [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  ],
+  "sensitivity": {
+    "version": "JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2",
+    "artifact_sha256": "9ce6dc81b5dc0ff1758e5bc34caf2ff004a7cb12916d39c2f739b0dea365e653"
+  },
+  "restored_pools": 11,
+  "total_pools": 105,
+  "support_rule": 5000,
+  "protected_period_access": false,
+  "weather_availability": "ASSUMED_120_MINUTE_PERSISTENCE",
+  "limitation": "Development-informed methodology; realized weather conditions sensitivity. No operational availability or causal performance claim.",
+  "rng_ownership": "Primary and distance fallback own independent PCG64(seed43); global and DQN seed42. Same seed is not paired epsilon across different pools.",
+  "sources": {
+    "src/simulation/multi_episode_od.py": "4a6720d515f3913ee134b0e3fddfd6c210c65d42b8840f8e834a0afc134305fa",
+    "src/simulation/multi_episode_rng.py": "323c7607e1d047b330e6e2cb4334051bd400f17e4269499d92a420ca021b47cb",
+    "src/routing/online_provenance.py": "68e8fc06c6054c1d8237f24c31e967bcad4239a46ebacf4150333abdba386526",
+    "src/routing/research_hierarchy.py": "9e20627da9785de217eb9bf7f5197ba4831dec23b61772d51622cd628f1aa024",
+    "src/pricing/distance_pricing.py": "85bb929fa4521372233e95fa00b0734f481201421bf108aa5e2f51d73c71bf5f",
+    "src/pricing/distance_request.py": "20a6d26f0669c0a6ad49907fca9cc5d967eb076adbef62cc1c1771960c2c66a4",
+    "src/rl/distance_pricing_dqn.py": "e4b38e0ec4464ebf00fe5304b5ed94e01e19cafa92a8e3bc6237fe77de2b5045",
+    "src/simulation/distance_pricing_runtime.py": "f0093b9f2b4b5f336d15bce9b0fe7d777d824f771249ff172ec2b6ab8ca1d352",
+    "src/simulation/distance_pricing_checkpoint.py": "504a69d291177b1714491c6de6cf7be6614a600b70e99cfbe9b77e4301cc178a",
+    "src/simulation/od_pricing_runtime.py": "01c361d9f8dcccbc2f4398fcb47fc665b2b713219afb3dc5e6c00ddc20a0636b",
+    "src/simulation/final_production.py": "f5cb19d71f58f587e6a794ea030e41577bb98cf97f01186c6ab8092f99c78e91",
+    "src/dispatch/dispatch.py": "ecb943269f29d91cdd60803dc1ae33ce1e3f950724de67144e58f1faa09d0bba",
+    "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_md3_corrected_runtime.py": "a57fe6541362144588dcb04a8e71b3e6e7be3c63fd9878ea636f8595c7e5b88e"
+  },
+  "calibration_sources": {
+    "data/processed/passenger_sensitivity/md3_weather_clusters_v2/contract.json": "9ce6dc81b5dc0ff1758e5bc34caf2ff004a7cb12916d39c2f739b0dea365e653",
+    "results_v2/publication/meeting_review_03/data/trip_elasticity.parquet": "5eddccd2599ed801997f9b448d2f734864b24530bca9a44d492611c84200831f"
+  }
+}

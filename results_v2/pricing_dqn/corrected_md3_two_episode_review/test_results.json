@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "tests_passed": 60,
+  "tests_failed": 0,
+  "batches": [
+    {
+      "tests": 58,
+      "seconds": 7.961
+    },
+    {
+      "tests": 2,
+      "scope": "Episode1-to-2 allowed reset and final-slot loop stop"
+    }
+  ],
+  "real_data_restore": "export_validation.json",
+  "test_sources": {
+    "tests/test_md3_two_episode_review.py": "ae4aefa3c380bca79e0c36000b3ca2ebc82c52fa6a344c52ddc2230e878419e4"
+  },
+  "no_scientific_campaign_launched": true
+}

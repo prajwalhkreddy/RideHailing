@@ -10,6 +10,13 @@ LABELS=['[0,2)','[2,5)','[5,10)','[10,20)','[20,45)','[45,75]']
 FLOORS=np.array([.01,.01,.01,.01,.01,2.9])
 SCHEMA=['origin_forecast_requests','origin_dispatch_estimate_requests','incoming_vehicles']+[f'routing_probability_{i}' for i in range(9)]+['local_destination_probability','january_category_median_km','local_hour_fraction','local_weekday_fraction','persisted_temperature_celsius','persisted_wind_kmh']
 DIM=len(SCHEMA)
+SENSITIVITY_ARTIFACT=Path('data/processed/passenger_sensitivity/md3_weather_clusters_v2/contract.json')
+SENSITIVITY_VERSION='JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2'
+def sensitivity_identity():
+ return dict(version=SENSITIVITY_VERSION,artifact_sha256=sha(SENSITIVITY_ARTIFACT))
+def require_sensitivity_identity(manifest):
+ if manifest.get('sensitivity_contract')!=sensitivity_identity():
+  raise ValueError('Incompatible sensitivity contract: historical MD3 cannot continue with corrected weather clusters')
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def category(distance):
  if not np.isfinite(distance) or distance<0:raise ValueError('Invalid quote distance')
@@ -37,7 +44,7 @@ def validate_state(x):
  return a.astype(np.float32)
 
 class DistanceSensitivity:
- VERSION='JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_V1'
+ VERSION=SENSITIVITY_VERSION
  def __init__(self,seed=43):
   from src.pricing.prospective_binned_sampler import ProspectiveBinnedSensitivity
   self.contract=load_contract();self.rng=np.random.default_rng(seed);self.audit=[]
@@ -48,14 +55,18 @@ class DistanceSensitivity:
   d=self.data
   if not ((d.pickup_timestamp>='2026-01-01')&(d.pickup_timestamp<'2026-03-01')).all() or not np.isfinite(d.epsilon).all() or not (d.epsilon>0).all():raise ValueError('Calibration support violation')
   d['T']=np.select([d.hour<4,d.hour<6,d.hour<16],['T1','T2','T3'],default='T4')
-  d['cluster']=[self.mapping.get((int(w),t),{}).get('time_specific_weather_group','') for w,t in zip(d.weather_code,d.T)]
+  d['cluster']=[self.mapping.get((int(w),t),{}).get('time_specific_weather_group','') for w,t in zip(d['weather_code'],d['T'])]
   self.pools={}
   for cat,g in d.groupby('category'):
    self.pools[(int(cat),'DISTANCE_POOLED')]=g.epsilon.to_numpy()
    for t,h in g.groupby('T'):self.pools[(int(cat),t+'_POOLED')]=h.epsilon.to_numpy()
    for code,h in g[g['T'].eq('T1')].groupby('weather_code'):self.pools[(int(cat),'RAW_'+str(int(code)))]=h.epsilon.to_numpy()
    for cluster,h in g[g.cluster!=''].groupby('cluster'):self.pools[(int(cat),cluster)]=h.epsilon.to_numpy()
-  self.calibration_hash=sha(self.path)
+  artifact=json.loads(SENSITIVITY_ARTIFACT.read_text())
+  if artifact['version']!=self.VERSION or artifact['source_sha256']!=sha(self.path) or artifact['fallback_sha256']!=self.fallback.calibration_hash or artifact['N']!=len(d):raise ValueError('Corrected sensitivity provenance mismatch')
+  actual={f'{c}:{sid}':dict(N=len(v),ordered_epsilon_sha256=hashlib.sha256(np.asarray(v,dtype='<f8').tobytes()).hexdigest()) for (c,sid),v in self.pools.items()}
+  if actual!=artifact['pools']:raise ValueError('Corrected cluster inventory mismatch')
+  self.calibration_hash=sha(SENSITIVITY_ARTIFACT)
  def draw(self,code,t,distance):
   known=code is not None and np.isfinite(code)
   if known and int(code)!=code:raise ValueError('Nonintegral weather code')

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "roles": {
+    "sequence": 17,
+    "latest": "exposure_0017",
+    "previous": "exposure_0016",
+    "milestone": "exposure_0016",
+    "best": null
+  },
+  "unit_checks": [
+    "active role preservation",
+    "earlier tie retained",
+    "better score replaces best",
+    "no retirement during journal",
+    "unowned namespace rejected",
+    "exclusive writer"
+  ],
+  "historical_checkpoint_deletion": false
+}

@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "current50_generated_count": true,
+    "matched_two_episode_rows": true,
+    "stable_identity_pairing": true,
+    "jan_feb_global_population": true,
+    "weighted_population_reconciliation": true,
+    "global_weighted_mean": true,
+    "mask_counts": true,
+    "saved_mask_agreement": true,
+    "distance_conversion_km": true,
+    "offer_factor_usd": true,
+    "raw_ceiling_formula": true,
+    "bounded_ceiling_formula": true,
+    "acceptance_equivalence": true,
+    "dispatch_reward": true,
+    "protected_period_not_in_passenger_evidence": true,
+    "new_sampler_calibration_period": true,
+    "raw_floor_all_requests_invariance": true
+  },
+  "passed": 17,
+  "failed": 0,
+  "old_rows": 68845,
+  "revised_rows": 68845,
+  "old_conditions": [
+    "T1_G1",
+    "T2_POOLED",
+    "T3_POOLED"
+  ],
+  "saved_fare_range_labels": [
+    "raw",
+    "P01_P99"
+  ],
+  "generated_min_date": "2026-03-01 05:00:00+00:00",
+  "generated_max_date": "2026-03-01 20:30:00+00:00",
+  "floor_increased_N": 2634,
+  "floor_increased_pct": 3.825985910378386,
+  "fallback_N": 114,
+  "fallback_floor_increased_N": 0,
+  "supported_floor_increased_N": 2634,
+  "no_training": true,
+  "no_simulation": true
+}

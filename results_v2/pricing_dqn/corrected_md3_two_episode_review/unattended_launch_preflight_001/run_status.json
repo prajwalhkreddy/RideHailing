@@ -1,0 +1,32 @@
+{
+  "status": "BLOCKED",
+  "experiment_id": "CORRECTED_MD3_TWO_EPISODE_REVIEW_SEED42",
+  "scientific_contract_fingerprint": "f737f29fff65f9547f9946d249278835bbc4d68f363c542a2dc946ab90cda360",
+  "calibration_fingerprint": "9ce6dc81b5dc0ff1758e5bc34caf2ff004a7cb12916d39c2f739b0dea365e653",
+  "DST_policy_fingerprint": "babd7c8388ed98896e4b9373f5db655fdda61a4d497dc46bf7598f565a4fdeeb",
+  "pid": null,
+  "process_identity": null,
+  "start_timestamp": null,
+  "preflight_timestamp": "2026-12-06T16:10:16.032762+00:00",
+  "current_episode": null,
+  "current_slot": null,
+  "committed_slot_count": 0,
+  "latest_checkpoint_identity": null,
+  "latest_diagnostic_partition_identity": null,
+  "last_error": {
+    "id": "AUTOMATIC_REVIEW_EXPORT_NOT_IMPLEMENTED",
+    "requirement": "Sections 3, 15\u201317: detached process must itself generate and validate complete CSV/figures/Word/ZIP package and final reports",
+    "evidence": "scripts/run_md3_two_episode_review.py:25 calls review.run and exits; src/simulation/md3_two_episode_review.py:160\u2013166 returns store.complete with no post-run export",
+    "effect": "Training could finish without the required academic package; Codex later returning would be required, contrary to unattended execution."
+  },
+  "completion_timestamp": "2026-12-06T16:10:16.032762+00:00",
+  "review_readiness_status": false,
+  "TRAINING_COMPLETE": false,
+  "REVIEW_EVIDENCE_COMPLETE": false,
+  "REVIEW_READY": false,
+  "training_launched": false,
+  "automatic_review_export_enabled": false,
+  "hard_stop": "EPISODE_2_SLOT_16",
+  "scientific_run_directory": "/Users/prajwalhk/Keerthi/Implementation/results_v2/pricing_dqn/corrected_md3_two_episode_review/run_001",
+  "preflight_directory": "/Users/prajwalhk/Keerthi/Implementation/results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_launch_preflight_001"
+}

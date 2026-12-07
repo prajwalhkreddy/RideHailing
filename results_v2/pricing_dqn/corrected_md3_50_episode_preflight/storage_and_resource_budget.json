@@ -1,0 +1,57 @@
+{
+  "checkpoint_sample_bytes": {
+    "exposure_0796": 5995038965,
+    "exposure_0800": 6122477654
+  },
+  "average_scientific_checkpoint_bytes": 6058758309.5,
+  "measured_final_checkpoint_max_bytes": 6122477654,
+  "provenance": "Read-only file sizes of two preserved final historical checkpoints; not corrected-run measurements",
+  "retained_roles": [
+    "latest",
+    "previous",
+    "milestone",
+    "best_validated_if_available"
+  ],
+  "staging_generations": 1,
+  "conservative_peak_checkpoint_bytes": 30612388270,
+  "required_free_with_50_GiB_reserve": 84299479470,
+  "available_disk_bytes": 154286723072,
+  "headroom_for_this_checkpoint_only_estimate": true,
+  "guard_initial_GiB": 75,
+  "guard_reserve_GiB": 50,
+  "soft_target_GiB": 30,
+  "soft_target_warning_only": true,
+  "diagnostics": {
+    "accounting": "max(st_size, st_blocks*512) per file, including lineage/staging/binding/receipt/private/public and quarantines; directory filesystem metadata excluded",
+    "allocated_file_bytes_primary_store": 696320,
+    "budget_bytes": 2147483648,
+    "checkpoint_cadence": "one scientific checkpoint per logged slot required",
+    "checkpoint_payload_growth_bytes": 0,
+    "logical_bytes_primary_store": 667402,
+    "observed_paired_overhead_percent": 5.760918811269211,
+    "passes_budget": true,
+    "projection_800_slots_bytes": 285089792,
+    "projection_is_estimate": true,
+    "timing_not_a_performance_benchmark": true,
+    "timing_seconds": {
+      "off": [
+        60.484719624975696,
+        65.7828839160502
+      ],
+      "on": [
+        64.27549095801078,
+        69.2662867079489
+      ]
+    }
+  },
+  "historical_peak_RSS_bytes": 9121529856.0,
+  "RSS_guard_bytes": 17179869184,
+  "expected_corrected_peak_RSS_bytes": null,
+  "RSS_limitation": "Historical peak is evidence, not a safe upper bound for extra diagnostic hooks and JSON staging. Existing RSS check is post-slot and cannot prevent an in-slot transient OOM.",
+  "historical_slot_median_seconds": 131.95811424951535,
+  "per_slot_checkpoint_write_seconds": null,
+  "write_overhead_limitation": "Historical slot timing excludes checkpoint writing. Prior paired observability timing excludes save. No measured per-slot scientific checkpoint overhead available.",
+  "passenger_evidence_peak_bytes": null,
+  "total_peak_storage_proven": false,
+  "completion_time_guarantee": null
+}

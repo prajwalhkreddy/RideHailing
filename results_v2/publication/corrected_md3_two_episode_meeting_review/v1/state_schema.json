@@ -1,0 +1,38 @@
+{
+  "state_columns": [
+    "origin_forecast_requests",
+    "origin_dispatch_estimate_requests",
+    "incoming_vehicles",
+    "routing_probability_0",
+    "routing_probability_1",
+    "routing_probability_2",
+    "routing_probability_3",
+    "routing_probability_4",
+    "routing_probability_5",
+    "routing_probability_6",
+    "routing_probability_7",
+    "routing_probability_8",
+    "local_destination_probability",
+    "january_category_median_km",
+    "local_hour_fraction",
+    "local_weekday_fraction",
+    "persisted_temperature_celsius",
+    "persisted_wind_kmh"
+  ],
+  "action_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "od_columns": [
+    "origin_grid",
+    "destination_grid",
+    "distance_category"
+  ],
+  "reward_units": "USD",
+  "origin": "Original immutable transitions.npz; schema from source-bound src/pricing/distance_pricing.py"
+}

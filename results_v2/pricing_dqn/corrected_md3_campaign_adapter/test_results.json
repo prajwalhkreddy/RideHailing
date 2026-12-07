@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "focused_regressions": 75,
+  "failures": 0,
+  "log": "regressions.txt",
+  "real_fixture": {
+    "training_slots": 17,
+    "independent_next_slot_repeat": 1,
+    "evaluation_slots": 1,
+    "fleet": 20,
+    "EV": 2,
+    "episode1_requests": 30359,
+    "episode1_pricing_updates": 128,
+    "episode1_local_updates": 148
+  },
+  "limits": [
+    "Not a 5000-vehicle campaign capacity validation",
+    "No benchmark comparison or protected evaluation",
+    "Initial source-change attempt preserved separately"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "calibration_modified": false,
+  "current_sources": {
+    "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_observability_integration.py": "9cebe0077f8fce8292ea4d2646a8a762d12fa330449adcc5770335f892df2bfa",
+    "src/dispatch/dispatch.py": "ecb943269f29d91cdd60803dc1ae33ce1e3f950724de67144e58f1faa09d0bba",
+    "src/pricing/distance_pricing.py": "85bb929fa4521372233e95fa00b0734f481201421bf108aa5e2f51d73c71bf5f",
+    "src/pricing/distance_request.py": "20a6d26f0669c0a6ad49907fca9cc5d967eb076adbef62cc1c1771960c2c66a4",
+    "src/rl/distance_pricing_dqn.py": "e4b38e0ec4464ebf00fe5304b5ed94e01e19cafa92a8e3bc6237fe77de2b5045",
+    "src/routing/online_provenance.py": "68e8fc06c6054c1d8237f24c31e967bcad4239a46ebacf4150333abdba386526",
+    "src/routing/research_hierarchy.py": "d1765b6059ecdd77b27610006cad330f922267dda4794693b63c2c250d81f683",
+    "src/simulation/diagnostic_capture.py": "67515559f303445e68a7bebccc2e9bfadedfab09581546728aadd8f0a42e7c92",
+    "src/simulation/distance_pricing_checkpoint.py": "2dd5d0bfa12c8090523c50837793b6fd5d59e797862124ea761b5f71b5c42e31",
+    "src/simulation/distance_pricing_runtime.py": "fb92241234904ce492d751397be021ca2e73538a4f6a70a2d5cb6d528d7a19b2",
+    "src/simulation/final_production.py": "01a2e127bdfc920607c8e62ac05c5ab56fa43a2031119fc7ae323ccb3ff153a6",
+    "src/simulation/multi_episode_od.py": "4a6720d515f3913ee134b0e3fddfd6c210c65d42b8840f8e834a0afc134305fa",
+    "src/simulation/multi_episode_rng.py": "323c7607e1d047b330e6e2cb4334051bd400f17e4269499d92a420ca021b47cb",
+    "src/simulation/od_pricing_runtime.py": "01c361d9f8dcccbc2f4398fcb47fc665b2b713219afb3dc5e6c00ddc20a0636b"
+  },
+  "git_head": "d0d71aa1bccfa139b092df06e00abeeafaa883bc",
+  "historical_results_modified": false,
+  "post_fixture_source_changes": [
+    "src/simulation/diagnostic_capture.py"
+  ],
+  "post_fixture_validation": "Three focused serialization/receipt tests, bounded regressions, current validator revalidation of all committed payloads, byte-exact JSON roundtrip",
+  "preserved_attempts": [
+    "integration_run: type-label preflight failure before execution",
+    "integration_run_002: scientific state matched; raw Keras-container equality checker rejected metadata differences"
+  ],
+  "protected_period_access": false,
+  "trained_checkpoints_modified": false,
+  "training_started": false,
+  "validated_fixture_sources": {
+    "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_observability_integration.py": "9cebe0077f8fce8292ea4d2646a8a762d12fa330449adcc5770335f892df2bfa",
+    "src/dispatch/dispatch.py": "ecb943269f29d91cdd60803dc1ae33ce1e3f950724de67144e58f1faa09d0bba",
+    "src/pricing/distance_pricing.py": "85bb929fa4521372233e95fa00b0734f481201421bf108aa5e2f51d73c71bf5f",
+    "src/pricing/distance_request.py": "20a6d26f0669c0a6ad49907fca9cc5d967eb076adbef62cc1c1771960c2c66a4",
+    "src/rl/distance_pricing_dqn.py": "e4b38e0ec4464ebf00fe5304b5ed94e01e19cafa92a8e3bc6237fe77de2b5045",
+    "src/routing/online_provenance.py": "68e8fc06c6054c1d8237f24c31e967bcad4239a46ebacf4150333abdba386526",
+    "src/routing/research_hierarchy.py": "d1765b6059ecdd77b27610006cad330f922267dda4794693b63c2c250d81f683",
+    "src/simulation/diagnostic_capture.py": "0bfe608b85348fbedfa6d4cf7644d4a02795d32d6f5acf46984e221b3e6eba59",
+    "src/simulation/distance_pricing_checkpoint.py": "2dd5d0bfa12c8090523c50837793b6fd5d59e797862124ea761b5f71b5c42e31",
+    "src/simulation/distance_pricing_runtime.py": "fb92241234904ce492d751397be021ca2e73538a4f6a70a2d5cb6d528d7a19b2",
+    "src/simulation/final_production.py": "01a2e127bdfc920607c8e62ac05c5ab56fa43a2031119fc7ae323ccb3ff153a6",
+    "src/simulation/multi_episode_od.py": "4a6720d515f3913ee134b0e3fddfd6c210c65d42b8840f8e834a0afc134305fa",
+    "src/simulation/multi_episode_rng.py": "323c7607e1d047b330e6e2cb4334051bd400f17e4269499d92a420ca021b47cb",
+    "src/simulation/od_pricing_runtime.py": "01c361d9f8dcccbc2f4398fcb47fc665b2b713219afb3dc5e6c00ddc20a0636b"
+  },
+  "validated_relative_links": 16,
+  "source_review": "Localized opt-in hooks only; disabled path unchanged; historical artifacts untouched"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "deterministic scheduler fixtures; not learned-model performance evaluation",
+  "metric": "mean of three complete 16-slot successful-assignment system revenues",
+  "supported_reward_and_fallback_separate": true,
+  "earliest_exact_tie": true,
+  "episodes_49_50": true,
+  "missing_nonfinite_or_incomplete_windows_rejected": true,
+  "selection_requires_complete_validated_window_results": true
+}

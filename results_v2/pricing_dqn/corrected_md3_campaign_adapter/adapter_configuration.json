@@ -1,0 +1,129 @@
+{
+  "seed": 42,
+  "episodes": 50,
+  "slots_per_episode": 16,
+  "fleet": 5000,
+  "EV": 500,
+  "architecture": [
+    18,
+    64,
+    64,
+    7
+  ],
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "gamma": 0.99,
+  "batch_size": 64,
+  "replay_capacity": 100000,
+  "warmup": 1000,
+  "tau": 0.005,
+  "updates_per_slot": 8,
+  "epsilon": "max(0.1,1-0.005*floor(successful_updates/10))",
+  "experiment_identity": "CORRECTED_MD3_50_EPISODE_SEED42_PREFLIGHT_V1",
+  "status": "DST_INTEGRATION_BOUNDED_VALIDATION_PASSED",
+  "training_started": false,
+  "source_checkpoint": null,
+  "fresh_required": [
+    "pricing_online_and_target",
+    "routing_global_and_locals",
+    "optimizer_states",
+    "replay",
+    "fleet",
+    "RNG"
+  ],
+  "initial_counters": {
+    "optimizer_updates": 0,
+    "federation_round": 0,
+    "global_version": 0,
+    "replay_size": 0
+  },
+  "fresh_initialization_manifest_status": "PROVED_IN_REDUCED_FLEET_FIXTURE",
+  "slot_minutes": 30,
+  "mini_slot_seconds": 120,
+  "exposure_contract": "MULTIPASS_TRAINING_EXPOSURE_V1",
+  "schedule": "Episodes 1\u201335 chronological eight-hour windows; 36\u201350 repeat windows 1\u201315",
+  "schedule_source": "results_v2/pricing_dqn/2026-11-26_md3_episode03_ep50_continuation/episode_schedule.csv",
+  "calibration": {
+    "version": "JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2",
+    "sha256": "9ce6dc81b5dc0ff1758e5bc34caf2ff004a7cb12916d39c2f739b0dea365e653",
+    "pool_count": 105,
+    "N": 4519480,
+    "selection": "First N>=5000: weather/time cluster, T1 raw weather, time pooled, distance pooled; outside [1.5,75] km uses existing weighted fallback"
+  },
+  "actions": [
+    0.2952465514256313,
+    0.9520955711377049,
+    1.6089445908497786,
+    2.265793610561852,
+    2.922642630273926,
+    3.5794916499859992,
+    4.236340669698073
+  ],
+  "action_count": 7,
+  "Pbase": 22.354198442390455,
+  "Lbase_km": 4.616983790655043,
+  "mask_counts": [
+    3,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "reward": "SUCCESSFUL_DISPATCH_REWARD_V1; supported learning reward and fallback system revenue remain separate",
+  "routing": {
+    "architecture": [
+      169,
+      64,
+      32,
+      9
+    ],
+    "actions": 9,
+    "movement": "one-hop",
+    "aggregation": "equal-client",
+    "privacy": "NONPRIVATE",
+    "physical_decisions": "private driver utility, unchanged EV safety"
+  },
+  "weather": "assumption-based 120-minute observation persistence; not verified operational availability",
+  "forecast": "causal January historical-average baseline; no future-selected CNN",
+  "checkpoint_interval_slots": 1,
+  "observability": "Enabled, per-slot scientific commit and diagnostic receipt",
+  "reset": "physical fleet/energy/queues/commitments/operational priors reset each episode; learned weights/optimizers/replay/private memories/RNG retained",
+  "protected_period": "March17\u201331 excluded and unopened",
+  "model_selection_independence": false,
+  "campaign_launch_authorized": false,
+  "evaluation_schedule_status": "PENDING_EXPLICIT_APPROVAL",
+  "fixture": {
+    "fleet": 20,
+    "EV": 2,
+    "episodes": 1,
+    "slots_per_episode": 16,
+    "cross_boundary_slot_repeats": 2,
+    "evaluation_slots": 1,
+    "real_historical_requests": true,
+    "pricing_updates_per_training_slot": 8,
+    "routing_updates": true
+  },
+  "fresh_campaign_initialization_verified": true,
+  "civil_time_contract": {
+    "version": "AUDITED_INVALID_CIVIL_TIMESTAMP_EXCLUSION_V1",
+    "source_dataset": "/Users/prajwalhk/Keerthi/Implementation/data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet",
+    "source_sha256": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+    "policy_sha256": "babd7c8388ed98896e4b9373f5db655fdda61a4d497dc46bf7598f565a4fdeeb",
+    "approval_manifest": "results_v2/pricing_dqn/2026-11-26_md3_episode03_ep50_continuation/civil_time_policy/policy_manifest.json",
+    "approval_manifest_sha256": "2af2702569b1a06b04166dea7c8e35633b2f5d59ad57fcc5ed803d42ff1e7169",
+    "timezone": "America/New_York",
+    "elapsed_time": "UTC",
+    "eligibility_precedence": "invalid civil timestamp first; existing numeric/duration exclusions only among resolved rows"
+  },
+  "evaluation_episodes": [
+    7,
+    14,
+    21,
+    28,
+    35,
+    42,
+    49,
+    50
+  ]
+}

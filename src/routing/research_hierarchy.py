@@ -1,5 +1,6 @@
 """Opt-in driver-local storage and nonprivate next-slot FedAvg lifecycle."""
 from dataclasses import asdict
+from src.simulation.diagnostic_capture import observer
 import copy
 import numpy as np
 import pandas as pd
@@ -37,7 +38,9 @@ class DriverHierarchy:
                 # Persistent local Adam state; only current retained local memory is used.
                 learner.observations._items.clear()
                 for o in memory:learner.observations.add(o)
-                before=learner.local_sample_count;learner.train_for_slot(self.round)
+                before=learner.local_sample_count;updates_before=learner.gradient_updates
+                loss=learner.train_for_slot(self.round)
+                if observer(self) is not None:observer(self).local_update(loss,learner.gradient_updates-updates_before)
                 upload=learner.export_local_update();upload['sample_count']=learner.local_sample_count-before
                 if self.aggregation=='EQUAL_PARTICIPATING_CLIENT_V1' and upload['sample_count']>0:upload['sample_count']=1
                 uploads.append(upload)

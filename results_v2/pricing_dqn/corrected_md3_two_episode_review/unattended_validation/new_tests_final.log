@@ -1,0 +1,16 @@
+======================================================================
+ERROR: test_actual_launch_path_fixture_only_and_duplicate (tests.test_md3_unattended.LauncherPath.test_actual_launch_path_fixture_only_and_duplicate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/tests/test_md3_unattended.py", line 90, in test_actual_launch_path_fixture_only_and_duplicate
+    result=u.launch(run)
+           ^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/review/md3_unattended.py", line 86, in launch
+    if run.parent!=BASE or not run.name.startswith('unattended_run_'):raise ValueError('Run must use dedicated unattended_run_* namespace')
+                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Run must use dedicated unattended_run_* namespace
+
+----------------------------------------------------------------------
+Ran 13 tests in 50.722s
+
+FAILED (errors=1)

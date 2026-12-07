@@ -1,4 +1,28 @@
+[Corrected MD3 two-episode review controller](results_v2/pricing_dqn/corrected_md3_two_episode_review/README.md) — separate 32-slot hard stop and complete recoverable review exports validated; actual two-episode and 50-episode runs not launched.
+
+[Corrected MD3 routing-observation and diagnostic-logging contract](results_v2/simulation/corrected_md3_observability_contract/README.md) — opt-in runtime capture and atomic recovery validated; per-slot checkpoint commits required. No new training launched.
+
+Corrected MD3 adapter: [DST-policy integration resolved — 60 bounded tests passed](results_v2/pricing_dqn/corrected_md3_campaign_adapter/dst_resolution/README.md). The approved historical exclusion policy is now bound to fresh initialization and checkpoints. No training launched; full-campaign qualification limits remain documented.
+
+
+Corrected MD3 campaign: [50-episode launch preflight — NO-GO; no training launched](results_v2/pricing_dqn/corrected_md3_50_episode_preflight/README.md).
+
+
 # Hierarchical OD Pricing and Private-Utility Repositioning for NYC Ride-Hailing
+
+## December independent driver-routing diagnostics
+
+[Bounded historical-input comparison](results_v2/driver_routing/december_independent_validation/README.md) passed: two slots per arm, 20,000 utility decisions checked, exact repeats, 26 focused tests and actual supply/EWMA exports. No optimizer updates or full training. Frequency remains a completion-censored trip proxy; charging waits are unobserved.
+
+## MD3 weather-cluster correction
+
+[Bounded corrected-sampler runtime acceptance](results_v2/passenger_sensitivity/md3_corrected_runtime_acceptance/README.md) passed: matched four-slot March12 arms, 4,137 eligible requests each, exact corrected repeat/resume and 30 focused tests. All optimizer updates were disabled. This validates runtime integration, not policy superiority or corrected training results.
+
+[Correction and validation](results_v2/passenger_sensitivity/md3_weather_cluster_correction/README.md): explicit time-column access restores11 missing cluster pools under `JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2`. Historical50-episode results retain the confirmed cluster-construction defect;109,825 saved draws would select different pools. The corrected sampler is integrated with a new calibration fingerprint and rejects historical checkpoint continuation. Corrected training results do not yet exist; a separately frozen fresh campaign is required. No training was started.
+
+## December Master Alignment
+
+The governing specification is now [Final Combined Master Document](notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx). The [December reconciliation and decision packet](results_v2/publication/december_master_reconciliation/README.md) distinguishes retained November requirements, December validation requirements and optional experiments. Historical two-episode runs remain complete and preserved; the latest MD3 run is complete through Episode50, with convergence unestablished. The historical13D binned sampler and current18D distance-conditioned sampler are not interchangeable. No scientific code, checkpoints or training were changed. Next gate: exact version-matched conditional sensitivity validation, then price feasibility and independent routing evidence before any revised training.
 
 ## Comprehensive research review — 29 November 2026
 
