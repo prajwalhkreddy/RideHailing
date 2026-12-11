@@ -61,3 +61,7 @@ q
 /.runtime_dependencies/
 
 /results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/all_od_transitions.csv
+
+# Generated study checkpoints and large input array
+/results_v2/routing_policy/recording_16_standalone_study/**/checkpoints/
+/results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/inputs/hop3_x.npy

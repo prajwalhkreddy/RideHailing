@@ -1,0 +1,26 @@
+{
+  "status": "PROPOSED_IMPLEMENTATION_VALIDATED_NOT_ACTIVATED",
+  "contract": "RECORDING16_EVALUABLE_FIRST_HOP_V1_PROPOSED",
+  "label_function": "src.routing_study.action_support.supported_decision",
+  "training": "Returned action_mask is utility_evaluable_action_mask; existing Learner.round masked CE consumes it unchanged",
+  "evaluation": "frozen_evaluate uses the same decision function and mask for predict/argmax/agreement",
+  "existing_runner_changed": false,
+  "approval_required": true,
+  "activation_pending": "Bind approved support contract to collection and frozen finalization together; no evaluation-only mask switch",
+  "stay_identity_reconciliation": [
+    {
+      "split": "TRAIN",
+      "unique_identities": 1911,
+      "denominator": 27264,
+      "sorted_identity_sha256": "e1b47542b50e1fe1eeaa8d2ab01adbf4fa187d6d7da6c15379bcf3d04e835a43"
+    },
+    {
+      "split": "DEVELOPMENT",
+      "unique_identities": 2249,
+      "denominator": 88608,
+      "sorted_identity_sha256": "877ca84f39128708a9cd77d93c43b1fc89ea8b16fc878babb3068750e16df8b2"
+    }
+  ],
+  "private_preferences": "Used locally for U1 and labels; not appended to public state or returned evaluation metrics",
+  "rng_calls_in_proposal": 0
+}

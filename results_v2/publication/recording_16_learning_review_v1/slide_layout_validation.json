@@ -1,0 +1,700 @@
+{
+  "slides": 11,
+  "source": "Codex Grid evidence / chart / metric layout adaptations",
+  "elements": [
+    {
+      "slide": 1,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "Recording 16: learning review"
+    },
+    {
+      "slide": 1,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "Completed evidence only | NONPRIVATE | No new training or inference"
+    },
+    {
+      "slide": 1,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "1"
+    },
+    {
+      "slide": 1,
+      "type": "text",
+      "x": 54,
+      "y": 180,
+      "w": 1172,
+      "h": 190,
+      "content": "Implementation complete.\nUseful learning unresolved."
+    },
+    {
+      "slide": 1,
+      "type": "text",
+      "x": 54,
+      "y": 420,
+      "w": 1150,
+      "h": 80,
+      "content": "Three-hop study + diagnostics + centralized control + negative Adam reset"
+    },
+    {
+      "slide": 1,
+      "type": "text",
+      "x": 54,
+      "y": 548,
+      "w": 1140,
+      "h": 70,
+      "content": "Decision: define the next NONPRIVATE scientific gate before DP."
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "Matched study; distinct populations"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S1-S5 | Population reconciliation and frozen contracts"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "2"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 54,
+      "y": 190,
+      "w": 370,
+      "h": 84,
+      "content": "192,000"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 54,
+      "y": 290,
+      "w": 370,
+      "h": 65,
+      "content": "Training rows per hop"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 54,
+      "y": 382,
+      "w": 370,
+      "h": 120,
+      "content": "Homogeneous 1x Pbase\n192 slots; 1,000 clients"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 454,
+      "y": 190,
+      "w": 370,
+      "h": 84,
+      "content": "624,000"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 454,
+      "y": 290,
+      "w": 370,
+      "h": 65,
+      "content": "Original rollout decisions"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 454,
+      "y": 382,
+      "w": 370,
+      "h": 120,
+      "content": "Mixed preferences\nPolicy-dependent occupancy"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 854,
+      "y": 190,
+      "w": 370,
+      "h": 84,
+      "content": "7,384"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 854,
+      "y": 290,
+      "w": 370,
+      "h": 65,
+      "content": "Fixed development contexts"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 854,
+      "y": 382,
+      "w": 370,
+      "h": 120,
+      "content": "142 origins x 4 times x 13 days\nMixture = 22,152 weighted comparisons"
+    },
+    {
+      "slide": 2,
+      "type": "text",
+      "x": 54,
+      "y": 560,
+      "w": 1150,
+      "h": 80,
+      "content": "18 / 50 / 98 public features; always nine one-hop actions. Offline normalization fit through Feb 15."
+    },
+    {
+      "slide": 3,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "Loss declines; useful convergence is unproven"
+    },
+    {
+      "slide": 3,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S1 | Original aggregation_history.csv and unchanged published figure"
+    },
+    {
+      "slide": 3,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "3"
+    },
+    {
+      "slide": 3,
+      "type": "image",
+      "x": 54,
+      "y": 140,
+      "w": 820,
+      "h": 460,
+      "name": "original_three_hop_fedavg_loss.png"
+    },
+    {
+      "slide": 3,
+      "type": "text",
+      "x": 918,
+      "y": 176,
+      "w": 315,
+      "h": 90,
+      "content": "129 rounds / hop"
+    },
+    {
+      "slide": 3,
+      "type": "text",
+      "x": 918,
+      "y": 288,
+      "w": 310,
+      "h": 120,
+      "content": "129,000 local updates\n8,256,000 presentations"
+    },
+    {
+      "slide": 3,
+      "type": "text",
+      "x": 918,
+      "y": 450,
+      "w": 310,
+      "h": 130,
+      "content": "Falling local CE does not establish useful frozen decisions."
+    },
+    {
+      "slide": 4,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "STAY dominance is already in training"
+    },
+    {
+      "slide": 4,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S2-S3 | Original labels, saved actions and frozen-state diagnosis"
+    },
+    {
+      "slide": 4,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "4"
+    },
+    {
+      "slide": 4,
+      "type": "image",
+      "x": 54,
+      "y": 140,
+      "w": 1172,
+      "h": 355,
+      "name": "stay_dominance.png"
+    },
+    {
+      "slide": 4,
+      "type": "text",
+      "x": 54,
+      "y": 522,
+      "w": 1172,
+      "h": 60,
+      "content": "Original rollout: 623,971 / 624,000 STAY decisions per arm."
+    },
+    {
+      "slide": 4,
+      "type": "text",
+      "x": 54,
+      "y": 595,
+      "w": 1160,
+      "h": 60,
+      "content": "STAY is strictly highest-logit whenever evaluable. Movement labels are present; no mask or argmax-tie defect explains collapse."
+    },
+    {
+      "slide": 5,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "More observations do not ensure better utility"
+    },
+    {
+      "slide": 5,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S1-S2 | Original 624,000-decision frozen rollouts"
+    },
+    {
+      "slide": 5,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "5"
+    },
+    {
+      "slide": 5,
+      "type": "image",
+      "x": 54,
+      "y": 145,
+      "w": 1172,
+      "h": 405,
+      "name": "utility_regret.png"
+    },
+    {
+      "slide": 5,
+      "type": "text",
+      "x": 54,
+      "y": 575,
+      "w": 1160,
+      "h": 70,
+      "content": "Hop 3 immediate U1 = 0.751553; Hop 1 = 0.750840. The difference is small and lacks multi-seed uncertainty."
+    },
+    {
+      "slide": 6,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "Central fitting recovers action discrimination"
+    },
+    {
+      "slide": 6,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S4 + corrected S6 | Training fit and fixed homogeneous development"
+    },
+    {
+      "slide": 6,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "6"
+    },
+    {
+      "slide": 6,
+      "type": "image",
+      "x": 54,
+      "y": 140,
+      "w": 1172,
+      "h": 410,
+      "name": "fit_vs_development.png"
+    },
+    {
+      "slide": 6,
+      "type": "text",
+      "x": 54,
+      "y": 578,
+      "w": 1160,
+      "h": 66,
+      "content": "Matched batches and update counts; different global-step cadence and Adam histories. No centralized utility rollout."
+    },
+    {
+      "slide": 7,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "Corrected CE exposes costly central errors"
+    },
+    {
+      "slide": 7,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S5-S6 | MASKED_LOGIT_SPACE_CE_V1"
+    },
+    {
+      "slide": 7,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "7"
+    },
+    {
+      "slide": 7,
+      "type": "image",
+      "x": 54,
+      "y": 140,
+      "w": 1172,
+      "h": 390,
+      "name": "corrected_ce.png"
+    },
+    {
+      "slide": 7,
+      "type": "text",
+      "x": 54,
+      "y": 553,
+      "w": 1160,
+      "h": 90,
+      "content": "Old float32 probabilities underflowed; a float64 tiny floor rounded to zero. Stable logsumexp repairs reporting, not weights."
+    },
+    {
+      "slide": 8,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "Adam reset did not recover movement learning"
+    },
+    {
+      "slide": 8,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S6 | One-hop, seed 42, 129 rounds; exact confusion reconciliation"
+    },
+    {
+      "slide": 8,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "8"
+    },
+    {
+      "slide": 8,
+      "type": "image",
+      "x": 54,
+      "y": 142,
+      "w": 1172,
+      "h": 355,
+      "name": "adam_reset_negative.png"
+    },
+    {
+      "slide": 8,
+      "type": "text",
+      "x": 54,
+      "y": 525,
+      "w": 1172,
+      "h": 60,
+      "content": "Train + both development confusion matrices: exactly unchanged."
+    },
+    {
+      "slide": 8,
+      "type": "text",
+      "x": 54,
+      "y": 588,
+      "w": 1160,
+      "h": 68,
+      "content": "Small CE gains only. The historical expansion recommendation was triggered by ~1e-17 numeric residuals. Do not repeat without a new hypothesis."
+    },
+    {
+      "slide": 9,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "What is diagnosed; what remains unproven"
+    },
+    {
+      "slide": 9,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S2-S6 | Mechanism inventory and completed controlled comparisons"
+    },
+    {
+      "slide": 9,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "9"
+    },
+    {
+      "slide": 9,
+      "type": "text",
+      "x": 54,
+      "y": 160,
+      "w": 545,
+      "h": 55,
+      "content": "CONFIRMED"
+    },
+    {
+      "slide": 9,
+      "type": "text",
+      "x": 54,
+      "y": 235,
+      "w": 550,
+      "h": 280,
+      "content": "Training underfit and STAY dominance\nDevelopment shift and private-label ambiguity\nCE reporting defect; versioned repair\nAdam reset: negative behavioral result"
+    },
+    {
+      "slide": 9,
+      "type": "text",
+      "x": 690,
+      "y": 160,
+      "w": 535,
+      "h": 55,
+      "content": "NOT ESTABLISHED"
+    },
+    {
+      "slide": 9,
+      "type": "text",
+      "x": 690,
+      "y": 235,
+      "w": 535,
+      "h": 280,
+      "content": "Averaging itself is defective\nA single dominant optimizer mechanism\nUseful policy convergence\nCentral classification implies utility gains"
+    },
+    {
+      "slide": 9,
+      "type": "text",
+      "x": 54,
+      "y": 565,
+      "w": 1150,
+      "h": 76,
+      "content": "The mixed-development ceiling is not a ceiling on homogeneous training accuracy."
+    },
+    {
+      "slide": 10,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "Recording 16: completion is not success"
+    },
+    {
+      "slide": 10,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S7 roadmap + S1-S6 completed evidence | Full matrix accompanies report"
+    },
+    {
+      "slide": 10,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "10"
+    },
+    {
+      "slide": 10,
+      "type": "text",
+      "x": 54,
+      "y": 170,
+      "w": 360,
+      "h": 50,
+      "content": "COMPLETE"
+    },
+    {
+      "slide": 10,
+      "type": "text",
+      "x": 54,
+      "y": 260,
+      "w": 355,
+      "h": 270,
+      "content": "Three NONPRIVATE arms\nThree-curve loss figure\nUtility and regret evidence\nVersioned CE correction"
+    },
+    {
+      "slide": 10,
+      "type": "text",
+      "x": 456,
+      "y": 170,
+      "w": 360,
+      "h": 50,
+      "content": "PARTIAL"
+    },
+    {
+      "slide": 10,
+      "type": "text",
+      "x": 456,
+      "y": 260,
+      "w": 355,
+      "h": 270,
+      "content": "Useful convergence\nSix preference levels\nHomogeneous / mixed study\nOptimizer attribution"
+    },
+    {
+      "slide": 10,
+      "type": "text",
+      "x": 858,
+      "y": 170,
+      "w": 360,
+      "h": 50,
+      "content": "PENDING"
+    },
+    {
+      "slide": 10,
+      "type": "text",
+      "x": 858,
+      "y": 260,
+      "w": 355,
+      "h": 270,
+      "content": "DP comparison\nSatisfaction-band definition\nMatched greedy rollout\nFull-system ablations"
+    },
+    {
+      "slide": 11,
+      "type": "text",
+      "x": 54,
+      "y": 38,
+      "w": 1172,
+      "h": 74,
+      "content": "Decisions before any DP campaign"
+    },
+    {
+      "slide": 11,
+      "type": "text",
+      "x": 54,
+      "y": 670,
+      "w": 1110,
+      "h": 30,
+      "content": "S7 privacy design notes | Decisions are pending; no execution authorized"
+    },
+    {
+      "slide": 11,
+      "type": "text",
+      "x": 1180,
+      "y": 670,
+      "w": 45,
+      "h": 30,
+      "content": "11"
+    },
+    {
+      "slide": 11,
+      "type": "text",
+      "x": 54,
+      "y": 170,
+      "w": 1160,
+      "h": 85,
+      "content": "1  Freeze useful-learning criteria and one remaining optimizer question."
+    },
+    {
+      "slide": 11,
+      "type": "text",
+      "x": 54,
+      "y": 285,
+      "w": 1160,
+      "h": 85,
+      "content": "2  Fix preference populations, utility comparators and normalization lineage."
+    },
+    {
+      "slide": 11,
+      "type": "text",
+      "x": 54,
+      "y": 400,
+      "w": 1160,
+      "h": 110,
+      "content": "3  Approve privacy unit, release boundary, C / noise / epsilon / delta, accounting and secure-noise recovery."
+    },
+    {
+      "slide": 11,
+      "type": "text",
+      "x": 54,
+      "y": 565,
+      "w": 1160,
+      "h": 80,
+      "content": "Next task: a bounded NONPRIVATE optimization decision protocol.\nNo automatic DP or integrated MD3 training."
+    }
+  ],
+  "off_canvas": []
+}

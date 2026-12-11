@@ -1,0 +1,19 @@
+{
+  "status": "STATIC_CONTRACT_AND_PRIOR_BOUNDED_TESTS_VERIFIED",
+  "implementation": "src/routing_study/learning.py::Learner.round",
+  "batch": 64,
+  "required_valid_local_samples": 64,
+  "empty_or_insufficient_memory": "No update",
+  "fleet_pooling": false,
+  "experience_per_client_per_valid_slot": 1,
+  "first_possible_update_slot": 64,
+  "first_possible_update_episode": 4,
+  "first_possible_update_episode_slot": 16,
+  "proposed_slots": 192,
+  "maximum_local_updates_per_client": 129,
+  "maximum_equal_client_aggregations": 129,
+  "maximum_total_local_updates": 129000,
+  "qualification": "Counts assume every client supplies a valid experience in every slot; empty-price decisions fail closed and invalidate this assumption.",
+  "prior_evidence": "../test_results.json",
+  "new_optimizer_updates": 0
+}

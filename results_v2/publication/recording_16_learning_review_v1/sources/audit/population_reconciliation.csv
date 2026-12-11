@@ -1,0 +1,13 @@
+hop,population,rows,weighted_N,unique_inputs,teacher_stay_mass,invalid_teachers,empty_masks,source,evaluation_weight,training_presentation_min,training_presentation_max
+1,TRAIN,192000,192000.0,802,123874.0,0,0,original saved rows in slot/client order,unit per original row,1.0,64.0
+1,TRAIN_PROBE_500,500,500.0,295,320.0,0,0,original saved rows in slot/client order,unit per original row,,
+1,DEV_PMIN_1,7384,7384.0,6736,1012.0,0,0,saved fixed development contexts,unit per original row,,
+1,DEV_MIXTURE,22152,7384.0,6736,1068.75,0,0,saved fixed development contexts,0.50/0.25/0.25 per context,,
+2,TRAIN,192000,192000.0,767,128620.0,0,0,original saved rows in slot/client order,unit per original row,1.0,64.0
+2,TRAIN_PROBE_500,500,500.0,317,350.0,0,0,original saved rows in slot/client order,unit per original row,,
+2,DEV_PMIN_1,7384,7384.0,7101,673.0,0,0,saved fixed development contexts,unit per original row,,
+2,DEV_MIXTURE,22152,7384.0,7101,706.5,0,0,saved fixed development contexts,0.50/0.25/0.25 per context,,
+3,TRAIN,192000,192000.0,896,128002.0,0,0,original saved rows in slot/client order,unit per original row,1.0,64.0
+3,TRAIN_PROBE_500,500,500.0,337,340.0,0,0,original saved rows in slot/client order,unit per original row,,
+3,DEV_PMIN_1,7384,7384.0,7285,617.0,0,0,saved fixed development contexts,unit per original row,,
+3,DEV_MIXTURE,22152,7384.0,7285,656.5,0,0,saved fixed development contexts,0.50/0.25/0.25 per context,,

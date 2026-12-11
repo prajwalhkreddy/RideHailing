@@ -1,0 +1,14 @@
+{
+  "statistic": "POPULATION_SD_DDOF0",
+  "window_minutes": 180,
+  "protected_labels_used": false,
+  "source_hashes": {
+    "data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+    "data/processed/spatial_3km_jan_mar_2026/neighbour_map.parquet": "7eeb6c57d95d3d2a6a733915410f5c02ad07ed6445464f02db8e4f60a509ce63"
+  },
+  "input_policy": "RECORDING16_NONPRIVATE_FIXED_INPUTS_V1",
+  "prior_source_sha256": "08e017352b8200a0ad8a6b071a0c91382600e8ffd494f49af6f6b9aa4dcb3237",
+  "action_support_contract": "APPROVED_ACTION_SUPPORT_V1",
+  "action_support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+  "numerical_source_reconciliation_sha256": "79580576e21795d6e05f4cd8af700e79383221c7ba33ce666311f1965ce6b1a5"
+}

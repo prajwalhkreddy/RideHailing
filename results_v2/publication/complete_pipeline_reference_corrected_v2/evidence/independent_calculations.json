@@ -1,0 +1,104 @@
+{
+  "slots": 32,
+  "episodes": 2,
+  "transitions": 762176,
+  "source": 70106,
+  "eligible": 68845,
+  "assigned": 17326,
+  "accepted": 18315,
+  "rejected": 50530,
+  "accepted_unmatched": 989,
+  "revenue": 389197.44592866045,
+  "supported_reward": 386287.68333333335,
+  "fallback_reward": 2909.7625953271713,
+  "pricing_updates": 256,
+  "routing_updates": 149312,
+  "federation_round": 32,
+  "events": {
+    "dispatch_assignment": 17326,
+    "passenger_busy_departure": 17326,
+    "passenger_busy_arrival": 16438,
+    "trip_completion": 16438,
+    "repositioning_departure": 17440,
+    "repositioning_arrival": 16716,
+    "charging_navigation_departure": 3,
+    "charging_navigation_start": 2,
+    "charging_navigation_arrival": 3,
+    "charging_start": 2,
+    "station_arrival": 2
+  },
+  "routing_actions": [
+    131870,
+    2935,
+    1501,
+    2334,
+    753,
+    3280,
+    2573,
+    2661,
+    1405
+  ],
+  "ewma_missing": 10168,
+  "ewma_observed_zero": 3004,
+  "floor_raised": 2604,
+  "floor_acceptance_changed": 0,
+  "all_numerical_match": true,
+  "figure_pixel_matches": 16,
+  "bound_source_mismatches": [],
+  "masks": {
+    "0": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "2": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "3": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "4": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "5": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

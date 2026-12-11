@@ -1,0 +1,80 @@
+claim_id,pdf_pages,statement,authority_type,evidence,verdict,discrepancy_ids
+CL001,"7,8,29",Aggregate into 0.5-km bins; epsilon_b uses mean bin fare; sampling PMF over bin elasticities,A current code / D master / B configured,scripts/analyze_meeting_review_03.py:30; src/pricing/distance_pricing.py:54; src/pricing/distance_pricing.py:81,CORRECTION_REQUIRED,C01
+CL002,12,eligible_driver = idle × at_origin × price eligibility × additional feasibility,A current code / D master / B configured,src/dispatch/dispatch.py:52; same_grid then neighbouring list and lowest vehicle_id; src/simulation/distance_pricing_runtime.py:98,CORRECTION_REQUIRED,C02
+CL003,"4,13,15,27,28",Complete pipeline and beginning-of-slot private routing described without master ordering deviation,A current code / D master / B configured,"src/simulation/distance_pricing_runtime.py:83; src/simulation/distance_pricing_runtime.py:111; master §9.2 routes idle vehicles BEFORE request realization, implementation routes AFTER processing all slot requests",CORRECTION_REQUIRED,H01
+CL004,"3,8,27,28",Sensitivity fixed/integrated; pending work omits continuous-weather alignment,A current code / D master / B configured,"src/pricing/distance_pricing.py:77; src/simulation/distance_pricing_runtime.py:46; master §3.2 requires sensitivity account for CNN continuous weather; current sampler conditions on weather-code/time/distance, not temperature/wind",CORRECTION_REQUIRED,H02
+CL005,"15,23","H_hat for selected grids is flat at zero; charging waits were unobserved, not zero",A current code / D master / B configured,"src/simulation/operational_state.py:36; original public.json EWMA records: grids28,36,37,46 have observed zero each slot (128 rows); selected grid46 is observed-zero; other selected grids19,50,75,116 missing",CORRECTION_REQUIRED,H03
+CL006,"4,6,7,28",Actual demand source is left unresolved; causal mean described by comparable weekday/slot,A current code / D master / B configured,src/simulation/utc_od_inputs.py:11; scripts/run_multi_episode_od_pilot.py:22; committed forecast protocol JANUARY_HISTORICAL_AVERAGE_DEMAND_V1,CORRECTION_REQUIRED,M01
+CL007,"8,29","Effective floor rule if present, without exact approved values",A current code / D master / B configured,src/pricing/distance_pricing.py:10; src/simulation/distance_pricing_runtime.py:92,CORRECTION_REQUIRED,M02
+CL008,"11,15,27,28",Coefficients .3 and prior DQN settings without explicit master guidance differences,A current code / D master / B configured,"src/simulation/master_od_contract.py:61; master §10.4 suggests .1–.2; §10.2 approximate warm-up1.5×batch; checkpoint config warm-up1000,batch64 and recorded EWMA .3",CORRECTION_REQUIRED,M03
+CL009,"13,15,29",Charging wait minutes without conversion from master slot units,A current code / D master / B configured,src/simulation/master_od_contract.py:50; master §6 states charging wait in slots,CORRECTION_REQUIRED,M04
+CL010,30,OD pricing model source src/rl/od_pricing_dqn.py,A current code / D master / B configured,src/rl/distance_pricing_dqn.py:16; src/simulation/distance_pricing_runtime.py:37,CORRECTION_REQUIRED,M05
+CL011,"2,9,11,29",OD context and reward written only as origin/destination/time,A current code / D master / B configured,"src/simulation/distance_pricing_runtime.py:46; transitions od shape(N,3)",CORRECTION_REQUIRED,M06
+CL012,"4,8,28",Single causal weather narrative obscures distinct passenger-weather source,A current code / D master / B configured,src/simulation/distance_pricing_runtime.py:78; scripts/run_multi_episode_od_pilot.py:32,CORRECTION_REQUIRED,M07
+CL013,10,"Approximate factors 0.9519,1.6091,2.9225,3.5796",A current code / D master / B configured,"Exact machine ladder is linspace(6.6,94.7,7)/22.354198442390455; rounded factors .2952,.9521,1.6089,2.2658,2.9226,3.5795,4.2363",CORRECTION_REQUIRED,L01
+CL014,12,S_total = sum_g S_idle,A current code / D master / B configured,"The equation sums idle supply, not total fleet; the adjacent caution correctly notes this need not equal5000.",CORRECTION_REQUIRED,L02
+CL015,5,TLC collection input/process/output contract,A implementation / B configured / C evidence,src/simulation/historical_request_replay.py:11; source.parquet partitions verified; acquisition chain not fully established,SUPPORTED_WITH_LIMITATIONS,
+CL016,5,Cleaning and eligibility input/process/output contract,A implementation / B configured / C evidence,src/simulation/historical_request_replay.py:40; 70106=68845+1261,SUPPORTED_WITH_LIMITATIONS,
+CL017,6,Weather/calendar input/process/output contract,A implementation / B configured / C evidence,src/demand/persistence_weather.py:29; committed forecast metadata,SUPPORTED_WITH_LIMITATIONS,
+CL018,5,Spatial grid input/process/output contract,A implementation / B configured / C evidence,src/spatial/metric_grid.py:13; 142 IDs in every grid partition; geometry source static,SUPPORTED_WITH_LIMITATIONS,
+CL019,9,Historical OD support input/process/output contract,A implementation / B configured / C evidence,src/pricing/od_contract.py:23; january_contexts.csv; 23818 triples/slot,SUPPORTED_WITH_LIMITATIONS,
+CL020,7,Base references input/process/output contract,A implementation / B configured / C evidence,src/pricing/slot_v3.py:17; frozen contract and all passenger rows,SUPPORTED_WITH_LIMITATIONS,
+CL021,7,Elasticity calibration input/process/output contract,A implementation / B configured / C evidence,scripts/analyze_meeting_review_03.py:30; V2 contract inventory; C01 discrepancy,CORRECTION_REQUIRED,"C01,M01"
+CL022,8,Conditional sampling input/process/output contract,A implementation / B configured / C evidence,src/pricing/distance_pricing.py:70; 105 pools; recorded conditions,SUPPORTED_WITH_LIMITATIONS,
+CL023,6,Demand forecast input/process/output contract,A implementation / B configured / C evidence,src/simulation/utc_od_inputs.py:13; All32 metadata BASELINE; no CNN inference,SUPPORTED_WITH_LIMITATIONS,
+CL024,9,DQN state input/process/output contract,A implementation / B configured / C evidence,src/simulation/distance_pricing_runtime.py:39; 762176 states; final override avoids raw-ledger misinterpretation,SUPPORTED_WITH_LIMITATIONS,
+CL025,10,Mask/action input/process/output contract,A implementation / B configured / C evidence,src/rl/distance_pricing_dqn.py:66; mask counts3/2/3/4/5/6,SUPPORTED_WITH_LIMITATIONS,
+CL026,8,Acceptance input/process/output contract,A implementation / B configured / C evidence,src/simulation/distance_pricing_runtime.py:91; all68845 ceiling/acceptance rows verified,SUPPORTED_WITH_LIMITATIONS,
+CL027,12,Dispatch input/process/output contract,A implementation / B configured / C evidence,src/dispatch/dispatch.py:52; 17326assigned; C02,CORRECTION_REQUIRED,"C02,L02"
+CL028,12,Movement/arrival input/process/output contract,A implementation / B configured / C evidence,src/simulation/final_production.py:163; flow conservation and events; no full individual trajectories,SUPPORTED_WITH_LIMITATIONS,
+CL029,13,Charging input/process/output contract,A implementation / B configured / C evidence,"src/charging/stations.py:113; 2charging starts,0completion events; H03",SUPPORTED_WITH_LIMITATIONS,
+CL030,15,EWMA input/process/output contract,A implementation / B configured / C evidence,src/simulation/master_od_contract.py:47; 18176 rows independently reconciled,SUPPORTED_WITH_LIMITATIONS,
+CL031,14,Local routing learning input/process/output contract,A implementation / B configured / C evidence,src/routing/learning.py:188; 149312 gradient updates; not entire-memory mean update,SUPPORTED_WITH_LIMITATIONS,
+CL032,14,FedAvg input/process/output contract,A implementation / B configured / C evidence,"src/routing/research_hierarchy.py:27; 32rounds,NONPRIVATE",SUPPORTED_WITH_LIMITATIONS,
+CL033,11,DQN learning input/process/output contract,A implementation / B configured / C evidence,src/rl/distance_pricing_dqn.py:37; 256updates; no training rerun,SUPPORTED_WITH_LIMITATIONS,
+CL034,16,Checkpoint/recovery input/process/output contract,A implementation / B configured / C evidence,"src/simulation/md3_two_episode_review.py:23; 32receipt bindings; saved recovery tests, not fresh replay",SUPPORTED_WITH_LIMITATIONS,
+CL035,17,Frozen evaluation input/process/output contract,A implementation / B configured / C evidence,src/simulation/corrected_md3_evaluation.py:8; fixture validation only; not run in2episodes,SUPPORTED_WITH_LIMITATIONS,
+CL036,30,Research evidence input/process/output contract,A implementation / B configured / C evidence,"src/simulation/md3_review_evidence.py:14; 32partitions,16pixel-exactPDFfigures,NOTconvergence",SUPPORTED_WITH_LIMITATIONS,
+CL037,"1,2,3,15,17",slots: 32,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL038,"1,2,3,15,17",episodes: 2,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL039,"1,2,3,15,17",transitions: 762176,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL040,"1,2,3,15,17",source: 70106,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL041,"1,2,3,15,17",eligible: 68845,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL042,"1,2,3,15,17",assigned: 17326,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL043,"1,2,3,15,17",accepted: 18315,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL044,"1,2,3,15,17",rejected: 50530,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL045,"1,2,3,15,17",accepted_unmatched: 989,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL046,"1,2,3,15,17",revenue: 389197.44592866045,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL047,"1,2,3,15,17",supported_reward: 386287.68333333335,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL048,"1,2,3,15,17",fallback_reward: 2909.7625953271713,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL049,"1,2,3,15,17",pricing_updates: 256,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL050,"1,2,3,15,17",routing_updates: 149312,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL051,"1,2,3,15,17",federation_round: 32,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL052,"1,2,3,15,17",ewma_missing: 10168,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL053,"1,2,3,15,17",ewma_observed_zero: 3004,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL054,"1,2,3,15,17",floor_raised: 2604,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL055,"1,2,3,15,17",floor_acceptance_changed: 0,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL056,"1,2,3,15,17",all_numerical_match: True,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,SUPPORTED,
+CL057,"1,2,3,15,17",figure_pixel_matches: 16,C independently recalculated,independent_calculations.json; numerical_reconciliation.csv,RECONCILED,
+CL058,"1,2,30",S1/S2/S3/S4 and unavailable-repository caveat,C evidence / E pending or document metadata,Author accurately limits original report verification; this audit supplies repository proof,SUPPORTED,
+CL059,"3,27,28",No convergence/superiority/DP/protected-test claim,C evidence / E pending or document metadata,Twoepisodes only; historical50 distinct; nonprivatecontract; no evaluation outputs,SUPPORTED,
+CL060,"3,9,10,28",Idle supply absent from18D state; incoming is distinct,C evidence / E pending or document metadata,SCHEMA in distance_pricing.py; incoming commits in UTCStateBuilder,SUPPORTED,
+CL061,"9,10",18 named features and seven outputs,C evidence / E pending or document metadata,state_schema.json and DistancePricingDQN18-64-64-7,SUPPORTED,
+CL062,11,"gamma.99,tau.005,replay100000,batch64",C evidence / E pending or document metadata,saved checkpoint config and source,SUPPORTED,
+CL063,13,20000/20000 independent utility decisions,C evidence / E pending or document metadata,december_independent_validation/validation.json statusPASS; zerolocalupdates,SUPPORTED,
+CL064,14,Historical standalone19342updates distinct fromcurrent,C evidence / E pending or document metadata,Current149312updates; historical report separately labeled; historical exactidentity not recalculated here,QUALIFIED,
+CL065,"16,27",Twoepisodehardstop and retainedstate,C evidence / E pending or document metadata,hard_stop_validation.json/final_boundary_recovery.json; no newly executed recovery,SUPPORTED,
+CL066,16,~97MiB originalpackage allocation and2GiBbudget,C evidence / E pending or document metadata,final_validation.json101814272bytes; originalexportbudget,SUPPORTED,
+CL067,17,"Evaluationcadence [7,14,21,28,35,42,49,50]",C evidence / E pending or document metadata,corrected_md3_evaluation.PROTOCOL; separatefromtwoepisodecontroller,SUPPORTED,
+CL068,18,Representative table source values,C evidence / E pending or document metadata,representative_decisions.csv selected first percriterion; pricesrounded,SUPPORTED,
+CL069,18–26,"Sixteen originalfigures,unmodifiedpixels",C evidence / E pending or document metadata,figure_table_validation.csv exactRGBhashmatches16,SUPPORTED,
+CL070,22,Grid46/19/75/50/116 selections,C evidence / E pending or document metadata,selected_grids.csv reproduced from grid_supply_demand_movement.csv,SUPPORTED,
+CL071,24,16x142matrix and differentheatmapscales,C evidence / E pending or document metadata,recomputed32slot142IDs; originalimages,SUPPORTED,
+CL072,25,Imbalance notprovenunmet demand,C evidence / E pending or document metadata,startidle-latereligible arithmetic andnotcausal,QUALIFIED,
+CL073,26,Movements aggregate; not individual paths,C evidence / E pending or document metadata,saved gridflows andevents,SUPPORTED,
+CL074,"27,28",EV10/20/30fullstudy andprotectedtestpending,C evidence / E pending or document metadata,Only10%currentfleet; nofullstudyexecuted,QUALIFIED,
+CL075,28,Suggestedfuture instrumentation/research,C evidence / E pending or document metadata,Proposals only; no executionauthorized,SUPPORTED,
+CL076,29,Variable units and dictionary,C evidence / E pending or document metadata,equation_verification.csv and18Dschema; revisionslinked,SUPPORTED,
+CL077,30,Sourceentrynavigation,C evidence / E pending or document metadata,M05currentlearnercorrection; otherpathsresolve,SUPPORTED,
+CL078,31,Supervisorasks delivered,C evidence / E pending or document metadata,"fulltransitionCSV,5gridplots,twosupplymatrices",SUPPORTED,
+CL079,"1,30",Master described as40pages,C evidence / E pending or document metadata,ExactDOCXhashverified; rendered pagination of master not independently established,QUALIFIED,

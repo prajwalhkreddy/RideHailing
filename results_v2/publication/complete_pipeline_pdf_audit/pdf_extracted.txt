@@ -1,0 +1,1496 @@
+
+=== PAGE 1 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 1
+NYC RIDE-HAILING RESEARCH SYSTEM
+Complete Implementation
+Pipeline & Research Status
+Detailed input → processing → output contracts, mathematics, two-episode
+evidence, and outstanding research work
+Evidence status: two corrected-MD3 episodes completed
+32 committed training slots; 5,000 simulated vehicles (500 EVs); 762,176 recorded OD transitions. The
+completed report is explicitly a methodology and behaviour review, not a convergence, policy-superiority
+or differential-privacy claim.
+Coverage
+Source basis
+System specification
+40-page Final Combined Master Document: November 16 roadmap plus December 4
+meeting guidance.
+Current numerical results
+Uploaded corrected-MD3 two-episode review (original and readability-refactored Word
+documents); 16 original figures retained.
+Supplemental historical
+evidence
+Uploaded root README (dated review snapshot Nov 20) and prior implementation reports
+supplied in this conversation.
+Verification boundary
+Original Mac repository, underlying 75 CSVs, all scientific checkpoints and companion
+provenance manifests were not mounted here. Code-level claims beyond the uploaded
+evidence remain report-based.
+Purpose. Give a technical reviewer a complete top-to-bottom account of what the model consumes,
+computes, produces, and where the next research effort belongs. Every status label distinguishes
+implemented software from demonstrated evidence and from pending scientific evaluation.
+Prepared 7 December 2026 | Frozen research evidence; no models run, no scientific results altered.
+
+
+=== PAGE 2 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 2
+How to read this report
+The document has four layers of detail: (1) current status and system architecture; (2) detailed module
+contracts and equations; (3) the original experimental graphs and reported numbers; (4) a prioritized
+implementation/evidence gap register. Model and report versions are never treated as interchangeable.
+Evidence tag
+Meaning
+S1 — Research specification
+40-page combined master document; prescribes or proposes methodology. A proposed
+value is not necessarily an approved setting.
+S2 — Current corrected MD3
+Uploaded two-episode meeting Word report and its revised readable counterpart.
+Grounded experiment summary, 18D state schema, 169D routing state, 16 figures.
+S3 — Prior repo README
+Uploaded root README: historical/earlier CNN, sensitivity and hierarchy evidence; dates
+and training contracts may differ from current MD3.
+S4 — Reported code/tests
+Local Codex outputs pasted in the conversation, including corrected 105-pool calibration
+and checks. Current source files/checkpoints were not independently executed here.
+Key terms and denominators
+Term
+Exact meaning in this report
+Source record
+An eligible or excluded historical TLC trip row in a selected episode/slot source population.
+Eligible request
+Source record passing the runtime selection, spatial, fare/duration and DST eligibility rules.
+Accepted
+Passenger simulated acceptance of the offered price, whether or not a vehicle is ultimately assigned.
+Assigned
+Successful dispatch earning the supported OD reward (fallback revenue accounted separately).
+OD context
+Feasible origin/destination/time decision context priced by the shared DQN; not synonymous with
+passenger count.
+Training episode
+16 chronological half-hour slots; physical episode resets follow the frozen implementation contract.
+Verified
+Verified in uploaded source documentation or reported validation; not an independent reproduction from
+underlying CSV unless explicitly stated.
+Current top-line outcome
+Metric
+Episode 1
+Episode 2
+Combined
+Source records
+—
+—
+70,106
+Eligible
+30,359
+38,486
+68,845
+Accepted
+7,544
+10,771
+18,315
+Rejected
+22,815
+27,715
+50,530
+Assigned
+6,779
+10,547
+17,326
+Accepted-unmatched
+765
+224
+989
+Revenue USD
+$161,606.05
+$227,591.40
+$389,197.45
+
+
+=== PAGE 3 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 3
+Note: source exclusions total 1,261. Episode-level rejected/unmatched counts above are arithmetically derived from the
+reported episode eligible, accepted and assigned totals; the other reported values are reproduced unchanged. Monetary
+values use the two-decimal numbers in the uploaded review.
+1. Executive findings and current position
+Delivered scientific pipeline. The system has a versioned 142-grid representation, source-record replay, a
+demand forecast component, conditional passenger sensitivity, 18D OD-specific pricing with seven actions
+and distance masks, event-ordered passenger acceptance and dispatch, private driver routing, EV charging
+dynamics, an equal-client NONPRIVATE federated routing learner, recurrent grid statistics, complete
+two-episode training and recoverable evidence export. [S1–S4]
+Decisive methodological correction. A pandas column/transpose collision previously prevented 11 intended
+weather-cluster pools from being constructed. The corrected V2 calibration has 105 pools and five qualifying
+T1_G1 pools; bounded corrected acceptance and the fresh two-episode experiment are separate from the
+historical defective 50-episode experiment. [S4]
+Actual status. The two-episode corrected run is REVIEW_READY: 32 committed slots; 68,845 eligible
+requests; 18,315 accepted; 17,326 assigned; $389,197.45 total system revenue; 762,176 recorded OD
+transitions. [S2]
+Scientific boundary. Two episodes show integrated execution and interpretable recorded actions, not a
+converged policy. No matched frozen-policy benchmark, full EV penetration study, active DP guarantee or
+final protected-period result is established by the current evidence. [S1–S4]
+Important design point for the next meeting
+The current 18D pricing state does not contain an explicit idle-vehicle supply field. It includes an
+incoming-vehicle feature and routing probabilities. Idle supply exists separately as an
+operational/diagnostic matrix. Whether this representation satisfies the requested supply-aware pricing
+interpretation is an open research review decision, not a confirmed defect.
+1.1 Current status by pillar
+Pillar
+Implementation
+Evidence / remaining gap
+TLC and 142-grid/UTC
+Implemented
+Bounded source/time/DST tests; source trips proxy observed requests, not
+all rejected demand.
+CNN demand forecast
+Trained historical models
+Reported weaker than historical-mean benchmark; original corrected MD3
+demand input provenance must be kept distinct.
+Elasticity and acceptance
+Corrected V2 integrated
+Cluster selection and 32-slot results exist; passenger elasticity remains
+price–distance proxy.
+Pricing DQN
+18D / 7 actions / masks
+Two episodes run; Q-values and per-decision explore/greedy branch not
+recorded.
+Private routing + EV
+Operationally integrated
+Independent utility comparisons passed; charging-cycle real-run coverage
+incomplete.
+FedAvg
+Active NONPRIVATE
+Learning/aggregation wired; differential privacy not established.
+Checkpoint and evidence
+32-slot run
+REVIEW_READY
+Word/figures/75 CSV package reported; independent underlying-file audit
+outside upload.
+Policy evaluation
+Scheduler implemented
+for later campaign
+No corrected 50-episode campaign or matched policy benchmark
+established.
+
+
+=== PAGE 4 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 4
+2. End-to-end architecture and data-flow contract
+ Order /
+boundary
+Receives (input)
+Computes
+Produces (output)
+01 Raw data
+TLC taxi records, zone
+geometry, weather observations
+Data eligibility, DST policy, zone→grid
+conversion, clock alignment
+Validated request population;
+142 valid grids; UTC event time
+02 Empirical priors
+Historical trips, fare and km, Jan
+OD support, weather/time
+Fare-distance elasticity calibration; OD
+popularity; baselines
+V2 conditional sensitivity pools;
+P0/L0; OD feasibility and
+demand priors
+03 Demand state
+Prior observed pickup counts;
+calendar/weather features
+Causal historical mean and trained CNN
+prediction where available
+Nonnegative expected grid
+requests per future slot
+04 Slot-start pricing
+OD identities; 18D context;
+distance mask; learned network
+Masked epsilon-greedy DQN selection
+One fare factor and offered fare
+per feasible OD and slot
+05 Rider behaviour
+Recorded request + assigned
+epsilon + OD price/distance
+Price-ceiling calculation and acceptance
+inequality
+Accepted/rejected request and
+ceiling/margin
+06 Driver matching
+Accepted request; availability;
+min acceptable fare;
+wait/energy
+Sequential eligibility, contention,
+assignment
+Successful dispatch, fare
+reward, future trip/arrival
+commitment
+07 Driver
+navigation
+Idle vehicle, private preferences,
+one-hop grid stats, EV SOC
+Utility-maximizing stay/move; station
+navigation
+Move/arrival/queue/charging
+events and next vehicle state
+08 Grid recurrence
+Last-slot fares, dispatch counts,
+charging wait
+EWMA Equations 5–8; incoming vehicle
+counts
+Next-boundary μ, σ, F-hat, H-hat
+and arrival aggregates
+09 Federated
+routing
+Private local experiences, global
+model
+Local supervised cross-entropy and
+equal-client average
+Updated routing-response
+network for next slot
+10 Learning and
+audit
+OD transitions + rewards;
+checkpoint/replay/RNG
+Masked Bellman updates, replay,
+persistence and diagnostic exports
+Updated pricing Q-network,
+immutable evidence and
+complete review package
+Temporal sequencing. A slot begins with information available at its decision boundary. OD prices and
+broadcast aggregates precede the realization/processing of requests. Vehicles move and requests are
+processed in event order. Rewards and next-state aggregates are finalized after the slot; local routing
+updates and FedAvg become visible to subsequent slots. [S1 sections 9–10; S2 original page 3]
+2.1 Causal data boundaries
+Input
+Permitted information
+Potential violation to avoid
+Historical demand
+Only prior comparable observations at
+forecast issuance
+Self-including current target labels or future observations
+Weather
+Documented persistent observation issued
+before decision; lag assumed 120 min
+Claiming it is an archived operational forecast
+Sensitivity
+Approved Jan–Feb V2 calibration pools,
+specified fallback
+Inserting future March outcome information into
+calibration
+OD support and
+popularity
+Approved January historical OD source
+Choosing support from protected or future evaluation
+requests
+Fleet/supply
+Current physical state as of slot start
+Using end-of-slot supply as a pricing-time feature
+Evaluation
+Frozen-policy development windows; March
+17–31 protected
+Treating development-selected weights as independently
+tested
+
+
+=== PAGE 5 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 5
+3. Data acquisition, cleaning, spatial and time
+representation
+3.1 TLC request dataset
+Layer
+Detailed specification
+INPUTS
+NYC TLC Yellow Taxi trip records with pickup/drop-off times, origin/destination taxi-zone IDs, trip distance
+(originally miles) and fare USD. January–March 2026 is the declared research period. [S1 pp. 4–6; S3]
+PROCESS / ORDER
+Choose one taxi population; verify schema and clocks; validate pickup/destination zones, fare, positive durations,
+distance, source identity and study-area mapping; apply approved exclusions; preserve source ordering and
+reasons; distinguish historical pickups from unobserved rejected demand.
+FORMULAS
+D(g,t) = Σᵢ 1[pickup_gridᵢ = g and pickup_timeᵢ ∈ slot t]; L_km = L_miles × 1.609344.
+OUTPUTS
+Immutable source/eligible/exclusion evidence; per-slot source counts, realized observed pickup demand, mapped
+OD and fare/distance records.
+STATE
+Implemented; two-episode record reconciliation: source 70,106 = eligible 68,845 + excluded 1,261. [S2]
+OPEN / CAUTION
+Completed trips proxy realized requests; they cannot identify true prospective rejected population or causal
+passenger elasticity.
+3.2 Spatial grids and OD support
+Layer
+Detailed specification
+INPUTS
+NYC taxi-zone polygons, fixed true-3-km geometry and validity masks, source taxi-zone mapping, OD counts. [S1
+§§2,4,11; S3]
+PROCESS / ORDER
+Construct/retain 16×16 raster with 142 valid 3-km cells, neighbourhood masks, grid-to-grid distances,
+category/OD support and travel mapping; apply January observed-OD support and explicit fallback for valid
+unseen OD pairs.
+FORMULAS
+D(g,g′) = grid/route distance in km under verified geometry; valid(g)=1 for one of 142 cells; one-hop cardinal =3
+km; diagonal =3√2 km.
+OUTPUTS
+142-grid mask; one-hop feasibility; observed OD matrix; destination categories; OD-to-distance lookup; valid
+unseen-OD fallback flag.
+STATE
+Implemented and boundedly validated; earlier root README reports 9,572 supported January OD contexts. [S3]
+OPEN / CAUTION
+Grid mapping approximates TLC zone geography; exact passenger GPS unknown. Do not equate source trip
+distance with grid OD distance.
+
+
+=== PAGE 6 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 6
+3.3 Time, slots and DST
+Layer
+Detailed specification
+INPUTS
+Source civil timestamps; America/New_York calendar; UTC elapsed time; approved invalid-civil-timestamp policy.
+[S1 pp. 6–8; S4]
+PROCESS / ORDER
+Generate 30-minute elapsed slots and 120-second mini-slots as approved; convert New York local features at the
+appropriate boundary; exclude unresolved nonexistent/ambiguous civil times rather than repair; retain
+source/exclusion hashes.
+FORMULAS
+slot_index = floor(UTC_elapsed_seconds / 1800); mini_slot_index = floor(UTC_elapsed_seconds / 120).
+OUTPUTS
+Chronological event stream, stable slot IDs, day/hour/half-hour features, policy fingerprint and DST exclusion
+ledger.
+STATE
+AUDITED_INVALID_CIVIL_TIMESTAMP_EXCLUSION_V1 integrated; March 8 test windows previously reconciled.
+[S4]
+OPEN / CAUTION
+DST day March 8, 2026 has 46 local half-hour intervals. Never fabricate 02:00 or 02:30 local intervals.
+4. Demand prediction: separate forecast module
+4.1 Seven-feature CNN and causal historical average
+Layer
+Detailed specification
+INPUTS
+At issuance: target day-of-week, hour, half-hour, weather class, temperature (°C), wind (km/h), and grid-wise
+causal historical-average demand; one feature plane for each of 142 valid grids. [S1 §4; S3]
+PROCESS / ORDER
+Form tensor N×7×16×16; mask invalid spatial cells; train nonnegative 2D CNN on chronologically split
+pickup-count labels; forecast expected next-slot grid counts; preserve fractional outputs; keep model selection
+temporal. Earlier implemented CNN: 7→14→7→1 channels, ReLU hidden and Softplus output.
+FORMULAS
+Ŷ(g,t) = max(0, f_CNN(X_prior, target_calendar, weather)); H(g,t) = mean{D(g,s): s<t and comparable
+weekday/slot}.
+OUTPUTS
+Forecast map Ŷ(g,t) (requests/grid/30 min); actual target pickup-count matrix D(g,t); MAE, RMSE and diagnostic
+plots.
+STATE
+CNN implemented and evaluated, but early root README reports Softplus worse than causal historical mean.
+MD3 experiments use an established demand-state contract; current PDF does not assert a newly trained CNN
+feeds the corrected MD3 run. [S3]
+OPEN / CAUTION
+Forecast issuance/target convention and weather availability are assumptions to label. Do not equate forecast D̂
+with realized requests.
+4.2 Historical prediction evidence — different research arm
+Sample
+Causal Softplus CNN MAE / RMSE
+Historical-average MAE / RMSE
+March 1–15 validation
+7.013677 / 26.027186
+3.518426 / 18.226779
+March 16 development
+8.956793 / 39.232116
+5.085002 / 29.771590
+Units: requests per valid grid per half-hour. These are previous CNN results from the uploaded root README, not newly
+recomputed results from the corrected-MD3 two-episode run. A CNN-driven downstream policy comparison remains
+pending. [S3 §F]
+
+
+=== PAGE 7 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 7
+4.3 Forecast-to-pricing interface
+Layer
+Detailed specification
+INPUTS
+Forecast or currently approved causal baseline Ŷ(g,t), issuance/cutoff metadata and mask.
+PROCESS / ORDER
+Extract origin forecast expected requests; transform only using explicitly frozen state-preprocessing; pass
+forecast value into feature 0 of the 18D state; DO NOT use realized current-slot pickup volume as forecast.
+FORMULAS
+s[0] = origin_forecast_requests(g,t).
+OUTPUTS
+One scalar per origin and slot plus issuance/target provenance; remains distinct from realized passenger event
+stream.
+STATE
+18D feature name confirmed in corrected two-episode Word report. [S2]
+OPEN / CAUTION
+Original full implementation cutoffs and scaler formulas are not attached; avoid asserting unspecified
+normalization or exact CNN lineage.
+5. Passenger sensitivity: empirical calibration and
+response
+5.1 Base fare, distance and historical elasticity proxy
+Layer
+Detailed specification
+INPUTS
+Eligible historical TLC fares and trip distances, selected distance bins and counts, common reference fare P₀ and
+distance L₀. [S1 §3; S3 §G]
+PROCESS / ORDER
+Convert trip distances to km; aggregate into 0.5-km bins; compute representative bin distances, mean fares and
+counts; derive signed ratio of relative distance change to relative price change; retain positive finite empirical
+estimates for the sampler; distinguish estimates from true individual elasticities.
+FORMULAS
+ε_b = ((L_b − L₀)/L₀) / ((P̄_b − P₀)/P₀); P₀ = 22.354198442390455 USD; L₀ = 4.616983790655043 km (prior
+documented reference values).
+OUTPUTS
+Historical weighted empirical elasticity pools, supports, means/SDs and per-group provenance.
+STATE
+Implemented. The corrected V2 fix did not change estimator, base references or thresholds by Codex report. [S3,
+S4]
+OPEN / CAUTION
+P₀/L₀ remain methodologically qualified in prior root README; TLC completed trips do not reveal true individual
+willingness to pay. Avoid singularity near the common reference.
+
+
+=== PAGE 8 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 8
+5.2 Corrected MD3 distance/weather/time sampler
+Layer
+Detailed specification
+INPUTS
+JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2 calibration, distance category, weather group,
+T1–T4 time group, deterministic passenger RNG. [S4]
+PROCESS / ORDER
+Construct distance-conditional empirical pools; form weather-cluster/time pools where supported; apply existing
+minimum support 5,000 for eligible clustered pools; use explicit cluster-first then sparse/other fallback hierarchy;
+keep independent outside-distance-support fallback; sample from empirical request-count weighted PMF; record
+selected pool and fallback reason.
+FORMULAS
+w_b|c = n_b,c / Σₖ n_k,c ; ε ∼ Σ_b w_b|c · δ(ε_b,c). (The exact MD3 index hierarchy is specified by V2 artifacts, not
+reconstructed from this PDF.)
+OUTPUTS
+One ε per eligible request; chosen pool ID, group keys, support/fallback, draw and checksum provenance.
+STATE
+V2 contains 105 pools including 11 restored weather-cluster pools; five T1_G1 pools meet existing
+5,000-observation eligibility; four-slot corrected runtime and fresh two-episode run completed. [S4]
+OPEN / CAUTION
+Earlier d.T transpose bug eliminated intended weather cluster construction. Corrected data fidelity is not
+independent behavioural validity. Statistical adequacy thresholds, tail interpretation and proxy semantics remain
+research issues.
+5.3 Offered fare, acceptance ceiling and dispatch
+Layer
+Detailed specification
+INPUTS
+Request recorded trip distance L; sampled ε; OD fare factor a; common P₀ and L₀; runtime floor policy where
+explicitly approved. [S1 §3.4; S2]
+PROCESS / ORDER
+Price OD before processing requests; calculate offer; evaluate raw RHS per passenger, then recorded effective
+floor rule if present; compare offer with effective ceiling; preserve acceptance/rejection, assignment/unmatched
+and revenue separately.
+FORMULAS
+P_offer = a × P₀; P_ceiling_raw = P₀ + (P₀/ε) × ((L − L₀)/L₀); accepted = 1[P_offer ≤ P_ceiling_effective].
+OUTPUTS
+Passenger outcomes with source IDs; original TLC fare vs simulated offer; ceiling; margin; accepted/rejected;
+assigned/unmatched; reward USD.
+STATE
+Runtime formula/reward reconciliation passed in prior bounded checks; 32-slot results: 18,315 accepted; 17,326
+assigned. [S2,S4]
+OPEN / CAUTION
+S1 master gives raw ceiling; effective floor is a subsequent approved MD3 runtime detail, not a formula
+reproduced in original master. Do not infer causal price-response effects from acceptance alone.
+
+
+=== PAGE 9 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 9
+6. Destination popularity and feasibility
+6.1 Historical OD support and destination priors
+Layer
+Detailed specification
+INPUTS
+January observed OD counts n(g,g′), eligible destination grid set F(g), recorded local popularity/category
+statistics. [S1 §11; S3]
+PROCESS / ORDER
+Estimate origin-specific normalized destination frequencies; restrict to feasible destinations; distinguish global
+P(g′) from conditional P(g′|g). Current pricing uses a recorded local destination probability scalar in its 18D state.
+Historical support/hard significance decisions must not depend on future evaluation.
+FORMULAS
+P_global(g′)=n(·,g′)/Σ_h n(·,h); P_local(g′|g)=n(g,g′)/Σ_h n(g,h); Σ_{g′∈F(g)}P(g′|g)=1 for supported g.
+OUTPUTS
+Eligible OD context list, destination probability/state feature, observed/local/global comparison tables.
+STATE
+Origin-specific popularity implemented in MD3 feature 12; earlier architecture used a different 5-level
+representation. [S2,S3]
+OPEN / CAUTION
+Paper discusses moving average and grid- versus distance-popularity alternatives; matched ablation has not
+been demonstrated. Fallback OD revenue must remain separate from learned supported-OD reward.
+7. Pricing DQN: exact current 18D state, mask, action
+and objective
+The current state is not the earlier 13D master-aligned pilot state. The following 18 features are copied
+exactly from the uploaded corrected-MD3 report. Their source timing must remain at the OD decision
+boundary. [S2]
+Idx
+Exact feature name
+Meaning / units
+0
+origin_forecast_requests
+Origin expected passenger demand / slot
+1
+origin_dispatch_estimate_requests
+Origin dispatch estimate; count scale
+2
+incoming_vehicles
+Future incoming passenger-trip vehicles
+3
+routing_probability_0
+Global routing-response probability, action 0
+4
+routing_probability_1
+Global routing-response probability, action 1
+5
+routing_probability_2
+Global routing-response probability, action 2
+6
+routing_probability_3
+Global routing-response probability, action 3
+7
+routing_probability_4
+Global routing-response probability, action 4
+8
+routing_probability_5
+Global routing-response probability, action 5
+9
+routing_probability_6
+Global routing-response probability, action 6
+10
+routing_probability_7
+Global routing-response probability, action 7
+11
+routing_probability_8
+Global routing-response probability, action 8
+12
+local_destination_probability
+Local origin-specific destination probability
+13
+january_category_median_km
+January historical median trip distance in km for category
+14
+local_hour_fraction
+Encoded New York local hour
+
+
+=== PAGE 10 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 10
+Idx
+Exact feature name
+Meaning / units
+15
+local_weekday_fraction
+Encoded local weekday
+16
+persisted_temperature_celsius
+Persisted weather temperature °C
+17
+persisted_wind_kmh
+Persisted weather wind km/h
+Feature 0 is forecast, not current realized demand. Indices 3–11 are nine routing probabilities. Idle supply is absent as a
+direct 18D feature; a separate supply matrix exists for reviewer diagnostics. The action mask depends on distance
+category; the DQN sees a recorded category-distance feature. [S2]
+7.0 Seven discrete pricing actions
+The action network has seven outputs. The offer levels below are the source-described evenly spaced USD
+fare ladder; the factor is offer/P₀ and is shown rounded. The actual machine-level factor constants and masks
+remain in the frozen MD3 configuration. [S2,S3]
+Action index
+Offered USD
+Approximate factor = fare/P₀
+0
+$6.60
+0.2952
+1
+$21.28
+0.9519
+2
+$35.97
+1.6091
+3
+$50.65
+2.2658
+4
+$65.33
+2.9225
+5
+$80.02
+3.5796
+6
+$94.70
+4.2363
+7.1 Price-action generation and masking
+Layer
+Detailed specification
+INPUTS
+Feasible OD pair, seven global fare levels, base fare P₀, OD distance category and empirically constructed
+category-specific feasible interval.
+PROCESS / ORDER
+Construct feasibility mask m(g,g′,a) and select only allowed actions during exploratory and greedy decisions;
+record the selected index, factor and USD price; apply same next-state mask in Bellman target.
+FORMULAS
+m(s,a)=1 iff action a permitted in distance category; a_t∈{a:m(s_t,a)=1}; P_offer(g,g′,t)=a_t×P₀.
+OUTPUTS
+One OD price/factor, seven-bit mask, complete supported-OD action record, next-state mask and reward.
+STATE
+Implemented and validated in corrected MD3. Earlier reconciliation: six distance groups admitted 3/2/3/4/5/6
+actions, none empty. [S4]
+OPEN / CAUTION
+Existing seven offers are not evidence of optimal fare granularity; illustrative increments from master are
+alternative experiments. Per-context Q-values and actual epsilon-greedy branch outcomes were not saved in the
+current review.
+
+
+=== PAGE 11 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 11
+7.2 Q-network, objective and learning update
+Layer
+Detailed specification
+INPUTS
+Per supported OD: 18D state s, chosen action a, assignment-derived reward r, next state s′, terminal done; replay
+and online/target networks.
+PROCESS / ORDER
+Use shared feed-forward Q-network and masked epsilon-greedy action collection; store all OD transitions; sample
+minibatches after warm-up; apply Bellman target, squared error, optimizer step, soft target update, decay
+epsilon according to approved schedule. Preserve model/replay/RNG at checkpoints.
+FORMULAS
+y=r + γ(1−done) max_{a′:m(s′,a′)=1} Q_target(s′,a′); L=(1/2M)Σ_i(y_i−Q_online(s_i,a_i))²;
+θ_target←(1−τ)θ_target+τθ_online.
+OUTPUTS
+Updated shared pricing parameters; replay, losses, epsilon, target weights; all 762,176 original OD transitions
+recorded in review evidence.
+STATE
+Observed 32 slots of normal learning. Prior README reported 64–64 hidden layers and experiment γ=.99,
+τ=.005, replay=100,000, batch=64; current source settings unchanged by report, but exact frozen MD3
+configuration is not attached here. [S3,S4]
+OPEN / CAUTION
+Loss spikes are recorded but not convergence evidence; all actions share an OD neural model, yet transition
+volume is not the number of passenger requests. Future evaluation must use a frozen policy and matched
+baselines.
+7.3 OD reward and fallback accounting
+Layer
+Detailed specification
+INPUTS
+Assigned successful dispatches in supported OD context, offered fares and fallback requests for valid
+unsupported ODs.
+PROCESS / ORDER
+Accumulate successful assignments only; rejected/accepted-unmatched yield zero; compute OD training reward
+separately from valid unseen-OD fallback system revenue; reconcile total by episode and slot.
+FORMULAS
+R(g,g′,t)=Σ_{j:O_j=g,D_j=g′} P_offer(g,g′,t)×1[assigned_j]; R_system=R_supported+R_fallback.
+OUTPUTS
+OD reward for replay and total assignment-time system revenue; zero/nonzero reward composition.
+STATE
+Implemented. Two-episode system revenue USD 389,197.45; original plot distinguishes supported reward vs
+total incl. fallback. [S2]
+OPEN / CAUTION
+Assignment-time revenue is not completed-trip revenue; two consecutive episodes have different hours/demand
+and revenue alone cannot establish learning gain.
+
+
+=== PAGE 12 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 12
+8. Passenger dispatch and fleet mechanics
+8.1 Event-ordered request handling
+Layer
+Detailed specification
+INPUTS
+Accepted request, offer, origin, destination, timestamp, passenger maximum wait, 5,000 fleet state and driver
+minimum fare preferences. [S1 §9]
+PROCESS / ORDER
+Order requests by actual UTC pickup/source identity; find vehicles idle/available at origin and satisfying
+dispatch-price minimum and safety constraints; apply documented contention/tie rule; assign once; set vehicle
+busy, destination arrival time and energy/time commitments. Handle accepted-but-unmatched separately.
+FORMULAS
+eligible_driver(i,j)=idle_i × at_origin(i,j) × 1[P_offer≥P_min,i] × additional_feasibility_i; x_j=1 if dispatched
+successfully.
+OUTPUTS
+Assigned/unmatched outcome, dispatch timestamp, vehicle state, future trip arrival, successful fare reward and
+counts for EWMA.
+STATE
+Sequential matching/reward implemented. Two-episode assigned 17,326; accepted-unmatched 989. [S2]
+OPEN / CAUTION
+Driver preferences are simulated private inputs; per-driver dispatch feasibility cause breakdown is not
+established in uploaded aggregate report. Assignment is not passenger-trip completion.
+8.2 Movement, arrivals and supply accounting
+Layer
+Detailed specification
+INPUTS
+Fleet positions/status at slot start, private reposition decisions, trip completion schedule, EV states and event
+ordering.
+PROCESS / ORDER
+Apply timed movement; record stay/move and feasible neighbouring grid; update inflows/outflows and arrivals;
+retain busy, charging and travelling statuses; at slot boundary snapshot idle supply by 142 valid grids.
+FORMULAS
+S_idle(g,t)=Σ_i 1[vehicle i idle/available in grid g at slot start t]; S_total=Σ_g S_idle(g,t);
+ΔS(g,t)=S_idle(g,t)−S_idle(g,t−1) within episode.
+OUTPUTS
+16×142 idle supply matrix per episode; end status, inflow/outflow and realized request grids; 5,000-vehicle
+conservation.
+STATE
+Actual matrix/heatmaps in S2. Full raw numerical matrices remain in external CSV package and are not attached
+here.
+OPEN / CAUTION
+Only idle vehicles appear in the matrix; sum is not necessarily 5,000 after slot 1. Episode boundaries reset
+physical conditions, so not one uninterrupted 16-hour vehicle history.
+
+
+=== PAGE 13 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 13
+8.3 EV charging and timed events
+Layer
+Detailed specification
+INPUTS
+EV flag, stored energy, battery limits, movement energy cost, reserve needed to reach station, station
+availability, current wait estimate and private tolerance.
+PROCESS / ORDER
+When EV energy reaches routing threshold, select charging destination under reachability/reserve constraints;
+navigate one hop at a time; queue/admit/charge using timed processes; record energy addition and unfinished
+jobs. Non-EVs skip battery reserve guard.
+FORMULAS
+U_charge(i,g)=1−exp[−H_max,i/max(H_hat(g),H_floor)]; destination*=argmax_g(U_charge(i,g)−c_km·d_i,g).
+OUTPUTS
+Energy/charging event logs; station queues, wait observations and EWMA charge-wait updates; SOC
+trajectories/censoring.
+STATE
+EV safety implemented and boundedly tested. Corrected two-episode report does not demonstrate
+comprehensive completed charging cycles. [S2,S4]
+OPEN / CAUTION
+Missing observed charging waits must be recorded as unavailable, not zero. The exact battery/speed/rates are
+configuration values absent from this uploaded evidence; no unsupported numerical claims.
+9. Private routing policy, utility, and federated learning
+9.1 Operational grid aggregates for private utility
+Layer
+Detailed specification
+INPUTS
+Previous-slot recorded μ_g (mean successful fare USD), σ_g (smoothed mean absolute deviation USD), F_hat_g
+(successful assignments per minute), H_hat_g (charging-wait estimate minutes).
+PROCESS / ORDER
+At slot start broadcast grid-level aggregated statistics; each driver evaluates current and feasible one-hop
+positions using private price minimum, maximum dispatch wait and travel cost.
+FORMULAS
+U¹_i,g=1−Φ[(P_min,i−μ_g)/max(σ_g,σ_floor)]; U²_i,g=1−exp(−F_hat_g×W_max,i);
+U_move(i,g)=U¹_i,g+U²_i,g−c_km×d_i,g.
+OUTPUTS
+Maximum-utility feasible movement decision and private selected one-hop relative action; local experience for
+routing learner.
+STATE
+Independent two-arm study: 20,000/20,000 candidate decisions matched feasible maximum utility/tie rule;
+historical price+frequency produced more moves, not proven higher service. [S4]
+OPEN / CAUTION
+Mean price/deviation are heuristic distributional approximations; F_hat is frequency of successful assignments,
+not measured individual passenger wait. Historical completed-trip proxy was only used for independent routing
+control.
+
+
+=== PAGE 14 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 14
+9.2 Exact routing-policy network input
+Layer
+Detailed specification
+INPUTS
+Nine ordered positions [STAY,N,NE,E,SE,S,SW,W,NW]. For each position: (μ,σ,F_hat). Global charging-wait
+estimate per 142 grids. Masked neighbours have zero feature placeholders. [S2]
+PROCESS / ORDER
+Assemble 9×3 neighbour statistics=27 plus 142 charging-wait components=169 features; feed to shared routing
+classifier; mask infeasible nine relative actions; use local private utility actions as supervised labels.
+FORMULAS
+s_local∈R¹⁶⁹=[(μ_k,σ_k,F_hat_k) for 9 positions ; (H_hat_g) for 142 grids]; p_k = m_k exp(z_k)/Σ_l m_l exp(z_l).
+OUTPUTS
+Local state, masked nine-action probability vector, per-vehicle local label and global routing response to pricing.
+STATE
+169D shape documented in source corrected review; implementation historically reported 169→64→32→9
+network. [S2,S3]
+OPEN / CAUTION
+Global learned response probabilities do not replace private utility decisions. Infeasible neighbour masks must
+align with fixed movement indexing; grid features at invalid positions are placeholders.
+9.3 Local learning, FedAvg and information boundary
+Layer
+Detailed specification
+INPUTS
+Private local experiences (169D state, actual utility-based action), current global parameters, local
+optimizer/memory.
+PROCESS / ORDER
+Each eligible participating vehicle performs supervised cross-entropy parameter update on local examples;
+eligible local model parameters are aggregated with equal weight at slot end; next slot consumes refreshed
+global probabilities.
+FORMULAS
+C_i=−(1/N_i)Σ_n log p_{i,y_n}(s_n); φ_i←Adam(φ_i,∇C_i); φ_global,t+1=(1/|A_t|)Σ_{i∈A_t}φ_i,local.
+OUTPUTS
+Updated routing global/local weights, local update logs, FedAvg participation and response probabilities p(g,t).
+STATE
+NONPRIVATE federation operational; prior evidence includes 19,342 local updates in a standalone four-slot
+online-routing experiment. [S3,S4]
+OPEN / CAUTION
+Privacy-preserving in the sense that preferences are not sent as raw model inputs does NOT establish formal
+differential privacy; clipping/noise, threat model, RDP accountant and epsilon-delta validation remain pending.
+
+
+=== PAGE 15 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 15
+10. Grid EWMA mathematics and signal timing
+The following four recurrences are the *actual grid-statistic signals* requested for policy-network review.
+They are not optimizer losses or convergence proxies. The uploaded report says all four smoothing
+coefficients were recorded as 0.3. [S1 Equations 5–8; S2]
+Eq. 5 — Smoothed successful fare mean
+Input. Prior μ(g,t−1); fares p_j from successfully assigned requests in prior slot; N dispatches.
+ μ(g,t)=α·[(1/N)Σ_j p_j]+(1−α)μ(g,t−1), N>0.
+Output. μ in USD, next-slot routing price statistic.
+Missing/zero rule. If N=0, hold previous μ; no imaginary observations.
+Eq. 6 — Smoothed price deviation
+Input. Prior σ, prior μ; successful fares in preceding slot.
+ σ(g,t)=β·[(1/N)Σ_j |p_j−μ(g,t−1)|]+(1−β)σ(g,t−1).
+Output. σ in USD; absolute-deviation estimate, not conventional SD.
+Missing/zero rule. If N=0, hold prior σ; sigma_floor is numerical utility safeguard only.
+Eq. 7 — Successful dispatch frequency
+Input. Prior F_hat; number N of successful assignment events in 30-min slot.
+ F_hat(g,t)=δ·[N/30 min]+(1−δ)F_hat(g,t−1).
+Output. Successful assignments per minute; U² combines with W_max in minutes.
+Missing/zero rule. N=0 is observed zero and decays F_hat; reciprocal 1/F_hat undefined when zero.
+Eq. 8 — Charging waiting time
+Input. Prior H_hat; actual observed station waiting time in prior slot, if available.
+ H_hat(g,t)=κ·H_observed(g,t−1)+(1−κ)H_hat(g,t−1).
+Output. H_hat minutes; used by EV charging preference.
+Missing/zero rule. If no charging wait observation, hold previous estimate; do not treat missing as measured zero.
+10.1 When values are available
+At the beginning of each slot, private routing and global policy inputs read the prior committed EWMA
+snapshot. After request matching, the simulator gathers successful fares, counts and station waits; updates
+Equations 5–8 at slot end; and exposes the new estimates at the next boundary. This order avoids
+current-slot future leakage. At the Episode 1/2 boundary, physical state resets; the uploaded figures show an
+abrupt response around slot 17. [S2]
+The report records 10,168 missing-observation equation rows and 3,004 observed-zero rows. Those populations must not
+be conflated. The H_hat series for selected grids appears flat at 0; the report states charging waits were unobserved, not
+zero. [S2]
+
+
+=== PAGE 16 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 16
+11. Training, evaluation, checkpoint and evidence
+pipeline
+11.1 Two-episode training protocol
+Layer
+Detailed specification
+INPUTS
+Approved corrected calibration V2, source/clock/DST fingerprints, fresh seed-42 learner/fleet, 5,000 vehicles
+including 500 EVs, 16 slots per episode.
+PROCESS / ORDER
+Run two chronological 8-hour episodes (32 slots total), persist pricing and routing learner across episodes where
+specified, reset physical fleet state at boundary, train per-slot using replay and local experiences, commit
+scientific state plus evidence atomically; reject Episode 3 or Slot 33.
+FORMULAS
+T_total = 2×16 = 32 slots; Δslot=30 min; reward=Σ successful assignment fares; epsilon-greedy only during
+training.
+OUTPUTS
+Fresh completed two-episode model checkpoints and 32-slot immutable diagnostic evidence; REVIEW_READY
+package.
+STATE
+Actual unattended run completed with 32 committed slots and terminal REVIEW_READY. [S2,S4]
+OPEN / CAUTION
+No corrected 50-episode study has been run; old historical 50-episode weights and data belong to different
+sampler methodology and are checkpoint-incompatible.
+11.2 Full-state checkpoint and audit
+Layer
+Detailed specification
+INPUTS
+Online/target networks and optimizers, replay, routing global/local weights and memory, fleet/EV/queues, clocks,
+RNG, experiment/dataset hashes and diagnostic partitions.
+PROCESS / ORDER
+Stage complete checkpoint + review partition for each slot, validate counts and hashes, publish by recoverable
+order, advance authoritative pointer; support resume after interruption; rolling latest/previous/milestone/best
+ownership where applicable.
+FORMULAS
+Committed scientific state + committed evidence + pointer consistency = atomic recoverable slot boundary.
+OUTPUTS
+Deterministic resume state, training-complete flag, evidence-complete flag, review-ready manifest and hashes.
+STATE
+Validated in bounded fixtures and two-episode unattended final run. [S4]
+OPEN / CAUTION
+Diagnostic budget and ZIP budget both 2 GiB; final package reported ~97 MiB allocated in run, not a full
+reproducibility cost inclusive of model checkpoints.
+
+
+=== PAGE 17 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 17
+11.3 Frozen-policy evaluation and model selection
+Layer
+Detailed specification
+INPUTS
+Frozen checkpoint weights; development windows; independent evaluation RNG; source/DST and calibration
+commitments.
+PROCESS / ORDER
+Use greedy masked 18D pricing, frozen routing parameters, zero learning/replay writes; measure mean
+successful-assignment system revenue; select earliest on exact ties. Previously integrated cadence for
+hypothetical 50-episode run is [7,14,21,28,35,42,49,50].
+FORMULAS
+best_episode=argmax_{e∈evaluated} mean_{w∈fixed_dev_windows} R_system(e,w); ties→earliest e.
+OUTPUTS
+Frozen-policy evaluation summary, control comparisons and selected checkpoint under approved
+development-only protocol.
+STATE
+Scheduler and adapter validated in fixtures; corrected two-episode review itself does not contain scheduled
+Episode 7+ evaluation. [S4]
+OPEN / CAUTION
+One or two training episodes cannot establish policy effectiveness; final study needs fixed-price/myopic
+baselines, multiple-seed variability and protected-period test only after freezing selection.
+12. Current experimental results — quantitative review
+ Measure
+Episode 1
+Episode 2
+Combined
+Eligible requests
+30,359
+38,486
+68,845
+Accepted
+7,544
+10,771
+18,315
+Rejected
+22,815
+27,715
+50,530
+Assigned
+6,779
+10,547
+17,326
+Accepted but unmatched
+765
+224
+989
+Acceptance / eligible
+24.85%
+27.99%
+26.60%
+Assignment / eligible
+22.33%
+27.40%
+25.17%
+Assignment / accepted
+89.86%
+97.92%
+94.60%
+System revenue
+$161,606.05
+$227,591.40
+$389,197.45
+Rates in this table are arithmetically derived from the source-reported counts, with denominators labelled. Episode figures
+are not matched controls: they cover different eight-hour chronological windows. The combined source population was
+70,106 rows with 1,261 exclusions. [S2]
+12.1 What the learning and reward traces mean
+The observed price-action histogram is dominated by lower/middle permitted actions and changes over time.
+Yet per-context exploration branch and Q-values were not persisted. Configured epsilon decreases from
+approximately 1.0 to 0.88 over the 32 slots, but an epsilon probability is not an observed greedy-action
+share. [S2 Figures 1, 5, 6]
+The revenue-by-slot figure follows the changing chronological demand environment. It is NOT a controlled
+estimate of improved pricing as learning progresses. Bellman optimizer loss shows intermittent spikes; these
+are numeric training signals, not a proof of divergence or convergence. [S2 Figures 4–7]
+
+
+=== PAGE 18 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 18
+12.2 Representative recorded pricing actions
+Selection
+OD / band
+Action
+Offer USD
+Reward USD
+High demand relative to supply
+46→0 / 0
+1
+21.28
+0.00
+Low demand relative to supply
+63→1 / 4
+6
+94.70
+0.00
+Zero forecast
+6→0 / 3
+2
+35.97
+0.00
+Positive reward
+4→4 / 0
+0
+6.60
+6.60
+Zero reward
+0→0 / 0
+1
+21.28
+0.00
+Distance category 2
+0→4 / 2
+3
+50.65
+0.00
+Distance category 4
+0→28 / 4
+4
+65.33
+0.00
+Selection labels reflect the report’s deterministic example criteria; source provides the full 18D vector in companion CSV.
+This PDF does not reconstruct missing Q-values, assert optimality, or claim high-demand/supply examples prove causal
+price responses. [S2]
+13. Recorded figures — action feasibility and learning
+The following 16 figures are extracted directly from the uploaded original Word report. No figure pixels or
+underlying plotted series were modified. Original CSV paths are cited as written in that report, but their file
+contents were not provided in this environment. [S2]
+Figure 1. Action counts across the 32 committed slots
+Original plot retained unchanged. Source named in uploaded report: tables/action_counts.csv. Counts reflect OD contexts,
+not passenger counts; consider distance masks and changing request mix.
+
+
+=== PAGE 19 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 19
+Figure 2. Selected fare factors by distance category
+Original plot retained unchanged. Source named in uploaded report: tables/factor_distance_counts.csv. Zero cells may
+reflect infeasible masked actions; this is not an acceptance chart.
+Figure 3. Proportion of contexts permitting each action
+Original plot retained unchanged. Source named in uploaded report: tables/mask_distance_counts.csv. Valid actions by
+distance category; feasibility is not pricing superiority.
+
+
+=== PAGE 20 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 20
+Figure 4. Successful-assignment reward and total system revenue by slot
+Original plot retained unchanged. Source named in uploaded report: tables/slots.csv. Blue and orange curves can overlap
+because fallback is small relative to supported reward.
+Figure 5. Recorded pricing optimizer Bellman loss
+Original plot retained unchanged. Source named in uploaded report: tables/losses.csv. Loss spikes during early training;
+no convergence claim supported.
+
+
+=== PAGE 21 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 21
+Figure 6. Configured pricing exploration probability
+Original plot retained unchanged. Source named in uploaded report: tables/slots.csv. Observed exploratory/greedy branch
+identities were not captured.
+Figure 7. Zero versus nonzero OD reward contexts
+Original plot retained unchanged. Source named in uploaded report: tables/reward_composition.csv. Most recorded OD
+contexts have zero reward in this time window; inspect prevalence and support definitions.
+
+
+=== PAGE 22 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 22
+14. Recorded figures — routing-policy grid inputs
+The original report selects five grids: 46 (highest demand), 19 (lowest demand), 75 (highest mean idle
+supply), 50 (lowest mean idle supply), 116 (next lowest-demand grid under deterministic tie order). Each line
+uses the actual persisted prior-slot estimates at decision boundaries. [S2]
+Figure 8. Routing input: dispatch-fare mean μ (USD)
+Original plot retained unchanged. Source named in uploaded report: tables/grid_statistics_all.csv. Episode divider at 16/17.
+Values are smoothed successful-assignment fare means, not general NYC taxi fare means.
+Figure 9. Routing input: price-deviation estimate σ (USD)
+Original plot retained unchanged. Source named in uploaded report: tables/grid_statistics_all.csv. Smoothed
+previous-mean absolute deviation; do not call it conventional standard deviation.
+
+
+=== PAGE 23 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 23
+Figure 10. Routing input: dispatch frequency F-hat
+Original plot retained unchanged. Source named in uploaded report: tables/grid_statistics_all.csv. Successful dispatch
+assignments per minute; not measured passenger wait.
+Figure 11. Routing input: charging-wait estimate H-hat (minutes)
+Original plot retained unchanged. Source named in uploaded report: tables/grid_statistics_all.csv. Flat at zero for selected
+series; original report says waits were missing, not measured zero.
+
+
+=== PAGE 24 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 24
+15. Recorded figures — slot-start supply and movement
+The supervisor explicitly requested the per-grid supply matrix. The CSV source has 16 chronological slot rows
+×142 valid grid columns per episode; these heatmaps are its available graphical representation. A full-width
+printed table of 142 columns would not be readable on standard A4 and therefore remains a companion CSV
+deliverable. [S2]
+Figure 12. Episode 1: beginning-of-slot idle vehicle supply
+Original plot retained unchanged. Source named in uploaded report: tables/episode_01_slot_start_idle_supply_matrix.csv.
+Idle/available vehicles only, not all vehicle statuses. Look for geographic concentration over 16 slots.
+Figure 13. Episode 2: beginning-of-slot idle vehicle supply
+Original plot retained unchanged. Source named in uploaded report: tables/episode_02_slot_start_idle_supply_matrix.csv.
+Original colour scales differ from Figure 12; compare numerical matrices for quantitative across-episode differences.
+
+
+=== PAGE 25 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 25
+Figure 14. Start idle supply less later eligible request arrivals
+Original plot retained unchanged. Source named in uploaded report: tables/grid_supply_demand_movement.csv.
+Descriptive arithmetic on different event times; a negative cell is not proven unmet demand.
+Figure 15. Start idle supply, forecast demand and eligible arrivals
+Original plot retained unchanged. Source named in uploaded report: tables/grid_supply_demand_movement.csv. Differing
+time and measurement definitions; useful for scale/temporal reasoning, not causal evaluation.
+
+
+=== PAGE 26 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 26
+Figure 16. Recorded grid inflows and outflows
+Original plot retained unchanged. Source named in uploaded report: tables/grid_supply_demand_movement.csv.
+Aggregate movements only; individual private vehicle paths are not reconstructed.
+
+
+=== PAGE 27 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 27
+16. Current completion register: implementation vs
+scientific evidence
+ Module / objective
+Status
+What supports this status
+What remains
+Source cleaning & DST
+IMPLEMENTED /
+BOUNDED
+70,106 source reconciliation;
+approved DST policy and timestamp
+tests
+Independent source re-audit and full
+source data availability
+142-grid geometry
+IMPLEMENTED /
+BOUNDED
+Grid masks, 16×142 supply exports
+GPS approximation / sensitivity to
+zone mapping
+Seven-plane CNN
+TRAINED; BELOW
+BASELINE
+Historical Softplus MAE/RMSE tables
+Demonstrate improved forecast or
+justify baseline; CNN→DQN ablation
+Distance/weather/time
+sensitivity
+FIXED + INTEGRATED
+V2 105 pools; observed two-episode
+draws
+Independent real-behaviour validity
+and adequacy thresholds
+Pricing fare masks
+IMPLEMENTED /
+BOUNDED
+Distance-category mask/action
+heatmaps
+Empirical factor resolution ablation,
+selection quality
+18D shared OD DQN
+TRAINED 2 EPISODES
+762,176 OD contexts; full transition
+export
+No per-context Q-values / explore
+branch; frozen benchmark missing
+Dispatch and reward
+IMPLEMENTED /
+OBSERVED
+17,326 assignments, $389,197.45
+system revenue
+Independent intervention/control and
+extended policy evaluation
+Driver utility and routing
+IMPLEMENTED /
+BOUNDED
+Independent maximum feasible
+utility test; movement evidence
+Operational service improvement not
+established
+Grid EWMAs
+IMPLEMENTED /
+OBSERVED
+Actual μ,σ,F_hat,H_hat 32-slot plots
+Missing charging wait observations;
+mature convergence not assessed
+EV charging
+IMPLEMENTED /
+FIXTURE
+Safety/queue tests and timed fixture
+Broader observed charging cycles,
+10/20/30% study
+FedAvg routing
+NONPRIVATE
+OPERATIONAL
+Local updates and server
+aggregation reported
+Formal DP mechanism/accounting
+absent
+Full 50-episode corrected run
+NOT STARTED
+Long-run scheduler fixtures,
+preflight
+Separate approval after methodology
+review
+Protected evaluation
+NOT EXECUTED
+March 17–31 excluded by protocol
+Freeze selection, use independent
+protected run later
+Meeting report
+AVAILABLE /
+CAVEATED
+2 episodes REVIEW_READY; 16 figs
+and exported evidence
+Original CSVs not here; Word visual
+QA reported separately
+
+
+=== PAGE 28 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 28
+17. Open methodological decisions and missing
+experiments
+ Priority
+Research question / evidence
+gap
+Required next action and acceptance evidence
+P0 — Meeting
+Can the supervisor see exact
+state/action examples and grid supply?
+Use full 18D recorded vectors from companion CSV; show chosen
+masks/factors, μ/σ/F_hat/H_hat for selected grids; open original
+16×142 CSV matrices. Two-episode report supports this.
+P1 — Q
+interpretability
+Were recorded actions greedy or
+exploratory, and what were
+alternatives?
+Future bounded instrumentation: per-context branch and masked Q
+values; no reconstructing Qs from trained weights as original choice.
+P1 — Forecast causal
+validity
+What forecast source actually drives
+the 18D corrected run?
+Verify model/fingerprint and issue-time feature source; label
+historical mean versus CNN; if a CNN arm is desired, design a
+separate controlled comparison.
+P1 —
+Demand/supply
+feature alignment
+Why is idle supply absent from the
+current 18D pricing state?
+Review whether incoming vehicles/routing proxies satisfy theory; if
+direct supply is essential, define a new versioned state contract, not
+silent refactor.
+P1 — Scientific price
+effectiveness
+Does learning outperform fixed/simple
+pricing?
+Freeze development windows and matched initial fleet/requests, run
+greedy checkpoints and standard baselines with no learner updates.
+P2 — Elasticity
+validity
+Do empirical fare-distance proxies
+represent real acceptance?
+Publish method limits, conditional PMF adequacy criteria, holdout
+diagnostics; avoid causal willingness-to-pay claim.
+P2 — Popularity
+representations
+Should DQN use local grid or
+trip-distance popularity?
+Matched ablation with same seed/cutoffs, only one feature
+representation changed.
+P2 — Routing value
+Does more movement increase
+matching and net objective?
+Independent movement/service/cost benchmark and wait/fleet
+utilization comparisons.
+P2 — Demand floor /
+multi-hop
+Are low demand and one-hop
+observability actually inadequate?
+Only consider after evidence demonstrates a specific failure; keep
+action space one-hop unless approved.
+P2 — EV coverage
+Are station waits and charging cycles
+observed and plausible?
+Timed event/queue/energy trajectories on actual runs; 10/20/30%
+controlled EV scenarios.
+P2 — DP claim
+Can privacy be formally guaranteed?
+Threat model, clipping/noise, RDP accountant, privacy budget and
+utility comparison; current NONPRIVATE FedAvg does not qualify.
+P3 — Final study
+Are results reproducible and
+independent?
+More seeds, selected frozen policy, protected March evaluation only
+after design freeze; full campaign only by fresh authorization.
+17.1 Sequenced research path
+1. Meeting now: inspect original two-episode state/action, selected-grid EWMAs and 16×142 supply
+matrices; record decisions with no speculative methodological edits.
+2. After review: close only demonstrated measurement or state-contract gaps; freeze evaluation baselines
+and controlled comparisons. Preserve current corrected two-episode artifacts unchanged.
+3. Then: authorize a new versioned full-training campaign if approved. Do not continue an incompatible
+checkpoint or conflate historical 50 episodes with corrected V2 training.
+4. Before publication: complete policy comparisons, multiple seeds, EV/charging and privacy experiments,
+and protected final evaluation.
+
+
+=== PAGE 29 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 29
+18. Formula catalogue and variable dictionary
+ Notation
+Definition and units
+g, g′, t
+Origin grid, destination grid, 30-minute elapsed slot
+N(g)
+Current grid plus its feasible one-hop positions
+P₀, L₀
+Common reference fare USD and reference km
+ε
+Positive sampled price–distance sensitivity proxy (dimensionless)
+a, m(s,a)
+Fare factor and distance-category permitted-action mask
+Ŷ(g,t), D(g,t)
+Predicted expected requests vs realized recorded requests per grid and slot
+S_idle(g,t)
+Available/idle vehicles physically at grid g at beginning of slot
+P_min,i, W_max,i
+Private driver minimum acceptable fare USD, waiting tolerance minutes
+μ_g, σ_g
+EWMA successful fare mean and smoothed absolute deviation USD
+F_hat_g
+EWMA successful assignment frequency, assignments/minute
+H_hat_g
+Charging wait estimate in minutes; availability flag matters
+p_g,k
+Global routing response probability for one-hop relative action k
+I(g,t)
+Incoming passenger-trip vehicles count predicted/estimated for grid
+θ, θ_target
+Online and target pricing network parameter tensors
+φ_i, φ_global
+Local and server routing classifier parameter tensors
+γ, τ
+Discount factor and soft-target network update coefficient
+α,β,δ,κ
+Grid EWMA smoothing coefficients; report says 0.3 each
+18.1 Core equations in processing order
+Demand: D(g,t)=Σ_i 1[pickup_grid_i=g and pickup_i∈slot(t)]
+Elasticity: ε_b = ((L_b−L₀)/L₀) / ((P̄_b−P₀)/P₀)
+Empirical PMF: w_b|c = n_b,c / Σ_k n_k,c ; ε drawn from weighted empirical support
+Offer: P_offer(g,g′,t)=a(g,g′,t)×P₀
+Passenger ceiling: P_ceiling=P₀+(P₀/ε)×((L−L₀)/L₀); acceptance iff offer ≤ effective ceiling
+Reward: R_OD=Σ_j(P_offer×1[assigned_j]) for supported OD
+Price mean: μ_t=α·mean(successful fares previous slot)+(1−α)μ_(t−1)
+Price deviation: σ_t=β·mean|p_j−μ_(t−1)|+(1−β)σ_(t−1)
+Dispatch frequency: F_t=δ·N/30 min+(1−δ)F_(t−1)
+Charging wait: H_t=κ·observed_wait+(1−κ)H_(t−1), if observed
+Dispatch price utility: U¹=1−Φ((P_min−μ)/max(σ,σ_floor))
+Dispatch wait utility: U²=1−exp(−F_hat×W_max)
+Move: g*=argmax feasible [U¹+U²−c_km×d]
+Charging utility: U³=1−exp(−H_max/max(H_hat,H_floor))
+Local routing CE: C_i=−(1/N_i)Σ_n log p_i,y_n(s_n)
+FedAvg: φ_global=(1/|A|)Σ_i φ_i,local
+Masked Bellman target: y=r+γ(1−done)max_{a′ valid}Q_target(s′,a′)
+Pricing MSE: L=(1/2M)Σ_i[y_i−Q_online(s_i,a_i)]²
+
+
+=== PAGE 30 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 30
+Soft target update: θ_target←(1−τ)θ_target+τθ_online
+Episode supply: S_idle(g,t)=Σ_i 1[available_i at g at slot start]
+19. Source map, evidence completeness, and verification
+notes
+ Source
+Scope and exact name
+S1
+FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx — 40 pages. Research master
+(original Nov 16 plus Dec 4 detailed meeting guidance).
+S2
+Master_Review_DQN_State_Routing_Grid_Supply.docx and
+Corrected_MD3_Two_Episode_Review_Readable.docx — uploaded. The latter retains all 16 original charts
+and includes observed 18D/169D schemas and numerical results.
+S3
+README.md — uploaded historical research root README with CNN metrics, 13D pilot history, empirical
+sensitivity and prior architecture notes; contains Nov 20 review snapshot and is not the corrected MD3
+run manifest.
+S4
+Codex reports supplied in this conversation: V2 weather-cluster correction, bounded acceptance,
+independent routing, observation/recovery validation, scheduler and two-episode unattended run final
+status.
+Not mounted
+Local Mac: results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/, all 75
+underlying CSVs, full source code, checkpoints and companion original lineaged provenance/manifest.
+What was independently
+checked
+Uploaded Word tables and narrative, original embedded chart images (16 extracted verbatim),
+arithmetic consistency of source-reported aggregate counts, and generated PDF render/layout.
+19.0 Known implementation/source entry points
+Paths below are named in the uploaded root README and corrected review report. They provide navigation
+for a code-level verification, not a claim that the files were independently inspected in this environment.
+[S2,S3]
+Layer
+Previously documented source path
+Source replay
+src/simulation/historical_request_replay.py
+Pricing/acceptance
+src/pricing/distance_pricing.py; src/simulation/distance_pricing_runtime.py
+OD pricing model
+src/rl/od_pricing_dqn.py; src/pricing/od_contract.py (earlier contract)
+Driver routing
+src/routing/operational_interface.py; src/routing/final_state.py
+Routing learning/federation
+src/routing/learning.py; src/routing/research_hierarchy.py
+Grid operational recurrence
+src/simulation/master_operational_state.py
+Read-only diagnostics
+src/simulation/diagnostic_capture.py
+Completed run outputs
+results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/
+19.1 Artifact/document distinction
+This PDF is a read-only synthesis. It does not overwrite the original report, recalibrate elasticity, rerun the
+CNN, regenerate charts from data, or modify any saved training results. Status labels are derived from dated
+source documents and user-supplied Codex validation reports. Where the scientific code or complete data
+was not attached, the report avoids implying an independent reproduction of those implementation claims.
+
+
+=== PAGE 31 ===
+Corrected MD3  |  Implementation, evidence and gaps  |  07 Dec 2026
+Page 31
+19.2 Supervisor’s three immediate asks
+Ask
+Already supplied
+Next meeting action
+Observe DQN states and
+actions for 1–2 episodes
+18D feature inventory, 762,176 original
+transitions, action/mask figures and
+representative OD decisions
+Open full recorded vector and action mask for
+several specific OD/slot examples; do not infer
+absent Q-values.
+Plot a few grids’
+policy-network statistics
+Five selected grids; μ,σ,F_hat,H_hat figures;
+169D input schema
+Explain prior-slot causality, zero/missing handling
+and why grid 46 F_hat varies.
+Vehicles per grid at
+beginning of each slot
+Two exported 16×142 idle-supply matrices and
+heatmaps
+Display source CSV grid columns, row sums and
+fleet-status reconciliation; explain idle versus total.
+Documentation limitations: The uploaded original Word report states full page-rendered visual QA was unavailable when
+authored. This newly generated PDF has been rendered for layout QA; figure authenticity remains source-extraction rather
+than underlying-data recalculation. [S2]
+END OF REPORT

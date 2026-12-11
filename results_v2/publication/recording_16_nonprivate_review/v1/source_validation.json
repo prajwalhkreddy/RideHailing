@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "published_artifacts_verified": 7,
+  "artifacts": [
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/movement_distribution.csv",
+      "sha256": "c46b5cefa22c1708de8a9e0524d93d36af10f40456277ee25d98e292a94d4dca",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/comparison_summary.csv",
+      "sha256": "345c70561e73404df4f36f77460f4d7ce60398d07f9fe78d48d57dd9e176b704",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/preference_group_metrics.csv",
+      "sha256": "c9e08a9c9767789633e053a0537025e7fd674eca78cf1f4842ae21063a9836c2",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/aggregation_history.csv",
+      "sha256": "f6da6eb2162f534fd882915692ae5849add033425721cf417d951c4e95f86a55",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/README.md",
+      "sha256": "6b044111ebc0d2b3f6c6afa25ab52529a4a3ff8cd88924d2ffab18790691feaf",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/fedavg_loss_by_aggregation.png",
+      "sha256": "8465db7be5e8898936cb49ce69a3028a80dd0aa253d2b1f15d06182e1b2f730f",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/source_support_diagnostics.json",
+      "sha256": "34d8f228db9e5ac62e795acfc61f6242dd37f54efe3bdf0549da0b629a584196",
+      "verified": true
+    }
+  ],
+  "matched_configuration": true,
+  "prepared_input_hashes_verified": true,
+  "scientific_source_hashes_verified": true,
+  "checkpoint_pointer_receipts_verified": true,
+  "original_raw_monthly_files_rehashed": false,
+  "raw_source_lineage": "Reused frozen manifests and prior validated source hashes; no protected labels read",
+  "group_metrics_reconcile": true,
+  "movement_totals_reconcile": true,
+  "all_three_arms_terminal_success": true,
+  "read_only_postprocessing": true
+}

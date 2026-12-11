@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "bounded_tests": 12,
+  "final_controller_tests": 3,
+  "controller_source": "scripts/recording16_comparison.py",
+  "sha256": "c50ce9aca4a883e958cc15fa43d0ea216655bec0934cb909938d0ac94b78e528",
+  "failure_policy": "Stop; no skipped arm or automatic fresh restart",
+  "sequence": [
+    1,
+    2,
+    3
+  ],
+  "hard_stop_slots_per_arm": 192
+}

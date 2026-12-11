@@ -1,0 +1,36 @@
+{
+  "version": "RECORDING16_OPTIMIZATION_ISOLATION_V1",
+  "source_identity": "source_identity.json",
+  "support": "APPROVED_ACTION_SUPPORT_V1",
+  "support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+  "worker_source": "study.py",
+  "worker_sha256": "b1f2a0d201d30ea43e010486e0bde84438bda70217040862cccf0026cd1dc04a",
+  "fresh_initialization": "Existing Learner(seed42), identical across CENTRAL/FRESH_FEDAVG for each architecture; no trained-weight warm start",
+  "pilot_tests": "tests.json",
+  "scientific_sources_modified": false,
+  "original_artifacts_preserved": true,
+  "protected_labels_accessed": false,
+  "methodology_limitations": [
+    "Single seed",
+    "Same exact chronological client-batch sequence, but different model synchronization and Adam state ownership",
+    "No independent fitting holdout: fixed training probe explicitly resubstitution",
+    "Inherited offline normalization fit through Feb15; no prospective Jan6-only fit claim",
+    "Development is the existing bounded fixed-context diagnostic, not vehicle simulation or an independent new temporal test",
+    "Local/global update norms and classwise gradients alone do not prove causal suppression"
+  ],
+  "launch_mechanism": "Existing validated Popen(start_new_session=True, close_fds=True, DEVNULL stdin) and caffeinate -i -w pattern; OS file lock and independent session smoke tested",
+  "fitting_limits": {
+    "arms": 6,
+    "updates": 774000,
+    "presentations": 49536000,
+    "slots_per_arm": 192,
+    "max_worker_hours": 12
+  },
+  "resource_estimate": {
+    "pilot_estimated_seconds": 23188.12480168417,
+    "interpretation": "1.5x worst measured steady pilot update time plus 1800 seconds overhead; no guaranteed completion time",
+    "minimum_free_bytes": 5368709120,
+    "maximum_rss_bytes": 6442450944,
+    "maximum_output_bytes": 8589934592
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "PRICE_ONLY_ROUTING_IMPLEMENTATION": {
+    "verdict": "GO",
+    "scope": "Bounded U1-only component implementation and fixtures; not full population qualification"
+  },
+  "THREE_HOP_COMPARISON_READINESS": {
+    "verdict": "NO_GO",
+    "blocker": "Full chronological price bundle and fixed training normalizer absent; 77/426 bounded origin-hop contexts lack any observed candidate price.",
+    "evidence": "bounded_hop_coverage.csv; normalization_contract.json",
+    "remedy": "Prepare training-only statistics and resolve missing-observation treatment before executing matched hop runs."
+  },
+  "NONPRIVATE_FEDAVG_TRAINING_READINESS": {
+    "verdict": "NO_GO",
+    "blocker": "Prepared source bundle absent; proposed 180-minute population-SD window and 192-slot/64-local-example schedule are not approved frozen scientific settings.",
+    "evidence": "nonprivate_hop1.json; existing_vs_new_contracts.md",
+    "remedy": "Freeze those explicit choices, populate and fingerprint the causal bundle, and pass preflight."
+  },
+  "DIFFERENTIAL_PRIVACY_READINESS": {
+    "verdict": "NO_GO",
+    "blocker": "No approved clipping bound, noise multiplier, delta, epsilon budget or secure noise/release implementation.",
+    "evidence": "dp_protocol_decisions.md",
+    "remedy": "Approve a driver-level privacy/release contract, then implement and test its mechanism; retain NONPRIVATE labels meanwhile."
+  },
+  "FROZEN_UTILITY_EVALUATION_READINESS": {
+    "verdict": "NO_GO",
+    "blocker": "No trained standalone checkpoint or prepared held-out bundle; personalized labels can conflict under identical public price states.",
+    "evidence": "utility_evaluation_protocol.md",
+    "remedy": "After permitted training, execute frozen profiles under explicitly population-level interpretation; do not claim personalized optimality."
+  },
+  "NEXT_MEETING_PACKAGE_READINESS": {
+    "verdict": "NO_GO",
+    "blocker": "Preparation evidence exists; convergence, matched-hop, DP, fleet-size and frozen-utility empirical results do not.",
+    "evidence": "figure_table_inventory.csv",
+    "remedy": "Complete the sequential approved experiments before populating result figures; retain unavailable labels."
+  }
+}

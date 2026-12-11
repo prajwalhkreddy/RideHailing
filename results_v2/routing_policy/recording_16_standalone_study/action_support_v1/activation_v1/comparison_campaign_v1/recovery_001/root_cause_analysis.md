@@ -1,0 +1,7 @@
+# Root cause: frozen-evaluation memory pressure
+
+Classification H (resource guard), with evaluation lifecycle memory amplification. `src/routing_study/frozen_protocol.py:resources` raised `RuntimeError: RSS high-water safety guard` at the start of evaluation partition 90 (zero-based). Training completed all 192 slots, 129 FedAvg rounds and 129,000 updates. Partitions 0–89 exist. The precise RSS peak was not recorded; the guard establishes only that it exceeded the unchanged 4 GiB limit. No claim is made that every byte of the peak is attributable to one operation.
+
+`frozen_rows` fingerprints `encode(learner.state())` twice per slot. `Learner.state()` deep-copies all private replay and optimizer state; encoding materializes nested lists and a complete JSON string. These training-only objects are unnecessary for frozen inference. Recovery uses the exact original prediction, supported-decision and utility code through a read-only weights-only interface. Full training-state identity is checked once by an equivalent streaming hash, and the original checkpoint remains immutable. This removes the demonstrated allocation path without raising resource limits or changing calculations.
+
+Recovery recomputes the deterministic frozen rollout and byte-compares all existing evaluation CSVs before publishing new partitions. A mismatch stops recovery. No training step is called. Original failed status and logs remain preserved; recovery status is separate.

@@ -1,0 +1,23 @@
+{
+  "no_optimizer_updates": true,
+  "no_fedavg": true,
+  "no_replay": true,
+  "no_refit": true,
+  "initialization": "Fresh seed42 uniform grid locations, no inherited training vehicle positions",
+  "profiles": "50% Pmin=.5Pbase,25% Pbase,25%1.5Pbase; seeded shuffle",
+  "metrics": [
+    "masked CE",
+    "accuracy",
+    "achieved one-hop U1",
+    "maximum reachable U1",
+    "one-hop regret",
+    "reachable gap",
+    "group means",
+    "STAY/movement",
+    "support counts"
+  ],
+  "unsupported_selected_first_hop": "Fails closed: utility cannot be invented",
+  "convergence_claim": false,
+  "automatic_finalization": "Implemented; complete marker only after evaluation",
+  "comparison": "Three mean-local-CE curves only when all three matched evidence files exist"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "distinct_tests": 57,
+  "new_focused_tests": 23,
+  "bounded_regression_tests": 34,
+  "command": "MPLCONFIGDIR=/private/tmp/recording16_mpl TF_CPP_MIN_LOG_LEVEL=3 python -B -m unittest tests.test_recording16_routing_study tests.test_operational_routing tests.test_master_od_math tests.test_distance_pricing tests.test_md3_weather_cluster_correction -q",
+  "regression_seconds": 16.656,
+  "post_finalization_guard_change": {
+    "test": "tests.test_recording16_routing_study.WorkerTests",
+    "passed": 1,
+    "seconds": 0.219
+  },
+  "earlier_failure": "Initial combined run: TensorFlow determinism enabled without explicit global generator. Corrected only new standalone Learner initialization; final regression passed.",
+  "long_training": false,
+  "bounded_gradient_fixtures": true,
+  "protected_labels_accessed": false,
+  "historical_tests_weakened": false,
+  "logs": [
+    "bounded_regression.log",
+    "worker_recovery_test.log"
+  ]
+}

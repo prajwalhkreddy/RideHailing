@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_comparison.py", line 115, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_comparison.py", line 106, in main
+    if a.command=='supervise':supervise(root,config);return
+                              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_comparison.py", line 99, in supervise
+    sequential(configs,run_one,lambda c:validate_arm(root/f"hop{c['hop']}",c,identities[c['hop']-1]))
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_comparison.py", line 78, in sequential
+    for c in configs:run_one(c);validate_one(c)
+                     ^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_comparison.py", line 98, in run_one
+    if child.wait()!=0:raise RuntimeError(f"hop{c['hop']} failed; subsequent arms prohibited")
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: hop3 failed; subsequent arms prohibited

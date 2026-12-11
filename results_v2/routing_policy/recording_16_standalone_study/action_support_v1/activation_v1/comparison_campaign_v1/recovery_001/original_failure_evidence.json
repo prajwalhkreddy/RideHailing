@@ -1,0 +1,17 @@
+{
+  "class": "H. Resource failure",
+  "exception": "RSS high-water safety guard",
+  "stage": "frozen evaluation before slot index 90",
+  "training_slots": 192,
+  "evaluation_partitions": 90,
+  "original_files": {
+    "supervisor.log": "c12e52c638ce15ad12071b750772633d006f7d2891cae6556529bbf04b5257c8",
+    "supervisor_status.json": "cc957113742fa8627025b6d36cc5c3de764e4b1e4991f49b1cdb73b3ff66d8c4",
+    "supervisor_failure.json": "cc957113742fa8627025b6d36cc5c3de764e4b1e4991f49b1cdb73b3ff66d8c4",
+    "hop3/error.log": "c50818b57c04bb9fe99acbd4ed7b0f7ca52d9900a43e146a6946c248fa4b5a75",
+    "hop3/execution.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "hop3/failure.json": "d9e1ad6b033f03f1b0486ea30df5e63b36c29f98c3ca2b7e105a718d83d0f583",
+    "hop3/status.json": "d9e1ad6b033f03f1b0486ea30df5e63b36c29f98c3ca2b7e105a718d83d0f583",
+    "hop3/checkpoints/current.json": "503e45cdd9711a4430c9bcbd6a551ca827174a92f7159e9586e53ee0cf4273e1"
+  }
+}

@@ -1,0 +1,13 @@
+hop,population,rows,weighted_N,exact_state_mask_groups,conflicting_groups,ceiling,previous_same_population_ceiling,central_accuracy,group_key,preference_weights
+1,TRAIN,192000,192000.0,802,0,1.0,,0.8331979166666666,exact normalized float32 state bytes + exact nine-action mask,homogeneous Pmin/Pbase=1
+1,TRAIN_PROBE_500,500,500.0,295,0,1.0,,,exact normalized float32 state bytes + exact nine-action mask,homogeneous Pmin/Pbase=1
+1,DEV_PMIN_1,7384,7384.0,6736,0,1.0,,0.4784669555796316,exact normalized float32 state bytes + exact nine-action mask,homogeneous Pmin/Pbase=1
+1,DEV_MIXTURE,22152,7384.0,6736,3067,0.8338299024918743,0.8338299024918743,0.4660414409534127,exact normalized float32 state bytes + exact nine-action mask,0.50/0.25/0.25 at Pmin/Pbase=0.5/1/1.5
+2,TRAIN,192000,192000.0,767,0,1.0,,0.9159583333333332,exact normalized float32 state bytes + exact nine-action mask,homogeneous Pmin/Pbase=1
+2,TRAIN_PROBE_500,500,500.0,317,0,1.0,,,exact normalized float32 state bytes + exact nine-action mask,homogeneous Pmin/Pbase=1
+2,DEV_PMIN_1,7384,7384.0,7101,0,1.0,,0.3192036836403034,exact normalized float32 state bytes + exact nine-action mask,homogeneous Pmin/Pbase=1
+2,DEV_MIXTURE,22152,7384.0,7101,2771,0.8564125135427952,0.8564125135427952,0.3161226977248104,exact normalized float32 state bytes + exact nine-action mask,0.50/0.25/0.25 at Pmin/Pbase=0.5/1/1.5
+3,TRAIN,192000,192000.0,896,0,1.0,,0.898109375,exact normalized float32 state bytes + exact nine-action mask,homogeneous Pmin/Pbase=1
+3,TRAIN_PROBE_500,500,500.0,337,0,1.0,,,exact normalized float32 state bytes + exact nine-action mask,homogeneous Pmin/Pbase=1
+3,DEV_PMIN_1,7384,7384.0,7285,0,1.0,,0.274783315276273,exact normalized float32 state bytes + exact nine-action mask,homogeneous Pmin/Pbase=1
+3,DEV_MIXTURE,22152,7384.0,7285,2634,0.8657908992416035,0.8657908992416035,0.2782367280606717,exact normalized float32 state bytes + exact nine-action mask,0.50/0.25/0.25 at Pmin/Pbase=0.5/1/1.5

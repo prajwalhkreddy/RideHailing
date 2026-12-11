@@ -1,0 +1,36 @@
+test_actual_underflow_reproduced_and_corrected (tests.test_recording16_optimizer_state_control.MetricTests.test_actual_underflow_reproduced_and_corrected) ... ok
+test_invalid_teacher_and_population (tests.test_recording16_optimizer_state_control.MetricTests.test_invalid_teacher_and_population) ... ok
+test_masked_probabilities (tests.test_recording16_optimizer_state_control.MetricTests.test_masked_probabilities) ... ok
+test_nonfinite_rejection (tests.test_recording16_optimizer_state_control.MetricTests.test_nonfinite_rejection) ... ok
+test_weights_and_confusion (tests.test_recording16_optimizer_state_control.MetricTests.test_weights_and_confusion) ... ok
+test_broadcast_boundary_persistence_and_reset (tests.test_recording16_optimizer_state_control.OptimizerTests.test_broadcast_boundary_persistence_and_reset) ... ok
+test_checkpoint_resume_and_rejection (tests.test_recording16_optimizer_state_control.OptimizerTests.test_checkpoint_resume_and_rejection) ... ok
+test_equal_client_aggregation (tests.test_recording16_optimizer_state_control.OptimizerTests.test_equal_client_aggregation) ... ok
+test_exact_chronological_batches (tests.test_recording16_optimizer_state_control.OptimizerTests.test_exact_chronological_batches) ... ok
+test_same_initialization_and_no_eval_mutation (tests.test_recording16_optimizer_state_control.OptimizerTests.test_same_initialization_and_no_eval_mutation) ... ok
+test_actual_atomic_worker_recovery_and_rng (tests.test_recording16_optimizer_state_control.WorkerTests.test_actual_atomic_worker_recovery_and_rng) ... ok
+test_finite_completeness_gate (tests.test_recording16_optimizer_state_control.WorkerTests.test_finite_completeness_gate) ... ok
+test_reconstruct_metrics_from_committed_records (tests.test_recording16_optimizer_state_control.WorkerTests.test_reconstruct_metrics_from_committed_records) ... ok
+test_equal_client_fedavg (tests.test_recording16_routing_study.LearningTests.test_equal_client_fedavg) ... ok
+test_exact_resume (tests.test_recording16_routing_study.LearningTests.test_exact_resume) ... ok
+test_frozen_evaluation_no_mutations (tests.test_recording16_routing_study.LearningTests.test_frozen_evaluation_no_mutations) ... ok
+test_local_warmup_and_real_gradient (tests.test_recording16_routing_study.LearningTests.test_local_warmup_and_real_gradient) ... ok
+test_masked_probabilities (tests.test_recording16_routing_study.LearningTests.test_masked_probabilities) ... ok
+test_actual_collection_checkpoint_and_recovery (tests.test_recording16_activation.ActivationTests.test_actual_collection_checkpoint_and_recovery) ... ok
+test_actual_masked_ce_with_approved_observations (tests.test_recording16_activation.ActivationTests.test_actual_masked_ce_with_approved_observations) ... ok
+test_binding_rejects_old_and_mixed (tests.test_recording16_activation.ActivationTests.test_binding_rejects_old_and_mixed) ... ok
+test_mixed_local_experiences_rejected (tests.test_recording16_activation.ActivationTests.test_mixed_local_experiences_rejected) ... ok
+test_boundary_and_consistent_loss_mask (tests.test_recording16_action_support.SupportTests.test_boundary_and_consistent_loss_mask) ... ok
+test_no_rng_mutation_and_tie_reproducibility (tests.test_recording16_action_support.SupportTests.test_no_rng_mutation_and_tie_reproducibility) ... ok
+test_no_supported_target (tests.test_recording16_action_support.SupportTests.test_no_supported_target) ... ok
+test_remote_only_no_evaluable_action (tests.test_recording16_action_support.SupportTests.test_remote_only_no_evaluable_action) ... ok
+test_supported_first_hop_unsupported_target (tests.test_recording16_action_support.SupportTests.test_supported_first_hop_unsupported_target) ... ok
+test_supported_remote_unsupported_first_hop (tests.test_recording16_action_support.SupportTests.test_supported_remote_unsupported_first_hop) ... ok
+test_supported_stay (tests.test_recording16_action_support.SupportTests.test_supported_stay) ... ok
+test_target_not_immediate (tests.test_recording16_action_support.SupportTests.test_target_not_immediate) ... ok
+test_unsupported_stay_not_physical_invalidity (tests.test_recording16_action_support.SupportTests.test_unsupported_stay_not_physical_invalidity) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 2.174s
+
+OK

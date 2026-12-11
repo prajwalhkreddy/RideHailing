@@ -1,0 +1,22 @@
+{
+  "reason": "Exact source recomputation of cancellation residue, not clipping",
+  "timestamp": "2026-01-08T10:30Z",
+  "grid": 77,
+  "pickup_window_local": "2026-01-08 [02:30,05:30)",
+  "source_id": "1:2809259",
+  "source_pickup_local": "2026-01-08T04:32:38",
+  "source_dropoff_local": "2026-01-08T05:16:23",
+  "eligible_count": 1,
+  "original_fare_usd": 0.0,
+  "old_statistics": [
+    -2.842170943040401e-14,
+    0.0
+  ],
+  "recomputed_mean_sd": [
+    0.0,
+    0.0
+  ],
+  "original_bundle_sha256": "eb5fa59bd42be69063b45395b6e0617672a3a2fd1565d72791300cb6bd509799",
+  "new_bundle_sha256": "036e9891816dc2777985cd2f9ee5de21094315d8dbae23c4e6f64ac43b78146a",
+  "historical_bundle_preserved": true
+}

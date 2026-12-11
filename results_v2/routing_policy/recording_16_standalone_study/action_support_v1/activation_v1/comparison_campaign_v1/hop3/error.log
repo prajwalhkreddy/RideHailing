@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_routing_study.py", line 30, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_routing_study.py", line 12, in main
+    if a.command=='worker':run(a.config,a.output,a.resume);return
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/routing_study/runner.py", line 115, in run
+    finalize(c,out,learner,top,stats,times,norm)
+  File "/Users/prajwalhk/Keerthi/Implementation/src/routing_study/frozen_protocol.py", line 48, in finalize
+    resources(c,out);index=times.index(pd.Timestamp(t));rows,locations=frozen_rows(learner,top,stats[index],times[index],n,locations,prefs,c['hop']);frame=pd.DataFrame(rows)
+    ^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/src/routing_study/frozen_protocol.py", line 20, in resources
+    if rss>c['maximum_rss_bytes']:raise RuntimeError('RSS high-water safety guard')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: RSS high-water safety guard

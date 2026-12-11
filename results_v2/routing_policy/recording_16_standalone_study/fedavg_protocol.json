@@ -1,0 +1,25 @@
+{
+  "version": "RECORDING16_U1_HOP_STUDY_V1",
+  "status": "PROPOSED_CONFIG_IMPLEMENTED_NOT_LAUNCH_READY",
+  "objective": "masked multiclass cross entropy; no Bellman reward",
+  "architecture": "dimension(hop)->64 ReLU->32 ReLU->9 linear logits; masked softmax",
+  "optimizer": "Adam lr .001; persistent per-driver moments; global weights copied before local step",
+  "batch_size": 64,
+  "local_memory_capacity": 1000,
+  "local_work": "exactly one latest-64 minibatch step per eligible driver per slot",
+  "warmup": "64 observations in EACH driver memory; fleet aggregate 64 does not satisfy local warm-up",
+  "aggregation": "equal participating clients; no sample weighting",
+  "initialization": "seed42; dimensions differ, exact shared weights across hops impossible; seed/initialization rule identical and hash each initialization",
+  "fleet": "1000 non-EV; uniform grid seeded; default homogeneous Pbase; all produce one experience per slot",
+  "schedule": "12 episodes of 16 slots =192 slot rounds; Jan6-Jan17 00:00-08:00 local, no repeats",
+  "expected_counts": {
+    "experiences": 192000,
+    "first_local_update_slot": 64,
+    "local_steps": 129000,
+    "federation_rounds": 129
+  },
+  "stopping": "hard192slot limit or correctness/resource guard; no claim convergence; no test-based selection",
+  "test": "Feb16-28 development-only frozen, no optimizer/FedAvg/replay writes",
+  "physical_labels": "greedy U1; learned actions used in separate frozen evaluation",
+  "initialization_before_first_boundary": "all models fresh; existing MD3 checkpoints rejected"
+}

@@ -1,0 +1,66 @@
+{
+  "source_hashes": {
+    "data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+    "data/processed/spatial_3km_jan_mar_2026/neighbour_map.parquet": "7eeb6c57d95d3d2a6a733915410f5c02ad07ed6445464f02db8e4f60a509ce63"
+  },
+  "builder_sha256": "1bf7c5d19332751bed1aafe286df220ecce4d0bf60a504263e1f6527fdd70eaa",
+  "prior_source_bindings": {
+    "document": "notebooks/plan/masterdocument/Recording_16_16_2_Implementation_Roadmap.docx",
+    "document_sha256": "c0ab2072c0ba375b95bf164528bddd6b48f5c97bb37039467902522a6125e4ee",
+    "document_metadata_pages": 8,
+    "requested_page_count": 10,
+    "page_count_note": "Supplied DOCX cached page count is 8, not asserted 10; every paragraph/table cell in sections1-16 extracted and traced",
+    "sections": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "paragraphs_traced": 292,
+    "topology_sha256": "7eeb6c57d95d3d2a6a733915410f5c02ad07ed6445464f02db8e4f60a509ce63",
+    "master_sha256": "c9598f2ed19b0523cc031d523f36cbdc1f40ce9e8393dbf0abcdd538c50a9664",
+    "protected_labels_accessed": false,
+    "real_observation_scope": "Jan5 2026 00:00-03:30 local pickups only",
+    "no_extended_training": true,
+    "implementation_sha256": {
+      "src/routing_study/runner.py": "fc378cf9ddedd82827fc51280e457b57a522a4d44dbbc328d4c3a259abd4f60a",
+      "src/routing_study/checkpoint.py": "5bb4d5b5f9a433eca16b3a984c99b4216edc0c045e2ed80469fa5a080892264f",
+      "src/routing_study/__init__.py": "df171968edb091d3876bad853befed32af2c0c0f60a10ed5d87fc03353a7a702",
+      "src/routing_study/core.py": "9752b0121ab5456244c2d5faa5d4801c0eb332796f54e1925a1621ede686931e",
+      "src/routing_study/learning.py": "263438f62f59e96138953c473abda5c86a60c4961e6f8ddb1f00d18bea797337",
+      "scripts/recording16_routing_study.py": "abb5b4cb7b357a55f83292efc98147107822e078e0029bf77c91b60e18e3cc68",
+      "tests/test_recording16_routing_study.py": "45b83cbb354333f5f85c7beb15b123697930d89d5de7b800ddb638d7e2b7b28c",
+      "src/routing/operational_interface.py": "800b2826cf4b5e38ddca98106c9cd14050bf142589abf387671379a983be6e81",
+      "src/routing/privacy.py": "744f1586feccd067e51f36d3a1773d64915085ba13b11ae48b83d7f65af869d7"
+    },
+    "git_head": "12623c24e2002a1102cae09f34ca29f8ebbe9533",
+    "historical_scientific_files_modified": false,
+    "long_training_started": false,
+    "reproduction_note": "The bounded evidence script recreates preparation artifacts; it is not a full training-data builder or launch approval."
+  },
+  "protected_data_access": false,
+  "test_source_sha256": "2eb9c37eb2a3824d2d2b18d9cf155f2525886b8efbcd69f43a6cd62a7f3137d9",
+  "preservation_checks": {
+    "src/routing_study/runner.py": true,
+    "src/routing_study/checkpoint.py": true,
+    "src/routing_study/__init__.py": true,
+    "src/routing_study/core.py": true,
+    "src/routing_study/learning.py": true,
+    "scripts/recording16_routing_study.py": true,
+    "tests/test_recording16_routing_study.py": true,
+    "src/routing/operational_interface.py": true,
+    "src/routing/privacy.py": true
+  }
+}

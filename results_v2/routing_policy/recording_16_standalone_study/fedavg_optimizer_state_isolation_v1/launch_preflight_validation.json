@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "identity": "f0dd2a16d085dd0ddd57e52d2934c9d0202aa2ea9c625ca8af40fb238ede6312",
+  "weight_hash": "de408902a2a1ce4c9e3454c4271d3e7bc75f0aefa860348aa911093e3719c947",
+  "batch_index_sequence_sha256": "652e441901192eba2af7a538dc779039ff3e7e50568a74b2966273927ad37e97",
+  "clients": 1000,
+  "training_rows": 192000,
+  "development_contexts": 7384,
+  "optimizer_updates": 0,
+  "normalization_masks_unchanged": true,
+  "adam_configuration": {
+    "name": "adam",
+    "learning_rate": 0.0010000000474974513,
+    "weight_decay": null,
+    "clipnorm": null,
+    "global_clipnorm": null,
+    "clipvalue": null,
+    "use_ema": false,
+    "ema_momentum": 0.99,
+    "ema_overwrite_frequency": null,
+    "loss_scale_factor": null,
+    "gradient_accumulation_steps": null,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "epsilon": 1e-07,
+    "amsgrad": false
+  },
+  "protected_labels_accessed": false,
+  "maximum_accuracy_csv_roundtrip_difference": 9.714451465470121e-17,
+  "maximum_stay_csv_roundtrip_difference": 6.938893903907227e-17,
+  "confusion_counts": "exactly unchanged per Phase A",
+  "tests_passed": 31
+}

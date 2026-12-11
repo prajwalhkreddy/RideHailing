@@ -1,0 +1,16 @@
+{
+  "contract": "APPROVED_ACTION_SUPPORT_V1",
+  "fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+  "specification": {
+    "version": "APPROVED_ACTION_SUPPORT_V1",
+    "mask": "geographic AND causal executed-grid price support",
+    "target": "supported destination AND supported deterministic first hop",
+    "path": "existing shortest then lexicographic; no rerouting",
+    "tie": "max target U1, shortest, lexicographic",
+    "missing": "unavailable; fail empty",
+    "regret": "immediate one-hop regret; action-conditioned target opportunity regret; horizon gap separate",
+    "actions": 9
+  },
+  "approval": "Explicit user instruction: ACTIVATE already-approved contract",
+  "status": "ACTIVATED"
+}

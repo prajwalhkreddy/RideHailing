@@ -1,0 +1,960 @@
+{
+  "scope": "READ_ONLY_SCIENTIFIC_CONSOLIDATION",
+  "source_root": "/Users/prajwalhk/Keerthi/Implementation",
+  "support_contract": "APPROVED_ACTION_SUPPORT_V1",
+  "support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+  "ce_contract": "MASKED_LOGIT_SPACE_CE_V1",
+  "optimizer_control": "FEDAVG_ADAM_RESET_PER_BROADCAST_V1",
+  "sources": {
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/final_validation.json": {
+      "sha256": "9a068423c30e878136e65142b63be110e77ccdc0453fc68edb3acdbc6a8f3684",
+      "bytes": 828,
+      "package_copy": "sources/original/final_validation.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/movement_distribution.csv": {
+      "sha256": "c46b5cefa22c1708de8a9e0524d93d36af10f40456277ee25d98e292a94d4dca",
+      "bytes": 197,
+      "package_copy": "sources/original/movement_distribution.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/comparison_summary.csv": {
+      "sha256": "345c70561e73404df4f36f77460f4d7ce60398d07f9fe78d48d57dd9e176b704",
+      "bytes": 1053,
+      "package_copy": "sources/original/comparison_summary.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/preference_group_metrics.csv": {
+      "sha256": "c9e08a9c9767789633e053a0537025e7fd674eca78cf1f4842ae21063a9836c2",
+      "bytes": 1043223,
+      "package_copy": "sources/original/preference_group_metrics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/aggregation_history.csv": {
+      "sha256": "f6da6eb2162f534fd882915692ae5849add033425721cf417d951c4e95f86a55",
+      "bytes": 17332,
+      "package_copy": "sources/original/aggregation_history.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/README.md": {
+      "sha256": "6b044111ebc0d2b3f6c6afa25ab52529a4a3ff8cd88924d2ffab18790691feaf",
+      "bytes": 1030,
+      "package_copy": "sources/original/README.md"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/fedavg_loss_by_aggregation.png": {
+      "sha256": "8465db7be5e8898936cb49ce69a3028a80dd0aa253d2b1f15d06182e1b2f730f",
+      "bytes": 53008,
+      "package_copy": "sources/original/fedavg_loss_by_aggregation.png"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/source_support_diagnostics.json": {
+      "sha256": "34d8f228db9e5ac62e795acfc61f6242dd37f54efe3bdf0549da0b629a584196",
+      "bytes": 352,
+      "package_copy": "sources/original/source_support_diagnostics.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/final_validation.json": {
+      "sha256": "0876c0882ea3bce2a2157b5eb8a114a3029e54ebb260d450cf9af9c694b3645b",
+      "bytes": 1063,
+      "package_copy": "sources/isolation/final_validation.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/training_comparison.csv": {
+      "sha256": "b6a09817fe1d28488175885d5b91f3e6b2bb8f11005176db4bbe55c44dd242a4",
+      "bytes": 5678,
+      "package_copy": "sources/isolation/training_comparison.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/confusion_matrices.csv": {
+      "sha256": "85b30cdcb2079f5a6ef53d2f5f0aa964821f3af114edb56d95c905d74e01c5ff",
+      "bytes": 91246
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/classwise_gradients.csv": {
+      "sha256": "81fc4fde83e364e40ab196e4ba13deecab76e39c645865866572a69d5efb4b30",
+      "bytes": 6690
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/classwise_metrics.csv": {
+      "sha256": "a293bf9d92f614a6209f038f967fd84a866878c8357b6ec8e506885fc17b084b",
+      "bytes": 18453
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/optimization_diagnostics.csv": {
+      "sha256": "9c2939624ac24779deae021a9948d833daf6163756b60ca59c3425b45232bb97",
+      "bytes": 181619,
+      "package_copy": "sources/isolation/optimization_diagnostics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/budget_accounting.csv": {
+      "sha256": "84d06051858a15840f7a85ec84f01d4fbf22ef615424a2466dea5ac6ea618c87",
+      "bytes": 720,
+      "package_copy": "sources/isolation/budget_accounting.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/figures/loss_vs_optimizer_updates.png": {
+      "sha256": "4ac19c553c68411e1a66c4cf64e42071d8abc3732dbe2fd1141b49150a23d786",
+      "bytes": 110780
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/figures/loss_vs_example_presentations.png": {
+      "sha256": "bca02b6f9548de774cab27d656ac4d9b2de77b825735cf7be315c507fa29cf2a",
+      "bytes": 110633
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json": {
+      "sha256": "590e175b1fc117854974767a2aa2bd88c43c8cf563c089a8262cae1aa7b191a6",
+      "bytes": 2657,
+      "package_copy": "sources/generalization/artifact_manifest.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/README.md": {
+      "sha256": "7b756053409be7478c550654826a72e1b7e98bc52dafcf0bee0c128e213c1a65",
+      "bytes": 13200,
+      "package_copy": "sources/generalization/README.md"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/action_confusion_matrices.csv": {
+      "sha256": "49c02b272f81d8f51595a17782a1f13411e363e498cf05c1124ea715ff0978bd",
+      "bytes": 54550
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/action_probability_summary.csv": {
+      "sha256": "1b9b748179d666452c3f2b307b00f7c31aca25ae90d56857d9b6389b6da40e0c",
+      "bytes": 14414
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/analyze.py": {
+      "sha256": "2c3c2cbd0e7e0f96e5129d88ba637a3022528cd27dc8ad9a19de932451073f50",
+      "bytes": 16718
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/development_outputs_hop1.csv": {
+      "sha256": "21fc89ed76038f65c81ab1ef6ee9ee95f010b8dab40cd3b0e24bbad639f794e3",
+      "bytes": 3350155
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/development_outputs_hop2.csv": {
+      "sha256": "5789f10e9f3179c1cf7bb8595302020b110844d4bfcc8ef3439287191badc79b",
+      "bytes": 3354366
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/development_outputs_hop3.csv": {
+      "sha256": "cde8f5b355460def2079582b2dbc58fa91c403e2931ff0a010d775d8ad8e816e",
+      "bytes": 3357909
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/diagnostic_configuration.json": {
+      "sha256": "c9e0c145f7654c5a2082df8ecb28400ff321c5e0ce0ca4cef44614f91b0b98da",
+      "bytes": 3343,
+      "package_copy": "sources/generalization/diagnostic_configuration.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/excluded_contexts.csv": {
+      "sha256": "58011e472a83a26d7c8bfe8710c394c33a55e3c5708418de0f10e8d0ef6efc82",
+      "bytes": 28
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/explanation_classification.csv": {
+      "sha256": "477cd0be5f2a0a8c2f2733af04c5ba3a1fe3bade553eaed46524a92a92ffd332",
+      "bytes": 1175
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/figures/generalization.png": {
+      "sha256": "e90558c8a5405c6fd867127a7effd6dcec5e281e3e3c48448608b93de39fd856",
+      "bytes": 90011
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/logit_margin_diagnostics.csv": {
+      "sha256": "4b6b5c00ffa17f04efc8e81c76935cf7a9a6a6138750a593300c12a7408e6177",
+      "bytes": 1246,
+      "package_copy": "sources/generalization/logit_margin_diagnostics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/mask_cardinality_diagnostics.csv": {
+      "sha256": "5ff9c336db1f06744addaa79084332a8ca5629f21c0e12f750bfa79adc86796c",
+      "bytes": 45961
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/matched_development_metrics.csv": {
+      "sha256": "43d2232f721f6143b55117edb8d727a6d74b4b5b126a4a89cf8109a07954f74d",
+      "bytes": 7302,
+      "package_copy": "sources/generalization/matched_development_metrics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/nonstay_teacher_examples.csv": {
+      "sha256": "68d544c3f9f9e44207bb89db93d1ec0ac6af4bb71a45ddf9dc77cb3a9f6ff1ad",
+      "bytes": 13678
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/preference_conflict_analysis.csv": {
+      "sha256": "4450b6d08a43df0d7a62e8b297a7619a46db8766e7c4e7b0e146e2de81bb1ae2",
+      "bytes": 468,
+      "package_copy": "sources/generalization/preference_conflict_analysis.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/preference_conflict_groups.csv": {
+      "sha256": "ec193088e9af5e3d054091b54e1de4db9121ca208d8c7727ec3e06a1f514ff16",
+      "bytes": 2569965
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/provenance.json": {
+      "sha256": "c68b569ffd0a862a9114c398fe3772b4e7880ed17e8686ce631079506ad4bf15",
+      "bytes": 155467
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/summarize_outputs.py": {
+      "sha256": "0841b62e4d4ab5e1dac3d82c5021bd02369401fdd5fa414a858e70788313fff5",
+      "bytes": 3924
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/tests.txt": {
+      "sha256": "fb2e8c4ef4833a89d8d7bfc166866043503b4e7964aa28e4ff25f21f4465f879",
+      "bytes": 281
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/train_development_shift.csv": {
+      "sha256": "f8ec3bd4999c93b72e6f711e7528ad0d8064937b11c8da2431f253478d6459f8",
+      "bytes": 2350,
+      "package_copy": "sources/generalization/train_development_shift.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/training_state_metrics.csv": {
+      "sha256": "169ab13d8dfc67ef1d5e5a2ce996d1944a25a644ddbdf7397c7f4813ef5dedf5",
+      "bytes": 1126,
+      "package_copy": "sources/generalization/training_state_metrics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/training_unique_outputs_hop1.csv": {
+      "sha256": "4be707ee5f5aec646f72fc2c9e3a5bbc672dcd252879c315a99624c49f279ec2",
+      "bytes": 327971
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/training_unique_outputs_hop2.csv": {
+      "sha256": "82cc545ff9361ded735853e676aa9880249b753d7d3c40b1e357efe12cf4042d",
+      "bytes": 316426
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/training_unique_outputs_hop3.csv": {
+      "sha256": "a3a59ca07d7410b1e5253e5d290d2a192036389703ba986a057c0f29e9b87973",
+      "bytes": 369340
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/validation.json": {
+      "sha256": "8ef01ca9c54c5067cc9a0c38c257bd4514250b6207a9a7d93ab8dc3213274f23",
+      "bytes": 2311,
+      "package_copy": "sources/generalization/validation.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json": {
+      "sha256": "6cf6339a0200edad5d6563360e950cb400116ed5fe97ce609ac4cc78779368af",
+      "bytes": 164707,
+      "package_copy": "sources/audit/validation.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/README.md": {
+      "sha256": "54e7bd7f3dfa7f4b12348d56d474225d496c6b98cb5063d6701fedc8fe41df5a",
+      "bytes": 9510,
+      "package_copy": "sources/audit/README.md"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/agreement_ceiling_reconciliation.csv": {
+      "sha256": "5e3301b9859b1e0a40c47ce9c0a09d0fd6fac217b060ad2bb710bb19549db5e4",
+      "bytes": 1971,
+      "package_copy": "sources/audit/agreement_ceiling_reconciliation.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/audit.py": {
+      "sha256": "50ced53519410d5a6bd8621c33a1c9707b2af3606c644d692c18431cb1ac658a",
+      "bytes": 20436
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/audit_execution.log": {
+      "sha256": "4997d6edbb6a7be24e0491864c5c818cbc62d76f67eeb53af6cad08a8151ef02",
+      "bytes": 10104
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/class_gradient_probe_evidence.csv": {
+      "sha256": "81fc4fde83e364e40ab196e4ba13deecab76e39c645865866572a69d5efb4b30",
+      "bytes": 6690
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/cross_entropy_diagnostics.csv": {
+      "sha256": "341fbbc3d8007de7d80743bff62fbebfdab605decf10fc0a0699a4f3c47ca322",
+      "bytes": 24469,
+      "package_copy": "sources/audit/cross_entropy_diagnostics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/federated_mechanism_inventory.csv": {
+      "sha256": "04eb88ca108b73cbfdbe9f3def00c9b0b9ad834af724e3f7c0bdff5f7671c1de",
+      "bytes": 2899,
+      "package_copy": "sources/audit/federated_mechanism_inventory.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/population_reconciliation.csv": {
+      "sha256": "7b291ff6adfe6075c0e851dbbc92be99d3684af06ebece0328dbbf55e2dc8ce2",
+      "bytes": 1435,
+      "package_copy": "sources/audit/population_reconciliation.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/provenance.json": {
+      "sha256": "abb708931c6b85d0d25608e4622bbd661aa9a41851c6827c469754bb6031450c",
+      "bytes": 152859
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/scientific_interpretation.md": {
+      "sha256": "cf4f4b47bcdcbe0c7bf313cbabfbe4d5987f017843fe6d0fce888c5b67fbed78",
+      "bytes": 9445,
+      "package_copy": "sources/audit/scientific_interpretation.md"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/update_norm_summary.csv": {
+      "sha256": "dd6f5649e611468a47bf4ed869a48f72cee5f27f8b0fc8f29fbbefcb08bbb770",
+      "bytes": 1798,
+      "package_copy": "sources/audit/update_norm_summary.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/verified_comparison.csv": {
+      "sha256": "7c4194b84b01fcfa7bdb5ead78b68b7c95cb725e4b42c28e4dae127fecc0108a",
+      "bytes": 10679,
+      "package_copy": "sources/audit/verified_comparison.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/verified_confusion_matrices.csv": {
+      "sha256": "85b30cdcb2079f5a6ef53d2f5f0aa964821f3af114edb56d95c905d74e01c5ff",
+      "bytes": 91246
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json": {
+      "sha256": "fb6e2a636a59060757cfd7e4932c591da12928381800e4f076b6436d4ab55e0d",
+      "bytes": 1500,
+      "package_copy": "sources/reset/final_validation.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/README.md": {
+      "sha256": "7d78a27524d223a86d2dd8ab30d15ac9ed1ac7c5b99fec7244163e50f3676560",
+      "bytes": 2733,
+      "package_copy": "sources/reset/README.md"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/training_comparison.csv": {
+      "sha256": "f4a99a0bba644b00d45f80d61291fc80eb4c604f1649106a23bbe06428dd1add",
+      "bytes": 1347,
+      "package_copy": "sources/reset/training_comparison.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/frozen_evaluation_comparison.csv": {
+      "sha256": "9b8331b3c926db463bfbfa14379a68734b6da092a9ae0f5378515a00283083fd",
+      "bytes": 2233,
+      "package_copy": "sources/reset/frozen_evaluation_comparison.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/classwise_metrics.csv": {
+      "sha256": "82db3fed44e8c5262dd8f998fea2de96ef949ef04c9409e218d915ea93459a9e",
+      "bytes": 12982,
+      "package_copy": "sources/reset/classwise_metrics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/confusion_matrices.csv": {
+      "sha256": "86601c3f8db410cae692df205932ac019b727de89aaad1e323ba10a7c6847f07",
+      "bytes": 35550,
+      "package_copy": "sources/reset/confusion_matrices.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/slot_metrics.csv": {
+      "sha256": "8b6f7281d0c9cb5f02ac81734b4564fa93d1f2cfd1d4872a8115e9a8843789f1",
+      "bytes": 19715,
+      "package_copy": "sources/reset/slot_metrics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/training_predictions.npz": {
+      "sha256": "bb433a02475e5f4e15a652f38966f7fe507309f198468fe8efbc3f7b8ac8bac3",
+      "bytes": 542624
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/loss_and_probability_figures/loss_and_probability.png": {
+      "sha256": "47ac34e40a6a4aab054a627c10b18f21685b8fd1f6680915a6b7a7ae42b8c5b9",
+      "bytes": 92111,
+      "package_copy": "sources/reset/loss_and_probability_figures/loss_and_probability.png"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/hop1_fedavg_adam_reset_per_broadcast_v1_development_logits.npz": {
+      "sha256": "c9306ff84ada4a19848238eddade255649e6c4381b8893558b57d5258288e7cf",
+      "bytes": 361046
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json": {
+      "sha256": "4992742d2023055436a6b2b83e66b575da1be20d7f85b665317a98186d57e6b9",
+      "bytes": 142346,
+      "package_copy": "sources/reset/ce_correction_validation.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/original_hop1_metrics.csv": {
+      "sha256": "3e894a1a060abb144bd46918ff53630865fcdfafb63424afbbfbf1c50c0b86dd",
+      "bytes": 976
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop1_fresh_fedavg_development_logits.npz": {
+      "sha256": "d8cb5171b3bbb95b8ff776c567ff8477e8d8af2d33474ebb010376341105ea44",
+      "bytes": 360676
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop2_fresh_fedavg_development_logits.npz": {
+      "sha256": "d00c471250aa623ddc8f63339c6101ee8d2a9e230010145fa8e40cec67d31549",
+      "bytes": 370336
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop3_central_development_logits.npz": {
+      "sha256": "5e18d118630d2641c175c51f86937c18d23b2c88341e91160612ba362089da5f",
+      "bytes": 388692
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/confusion_matrices.csv": {
+      "sha256": "d093e36e62890cb0e654ade718faadd3a577b34ce440897914364bb92dfa6196",
+      "bytes": 31987,
+      "package_copy": "sources/reset/corrected_evaluation_v1/confusion_matrices.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/original_hop1_confusion.csv": {
+      "sha256": "f14c4dc5880ea7f17fde34947f48577739d45ed9bf40d27202369fd9165aa7c0",
+      "bytes": 7098
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/metrics.csv": {
+      "sha256": "6a8f71a403087beef27a387d89ddd1c6cba6519b8cf4b93408eb32ca4cd34fce",
+      "bytes": 3256,
+      "package_copy": "sources/reset/corrected_evaluation_v1/metrics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/classwise_metrics.csv": {
+      "sha256": "4ef21ff6390a152fdb9819d84ffe00075d939090d5c6532f6c9b74ade50e48ce",
+      "bytes": 11303
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop2_central_development_logits.npz": {
+      "sha256": "883464ee295907c3169b53df5b500af4096b25a0b0423fda2e8e2a2a17d69bf2",
+      "bytes": 382872
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop3_fresh_fedavg_development_logits.npz": {
+      "sha256": "10d1e0f8c0c392eee7c1368c5cf9360a051d60c82f3b803547e6d32bc861f6bb",
+      "bytes": 379597
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop1_central_development_logits.npz": {
+      "sha256": "190176b54c85b3ba63173235689f6c2e260cd3402ad7c0e15a7c9459c806f597",
+      "bytes": 365233
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/original_hop1_classwise.csv": {
+      "sha256": "aa49813328a023215e426044d7a2bbd556b206d90863e17377023521a7e12f37",
+      "bytes": 2462
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/stay_dominance_diagnosis_v1/README.md": {
+      "sha256": "8fd8b0877a1f836ae9902aa40f77cfa5d0c6fea56d29f3cd364c3c62b9fcd574",
+      "bytes": 10310,
+      "package_copy": "sources/stay/README.md"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/stay_dominance_diagnosis_v1/validation.json": {
+      "sha256": "029d4bc30cf7f8d15d417f2d5b73f5cb60aa0229abad41acfc07e26f15cfd335",
+      "bytes": 2850,
+      "package_copy": "sources/stay/validation.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/stay_dominance_diagnosis_v1/teacher_action_distribution.csv": {
+      "sha256": "5a3a8aeb2eed3dea0f99ab36a5973d9c3ba994dc2fac9825cd5ae0315800fd96",
+      "bytes": 3606,
+      "package_copy": "sources/stay/teacher_action_distribution.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/stay_dominance_diagnosis_v1/per_action_metrics.csv": {
+      "sha256": "b0d8d705e71d018520f6b2fc2729a748b650583412c9de25dd05d0bc948097d7",
+      "bytes": 1140,
+      "package_copy": "sources/stay/per_action_metrics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/stay_dominance_diagnosis_v1/action_confusion_by_hop.csv": {
+      "sha256": "ca4942cf26b6b141a5c57a0cce5cd7368d9b7818cb155cba16bcfc067f10196d",
+      "bytes": 2103,
+      "package_copy": "sources/stay/action_confusion_by_hop.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/stay_dominance_diagnosis_v1/preference_group_diagnostics.csv": {
+      "sha256": "efec69646e3ea0a162e2fee6b75e7de030afee7d7ce781cd08a4c8acfc9638da",
+      "bytes": 11828,
+      "package_copy": "sources/stay/preference_group_diagnostics.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/stay_dominance_diagnosis_v1/utility_interpretation.md": {
+      "sha256": "6326d27885fcb6a60b755e0ff5eb3ae7ec6acdc212bc6c0ebe3ddce52bc511c8",
+      "bytes": 1916,
+      "package_copy": "sources/stay/utility_interpretation.md"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/stay_dominance_diagnosis_v1/diagnostic_summary.json": {
+      "sha256": "be599c21ca32b03e4a59f7cfd5bd2bf9b67c39ee3e6cda009e231cda5ceb661f",
+      "bytes": 4902,
+      "package_copy": "sources/stay/diagnostic_summary.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/README.md": {
+      "sha256": "cceacce39dfe8395deebd81fc3994b8877ff4a96fdca1b294ced812e698e02fb",
+      "bytes": 3478,
+      "package_copy": "sources/isolation/README.md"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/frozen_experiment_contract.json": {
+      "sha256": "6bd0a0bbebf87de4528ada86c450c528ee4610ae4a11e65f606590fde55e65c7",
+      "bytes": 9721,
+      "package_copy": "sources/isolation/frozen_experiment_contract.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/optimizer_reset_validation.json": {
+      "sha256": "5a0c7f59297576d8aab80f4e9769a4c656c8e25cd043cd3b2abd49438bc6be89",
+      "bytes": 762,
+      "package_copy": "sources/reset/optimizer_reset_validation.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/original_evaluation_reconciliation.csv": {
+      "sha256": "2348afec26975e80d181e630c203c8269a9e8495b4bf9e925dd2d23edde123b6",
+      "bytes": 2301,
+      "package_copy": "sources/reset/original_evaluation_reconciliation.csv"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/frozen_experiment_contract.json": {
+      "sha256": "a0d5908a5b1b7179bd0040f89683ed7a0f0852a9ed130ff597bd9ae8b6e832ee",
+      "bytes": 142047,
+      "package_copy": "sources/reset/frozen_experiment_contract.json"
+    },
+    "results_v2/publication/recording_16_nonprivate_review/v1/tables/decision_matrix.csv": {
+      "sha256": "6ca44a0c84cc02ebc2004fbc4081e2516145d76ebe964be5930ddc8c5adfcb42",
+      "bytes": 1193,
+      "package_copy": "sources/prior_review/tables/decision_matrix.csv"
+    },
+    "results_v2/publication/recording_16_nonprivate_review/v1/tables/coverage.csv": {
+      "sha256": "dbaefa3ef1ca117560f0c85667cc727d186d4b14bb396dc476ec746a508774c7",
+      "bytes": 680,
+      "package_copy": "sources/prior_review/tables/coverage.csv"
+    },
+    "results_v2/publication/recording_16_nonprivate_review/v1/tables/participation.csv": {
+      "sha256": "34e12fee29eda7f2203d07115c389ecaa43e824462c02d7b5b9be4149f4c15ef",
+      "bytes": 196,
+      "package_copy": "sources/prior_review/tables/participation.csv"
+    },
+    "results_v2/publication/recording_16_nonprivate_review/v1/tables/loss_diagnostics.csv": {
+      "sha256": "db55a1229bba69d373013477d221e40c742b33a5b0718d3af4d1740bcc9fc507",
+      "bytes": 767,
+      "package_copy": "sources/prior_review/tables/loss_diagnostics.csv"
+    },
+    "results_v2/publication/recording_16_nonprivate_review/v1/tables/six_level_evidence_matrix.csv": {
+      "sha256": "c57c926a2a6dc6febd936b1256d4a06b4b97e33d272f45017978fd301d9734a4",
+      "bytes": 629,
+      "package_copy": "sources/prior_review/tables/six_level_evidence_matrix.csv"
+    },
+    "results_v2/publication/recording_16_nonprivate_review/v1/tables/preference_performance.csv": {
+      "sha256": "cebadd9c062b10926951fe09e0433eb4d2c6b722c19b5f574dc7c62267e1715e",
+      "bytes": 1835,
+      "package_copy": "sources/prior_review/tables/preference_performance.csv"
+    },
+    "results_v2/publication/recording_16_nonprivate_review/v1/sources/roadmap_text.txt": {
+      "sha256": "0f97e770044f94181b5a60cc660c4d8a3c7c62920a3eaca78de01d2e6393e350",
+      "bytes": 25013,
+      "package_copy": "sources/prior_review/sources/roadmap_text.txt"
+    },
+    "results_v2/publication/recording_16_nonprivate_review/v1/sources/Recording_16_16_2_Implementation_Roadmap.docx": {
+      "sha256": "c0ab2072c0ba375b95bf164528bddd6b48f5c97bb37039467902522a6125e4ee",
+      "bytes": 45633,
+      "package_copy": "sources/prior_review/sources/Recording_16_16_2_Implementation_Roadmap.docx"
+    },
+    "results_v2/publication/recording_16_nonprivate_review/v1/source_validation.json": {
+      "sha256": "f13e6df61b6e8bf27070cd42672a260daa43c81bcf56338d6fd1143c7e460818",
+      "bytes": 2547,
+      "package_copy": "sources/prior_review/source_validation.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/dp_protocol_decisions.md": {
+      "sha256": "4076b8643a905bb4276ece54f1ca02f75282e42a08f777d0f209cc99dcfbd25f",
+      "bytes": 2774,
+      "package_copy": "sources/roadmap/dp_protocol_decisions.md"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/normalization_contract.json": {
+      "sha256": "a9043abea126d03fb0d5bc8140b0509d3697b9fe842c4ebebe7542fd064c280e",
+      "bytes": 694,
+      "package_copy": "sources/roadmap/normalization_contract.json"
+    },
+    "results_v2/routing_policy/recording_16_standalone_study/requirement_traceability.csv": {
+      "sha256": "77dc181e4186aa80fa7ba3af3f811c4154651bee6666b4a1252c64b48d6c816b",
+      "bytes": 77473,
+      "package_copy": "sources/roadmap/requirement_traceability.csv"
+    },
+    "scripts/recording16_optimizer_state_isolation.py": {
+      "sha256": "f861c4af9f472da71e8fdba695d56d5cd4a6e621a916b12c6a59f09415525686",
+      "bytes": 29699
+    }
+  },
+  "published_hash_checks": [
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/movement_distribution.csv",
+      "sha256": "c46b5cefa22c1708de8a9e0524d93d36af10f40456277ee25d98e292a94d4dca",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/comparison_summary.csv",
+      "sha256": "345c70561e73404df4f36f77460f4d7ce60398d07f9fe78d48d57dd9e176b704",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/preference_group_metrics.csv",
+      "sha256": "c9e08a9c9767789633e053a0537025e7fd674eca78cf1f4842ae21063a9836c2",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/aggregation_history.csv",
+      "sha256": "f6da6eb2162f534fd882915692ae5849add033425721cf417d951c4e95f86a55",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/README.md",
+      "sha256": "6b044111ebc0d2b3f6c6afa25ab52529a4a3ff8cd88924d2ffab18790691feaf",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/fedavg_loss_by_aggregation.png",
+      "sha256": "8465db7be5e8898936cb49ce69a3028a80dd0aa253d2b1f15d06182e1b2f730f",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/source_support_diagnostics.json",
+      "sha256": "34d8f228db9e5ac62e795acfc61f6242dd37f54efe3bdf0549da0b629a584196",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/training_comparison.csv",
+      "sha256": "b6a09817fe1d28488175885d5b91f3e6b2bb8f11005176db4bbe55c44dd242a4",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/confusion_matrices.csv",
+      "sha256": "85b30cdcb2079f5a6ef53d2f5f0aa964821f3af114edb56d95c905d74e01c5ff",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/classwise_gradients.csv",
+      "sha256": "81fc4fde83e364e40ab196e4ba13deecab76e39c645865866572a69d5efb4b30",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/classwise_metrics.csv",
+      "sha256": "a293bf9d92f614a6209f038f967fd84a866878c8357b6ec8e506885fc17b084b",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/optimization_diagnostics.csv",
+      "sha256": "9c2939624ac24779deae021a9948d833daf6163756b60ca59c3425b45232bb97",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/budget_accounting.csv",
+      "sha256": "84d06051858a15840f7a85ec84f01d4fbf22ef615424a2466dea5ac6ea618c87",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/figures/loss_vs_optimizer_updates.png",
+      "sha256": "4ac19c553c68411e1a66c4cf64e42071d8abc3732dbe2fd1141b49150a23d786",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_isolation_v1/figures/loss_vs_example_presentations.png",
+      "sha256": "bca02b6f9548de774cab27d656ac4d9b2de77b825735cf7be315c507fa29cf2a",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/README.md",
+      "sha256": "7b756053409be7478c550654826a72e1b7e98bc52dafcf0bee0c128e213c1a65",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/action_confusion_matrices.csv",
+      "sha256": "49c02b272f81d8f51595a17782a1f13411e363e498cf05c1124ea715ff0978bd",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/action_probability_summary.csv",
+      "sha256": "1b9b748179d666452c3f2b307b00f7c31aca25ae90d56857d9b6389b6da40e0c",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/analyze.py",
+      "sha256": "2c3c2cbd0e7e0f96e5129d88ba637a3022528cd27dc8ad9a19de932451073f50",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/development_outputs_hop1.csv",
+      "sha256": "21fc89ed76038f65c81ab1ef6ee9ee95f010b8dab40cd3b0e24bbad639f794e3",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/development_outputs_hop2.csv",
+      "sha256": "5789f10e9f3179c1cf7bb8595302020b110844d4bfcc8ef3439287191badc79b",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/development_outputs_hop3.csv",
+      "sha256": "cde8f5b355460def2079582b2dbc58fa91c403e2931ff0a010d775d8ad8e816e",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/diagnostic_configuration.json",
+      "sha256": "c9e0c145f7654c5a2082df8ecb28400ff321c5e0ce0ca4cef44614f91b0b98da",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/excluded_contexts.csv",
+      "sha256": "58011e472a83a26d7c8bfe8710c394c33a55e3c5708418de0f10e8d0ef6efc82",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/explanation_classification.csv",
+      "sha256": "477cd0be5f2a0a8c2f2733af04c5ba3a1fe3bade553eaed46524a92a92ffd332",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/figures/generalization.png",
+      "sha256": "e90558c8a5405c6fd867127a7effd6dcec5e281e3e3c48448608b93de39fd856",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/logit_margin_diagnostics.csv",
+      "sha256": "4b6b5c00ffa17f04efc8e81c76935cf7a9a6a6138750a593300c12a7408e6177",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/mask_cardinality_diagnostics.csv",
+      "sha256": "5ff9c336db1f06744addaa79084332a8ca5629f21c0e12f750bfa79adc86796c",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/matched_development_metrics.csv",
+      "sha256": "43d2232f721f6143b55117edb8d727a6d74b4b5b126a4a89cf8109a07954f74d",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/nonstay_teacher_examples.csv",
+      "sha256": "68d544c3f9f9e44207bb89db93d1ec0ac6af4bb71a45ddf9dc77cb3a9f6ff1ad",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/preference_conflict_analysis.csv",
+      "sha256": "4450b6d08a43df0d7a62e8b297a7619a46db8766e7c4e7b0e146e2de81bb1ae2",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/preference_conflict_groups.csv",
+      "sha256": "ec193088e9af5e3d054091b54e1de4db9121ca208d8c7727ec3e06a1f514ff16",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/provenance.json",
+      "sha256": "c68b569ffd0a862a9114c398fe3772b4e7880ed17e8686ce631079506ad4bf15",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/summarize_outputs.py",
+      "sha256": "0841b62e4d4ab5e1dac3d82c5021bd02369401fdd5fa414a858e70788313fff5",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/tests.txt",
+      "sha256": "fb2e8c4ef4833a89d8d7bfc166866043503b4e7964aa28e4ff25f21f4465f879",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/train_development_shift.csv",
+      "sha256": "f8ec3bd4999c93b72e6f711e7528ad0d8064937b11c8da2431f253478d6459f8",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/training_state_metrics.csv",
+      "sha256": "169ab13d8dfc67ef1d5e5a2ce996d1944a25a644ddbdf7397c7f4813ef5dedf5",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/training_unique_outputs_hop1.csv",
+      "sha256": "4be707ee5f5aec646f72fc2c9e3a5bbc672dcd252879c315a99624c49f279ec2",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/training_unique_outputs_hop2.csv",
+      "sha256": "82cc545ff9361ded735853e676aa9880249b753d7d3c40b1e357efe12cf4042d",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/training_unique_outputs_hop3.csv",
+      "sha256": "a3a59ca07d7410b1e5253e5d290d2a192036389703ba986a057c0f29e9b87973",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/artifact_manifest.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/frozen_generalization_diagnosis_v1/validation.json",
+      "sha256": "8ef01ca9c54c5067cc9a0c38c257bd4514250b6207a9a7d93ab8dc3213274f23",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/README.md",
+      "sha256": "54e7bd7f3dfa7f4b12348d56d474225d496c6b98cb5063d6701fedc8fe41df5a",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/agreement_ceiling_reconciliation.csv",
+      "sha256": "5e3301b9859b1e0a40c47ce9c0a09d0fd6fac217b060ad2bb710bb19549db5e4",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/audit.py",
+      "sha256": "50ced53519410d5a6bd8621c33a1c9707b2af3606c644d692c18431cb1ac658a",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/audit_execution.log",
+      "sha256": "4997d6edbb6a7be24e0491864c5c818cbc62d76f67eeb53af6cad08a8151ef02",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/class_gradient_probe_evidence.csv",
+      "sha256": "81fc4fde83e364e40ab196e4ba13deecab76e39c645865866572a69d5efb4b30",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/cross_entropy_diagnostics.csv",
+      "sha256": "341fbbc3d8007de7d80743bff62fbebfdab605decf10fc0a0699a4f3c47ca322",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/federated_mechanism_inventory.csv",
+      "sha256": "04eb88ca108b73cbfdbe9f3def00c9b0b9ad834af724e3f7c0bdff5f7671c1de",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/population_reconciliation.csv",
+      "sha256": "7b291ff6adfe6075c0e851dbbc92be99d3684af06ebece0328dbbf55e2dc8ce2",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/provenance.json",
+      "sha256": "abb708931c6b85d0d25608e4622bbd661aa9a41851c6827c469754bb6031450c",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/scientific_interpretation.md",
+      "sha256": "cf4f4b47bcdcbe0c7bf313cbabfbe4d5987f017843fe6d0fce888c5b67fbed78",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/update_norm_summary.csv",
+      "sha256": "dd6f5649e611468a47bf4ed869a48f72cee5f27f8b0fc8f29fbbefcb08bbb770",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/verified_comparison.csv",
+      "sha256": "7c4194b84b01fcfa7bdb5ead78b68b7c95cb725e4b42c28e4dae127fecc0108a",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/optimization_result_audit_v1/verified_confusion_matrices.csv",
+      "sha256": "85b30cdcb2079f5a6ef53d2f5f0aa964821f3af114edb56d95c905d74e01c5ff",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/README.md",
+      "sha256": "7d78a27524d223a86d2dd8ab30d15ac9ed1ac7c5b99fec7244163e50f3676560",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/training_comparison.csv",
+      "sha256": "f4a99a0bba644b00d45f80d61291fc80eb4c604f1649106a23bbe06428dd1add",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/frozen_evaluation_comparison.csv",
+      "sha256": "9b8331b3c926db463bfbfa14379a68734b6da092a9ae0f5378515a00283083fd",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/classwise_metrics.csv",
+      "sha256": "82db3fed44e8c5262dd8f998fea2de96ef949ef04c9409e218d915ea93459a9e",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/confusion_matrices.csv",
+      "sha256": "86601c3f8db410cae692df205932ac019b727de89aaad1e323ba10a7c6847f07",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/slot_metrics.csv",
+      "sha256": "8b6f7281d0c9cb5f02ac81734b4564fa93d1f2cfd1d4872a8115e9a8843789f1",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/training_predictions.npz",
+      "sha256": "bb433a02475e5f4e15a652f38966f7fe507309f198468fe8efbc3f7b8ac8bac3",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/loss_and_probability_figures/loss_and_probability.png",
+      "sha256": "47ac34e40a6a4aab054a627c10b18f21685b8fd1f6680915a6b7a7ae42b8c5b9",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/final_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/hop1_fedavg_adam_reset_per_broadcast_v1_development_logits.npz",
+      "sha256": "c9306ff84ada4a19848238eddade255649e6c4381b8893558b57d5258288e7cf",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/original_hop1_metrics.csv",
+      "sha256": "3e894a1a060abb144bd46918ff53630865fcdfafb63424afbbfbf1c50c0b86dd",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop1_fresh_fedavg_development_logits.npz",
+      "sha256": "d8cb5171b3bbb95b8ff776c567ff8477e8d8af2d33474ebb010376341105ea44",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop2_fresh_fedavg_development_logits.npz",
+      "sha256": "d00c471250aa623ddc8f63339c6101ee8d2a9e230010145fa8e40cec67d31549",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop3_central_development_logits.npz",
+      "sha256": "5e18d118630d2641c175c51f86937c18d23b2c88341e91160612ba362089da5f",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/confusion_matrices.csv",
+      "sha256": "d093e36e62890cb0e654ade718faadd3a577b34ce440897914364bb92dfa6196",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/original_hop1_confusion.csv",
+      "sha256": "f14c4dc5880ea7f17fde34947f48577739d45ed9bf40d27202369fd9165aa7c0",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/metrics.csv",
+      "sha256": "6a8f71a403087beef27a387d89ddd1c6cba6519b8cf4b93408eb32ca4cd34fce",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/classwise_metrics.csv",
+      "sha256": "4ef21ff6390a152fdb9819d84ffe00075d939090d5c6532f6c9b74ade50e48ce",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop2_central_development_logits.npz",
+      "sha256": "883464ee295907c3169b53df5b500af4096b25a0b0423fda2e8e2a2a17d69bf2",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop3_fresh_fedavg_development_logits.npz",
+      "sha256": "10d1e0f8c0c392eee7c1368c5cf9360a051d60c82f3b803547e6d32bc861f6bb",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/hop1_central_development_logits.npz",
+      "sha256": "190176b54c85b3ba63173235689f6c2e260cd3402ad7c0e15a7c9459c806f597",
+      "match": true
+    },
+    {
+      "manifest": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/ce_correction_validation.json",
+      "file": "results_v2/routing_policy/recording_16_standalone_study/fedavg_optimizer_state_isolation_v1/corrected_evaluation_v1/original_hop1_classwise.csv",
+      "sha256": "aa49813328a023215e426044d7a2bbd556b206d90863e17377023521a7e12f37",
+      "match": true
+    }
+  ],
+  "new_training": false,
+  "new_inference": false,
+  "simulation": false,
+  "protected_data_access": false
+}

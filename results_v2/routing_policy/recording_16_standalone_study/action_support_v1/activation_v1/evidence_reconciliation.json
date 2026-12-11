@@ -1,0 +1,17 @@
+{
+  "method": "Verified existing saved evidence; no repeated support analysis",
+  "training_changes": {
+    "1": 0,
+    "2": 2605,
+    "3": 2783
+  },
+  "training_denominator_per_hop": 163584,
+  "development_changes": 0,
+  "empty_masks": 0,
+  "omitted_contexts": 0,
+  "source_hashes": {
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/preference_summary.csv": "e8cdd3993e660b3694da4fef51e93c4fbd049280897394f1f23408c82f6ef529",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/coverage_summary.csv": "7792bbbcf9a623cafcc3b83b6e3f6b763ce176e1557c83e5a8bb545ed632e2d8",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/unsupported_stay_analysis.csv": "b2689c693d39a24bc4a21d80df3bc81592b26531ad10078fc6b594f68245dd5f"
+  }
+}

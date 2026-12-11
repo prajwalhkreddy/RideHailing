@@ -1,0 +1,33 @@
+{
+  "version": "RECORDING16_CAUSAL_PRICE_INPUTS_V1",
+  "status": "PREPARED_PENDING_METHODOLOGY_APPROVAL",
+  "statistic": "POPULATION_SD_DDOF0",
+  "window_minutes": 180,
+  "minimum_support": 1,
+  "units": "USD",
+  "grid_assignment": "pickup PUGridID; verified existing 142-grid map",
+  "protected_labels_used": false,
+  "source_hashes": {
+    "data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+    "data/processed/spatial_3km_jan_mar_2026/neighbour_map.parquet": "7eeb6c57d95d3d2a6a733915410f5c02ad07ed6445464f02db8e4f60a509ce63"
+  },
+  "population": {
+    "source_rows": 7077623,
+    "invalid": 149813,
+    "valid": 6927810,
+    "entered_window": 6917294
+  },
+  "decision_count": 2832,
+  "grid_count": 142,
+  "grid_time_rows": 402144,
+  "availability": "pickup < decision; dropoff <= decision; pickup >= decision-180min",
+  "availability_limitation": "Completion-time availability research assumption; not verified TLC publication latency",
+  "source_window": "Jan1-Feb28 2026 pickup times only; no pre-Jan warm-start observations",
+  "first_boundary": "Jan1 00:00 has no available history and fails support",
+  "split_status": "PROPOSED_NOT_APPROVED; previously exposed development data, not independent final test",
+  "earlier_empty_contexts_reproduced": 77,
+  "bundle_sha256": "da869bd6b10280053db54872876f4ac301ef58e66218e7acaaccf7f5d957e874",
+  "parquet_sha256": "08e017352b8200a0ad8a6b071a0c91382600e8ffd494f49af6f6b9aa4dcb3237",
+  "source_identity_check": "Unique 64-bit pandas hashes of month:prepared_row; collision would fail closed",
+  "source_max_fare": 2555.2
+}

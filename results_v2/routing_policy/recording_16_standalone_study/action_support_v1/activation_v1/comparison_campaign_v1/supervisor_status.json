@@ -1,0 +1,6 @@
+{
+  "state": "FAILED",
+  "pid": 94436,
+  "error": "hop3 failed; subsequent arms prohibited",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_comparison.py\", line 99, in supervise\n    sequential(configs,run_one,lambda c:validate_arm(root/f\"hop{c['hop']}\",c,identities[c['hop']-1]))\n  File \"/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_comparison.py\", line 78, in sequential\n    for c in configs:run_one(c);validate_one(c)\n                     ^^^^^^^^^^\n  File \"/Users/prajwalhk/Keerthi/Implementation/scripts/recording16_comparison.py\", line 98, in run_one\n    if child.wait()!=0:raise RuntimeError(f\"hop{c['hop']} failed; subsequent arms prohibited\")\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: hop3 failed; subsequent arms prohibited\n"
+}

@@ -1,0 +1,7 @@
+hop,split,rows,stay_available,nonstay_available,sum_actions,sum_nonstay,mean_evaluable_actions,nonstay_available_fraction,evidence,post_first_nonstay_available,post_first_teacher_nonstay
+1,TRAIN,192000,191923,192000,1299244,1107321,6.766895833333334,1.0,Saved masks independently checked against frozen input join,,
+1,EVALUATION,624000,623971,624000,4801504,4177533,7.6947179487179485,1.0,Audited join of immutable price bundle and topology; not persisted evaluation masks,623000.0,530858.0
+2,TRAIN,192000,191923,192000,1410662,1218739,7.3471979166666666,1.0,Saved masks independently checked against frozen input join,,
+2,EVALUATION,624000,623971,624000,4811741,4187770,7.711123397435897,1.0,Audited join of immutable price bundle and topology; not persisted evaluation masks,623000.0,565684.0
+3,TRAIN,192000,191923,192000,1426470,1234547,7.42953125,1.0,Saved masks independently checked against frozen input join,,
+3,EVALUATION,624000,623971,624000,4811096,4187125,7.7100897435897435,1.0,Audited join of immutable price bundle and topology; not persisted evaluation masks,623000.0,569970.0

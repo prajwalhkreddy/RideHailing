@@ -1,0 +1,11 @@
+{
+  "mode": "FROZEN_EVALUATION_ONLY",
+  "training_slots_to_repeat": 0,
+  "existing_evaluation_partitions": 90,
+  "total_evaluation_slots": 624,
+  "existing_partition_policy": "RECOMPUTE_AND_BYTE_COMPARE_WITHOUT_OVERWRITE",
+  "checkpoint": "hop3/checkpoints/round_0192.json.gz",
+  "unchanged_guards": true,
+  "automatic_comparison": true,
+  "automatic_retries": 0
+}

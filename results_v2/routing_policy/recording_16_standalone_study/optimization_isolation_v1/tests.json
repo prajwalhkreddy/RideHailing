@@ -1,0 +1,243 @@
+{
+  "status": "PASS",
+  "identity": "a013d86226a56600918052e22f1633adf4d75902a6c12b6b3fc31c8bc43bc399",
+  "arms": [
+    {
+      "hop": 1,
+      "arm": "CENTRAL",
+      "clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "teacher_labels_in_pilot": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "teacher_labels_at_first_update": [
+        0,
+        3
+      ],
+      "updates": 18,
+      "exact_resume": true,
+      "optimizer_state_exact": true,
+      "incompatible_checkpoint_rejected": true,
+      "elapsed_seconds": 0.4454412090126425
+    },
+    {
+      "hop": 1,
+      "arm": "FRESH_FEDAVG",
+      "clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "teacher_labels_in_pilot": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "teacher_labels_at_first_update": [
+        0,
+        3
+      ],
+      "updates": 18,
+      "exact_resume": true,
+      "optimizer_state_exact": true,
+      "incompatible_checkpoint_rejected": true,
+      "elapsed_seconds": 0.5352211659774184
+    },
+    {
+      "hop": 2,
+      "arm": "CENTRAL",
+      "clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "teacher_labels_in_pilot": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "teacher_labels_at_first_update": [
+        0,
+        7
+      ],
+      "updates": 18,
+      "exact_resume": true,
+      "optimizer_state_exact": true,
+      "incompatible_checkpoint_rejected": true,
+      "elapsed_seconds": 0.481677999952808
+    },
+    {
+      "hop": 2,
+      "arm": "FRESH_FEDAVG",
+      "clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "teacher_labels_in_pilot": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "teacher_labels_at_first_update": [
+        0,
+        7
+      ],
+      "updates": 18,
+      "exact_resume": true,
+      "optimizer_state_exact": true,
+      "incompatible_checkpoint_rejected": true,
+      "elapsed_seconds": 0.5055139160249382
+    },
+    {
+      "hop": 3,
+      "arm": "CENTRAL",
+      "clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "teacher_labels_in_pilot": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "teacher_labels_at_first_update": [
+        0,
+        8
+      ],
+      "updates": 18,
+      "exact_resume": true,
+      "optimizer_state_exact": true,
+      "incompatible_checkpoint_rejected": true,
+      "elapsed_seconds": 0.44594045891426504
+    },
+    {
+      "hop": 3,
+      "arm": "FRESH_FEDAVG",
+      "clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "teacher_labels_in_pilot": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "teacher_labels_at_first_update": [
+        0,
+        8
+      ],
+      "updates": 18,
+      "exact_resume": true,
+      "optimizer_state_exact": true,
+      "incompatible_checkpoint_rejected": true,
+      "elapsed_seconds": 0.5287631249520928
+    }
+  ],
+  "deterministic_initialization": true,
+  "wrapper_matches_existing_fedavg_exactly": true,
+  "single_client_central_fedavg_one_step_exact": true,
+  "os_exclusive_ownership": true,
+  "estimated_optimization_seconds_conservative": 23188.12480168417,
+  "pilot_wall_seconds": 4.232693374855444,
+  "resource_rss_bytes": 606961664,
+  "source_hashes_verified": true,
+  "scope": "Small original-client subsets; no full-data fitting yet",
+  "test_groups": [
+    "six matched pilot/recovery cases",
+    "three cross-arm initialization checks",
+    "approved FedAvg wrapper equivalence",
+    "one-client central/FedAvg update equivalence",
+    "OS ownership exclusion"
+  ],
+  "bounded_regression_tests": 13,
+  "bounded_regression_failures": 0,
+  "detached_session_smoke": {
+    "pid": 19786,
+    "sid": 19786,
+    "pgid": 19786,
+    "stdin_isatty": false,
+    "status": "PASS",
+    "no_training": true
+  },
+  "estimated_total_wall_hours_including_allowance": 6.441145778245603
+}

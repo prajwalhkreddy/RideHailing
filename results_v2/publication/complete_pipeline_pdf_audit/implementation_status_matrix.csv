@@ -1,0 +1,33 @@
+module,classification,evidence,limitation
+TLC collection,PARTIALLY_IMPLEMENTED,source.parquet partitions verified; acquisition chain not fully established,Original download receipts not independently reproduced
+Cleaning and eligibility,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,70106=68845+1261,Invalid identity/grid fails; invalid civil/numeric rows audited
+Weather/calendar,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,committed forecast metadata,No initial observation rejects; no invented weather
+Spatial grid,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,142 IDs in every grid partition; geometry source static,Invalid edge/grid rejects
+Historical OD support,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,january_contexts.csv; 23818 triples/slot,Valid unseen OD/category fallback
+Base references,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,frozen contract and all passenger rows,Hash/config mismatch rejects
+Elasticity calibration,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,V2 contract inventory; C01 discrepancy,1.5<=km<75; abs(relative fare)>=.05; finite epsilon>0
+Conditional sampling,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,105 pools; recorded conditions,distance<1.5 or >75 older binned fallback; fail if no support
+Demand forecast,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,All32 metadata BASELINE; no CNN inference,"Reject wrong version,hash,grid,time or oracle metadata"
+DQN state,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,762176 states; final override avoids raw-ledger misinterpretation,finite/mask/range checks
+Mask/action,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,mask counts3/2/3/4/5/6,empty mask/nonfinite Q fails
+Acceptance,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,all68845 ceiling/acceptance rows verified,positive epsilon enforced; outside fare category raw
+Dispatch,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,17326assigned; C02,price/energy/reserve rejects; no duplicate assignment
+Movement/arrival,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,flow conservation and events; no full individual trajectories,EV reserve only mixed-fleet EVs; invalid arrival fails
+Charging,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,"2charging starts,0completion events; H03",non-EV no charging; empty station queue observed0
+EWMA,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,18176 rows independently reconciled,no fares holdmu/sigma;F decays;missingHholds
+Local routing learning,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,149312 gradient updates; not entire-memory mean update,once per slot;empty no update
+FedAvg,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,"32rounds,NONPRIVATE",no future examples; no raw preferences in uploads
+DQN learning,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,256updates; no training rerun,nonfinite gradients/weights fail
+Checkpoint/recovery,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,"32receipt bindings; saved recovery tests, not fresh replay",incompatible/partial artifacts rejected or recovered
+Frozen evaluation,IMPLEMENTED_NOT_EVALUATED,fixture validation only; not run in2episodes,guardwindow andmutations
+Research evidence,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,"32partitions,16pixel-exactPDFfigures,NOTconvergence",incomplete source blocksready
+Correctedtwoepisode,IMPLEMENTED_AND_VALIDATED,"32slots,allreceiptandnumericchecks",Boundedexecutiononly
+Fullcorrected50episode,IMPLEMENTED_NOT_EVALUATED,schedulerimplemented,Notlaunched
+FormalDP,NOT_IMPLEMENTED,activecontractNONPRIVATE,Existingprivacycodeisnotactiveguarantee
+CNNdownstreamintegrationexperiment,IMPLEMENTED_NOT_EVALUATED,interfaceexists;baselineactive,NoCNNvsbaselinepricingtrial
+Sensitivitycontinuousweather,METHODOLOGICAL_DECISION_PENDING,temperature/windabsentfromsampler,Noarbitrarythresholdapproved
+Masterorderingalignment,METHODOLOGICAL_DECISION_PENDING,routingafterslotrequests,H01
+EVpenetrationstudy,IMPLEMENTED_NOT_EVALUATED,mixedfleetfixtures10/20/30,actualrun10%only
+Chargingcyclevalidation,IMPLEMENTED_BUT_BOUNDED_EVIDENCE,2starts0completions,Noobservedcompletedchargingcycle
+Protectedfinalevaluation,IMPLEMENTED_NOT_EVALUATED,gatedfutureprotocol,March17–31notaccessed
+Publicationreadiness,PARTIALLY_IMPLEMENTED,boundedreportavailable,"Substantivedocumentcorrections,methodologygaps,controlsremain"

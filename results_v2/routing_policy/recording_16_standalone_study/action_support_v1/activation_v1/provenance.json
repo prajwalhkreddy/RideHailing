@@ -1,0 +1,40 @@
+{
+  "source_hashes": {
+    "src/routing_study/frozen_protocol.py": "62512a1f9df264c3d73703b117867af912dd20510581bc45066e1c24a17ddb06",
+    "src/routing_study/runner.py": "2c7523aa91fe4a4ae2b43e86255b386abb6912f86a2ddc634e7556c82b1d5e4a",
+    "src/routing_study/checkpoint.py": "5bb4d5b5f9a433eca16b3a984c99b4216edc0c045e2ed80469fa5a080892264f",
+    "src/routing_study/__init__.py": "df171968edb091d3876bad853befed32af2c0c0f60a10ed5d87fc03353a7a702",
+    "src/routing_study/core.py": "9752b0121ab5456244c2d5faa5d4801c0eb332796f54e1925a1621ede686931e",
+    "src/routing_study/action_support.py": "5a996cb60a849dd51b509f82fb8c69b4e5f82a9ff61980e368a6493be43f5a19",
+    "src/routing_study/learning.py": "696f507ad92ab8d6741e7b63c983ad7b04ed6a006e00e03eca7ca344cb934cde",
+    "scripts/recording16_routing_study.py": "abb5b4cb7b357a55f83292efc98147107822e078e0029bf77c91b60e18e3cc68",
+    "src/routing/operational_interface.py": "800b2826cf4b5e38ddca98106c9cd14050bf142589abf387671379a983be6e81"
+  },
+  "contract_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+  "bundle_sha256": "036e9891816dc2777985cd2f9ee5de21094315d8dbae23c4e6f64ac43b78146a",
+  "historical_results_modified": false,
+  "integrated_md3_modified": false,
+  "training_launched": false,
+  "numerical_source_reconciliation": {
+    "reason": "Exact source recomputation of cancellation residue, not clipping",
+    "timestamp": "2026-01-08T10:30Z",
+    "grid": 77,
+    "pickup_window_local": "2026-01-08 [02:30,05:30)",
+    "source_id": "1:2809259",
+    "source_pickup_local": "2026-01-08T04:32:38",
+    "source_dropoff_local": "2026-01-08T05:16:23",
+    "eligible_count": 1,
+    "original_fare_usd": 0.0,
+    "old_statistics": [
+      -2.842170943040401e-14,
+      0.0
+    ],
+    "recomputed_mean_sd": [
+      0.0,
+      0.0
+    ],
+    "original_bundle_sha256": "eb5fa59bd42be69063b45395b6e0617672a3a2fd1565d72791300cb6bd509799",
+    "new_bundle_sha256": "036e9891816dc2777985cd2f9ee5de21094315d8dbae23c4e6f64ac43b78146a",
+    "historical_bundle_preserved": true
+  }
+}

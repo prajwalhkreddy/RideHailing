@@ -1,0 +1,294 @@
+0: IMPLEMENTATION ROADMAPRouting Policy Network Training, Federated Averaging,Differential Privacy and Vehicle Utility Evaluation
+1: Consolidated from AudioCutter Standard recording 16.pdf and AudioCutter Standard recording 16(2).pdf
+2: 1. Purpose and scope
+3: This document converts the two meeting recordings into an implementation-oriented plan. The immediate objective is to isolate and validate the driver repositioning/routing policy network before integrating it with the pricing DQN, dispatch algorithm, waiting-time utility and EV-charging utility. The meeting repeatedly emphasizes a step-by-step implementation so that the contribution and failure point of each module can be identified.
+4: First validate routing using NYC-derived dispatch-price statistics and the price-related utility U¹ only.
+5: Compare one-hop, two-hop and three-hop neighbourhood information.
+6: Establish a baseline using federated averaging (FedAvg), then repeat with differential-privacy-based training.
+7: Evaluate both learning convergence and the price satisfaction/utility achieved by vehicles.
+8: Only after the routing module is understood should it be integrated with pricing/dispatch and the additional utilities.
+9: 2. Decisions and assumptions from the meetings
+10: Area
+11: Meeting decision / initial assumption
+12: Initial experiment
+13: Routing/policy-network training alone; use NYC dataset information directly.
+14: Utilities
+15: Use only the first price-related utility U¹. Exclude waiting-time utility U² and EV-charging utility U³ initially.
+16: Dispatch
+17: Assume dispatch prices are available and all dispatches are assigned for the simplified routing experiment. Do not implement dispatching in this first experiment.
+18: Vehicle status
+19: Initially do not model busy, charging, queueing or dispatch status. Vehicles are treated as available to generate routing experiences.
+20: Neighbourhood study
+21: Run separate experiments using one-hop, two-hop and three-hop price-statistic information.
+22: Action
+23: The chosen action is always a relative one-hop neighbour index (1–9), even when the best utility destination is two or three hops away.
+24: Policy sharing
+25: Train one common policy network across all grids.
+26: Training length
+27: Two episodes / 32 slot rounds are insufficient. Repeat training for a much larger number of rounds; the professor suggested at least about 100–150 rounds to observe a trend.
+28: Replay buffer
+29: Example batch size is 64. Learning starts only after at least 64 experiences have been collected.
+30: Input preparation
+31: Normalize state features to [0,1]. Quantization is optional and should be attempted only if normalized continuous inputs train too slowly.
+32: EV assumption
+33: Use zero EV penetration in the initial routing-only experiment; therefore U³ is absent.
+35: 3. Experiment A — Routing policy with price utility only
+36: 3.1 Inputs and outputs
+37: Component
+38: Input
+39: Output
+40: Grid price statistics
+41: Per-grid/per-time-slot dispatch-price observations or prepared price statistics
+42: Moving average (mean) and standard deviation for each relevant grid
+43: Neighbourhood state builder
+44: Current grid and price statistics for the current grid plus its one-hop neighbours
+45: 18-dimensional state: 9 grids × 2 price statistics
+46: Price utility evaluator
+47: Mean and standard deviation of dispatch prices; vehicle minimum acceptable price Pᵢmin as defined in the model
+48: U¹ for each candidate grid
+49: Destination/action selector
+50: Utilities of candidate destinations and their relative positions
+51: Relative one-hop action index 1–9
+52: Policy network
+53: Normalized state vector
+54: Policy output over the nine relative actions; for this simplified experiment, use the selected maximum-utility action as the training target/action as discussed
+55: Experience/replay buffer
+56: State, selected action and corresponding learning information used by the implemented policy-training method
+57: Stored samples; training begins after buffer reaches batch size
+59: 3.2 Price statistics
+60: For each grid and time slot, prepare the dispatch-price mean/moving average and the dispatch-price standard deviation. The professor specifically asks that the moving average adaptation be observed. The input is the mean price statistic and the standard deviation statistic; do not substitute variance without checking consistency with the existing model.
+61: The standard deviation must be represented as a non-negative absolute value. The transcript refers to the absolute-value notation already present in the grid-statistics formula.
+62: 3.3 State representation
+63: For one-hop information, include the current grid and its eight surrounding positions, giving nine relative grid positions in total. For every position, provide two features: price mean/moving average and price standard deviation.
+64: State dimension = 9 × 2 = 18 features.
+65: Use a consistent relative grid ordering (the meeting refers to a clockwise relative indexing convention). Do not feed absolute NYC grid IDs as the action labels; map each candidate to its relative index.
+66: 3.4 Action representation and multi-hop logic
+67: The action space remains nine relative choices: the current grid plus its eight one-hop surrounding positions. The action is not changed when two-hop or three-hop information is used.
+68: Experiment
+69: Candidate destinations whose U¹ is evaluated
+70: Action stored
+71: One-hop
+72: The current grid and its one-hop neighbours (9 candidates)
+73: Index 1–9 of the best candidate
+74: Two-hop
+75: Candidates in the expanded two-hop neighbourhood (the transcript gives approximately 18 utilities as an example; actual count depends on grid topology)
+76: First one-hop neighbour on the path toward the selected two-hop destination
+77: Three-hop
+78: Candidates in the expanded three-hop neighbourhood (approximately 27 as an illustrative count; actual count depends on topology)
+79: First one-hop neighbour on the path toward the selected three-hop destination
+81: Important: if the best-utility destination is two or three hops away, identify the first one-hop neighbour that moves the vehicle along a path toward that destination. Store that first-hop relative index as the action. Apply the same rule to all grids.
+82: 3.5 Utility calculation
+83: The routing-only stage evaluates only U¹, the price-related driver utility. For each candidate grid, calculate U¹ using the price-statistics/driver-price-preference equation already defined in the research model. Select the candidate with the maximum U¹. The meeting does not restate the full mathematical formula in these recordings; retain the exact U¹ equation from the approved model rather than inventing or changing it here.
+84: For candidate set Gₖ at hop setting k:
+85: g* = arg max over g ∈ Gₖ of U¹(g)
+86: Then map g* to the first one-hop neighbour on the path from the current grid and store that neighbour's relative index as the action.
+87: 4. Vehicle experiences and replay-buffer timing
+88: In this isolated experiment, do not remove vehicles from the experience-generation process because of dispatching, busy status, charging or queueing. If the simulated fleet contains 1,000 vehicles, the meeting's simplified assumption is that 1,000 vehicle experiences are generated in each slot. Vehicles may start in different grids according to the defined initial distribution.
+89: This is deliberately an idealized routing-only setup. Once dispatching is integrated, the number of available vehicles and experiences can vary from slot to slot because vehicles may be dispatched and later arrive.
+90: Parameter/example
+91: Interpretation
+92: Slots per episode
+93: 16 selected slots per episode, as described in the meeting; a full day has 48 slots.
+94: Replay batch size
+95: 64 samples in the example.
+96: Buffer warm-up
+97: If only one experience were generated per slot, 64 samples would require four 16-slot episodes. With many vehicle experiences per slot, the buffer fills sooner.
+98: Training duration
+99: The professor asks for a much larger number of repeated training rounds, suggesting roughly 100–150 or more to see a stable trend.
+100: Illustrative slot count
+101: 100 episodes × 16 slots = 1,600 slot rounds. This is not automatically equal to 1,600 optimizer updates; actual update count depends on the implementation's update schedule and experiences per slot.
+103: Implementation check: log the replay-buffer size, number of experiences collected per slot, first training step, and number of optimizer updates. This avoids confusing episodes, slot rounds, vehicle experiences and gradient updates.
+104: 5. Input normalization and optional quantization
+105: 5.1 Normalization — required first
+106: Normalize every state feature using its corresponding fixed maximum so that the network receives values between 0 and 1. The maximum used for a feature should remain consistent throughout the experiment. For price mean, the meeting suggests using the maximum relevant dispatch price from the considered price action/range. Normalize the price standard deviation separately using its own maximum.
+107: Generic normalization: x_norm = x / x_max, where x_max is the fixed maximum for that feature.
+108: Fit/define the normalization bounds using the training data or the fixed model-wide limits, then keep those same bounds for test data. Do not recompute maxima independently on the test set.
+109: The action labels are relative indices 1 through 9. The professor also suggests that an action index may be divided by 9 if a numeric normalized action representation is required.
+110: 5.2 Quantization — optional speed-up
+111: If normalized continuous values still make training slow, divide the observed range into a small number of intervals, for example 4 or 8 bins. Determine which interval contains each price statistic and replace the continuous value with that interval's midpoint. The midpoint can then be normalized to [0,1].
+112: Benefit: reduces the number of distinct input values and makes the effective state representation more compact.
+113: Cost: introduces approximation and may reduce accuracy.
+114: If normalization alone converges adequately, do not add quantization.
+115: If quantization is needed, compare different bin counts; more intervals preserve more detail but reduce the compression benefit.
+116: 6. Policy-network training and convergence analysis
+117: The recordings refer to the policy network's nine possible outputs and a softmax policy in the broader architecture. However, for the immediate simplified analysis, the professor says not to focus on the sampling step. Compute the candidate utilities, identify the maximum-utility choice, and record the corresponding relative action. Keep the implemented network's exact loss definition consistent with the approved architecture; the recordings refer to the loss/cross-entropy-style training curve but do not restate a complete loss equation.
+118: 6.1 Required neighbourhood comparison
+119: Train/evaluate the routing policy with one-hop price-statistic information.
+120: Repeat with two-hop price-statistic information.
+121: Repeat with three-hop price-statistic information.
+122: Use the same dataset split, comparable training settings and evaluation procedure so that the neighbourhood setting is the main changed variable.
+123: Plot the mean loss per episode, or loss per training step. The professor allows either x-axis choice.
+124: The requested convergence figure should contain three curves, with legends identifying one-hop, two-hop and three-hop neighbour information. The y-axis is the training loss; the x-axis is episodes or training steps.
+125: 7. Federated learning and differential privacy experiments
+126: 7.1 Stage 1 — FedAvg only
+127: First establish that the routing policy learns under pure federated averaging, as described in the paper. Run the one-hop, two-hop and three-hop neighbourhood experiments and compare their convergence.
+128: 7.2 Stage 2 — differential-privacy-based training
+129: After FedAvg results demonstrate that the module is learning, repeat the same neighbourhood experiments with differential privacy introduced. Compare the resulting convergence against the non-private FedAvg baseline. The recordings anticipate that privacy/robustness protection may slightly reduce vehicle satisfaction; this is a hypothesis to test, not a result to assume.
+130: Experiment family
+131: Required convergence plot
+132: FedAvg
+133: One plot with three curves: one-hop, two-hop and three-hop.
+134: FedAvg + differential privacy
+135: A second plot with three curves: one-hop, two-hop and three-hop.
+137: Record the privacy budget/settings used for each private run. The meeting mentions varying the differential-privacy budget later to identify a suitable operating point, but does not specify numerical privacy-budget values.
+138: 8. Vehicle price preference and utility evaluation
+139: Convergence loss alone is not sufficient. The professor also wants to know whether vehicles move toward grids whose price statistics better match their own minimum-price preference Pᵢmin. The immediate question is whether the repositioning decisions help vehicles reach locations where their price-related utility is higher. This stage does not measure successful ride dispatches; dispatching is not yet implemented.
+140: 8.1 Price-preference settings
+141: The recording proposes testing Pᵢmin values as multiples of the base price, including 0.25, 0.5, 0.75, 1.0, 1.25 and 1.5 times P_base. Treat these as candidate experimental settings mentioned in the meeting, and confirm that they are compatible with the feasible price range already established in the elasticity/pricing work.
+142: 8.2 Homogeneous and heterogeneous fleets
+143: Fleet case
+144: Definition / examples from the meeting
+145: Homogeneous
+146: All vehicles have the same price preference. Test a low preference, a preference near the mean/base level, and a higher preference in separate runs.
+147: Heterogeneous
+148: Vehicles have different price preferences. Illustrative fleet mixes include 50% / 25% / 25% across three preference groups, or 70% low-preference and 25% high-preference vehicles (the example leaves the remaining share unspecified; define it explicitly before running).
+150: For each fleet composition, evaluate the system under FedAvg and under the privacy-enabled setting. The key question is how the preference distribution changes the utilities achieved by the vehicles.
+151: 8.3 Test split and frozen-policy evaluation
+152: The professor gives an illustrative temporal split: use approximately 80 days for training and the last 10 days for testing in a three-month dataset.
+153: The professor also describes an 80% training / 20% testing split. Choose and document one precise split that matches the actual dataset and preserves chronological order where possible.
+154: Keep training and test price distributions comparable; the recording explicitly warns that materially different distributions can distort the comparison.
+155: After training, freeze the policy. Do not update its parameters during test episodes.
+156: Run test episodes using the frozen policy and calculate mean vehicle utility and the distribution of achieved utility/satisfaction.
+157: The evaluation asks whether vehicles move toward grids they prefer; it does not claim that those vehicles receive rides or are successfully dispatched.
+158: 8.4 Utility and satisfaction outputs
+159: Mean U¹ across vehicles, reported separately for each price-preference group.
+160: Percentage of vehicles reaching utility/satisfaction bands such as 25%, 50%, 75% and 100%.
+161: Comparison across low, medium and high Pᵢmin settings.
+162: Comparison between homogeneous and heterogeneous fleet compositions.
+163: Comparison between FedAvg and FedAvg + differential privacy.
+164: The meeting asks for the percentage of vehicles achieving specified portions of the utility function, but does not provide a formal normalization equation for converting raw U¹ into those percentage bands. Define that mapping explicitly in the implementation and document it; do not silently treat raw utility as a percentage unless its range and normalization justify that interpretation.
+165: 9. Required graphs and result presentation
+166: Figure / graph
+167: Content
+168: When to prepare
+169: 1. FedAvg convergence
+170: One plot; three loss curves for one-hop, two-hop and three-hop information.
+171: Initial routing-only experiments
+172: 2. Differential-privacy convergence
+173: One plot; three loss curves for one-hop, two-hop and three-hop information.
+174: After FedAvg works
+175: 3. Vehicle price-utility comparison
+176: Mean vehicle price utility across proposed method and relevant baselines/settings.
+177: After utility evaluation is implemented
+178: 4. Vehicle satisfaction distribution
+179: Percentage of vehicles in utility bands (e.g. 25%, 50%, 75%, 100%).
+180: After utility evaluation is implemented
+181: 5. Additional utility plots
+182: Separate graph for each utility function because their y-axis meanings/scales differ.
+183: After U¹, U² and U³ are integrated
+184: 6. Request acceptance
+185: Percentage of requests accepted; also report mean number of requests generated in the simulation.
+186: After passenger acceptance/dispatch integration
+187: 7. Sensitivity: fleet size
+188: Effect of changing the number of vehicles.
+189: Integrated system experiments
+190: 8. Sensitivity: EV penetration
+191: Effect of changing the percentage of EVs in the fleet.
+192: After charging/EV module integration
+193: 9. Sensitivity: passenger price sensitivity
+194: Effect of changing passenger price-sensitivity values; meeting suggests testing original NYC-derived values and inflated values such as +10%, +25% or +50%.
+195: After passenger pricing/acceptance integration
+197: 10. Ablation studies and baselines
+198: Ablation studies are needed to demonstrate the contribution of each module and explain why the complete method performs as it does. The reviewer should be able to see what changes when routing or pricing information is removed.
+199: Comparison case
+200: What is removed or replaced
+201: Question answered
+202: Proposed complete method
+203: Routing and pricing components both present; include privacy/robustness configuration as specified.
+204: How does the full proposed approach perform?
+205: Proposed method without privacy/robustness
+206: Remove the privacy/robustness mechanism.
+207: What is the performance cost/benefit of privacy and robustness?
+208: Greedy routing baseline
+209: Replace learned routing with moving to the locally/highest-utility option.
+210: What does the learned routing policy contribute?
+211: DQN without routing information
+212: Do not provide the routing information to the pricing DQN.
+213: Does routing information improve pricing decisions?
+214: Pricing baseline with proposed routing
+215: Use a simple/existing pricing policy while retaining the proposed routing method.
+216: What is the contribution of the proposed routing component when pricing is held to a baseline?
+217: Pricing-only / routing-only variants
+218: Remove one of the two interacting modules at a time.
+219: Do pricing and routing complement each other?
+221: For each baseline, report separate utility measures rather than combining different utility functions on one y-axis. The meeting suggests multiple bars for each case and separate graphs where utility scales differ.
+222: 11. Integration sequence after routing-only validation
+223: Complete the price-statistics-only routing experiment using U¹ and one-hop, two-hop and three-hop information.
+224: Verify convergence with FedAvg.
+225: Repeat the convergence experiments using differential privacy and compare the results.
+226: Evaluate vehicle-level U¹ and satisfaction under homogeneous and heterogeneous price preferences.
+227: Check whether the NYC dataset contains usable trip travel-time information. If suitable, plan how travel time can be included in later routing/charging experiments.
+228: Introduce the dispatch algorithm when integrating the routing policy with the pricing DQN.
+229: When dispatching/waiting-time dynamics are present, introduce the waiting-time utility U². The recording suggests initializing waiting time with a value (possibly random) and allowing it to evolve/converge through simulation; the exact initialization distribution must be chosen and documented by the implementation.
+230: Run full-system ablations, acceptance analysis and sensitivity analyses after the integrated system is functional.
+231: 12. Practical implementation checklist
+232: ☐ Confirm the grid-neighbour mapping and the relative clockwise action indexing (1–9).
+233: ☐ Prepare per-grid, per-slot dispatch-price mean/moving average and standard deviation.
+234: ☐ Verify the price-statistics formula and ensure standard deviation is non-negative.
+235: ☐ Build the one-hop 18-feature state vector (9 positions × 2 statistics).
+236: ☐ Implement fixed [0,1] normalization for each feature and save the scaling bounds.
+237: ☐ Implement U¹ exactly as defined in the approved research model.
+238: ☐ Implement one-hop destination utility calculation and relative action selection.
+239: ☐ Extend candidate utility evaluation to two-hop and three-hop destinations while retaining a one-hop action.
+240: ☐ Use one shared policy network across all grids, as agreed in the meeting.
+241: ☐ Set up vehicle initial-location distribution and routing-only experience generation.
+242: ☐ Log experiences per slot, replay-buffer occupancy, warm-up point and optimizer-update count.
+243: ☐ Train long enough to observe a trend (meeting suggestion: around 100–150 or more repeated rounds).
+244: ☐ Generate the FedAvg convergence plot with three neighbourhood curves.
+245: ☐ Repeat using differential privacy and generate the second convergence plot.
+246: ☐ Freeze the trained model for testing; do not update during test episodes.
+247: ☐ Evaluate homogeneous and heterogeneous Pᵢmin populations.
+248: ☐ Report mean U¹ and percentages in defined utility/satisfaction bands.
+249: ☐ Compare FedAvg and privacy-enabled outcomes.
+250: 13. Recommended experiment log fields
+251: Log category
+252: Fields to save
+253: Run configuration
+254: Run ID, dataset period, train/test dates, random seed, hop setting, FedAvg/DP mode, privacy parameters
+255: Training
+256: Episode, slot, replay-buffer size, experiences generated, optimizer updates, loss, learning rate, batch size
+257: State/action
+258: Current grid, 18 normalized features, candidate utilities, selected destination, first-hop relative action
+259: Vehicle profile
+260: Vehicle ID (internal simulation identifier), Pᵢmin group/value, initial grid, current grid
+261: Utility evaluation
+262: U¹ per vehicle, mean U¹, utility band, satisfaction percentage by preference group
+263: Later integrated modules
+264: Dispatch status, waiting time/U², EV status/penetration/U³, passenger acceptance and request counts
+266: 14. Important interpretation notes and items to confirm
+267: The two recordings are focused on staged routing-policy training and its evaluation. They do not provide every implementation hyperparameter.
+268: The exact U¹ equation, neural-network layer sizes, optimizer, learning rate, discount factor, target-network update rule and precise loss equation are not specified in these transcripts. Use the values already fixed in the approved model/code or confirm them with the supervisor.
+269: The approximate two-hop/three-hop candidate counts are illustrative; calculate the actual reachable grid set from the implemented neighbourhood topology.
+270: The example heterogeneous fleet mix of 70% low and 25% high leaves 5% unspecified. Do not run that case until the remaining share is assigned.
+271: The suggested Pᵢmin multipliers are candidate settings from the meeting. Verify they lie within the feasible price range determined by the separate elasticity/pricing analysis.
+272: The meeting discusses both a temporal 80-day/10-day example and an 80/20 split. Select one consistent, leakage-free split and state it in the experiment configuration.
+273: The recordings mention a softmax policy output in the broader design but also narrow the immediate exercise to selecting/storing the maximum-utility action. Keep the implementation aligned with the intended policy-learning method and clarify any discrepancy before finalizing the training target.
+274: A random initial waiting time is suggested only as a possible later initialization when U² is introduced; no distribution or numerical range is specified.
+275: The expected reduction in satisfaction under differential privacy is a hypothesis to evaluate, not a guaranteed outcome.
+276: 15. Immediate priority order for implementation
+277: Priority
+278: Task
+279: Expected output
+280: 1
+281: Build price-statistics input and 18-dimensional one-hop state.
+282: Validated state arrays and normalization report.
+283: 2
+284: Implement U¹ and one-hop action selection.
+285: Per-grid candidate utilities and relative action labels.
+286: 3
+287: Extend utility evaluation to two-hop and three-hop candidate sets.
+288: Three comparable routing configurations.
+289: 4
+290: Implement experience collection, replay buffer and long-run FedAvg training.
+291: Loss logs and FedAvg convergence figure.
+292: 5
+293: Add differential privacy and repeat training.
+294: Privacy-enabled convergence figure and configuration details.
+295: 6
+296: Run frozen-policy tests with homogeneous/heterogeneous vehicle price preferences.
+297: Mean U¹ and satisfaction distribution results.
+298: 7
+299: Prepare ablations and integrated-system plan.
+300: Baseline comparison design and staged integration checklist.
+302: 16. Source coverage
+303: This implementation document consolidates both supplied transcripts: AudioCutter Standard recording 16.pdf (9 pages) and AudioCutter Standard recording 16(2).pdf (6 pages). The first recording primarily details the routing-only setup, state/action construction, experience generation, normalization and hop logic. The second recording develops the staged FedAvg/DP experiments, vehicle price-preference evaluation, test protocol, ablations, result plots and later integration/sensitivity studies.

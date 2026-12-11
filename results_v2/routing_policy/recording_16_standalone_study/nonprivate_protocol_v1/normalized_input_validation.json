@@ -1,0 +1,24 @@
+{
+  "bounds": [
+    500.0,
+    362.945157
+  ],
+  "train_only_reference_maxima": [
+    499.99999999999994,
+    362.94515722841044
+  ],
+  "full_period_exceedances": [
+    0,
+    1
+  ],
+  "execution_window_exceedances": [
+    0,
+    0
+  ],
+  "explicit_flagged_rows": "normalization_exceedances.csv",
+  "normalized_sd_max_all": 1.000000000629325,
+  "evaluated_rows": 115872,
+  "refit": false,
+  "clipping": false,
+  "fit_provenance": "Jan1-Feb15 previously proposed training/statistic-fit interval; rounding of SD creates single flagged row outside executed windows"
+}

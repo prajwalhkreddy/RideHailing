@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "identity": "a013d86226a56600918052e22f1633adf4d75902a6c12b6b3fc31c8bc43bc399",
+  "new_arms": 6,
+  "exact_updates": 774000,
+  "exact_presentations": 49536000,
+  "no_protected_labels": true,
+  "artifacts": {
+    "training_comparison.csv": "b6a09817fe1d28488175885d5b91f3e6b2bb8f11005176db4bbe55c44dd242a4",
+    "confusion_matrices.csv": "85b30cdcb2079f5a6ef53d2f5f0aa964821f3af114edb56d95c905d74e01c5ff",
+    "classwise_gradients.csv": "81fc4fde83e364e40ab196e4ba13deecab76e39c645865866572a69d5efb4b30",
+    "classwise_metrics.csv": "a293bf9d92f614a6209f038f967fd84a866878c8357b6ec8e506885fc17b084b",
+    "optimization_diagnostics.csv": "9c2939624ac24779deae021a9948d833daf6163756b60ca59c3425b45232bb97",
+    "budget_accounting.csv": "84d06051858a15840f7a85ec84f01d4fbf22ef615424a2466dea5ac6ea618c87",
+    "figures/loss_vs_optimizer_updates.png": "4ac19c553c68411e1a66c4cf64e42071d8abc3732dbe2fd1141b49150a23d786",
+    "figures/loss_vs_example_presentations.png": "bca02b6f9548de774cab27d656ac4d9b2de77b825735cf7be315c507fa29cf2a"
+  }
+}

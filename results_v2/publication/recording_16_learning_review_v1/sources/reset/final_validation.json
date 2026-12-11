@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE",
+  "identity": "f0dd2a16d085dd0ddd57e52d2934c9d0202aa2ea9c625ca8af40fb238ede6312",
+  "updates": 129000,
+  "rounds": 129,
+  "presentations": 8256000,
+  "committed_slot": 192,
+  "finite_metrics": true,
+  "confusions_reconciled": true,
+  "protected_labels_accessed": false,
+  "checkpoint": {
+    "file": "slot_0192.pkl.gz",
+    "sha256": "c4d238f059df39d6d2ae4edd4e9974a3aed07517eef6367bfaf97690db4c0ea0",
+    "identity": "f0dd2a16d085dd0ddd57e52d2934c9d0202aa2ea9c625ca8af40fb238ede6312",
+    "slot": 192
+  },
+  "artifacts": {
+    "README.md": "7d78a27524d223a86d2dd8ab30d15ac9ed1ac7c5b99fec7244163e50f3676560",
+    "training_comparison.csv": "f4a99a0bba644b00d45f80d61291fc80eb4c604f1649106a23bbe06428dd1add",
+    "frozen_evaluation_comparison.csv": "9b8331b3c926db463bfbfa14379a68734b6da092a9ae0f5378515a00283083fd",
+    "classwise_metrics.csv": "82db3fed44e8c5262dd8f998fea2de96ef949ef04c9409e218d915ea93459a9e",
+    "confusion_matrices.csv": "86601c3f8db410cae692df205932ac019b727de89aaad1e323ba10a7c6847f07",
+    "slot_metrics.csv": "8b6f7281d0c9cb5f02ac81734b4564fa93d1f2cfd1d4872a8115e9a8843789f1",
+    "training_predictions.npz": "bb433a02475e5f4e15a652f38966f7fe507309f198468fe8efbc3f7b8ac8bac3",
+    "loss_and_probability_figures/loss_and_probability.png": "47ac34e40a6a4aab054a627c10b18f21685b8fd1f6680915a6b7a7ae42b8c5b9",
+    "hop1_fedavg_adam_reset_per_broadcast_v1_development_logits.npz": "c9306ff84ada4a19848238eddade255649e6c4381b8893558b57d5258288e7cf"
+  }
+}

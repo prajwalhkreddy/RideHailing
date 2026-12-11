@@ -1,0 +1,16 @@
+{
+  "method": "x / training maximum, separate mean and SD scales repeated over relative positions",
+  "version": "RECORDING16_U1_HOP_STUDY_V1",
+  "training_fit_end_exclusive": "2026-02-16 05:00:00+00:00",
+  "evaluation_refit": false,
+  "quantization": false,
+  "missing": "zero-filled state with separate candidate-observation mask; mask is evidence, not appended input",
+  "zero_channel": "scale 1 if all observed training values zero; wholly unobserved channel fails",
+  "heldout_exceedance": "fail closed; no silent clipping/refit",
+  "full_training_bounds": null,
+  "bounded_fixture_bounds": [
+    175.62666666666667,
+    210.79050192074595
+  ],
+  "bounded_bounds_not_for_training": true
+}

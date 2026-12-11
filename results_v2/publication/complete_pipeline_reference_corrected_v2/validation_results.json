@@ -1,0 +1,27 @@
+{
+  "verdict": "APPROVED_AS_IMPLEMENTATION_REFERENCE_WITH_EXPLICIT_METHODOLOGY_LIMITATIONS",
+  "full_master_compliance": false,
+  "pages_rendered": 69,
+  "pages_visually_reviewed": 69,
+  "layout": "No clipping or formula corruption observed; all pages rendered; modified pages re-inspected after layout correction.",
+  "resolved_document_findings": 14,
+  "module_contracts": 22,
+  "equation_crosswalk_entries": 40,
+  "original_figures_embedded_pixel_exact": 16,
+  "tables": 10,
+  "relative_navigation_links": 13,
+  "module_source_and_test_paths_validated": 32,
+  "audit_artifacts_unchanged": true,
+  "bound_scientific_sources_unchanged": true,
+  "numerical_basis": "Original independent audit reconciliations preserved; displayed principal totals checked in final PDF. No new research results.",
+  "methodology_open": [
+    "Trip-level versus master-binned estimator",
+    "Routing sequence relative to passenger realization",
+    "Continuous-weather sensitivity alignment",
+    "Operational interpretation of realized passenger weather versus persistence assumption"
+  ],
+  "no_training_simulation_inference": true,
+  "protected_labels_accessed": false,
+  "independent_verification_scope": "Separate document verifier plus targeted source reading; not a second research replication or external reviewer.",
+  "pdf_sha256": "105cf948ef2784f1b3d50b57da284dea3dc264250988a02befd621d60da18455"
+}

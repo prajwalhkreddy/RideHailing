@@ -1,0 +1,30 @@
+{
+  "verdict": "NOT_APPROVED",
+  "severity_counts": {
+    "MEDIUM": 7,
+    "HIGH": 3,
+    "CRITICAL": 2,
+    "LOW": 2
+  },
+  "unique_discrepancies": 14,
+  "pdf_pages": 31,
+  "claims": 79,
+  "equation_entries": 40,
+  "figures": 16,
+  "tables": 40,
+  "modules": 22,
+  "source_partition_validation": "PASS",
+  "numeric_results": "PASS at displayed precision",
+  "figure_pixels": "16/16 exact",
+  "pdf_rendering": "All31pages rendered using macOSPDFKit; contact sheets visually inspected",
+  "tests": "No training/simulation/inference tests run. Existing bounded regression artifacts inspected; independent offline assertions passed.",
+  "coverage_limitation": "All31pages mapped to claim/equation/table registers; original acquisition/download completeness and exactmasterpagination not independently established. No claim of universal mastercompliance.",
+  "scientific_code_modified": false,
+  "protected_labels_accessed": false,
+  "training_or_simulation": false,
+  "sourcehash_mismatches": [],
+  "overview_relative_links_validated": 14,
+  "displayed_percentage_checks": 9,
+  "original_pdf_hash_unchanged": true,
+  "dispatch_feature_rounding_not_a_defect": true
+}

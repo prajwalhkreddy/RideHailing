@@ -1,0 +1,22 @@
+{
+  "version": "RECORDING16_NONPRIVATE_FIXED_INPUTS_V1",
+  "units": "USD",
+  "window": "pickup [t-180min,t); dropoff <=t; positive elapsed duration",
+  "prior": "All eligible same-origin-grid records since Jan1 with pickup<t and dropoff<=t; recomputed causally at each boundary",
+  "availability": "Event completion availability assumption, not verified publication latency",
+  "minimum_count": 1,
+  "sd": "population ddof0; singleton SD=0",
+  "fallback": "Use same-grid prior only when window unavailable; no citywide substitution",
+  "missing": "NaN; excluded from max-U1 candidate search; geometric mask separate; empty candidate set fails",
+  "normalization": [
+    500.0,
+    362.945157
+  ],
+  "quantization": false,
+  "rounding_exceedance": "Flag in full fit-period evidence; reject if an executed boundary exceeds bounds; no clip",
+  "no_dispatch": true,
+  "ev_count": 0,
+  "utilities": [
+    "U1"
+  ]
+}

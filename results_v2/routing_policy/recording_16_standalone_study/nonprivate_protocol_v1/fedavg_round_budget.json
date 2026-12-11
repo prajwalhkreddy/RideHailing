@@ -1,0 +1,23 @@
+{
+  "slot_round": "One chronological fleet collection boundary",
+  "episode": "16 slot rounds",
+  "vehicle_experience": "One valid state/private max-U1 label per driver per slot",
+  "local_update": "One latest64 masked-CE Adam step only after local memory>=64",
+  "fedavg_round": "One equal-participating-client aggregation after eligible updates",
+  "slots": 192,
+  "episodes": 12,
+  "local_batch": 64,
+  "maximum_fedavg_rounds": 129,
+  "maximum_updates_per_driver": 129,
+  "fleet": 1000,
+  "maximum_local_updates": 129000,
+  "automatic_extension": false,
+  "recorded": [
+    "local replay occupancy",
+    "participants",
+    "optimizer_updates",
+    "federation_round",
+    "mean_local_ce",
+    "total_experiences"
+  ]
+}

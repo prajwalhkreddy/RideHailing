@@ -1,0 +1,7 @@
+explanation,classification,evidence
+Training underfit,SUPPORTED,"Final global classifier does not discriminate movement labels even on its training states; balanced accuracy ≈11.15%. This diagnoses observed fitting failure, not a specific optimizer cause."
+Majority-STAY behavior,SUPPORTED,STAY is strictly highest-logit whenever evaluable in both populations; training accuracy closely tracks STAY prevalence.
+Distribution shift,PARTIALLY_SUPPORTED,"Teacher prevalence, price features, occupancy and time coverage shift; agreement falls on fixed development contexts even at 1× Pbase. Shift magnifies an already present training failure."
+Preference ambiguity,SUPPORTED,"Identical public inputs/masks have different optimal labels. Empirical ceilings remain 83–87%, far above achieved 10–15%; not the dominant limitation."
+Support-mask effects,PARTIALLY_SUPPORTED,"Explain the non-STAY predictions when STAY is unsupported, not universal STAY among supported alternatives."
+Implementation defects,NOT_SUPPORTED,"No defect demonstrated in restoration, feature ordering, masking or deterministic inference; this does not rule out every uninspected training mechanism."

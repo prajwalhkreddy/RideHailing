@@ -1,0 +1,879 @@
+[
+  {
+    "title": "Recording 16: learning review",
+    "subtitle": "NONPRIVATE academic progress and scientific decisions | Version 1",
+    "items": [
+      {
+        "kind": "paragraph",
+        "text": "The standalone routing implementation and matched experiments are complete. Useful federated decision learning has not been demonstrated: the original policies select STAY whenever it is evaluable, including on their training data. The completed Adam-state reset control does not recover movement-label discrimination. Differential-privacy training remains a scientific decision gate, not the next automatic execution step."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Evidence layer",
+          "Verified finding"
+        ],
+        "rows": [
+          [
+            "Implementation",
+            "Three 192-slot arms; 129 FedAvg rounds and 129,000 local updates per arm."
+          ],
+          [
+            "Original frozen behavior",
+            "623,971 / 624,000 decisions are STAY in each arm (99.9954%)."
+          ],
+          [
+            "Learnability control",
+            "Central training accuracy 83.32%, 91.60%, 89.81%; FedAvg approximately 65-67%."
+          ],
+          [
+            "Generalization",
+            "Central improves development agreement but has much worse corrected CE."
+          ],
+          [
+            "Adam reset",
+            "Exactly unchanged train and fixed-development confusion counts; small CE improvements only."
+          ],
+          [
+            "Numerical correction",
+            "Stable masked-logit CE replaces six invalid infinite central development summaries."
+          ]
+        ],
+        "caption": "Table 1. Decision-relevant evidence; different populations are identified on subsequent pages.",
+        "widths": [
+          0.24,
+          0.76
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Scientific interpretation: a tested protocol-level fitting failure is observed. Neither parameter averaging itself, private-preference ambiguity alone, nor persistent local Adam state has been established as the dominant cause. Decreasing local loss is insufficient evidence of convergence to a useful policy."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Decision requested: freeze the useful-learning criteria and one remaining optimizer-mechanism question before authorizing further fitting. Do not repeat Adam-reset trials without a new hypothesis. Before DP, also freeze the privacy unit, release boundary, accounting and numerical budget."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Scope: completed evidence only. This package performs table arithmetic, hash checks and document generation; no training, model inference, simulation, resampling or protected March-label access. Sources [S1-S7]; full precision is retained in companion CSVs."
+      }
+    ]
+  },
+  {
+    "title": "1. Architecture and population contracts",
+    "subtitle": "Implementation completion is separate from demonstrated policy quality",
+    "items": [
+      {
+        "kind": "paragraph",
+        "text": "Causal historical NYC price mean/deviation -> normalized public neighbourhood state -> private U1 teacher destination -> relative first-hop label -> local masked cross-entropy update -> equal-client FedAvg -> frozen nine-action policy. The isolated study uses U1 only, 1,000 available vehicles and zero EV penetration; it does not execute pricing DQN, dispatch, U2 waiting utility or U3 charging utility. [S1, S7]"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Observation radii use 18, 50 and 98 features respectively. Every network has 64-ReLU and 32-ReLU hidden layers and nine linear logits. Increasing observation radius never permits a two-hop or three-hop physical action. Geographic, causal-price and utility-evaluable support remain distinct; target and executed first-hop price support are both required."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Population",
+          "Period / size",
+          "Interpretation"
+        ],
+        "rows": [
+          [
+            "Original training",
+            "Jan 6-17; 192 slots; 192,000 rows/hop",
+            "1,000 homogeneous clients; Pmin/Pbase = 1."
+          ],
+          [
+            "Original frozen rollout",
+            "Feb 16-28; 624 slots; 624,000 decisions/hop",
+            "Policy-dependent occupancy; 50/25/25 preference mix."
+          ],
+          [
+            "Fixed development",
+            "Feb 16-28; 142 origins x 4 times x 13 days = 7,384",
+            "Common contexts, independent of rollout occupancy."
+          ],
+          [
+            "Fixed mixture",
+            "22,152 preference comparisons; weighted N = 7,384",
+            "0.5/1/1.5 Pbase, weights 0.50/0.25/0.25."
+          ],
+          [
+            "Fitting probe",
+            "500 saved training rows; 125 client IDs",
+            "Resubstitution diagnostic; not an independent holdout."
+          ]
+        ],
+        "caption": "Table 2. Population boundaries. Local times are New York; saved events retain UTC. [S2-S5]",
+        "widths": [
+          0.23,
+          0.37,
+          0.4
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The normalization is frozen, but its inherited offline fit extends through February 15 local time. It is not a prospective January-6-only preprocessing fit. Historical trip availability is a documented causal research assumption, not verified TLC publication latency. No new preprocessing fit is performed here."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Support identity: APPROVED_ACTION_SUPPORT_V1. Exact SHA-256: 46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08. All retained outputs use nine relative actions, ordered STAY, N, NE, E, SE, S, SW, W, NW."
+      }
+    ]
+  },
+  {
+    "title": "2. The original three-hop learning curves",
+    "subtitle": "Actual aggregation rounds, not collection slots",
+    "items": [
+      {
+        "kind": "figure",
+        "path": "figures/original_three_hop_fedavg_loss.png",
+        "caption": "Figure 1. Original published NONPRIVATE three-curve figure, copied byte-for-byte. Mean local training CE against actual FedAvg aggregation round; not full-population frozen CE. [S1]",
+        "height": 2.8
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Hop",
+          "Rounds",
+          "Updates",
+          "First CE",
+          "Last CE",
+          "Upward steps"
+        ],
+        "rows": [
+          [
+            "1",
+            "129",
+            "129,000",
+            "1.829196",
+            "1.121982",
+            "32/128"
+          ],
+          [
+            "2",
+            "129",
+            "129,000",
+            "1.857265",
+            "1.249528",
+            "42/128"
+          ],
+          [
+            "3",
+            "129",
+            "129,000",
+            "1.896449",
+            "1.192595",
+            "43/128"
+          ]
+        ],
+        "caption": "Table 3. Saved aggregation history reconciled with loss diagnostics. CE is in nats. [S1, S7]",
+        "widths": null
+      },
+      {
+        "kind": "paragraph",
+        "text": "Each arm collects 63 warm-up slots, then performs 129 active rounds with 1,000 participants per round. There are 129,000 client-round participations and 8,256,000 example presentations per arm. Each client contributes one update on its latest 64 chronological experiences; successive windows overlap by 63 examples."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Loss falls but remains variable. Last-20-round population SD is 0.05629 / 0.05546 / 0.05581, with negative slopes around 0.008-0.009 nats per round. These traces do not establish a stationary solution, repeatability across seeds, calibrated probabilities or useful frozen decisions. The terminal policy behavior provides stronger evidence against a useful-convergence claim."
+      }
+    ]
+  },
+  {
+    "title": "3. Frozen utility and physical decisions",
+    "subtitle": "Classification and modeled utility answer different questions",
+    "items": [
+      {
+        "kind": "figure",
+        "path": "figures/utility_regret.png",
+        "caption": "Figure 2. Original frozen rollout. Selected-target U1 is derived as maximum reachable U1 minus target regret; immediate achieved U1 is the actual first-hop utility. Both are dimensionless. [S1, S2]",
+        "height": 2.65
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Hop",
+          "Agreement %",
+          "Immediate U1",
+          "Target U1",
+          "Immediate regret",
+          "Target regret"
+        ],
+        "rows": [
+          [
+            "1",
+            "14.7851",
+            "0.750840",
+            "0.750840",
+            "0.167838",
+            "0.167838"
+          ],
+          [
+            "2",
+            "9.1976",
+            "0.749988",
+            "0.749992",
+            "0.167606",
+            "0.221162"
+          ],
+          [
+            "3",
+            "8.5120",
+            "0.751553",
+            "0.751558",
+            "0.167790",
+            "0.238801"
+          ]
+        ],
+        "caption": "Table 4. Identical 624,000-decision denominators; display rounding only.",
+        "widths": [
+          0.08,
+          0.18,
+          0.18,
+          0.18,
+          0.19,
+          0.19
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Hop 3 has the highest observed immediate mean U1 (0.751553), only 0.000713 above Hop 1; Hop 2 is slightly lower. No multi-seed uncertainty supports a superiority claim. Larger observation sets increase the available target maximum (0.918677, 0.971155, 0.990360) but do not translate into materially better immediate achieved utility."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Immediate regret = best supported one-hop U1 - achieved first-hop U1. Target regret = best reachable target U1 - best target U1 associated with the chosen action. The separately saved reachable-utility gap compares the reachable maximum with immediate U1. These comparators must not be interchanged."
+      },
+      {
+        "kind": "paragraph",
+        "text": "All arms make only 29 moves, in the first development slot where STAY is unsupported: Hop 1 E=29; Hop 2 NE=24, SE=5; Hop 3 N=5, NE=9, SE=15. Thereafter every arm stays. No invalid action or empty evaluable context is reported. More movement would not inherently mean better utility. U1 is a modeled price-tail utility, not observed driver satisfaction."
+      }
+    ]
+  },
+  {
+    "title": "4. STAY collapse is already present in training",
+    "subtitle": "Support scarcity and private ambiguity do not explain its scale",
+    "items": [
+      {
+        "kind": "figure",
+        "path": "figures/stay_dominance.png",
+        "caption": "Figure 3. Original training teachers contain substantial movement supervision. Predicted STAY differs across populations because support and occupancy differ. [S2, S3]",
+        "height": 2.05
+      },
+      {
+        "kind": "paragraph",
+        "text": "Training teacher STAY frequencies are 64.5177%, 66.9896% and 66.6677%; roughly one-third of labels are movement. Yet all 191,923 STAY-supported training rows per hop predict STAY. Balanced accuracy is approximately 11.15%, close to equal recall from recognizing only one of nine classes. Fixed development predicts STAY on 7,196 / 7,384 contexts (97.4540%)."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The saved logit audit shows a strictly positive STAY advantage wherever supported, not an argmax tie. Later rollout contexts all have evaluable movement choices; mask scarcity explains forced departures but not immobility. Feature order, restored weights and masks were checked in completed diagnoses without a confirmed defect."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Teacher ties still matter for interpreting agreement: 45,295 / 98,551 / 118,345 training rows have a selected STAY label tied with an equally optimal movement. The approved shortest-path tie rule is unchanged. Exact label disagreement need not imply utility loss."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Hop",
+          "Training inputs",
+          "Training ceiling",
+          "Mixed-development ceiling"
+        ],
+        "rows": [
+          [
+            "1",
+            "802",
+            "100%",
+            "83.3830%"
+          ],
+          [
+            "2",
+            "767",
+            "100%",
+            "85.6413%"
+          ],
+          [
+            "3",
+            "896",
+            "100%",
+            "86.5791%"
+          ]
+        ],
+        "caption": "Table 5. Empirical public-only agreement ceilings use exact float32 state bytes plus mask, and original population weights. [S3, S5]",
+        "widths": null
+      },
+      {
+        "kind": "paragraph",
+        "text": "The earlier 83-87% ceilings apply to mixed February contexts, not homogeneous January training. Central training accuracies exceeding those numbers are not a contradiction or evidence of private-feature leakage. The finite training groups have no conflicting labels; that does not establish a universal Bayes ceiling or guaranteed achievable network accuracy."
+      }
+    ]
+  },
+  {
+    "title": "5. Centralized fitting versus FedAvg",
+    "subtitle": "Matched examples do not mean matched optimization trajectories",
+    "items": [
+      {
+        "kind": "figure",
+        "path": "figures/fit_vs_development.png",
+        "caption": "Figure 4. Centralized training fits far more action labels. Development agreement improves but remains far below training. Each panel uses its own explicitly stated population. [S4, S6]",
+        "height": 2.6
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Hop",
+          "Central train %",
+          "FedAvg train %",
+          "Central dev %",
+          "FedAvg dev %"
+        ],
+        "rows": [
+          [
+            "1",
+            "83.3198",
+            "64.5349",
+            "47.8467",
+            "14.2335"
+          ],
+          [
+            "2",
+            "91.5958",
+            "67.0089",
+            "31.9204",
+            "9.8321"
+          ],
+          [
+            "3",
+            "89.8109",
+            "66.6781",
+            "27.4783",
+            "9.8998"
+          ]
+        ],
+        "caption": "Table 6. Development is the fixed homogeneous 1x Pbase context set, not the original rollout.",
+        "widths": null
+      },
+      {
+        "kind": "paragraph",
+        "text": "Within each hop, initial weights, seed 42, architecture, batch contents/order, labels, masks, Adam learning rate 0.001, 129,000 optimizer calls and 8,256,000 presentations match. Central makes 129,000 sequential updates using one Adam history. FedAvg makes 129 common-start rounds, one update per client followed by equal-client averaging; local Adam moments persist across rebases. Matching calls cannot equate global update cadence or optimizer trajectories."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Central training balanced accuracy is 64.85% / 80.64% / 78.29%, with non-STAY recall 62.85% / 78.60% / 76.42%. Fresh FedAvg reproduces the original majority-STAY metrics. This establishes avoidable fitting error under the tested federated protocol, not a proof that averaging is defective. No centralized-control utility rollout was executed; improved classification cannot be presented as improved realized vehicle utility."
+      }
+    ]
+  },
+  {
+    "title": "6. Cross-entropy correction and interpretation",
+    "subtitle": "A reporting defect, followed by valid evidence of confident errors",
+    "items": [
+      {
+        "kind": "paragraph",
+        "text": "The old reporting path applied -log(max(p_teacher, float64_tiny)) to float32 softmax probabilities. The floor rounded to float32 zero; underflowed teacher probabilities therefore produced infinity. Six central development summaries were invalid. Training already used stable masked logit-space sparse CE; this reporting fix did not alter its optimizer objective. [S5, S6]"
+      },
+      {
+        "kind": "paragraph",
+        "text": "MASKED_LOGIT_SPACE_CE_V1 computes CE_i = logsumexp(z_valid) - z_teacher, and the weighted mean is sum(w_i CE_i) / sum(w_i). It validates finite logits/losses and teacher-mask validity. Saved corrected evaluation covers 12 development populations with unchanged decision confusion counts and checkpoint weights. Infinity was not clipped or replaced with an arbitrary finite value."
+      },
+      {
+        "kind": "figure",
+        "path": "figures/corrected_ce.png",
+        "caption": "Figure 5. Corrected fixed homogeneous development CE, including high-loss tails. Central accuracy is better, but probability errors are much costlier. [S6]",
+        "height": 2.45
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Hop",
+          "Central mean",
+          "Central median",
+          "Central P99",
+          "FedAvg mean"
+        ],
+        "rows": [
+          [
+            "1",
+            "12.915660",
+            "1.758904",
+            "78.225669",
+            "2.470537"
+          ],
+          [
+            "2",
+            "15.832631",
+            "9.446402",
+            "99.241686",
+            "2.310531"
+          ],
+          [
+            "3",
+            "19.841030",
+            "14.445543",
+            "94.063869",
+            "2.318666"
+          ]
+        ],
+        "caption": "Table 7. All CE values are nats; exact metrics and mixed-population values accompany the report.",
+        "widths": null
+      },
+      {
+        "kind": "paragraph",
+        "text": "Central training CE (2.173911 / 0.873647 / 1.447237) worsens versus FedAvg for Hops 1 and 3 despite higher accuracy. The completed audit bounds their wrong-prediction mean CE below by 12.7212 / 13.8706 nats. Fewer, more confident errors can increase mean CE. These are aggregate bounds, not measured training tails. Central/fresh training per-example tails remain unavailable; finite historical aggregates are explicitly retained, not newly recomputed."
+      }
+    ]
+  },
+  {
+    "title": "7. Adam-state reset: a negative behavioral result",
+    "subtitle": "One controlled 1-hop experiment; no justified expansion from this result alone",
+    "items": [
+      {
+        "kind": "figure",
+        "path": "figures/adam_reset_negative.png",
+        "caption": "Figure 6. Resetting local Adam every broadcast changes probabilities slightly but not action outcomes. Training N=192,000; fixed development N=7,384. [S6]",
+        "height": 2.5
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Metric",
+          "Persistent original",
+          "Reset"
+        ],
+        "rows": [
+          [
+            "Train accuracy (%)",
+            "64.5349",
+            "64.5349"
+          ],
+          [
+            "Balanced accuracy (%)",
+            "11.1473",
+            "11.1473"
+          ],
+          [
+            "Non-STAY recall (%)",
+            "0.0484",
+            "0.0484"
+          ],
+          [
+            "Train CE (nats)",
+            "1.224228",
+            "1.220481"
+          ]
+        ],
+        "caption": "Table 8. Same 129-round / 129,000-update / 8,256,000-presentation budget.",
+        "widths": null
+      },
+      {
+        "kind": "paragraph",
+        "text": "Homogeneous development CE falls from 2.470537 to 2.442607; mixed development CE falls from 2.452081 to 2.423815. Train CE falls by 0.003748 nats. Training, homogeneous-development and mixture-development confusion matrices are exactly unchanged. There is no recovered movement discrimination. One seed and one hop limit generalization; reset is not a universal proof that optimizer-state history never matters."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The generated reset README nevertheless recommends 2/3-hop expansion. Source inspection finds strict > comparisons on balanced accuracy and non-STAY recall; CSV round-trip residuals of 5.55e-17 and 6.05e-17 satisfy them despite identical confusion counts. That recommendation is unsupported. This package records the discrepancy without editing the original README, runner or experiment. No Adam-reset repetition is recommended."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Mean global delta norms change from 0.033135 to 0.034929, and mean local delta norms from 0.043921 to 0.045796. These scalar changes do not establish harmful gradient cancellation. No teacher-probability underflow occurs in the new training evidence."
+      }
+    ]
+  },
+  {
+    "title": "8. Mechanisms: diagnosed versus unproven",
+    "subtitle": "Use the controls to narrow explanations, not to over-attribute failure",
+    "items": [
+      {
+        "kind": "table",
+        "headers": [
+          "Mechanism / issue",
+          "Evidence classification",
+          "Interpretation"
+        ],
+        "rows": [
+          [
+            "Training underfit",
+            "OBSERVED",
+            "Movement labels remain poorly fitted on original training rows."
+          ],
+          [
+            "Class imbalance / tie structure",
+            "OBSERVED",
+            "STAY majority and utility-equivalent teacher ties; contribution not isolated."
+          ],
+          [
+            "Private-preference ambiguity",
+            "CONFIRMED on mixed contexts",
+            "Absent on homogeneous saved training; cannot explain its collapse."
+          ],
+          [
+            "Development shift",
+            "OBSERVED",
+            "Prices, time range, preference mixture and occupancy differ; causal shares unknown."
+          ],
+          [
+            "Persistent local Adam state",
+            "TESTED; negative recovery",
+            "Reset does not change actions in this one-hop control."
+          ],
+          [
+            "Averaging cancellation",
+            "UNPROVEN",
+            "Only scalar norms, not per-round vector/moment alignment, are persisted."
+          ],
+          [
+            "Effective global update cadence",
+            "UNRESOLVED",
+            "129 federated broadcasts versus 129,000 sequential central steps."
+          ],
+          [
+            "CE reporting underflow",
+            "CONFIRMED; versioned correction",
+            "Stable-logit evaluation repairs numbers, not policy weights."
+          ]
+        ],
+        "caption": "Table 9. Mechanism inventory synthesized from completed controls. [S2-S6]",
+        "widths": [
+          0.29,
+          0.29,
+          0.42
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "FedAvg uses all 1,000 clients after warm-up, one newest-64 chronological batch per client, broadcast global weights, persistent per-client Adam and an equal-client parameter mean. The accumulation uses float64 before global float32 weights. Nonzero gradients are recorded; a universal zero-gradient explanation is unsupported."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Median round-global change divided by mean local change is 0.765 / 0.542 / 0.598. These values show incomplete alignment, not that averaging causes the failure. The central norm ratio spans 1,000 sequential updates and is not directly comparable."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The fixed 500-row resubstitution probes can include later saved examples during early reporting, but do not choose checkpoints or affect updates. Latest-64 windows repeatedly expose recent examples; terminal local loss and whole-population fit differ. This supports concern about nonuniform fitting, without proving catastrophic forgetting. The experiment stops at a fixed final slot, not an early-stopping optimum."
+      }
+    ]
+  },
+  {
+    "title": "9. Preferences, utility and remaining coverage",
+    "subtitle": "Population-level public predictions are not personalized optimal decisions",
+    "items": [
+      {
+        "kind": "table",
+        "headers": [
+          "Hop",
+          "Pmin / Pbase",
+          "Agreement %",
+          "Achieved U1",
+          "Immediate regret",
+          "Target regret"
+        ],
+        "rows": [
+          [
+            "1",
+            "0.5",
+            "15.7737",
+            "0.881628",
+            "0.091884",
+            "0.091884"
+          ],
+          [
+            "1",
+            "1.0",
+            "14.5128",
+            "0.733595",
+            "0.192021",
+            "0.192021"
+          ],
+          [
+            "1",
+            "1.5",
+            "13.0801",
+            "0.506507",
+            "0.295561",
+            "0.295561"
+          ],
+          [
+            "2",
+            "0.5",
+            "10.0574",
+            "0.880998",
+            "0.091794",
+            "0.113512"
+          ],
+          [
+            "2",
+            "1.0",
+            "8.9769",
+            "0.730899",
+            "0.192573",
+            "0.249471"
+          ],
+          [
+            "2",
+            "1.5",
+            "7.6987",
+            "0.507058",
+            "0.294264",
+            "0.408154"
+          ],
+          [
+            "3",
+            "0.5",
+            "9.5814",
+            "0.881733",
+            "0.091854",
+            "0.117134"
+          ],
+          [
+            "3",
+            "1.0",
+            "8.1147",
+            "0.732971",
+            "0.192645",
+            "0.262426"
+          ],
+          [
+            "3",
+            "1.5",
+            "6.7705",
+            "0.509776",
+            "0.294806",
+            "0.458511"
+          ]
+        ],
+        "caption": "Table 10. Original mixed rollout: low/medium/high groups contain 312,000 / 156,000 / 156,000 decisions per hop. [S1, S7]",
+        "widths": [
+          0.07,
+          0.17,
+          0.18,
+          0.18,
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "High-Pmin drivers have lower modeled achieved U1 and larger regret. This follows both the utility definition and observed choices; it is not evidence about their reported satisfaction. The unchanged 1x group still has only 14.51% / 8.98% / 8.11% action agreement in original rollouts, so preference mismatch alone is insufficient to explain poor generalization."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Six approved preference multipliers are 0.25, 0.50, 0.75, 1.00, 1.25 and 1.50. Static support checks cover all six, but learned-policy utility evidence exists only at 0.50, 1.00 and 1.50. No missing preference results are interpolated. Fixed homogeneous diagnostic contexts now exist; they are not matched homogeneous physical rollouts."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Public input contains price statistics, not private Pmin. Identical states/masks can require different teacher actions across private preferences. A common public policy cannot promise individual optimality. Ties further separate exact classification from utility; proposed future acceptance criteria should explicitly address this distinction."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Supported candidate fractions in original evaluation are 98.2987%, 98.5570%, 98.5625%. These are candidate coverage, not nine-action mask coverage. All 624,000 contexts per arm are evaluable, with zero omissions. The evidence does not justify expanding physical action reach or claiming that larger neighbourhoods improve useful learning."
+      }
+    ]
+  },
+  {
+    "title": "10. Recording 16 requirement completion",
+    "subtitle": "COMPLETE denotes evidence delivered, not scientific success",
+    "items": [
+      {
+        "kind": "table",
+        "headers": [
+          "ID",
+          "Requirement",
+          "Status",
+          "Evidence / gap"
+        ],
+        "rows": [
+          [
+            "R01",
+            "U1-only routing; nine relative first-hop actions",
+            "COMPLETE",
+            "18D/50D/98D, fixed support, NONPRIVATE completed"
+          ],
+          [
+            "R02",
+            "Three-curve FedAvg experiment",
+            "COMPLETE",
+            "129 actual rounds per hop; 129000 local updates"
+          ],
+          [
+            "R03",
+            "Useful convergence before DP",
+            "PARTIAL",
+            "Loss falls; STAY collapse persists; useful convergence not demonstrated"
+          ],
+          [
+            "R04",
+            "Price utility / regret comparison",
+            "COMPLETE",
+            "624000 decisions per arm; target and immediate utility separated"
+          ],
+          [
+            "R05",
+            "Satisfaction distribution",
+            "PENDING",
+            "U1 is modeled utility, not observed satisfaction; utility-band interpretation not frozen"
+          ],
+          [
+            "R06",
+            "Six price-preference levels",
+            "PARTIAL",
+            "Six support levels; learned-policy evaluation at only 0.5, 1.0, 1.5"
+          ],
+          [
+            "R07",
+            "Homogeneous vs heterogeneous experiment",
+            "PARTIAL",
+            "Homogeneous training and mixed evaluation; fixed 1x diagnostic exists, not matched trajectory campaign"
+          ],
+          [
+            "R08",
+            "CE numerical validity",
+            "COMPLETE",
+            "Versioned stable masked-logit evaluation; 12 finite dev populations"
+          ],
+          [
+            "R09",
+            "Optimizer mechanism isolation",
+            "PARTIAL",
+            "Central control and negative 1-hop Adam reset complete; dominant mechanism unresolved"
+          ],
+          [
+            "R10",
+            "DP matched neighbourhood comparison",
+            "PENDING",
+            "No private run; privacy budget and release decisions unset"
+          ],
+          [
+            "R11",
+            "Greedy / full-system ablations and U2/U3",
+            "PENDING",
+            "No matched closed-loop greedy baseline or pricing/dispatch/charging ablations"
+          ],
+          [
+            "R12",
+            "Causal inputs and frozen normalization",
+            "COMPLETE",
+            "Verified identities; inherited offline Feb15 fit is not prospective Jan6-only"
+          ]
+        ],
+        "caption": "Table 11. Recording 16 and 16(2) roadmap mapped to the completed evidence. Full machine-readable matrix accompanies the package.",
+        "widths": [
+          0.08,
+          0.26,
+          0.15,
+          0.51
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The roadmap requires useful FedAvg learning before a DP comparison. The three-curve deliverable is complete; this prerequisite remains unmet. No DP performance, privacy budget consumption or privacy-induced utility reduction has been observed. Quantization is optional in the roadmap and was not introduced by this consolidation."
+      }
+    ]
+  },
+  {
+    "title": "11. Decisions required before DP training",
+    "subtitle": "A decision package, not execution authorization",
+    "items": [
+      {
+        "kind": "paragraph",
+        "text": "D01 \u2014 Scientific gate before DP. Decide an explicit useful NONPRIVATE learning criterion across action agreement, non-STAY recall, stable development CE and achieved utility. Current collapse does not satisfy the roadmap intent. Freeze criteria and one diagnostic protocol, not a campaign."
+      },
+      {
+        "kind": "paragraph",
+        "text": "D02 \u2014 Next optimizer question. If further fitting is authorized, isolate one remaining mechanism: effective global-update cadence versus matched presentation count; predefine budgets and retained round-level update evidence. Do not repeat Adam reset without a new hypothesis. No learning-rate/local-step search authorized here."
+      },
+      {
+        "kind": "paragraph",
+        "text": "D03 \u2014 Population and preference target. Choose homogeneous/mixed training and evaluation, six-level coverage and tie-aware utility reporting; define offline versus prospective normalization lineage. Public state cannot resolve conflicting private labels."
+      },
+      {
+        "kind": "paragraph",
+        "text": "D04 \u2014 DP threat model and releases. Confirm driver-level replacement unit, trusted aggregator, fixed participation and composition across all arms/releases; restrict local memories, preferences and optimizer/RNG state. Proposed design only, not an executed privacy guarantee."
+      },
+      {
+        "kind": "paragraph",
+        "text": "D05 \u2014 DP numerical protocol and implementation. Freeze C, noise multiplier, epsilon, delta, accountant, total releases and budget stop. Approve secure noise and recovery/release handling. No numerical privacy parameters selected."
+      },
+      {
+        "kind": "paragraph",
+        "text": "D06 \u2014 Evaluation / satisfaction releases. Decide public versus private evaluation statistics and any additional privacy treatment; freeze modeled satisfaction bands and matched baselines. Utility is not observed subjective satisfaction."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Existing privacy notes describe a proposed trusted central aggregator, driver-level replacement sensitivity, clipping before equal-client averaging and composition across releases. They explicitly leave C, noise multiplier, epsilon and delta unresolved. Secure noise and private diagnostic/checkpoint release policy also remain unresolved. Seeded research noise is not an approved secure privacy implementation. [S7]"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Recommended next single task: freeze a bounded NONPRIVATE optimization decision protocol addressing effective global-update cadence, with a single controlled question, predefined fit/development/utility criteria and explicit update-vector diagnostics if needed. This is a recommendation for approval, not a newly selected hyperparameter or authorized run. DP and integrated MD3 training should not start from this package."
+      }
+    ]
+  },
+  {
+    "title": "12. Evidence, numerical validity and limitations",
+    "subtitle": "Reproducible consolidation with preserved historical evidence",
+    "items": [
+      {
+        "kind": "paragraph",
+        "text": "Verification: 75 published artifact SHA-256 checks pass, including all seven original comparison artifacts, corrected development outputs and final reset evidence. The package binds 107 source files, retains original CSV precision, and independently reconciles actual rounds, budgets and reset confusion counts. Source hashes are checked again after document generation. No raw March data or model objects are opened."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Source ID",
+          "Authoritative evidence"
+        ],
+        "rows": [
+          [
+            "S1",
+            "Original comparison: action_support_v1/activation_v1/comparison_campaign_v1/comparison/"
+          ],
+          [
+            "S2",
+            "stay_dominance_diagnosis_v1/"
+          ],
+          [
+            "S3",
+            "frozen_generalization_diagnosis_v1/"
+          ],
+          [
+            "S4",
+            "optimization_isolation_v1/"
+          ],
+          [
+            "S5",
+            "optimization_result_audit_v1/"
+          ],
+          [
+            "S6",
+            "fedavg_optimizer_state_isolation_v1/ and corrected_evaluation_v1/"
+          ],
+          [
+            "S7",
+            "Prior NONPRIVATE review, consolidated Recording 16 roadmap and dp_protocol_decisions.md"
+          ]
+        ],
+        "caption": "Table 12. Sources S1-S6 are relative to results_v2/routing_policy/recording_16_standalone_study/. Exact paths and hashes are in evidence_provenance_manifest.json.",
+        "widths": [
+          0.16,
+          0.84
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Validation receipts have different meanings. Original completion certifies artifacts and execution; it did not catch infinite central CE. The later audit explicitly failed that numerical gate, and the completed versioned correction now supplies valid development CE. Historical finite training means are retained with their evidence limitation; missing per-example central/fresh training tails are not fabricated."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Uncertainty: one seed; no demonstrated useful convergence; inherited offline normalization; overlapping chronological memories; no independent fitted-model holdout beyond the fixed development period; no causal isolation of averaging, recency or effective global-step budget; no centralized/reset physical-utility rollout; incomplete preference and satisfaction coverage."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Document production: the Word report is rendered to pages and visually checked; the delivered PDF is that Word rendering. The editable slide deck is also rendered and inspected. Artifact, table, figure and link checks are recorded in package_validation.json."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Navigation: README.md links the report, editable slides, original source CSVs, requirement matrix, scientific decisions and provenance. Figures are numbered; numeric tables display rounded values with unrounded companions. This review does not supersede or rewrite any historical experiment."
+      }
+    ]
+  }
+]

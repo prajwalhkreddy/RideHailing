@@ -1,0 +1,24 @@
+{
+  "input_parquet_sha256": "08e017352b8200a0ad8a6b071a0c91382600e8ffd494f49af6f6b9aa4dcb3237",
+  "previous_manifest_sha256": "cd69f646553e6c8b6bedb2c8be33f4b49a6ff0e05a95c8170a3bf075449dca55",
+  "source_hashes": {
+    "src/routing_study/frozen_protocol.py": "0d092ef7f75e4ad8581fa33e8a06f1e23850081d2b68b61cca6b602d3eb81070",
+    "src/routing_study/runner.py": "b970b3246b277f81fd649e50265964dceffb6165fe16ceac586af37e414723f7",
+    "src/routing_study/checkpoint.py": "5bb4d5b5f9a433eca16b3a984c99b4216edc0c045e2ed80469fa5a080892264f",
+    "src/routing_study/__init__.py": "df171968edb091d3876bad853befed32af2c0c0f60a10ed5d87fc03353a7a702",
+    "src/routing_study/core.py": "9752b0121ab5456244c2d5faa5d4801c0eb332796f54e1925a1621ede686931e",
+    "src/routing_study/learning.py": "263438f62f59e96138953c473abda5c86a60c4961e6f8ddb1f00d18bea797337",
+    "scripts/recording16_routing_study.py": "abb5b4cb7b357a55f83292efc98147107822e078e0029bf77c91b60e18e3cc68",
+    "src/routing/operational_interface.py": "800b2826cf4b5e38ddca98106c9cd14050bf142589abf387671379a983be6e81"
+  },
+  "source_population_bindings": {
+    "data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+    "data/processed/spatial_3km_jan_mar_2026/neighbour_map.parquet": "7eeb6c57d95d3d2a6a733915410f5c02ad07ed6445464f02db8e4f60a509ce63"
+  },
+  "historical_md3_modified": false,
+  "training_started": false,
+  "additional_sources": {
+    "scripts/freeze_recording16_protocol.py": "4bd3dd761ddae4032bf197020a78192d3dadbaf2d9844bdb3677b185777bfe66",
+    "tests/test_recording16_frozen_protocol.py": "ba383efa4588f36798fcdad43b0eb54e8ab7258d5a15108d27baba6b85d11a74"
+  }
+}

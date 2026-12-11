@@ -1,0 +1,13 @@
+id,requirement,status,finding,evidence
+R01,U1-only routing; nine relative first-hop actions,COMPLETE,"18D/50D/98D, fixed support, NONPRIVATE completed",Original configurations and frozen evaluation
+R02,Three-curve FedAvg experiment,COMPLETE,129 actual rounds per hop; 129000 local updates,Original aggregation_history.csv
+R03,Useful convergence before DP,PARTIAL,Loss falls; STAY collapse persists; useful convergence not demonstrated,Original plus training-state diagnoses
+R04,Price utility / regret comparison,COMPLETE,624000 decisions per arm; target and immediate utility separated,Original comparison_summary.csv
+R05,Satisfaction distribution,PENDING,"U1 is modeled utility, not observed satisfaction; utility-band interpretation not frozen",Recording 16 roadmap section 8
+R06,Six price-preference levels,PARTIAL,"Six support levels; learned-policy evaluation at only 0.5, 1.0, 1.5",six_level_evidence_matrix.csv
+R07,Homogeneous vs heterogeneous experiment,PARTIAL,"Homogeneous training and mixed evaluation; fixed 1x diagnostic exists, not matched trajectory campaign",Generalization and corrected CE evidence
+R08,CE numerical validity,COMPLETE,Versioned stable masked-logit evaluation; 12 finite dev populations,ce_correction_validation.json
+R09,Optimizer mechanism isolation,PARTIAL,Central control and negative 1-hop Adam reset complete; dominant mechanism unresolved,Optimization isolation and reset
+R10,DP matched neighbourhood comparison,PENDING,No private run; privacy budget and release decisions unset,dp_protocol_decisions.md
+R11,Greedy / full-system ablations and U2/U3,PENDING,No matched closed-loop greedy baseline or pricing/dispatch/charging ablations,Recording 16 roadmap
+R12,Causal inputs and frozen normalization,COMPLETE,Verified identities; inherited offline Feb15 fit is not prospective Jan6-only,Original source provenance

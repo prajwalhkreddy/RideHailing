@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "distinct_tests": 60,
+  "bounded_regression_batch": 59,
+  "finalization_batch": 5,
+  "note": "Four finalization tests overlap the first batch; one new comparison test adds to distinct total",
+  "optimizer_updates_performed": 0,
+  "models_trained": false,
+  "checks": [
+    "causal completion/window tests",
+    "missing price and SD semantics",
+    "fixed denominator and exceedance rejection",
+    "frozen state preservation",
+    "unsupported first-hop rejection",
+    "synthetic final evaluation CSVs",
+    "synthetic three-curve plot and peer identity rejection",
+    "existing worker recovery",
+    "MD3 bounded regressions"
+  ],
+  "commands": [
+    "python -m unittest tests.test_recording16_frozen_protocol tests.test_recording16_price_bundle tests.test_recording16_routing_study.CoreTests tests.test_recording16_routing_study.WorkerTests tests.test_operational_routing tests.test_master_od_math tests.test_distance_pricing tests.test_md3_weather_cluster_correction -q",
+    "python -m unittest tests.test_recording16_frozen_protocol -q"
+  ],
+  "replay_warmup": "Actual learner code unchanged; existing prior 64-local-example gradient fixture evidence reused, no new optimizer updates"
+}

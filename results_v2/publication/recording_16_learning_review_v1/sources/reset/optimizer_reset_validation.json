@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "tests_run": 31,
+  "failures": 0,
+  "errors": 0,
+  "source_hashes": {
+    "src/routing_study/optimizer_state_control.py": "aabd40bec7b68e35a6897a02a00b15e6c57c2faae20c1b71f35f95f9cbd21116",
+    "tests/test_recording16_optimizer_state_control.py": "7f83720c228854e9b13a9bf937a09774c9e0cabba4262092c2b096394142429d",
+    "scripts/recording16_optimizer_state_isolation.py": "f861c4af9f472da71e8fdba695d56d5cd4a6e621a916b12c6a59f09415525686"
+  },
+  "log_sha256": "ad8d991b2860a606da4b8c530c9cdaecea44bd44d21b189933fca40215eb4f0e",
+  "scope": "Small fixtures only; persistence/reset boundary, mean aggregation, chronological batches, atomic recovery/RNG, interrupted CSV repair, identity rejection, stable logits and finite completion gate"
+}

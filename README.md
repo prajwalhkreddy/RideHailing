@@ -1,3 +1,9 @@
+[Recording 16 academic learning review — latest meeting PDF v1.1 and scientific decisions](results_v2/publication/recording_16_learning_review_v1/README.md) — NONPRIVATE experiments complete; useful routing learning unresolved; normalization readiness PARTIAL; DP pending. Word and slides remain v1.
+
+[Recording 16 causal NYC price bundle and nonprivate readiness](results_v2/routing_policy/recording_16_standalone_study/causal_inputs_v1/README.md) — prepared without training; support/split decisions pending.
+
+[Recording 16 standalone U1 routing study — bounded implementation, launch gates and evidence](results_v2/routing_policy/recording_16_standalone_study/README.md)
+
 [Corrected MD3 two-episode review controller](results_v2/pricing_dqn/corrected_md3_two_episode_review/README.md) — separate 32-slot hard stop and complete recoverable review exports validated; actual two-episode and 50-episode runs not launched.
 
 [Corrected MD3 routing-observation and diagnostic-logging contract](results_v2/simulation/corrected_md3_observability_contract/README.md) — opt-in runtime capture and atomic recovery validated; per-slot checkpoint commits required. No new training launched.

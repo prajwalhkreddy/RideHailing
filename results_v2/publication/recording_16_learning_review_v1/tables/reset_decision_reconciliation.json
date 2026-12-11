@@ -1,0 +1,17 @@
+{
+  "original_readme_expansion_statement": "Preserved but not supported by action counts",
+  "cause": "Strict > comparisons at scripts/recording16_optimizer_state_isolation.py:189 treat CSV floating-point roundtrip residuals as improvement",
+  "raw_metric_deltas": {
+    "accuracy": 0.0,
+    "balanced_accuracy": 5.551115123125783e-17,
+    "nonstay_recall": 6.049848122469115e-17,
+    "stay_fraction": 1.1102230246251565e-16,
+    "masked_ce": -0.0037476749234786055
+  },
+  "confusion_matrices_exactly_equal": [
+    "TRAIN",
+    "DEV_PMIN_1",
+    "DEV_MIXTURE"
+  ],
+  "scientific_conclusion": "NEGATIVE_BEHAVIORAL_RESULT; modest CE change, no action recovery; no justified expansion from this result alone"
+}

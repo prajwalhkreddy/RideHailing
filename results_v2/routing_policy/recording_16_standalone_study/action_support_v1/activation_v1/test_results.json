@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "distinct_tests": 78,
+  "regression_tests": 74,
+  "integration_tests": 4,
+  "tests": [
+    "Actual collector approved masks and target/achieved U1",
+    "Scientific checkpoint recovery without duplicated experiences",
+    "Checkpoint support mismatch rejection",
+    "Mixed local experience contract rejection",
+    "Actual 64-example local warm-up and masked CE step",
+    "Frozen evaluation/peer compatibility regressions",
+    "Historical routing/OD/MD3 regressions"
+  ],
+  "bounded_gradient_fixtures": true,
+  "campaign_launched": false,
+  "preflight_configurations_passed": 3,
+  "protected_labels_accessed": false
+}

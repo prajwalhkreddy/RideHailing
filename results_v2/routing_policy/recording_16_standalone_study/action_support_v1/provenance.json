@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "results_v2/routing_policy/recording_16_standalone_study/nonprivate_protocol_v1/fixed_inputs.npz": "eb5fa59bd42be69063b45395b6e0617672a3a2fd1565d72791300cb6bd509799",
+    "results_v2/routing_policy/recording_16_standalone_study/nonprivate_protocol_v1/approved_input_policy.json": "4b31e4e474bd0f8d61f8e5f147d682a232631d0804937479729a0d6d89741f4b",
+    "results_v2/routing_policy/recording_16_standalone_study/nonprivate_protocol_v1/frozen_temporal_split.json": "5960fcb50b6ffa8c5be19ad6d6d303f720e5032969ddf45be3315202a715fe24"
+  },
+  "source_hashes": {
+    "src/routing_study/action_support.py": "7d5d22cdd2fdb1bf903e4de7a7f091adfa21669f03ddadf20f0be99a53a8653b",
+    "scripts/analyze_recording16_action_support.py": "627c43d3e9e31c2df0da4c49c2644a59184f3c0cbd1a60c96e867a46ced2d4f0",
+    "tests/test_recording16_action_support.py": "ff2400b318f955fe03ca15b686ba6b517440ba2de04339f2cc20441b8752e5fc"
+  },
+  "prior_bound_sources_unchanged": {
+    "src/routing_study/frozen_protocol.py": true,
+    "src/routing_study/runner.py": true,
+    "src/routing_study/checkpoint.py": true,
+    "src/routing_study/__init__.py": true,
+    "src/routing_study/core.py": true,
+    "src/routing_study/learning.py": true,
+    "scripts/recording16_routing_study.py": true,
+    "src/routing/operational_interface.py": true
+  },
+  "protected_labels_accessed": false,
+  "training_launched": false,
+  "model_loaded": false,
+  "analysis": "Static exhaustive price-state/utility comparison; no vehicle trajectory simulation"
+}

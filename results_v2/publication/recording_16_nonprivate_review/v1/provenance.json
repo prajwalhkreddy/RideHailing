@@ -1,0 +1,77 @@
+{
+  "source_campaign": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1",
+  "roadmap_sha256": "c0ab2072c0ba375b95bf164528bddd6b48f5c97bb37039467902522a6125e4ee",
+  "support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+  "original_artifacts": [
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/movement_distribution.csv",
+      "sha256": "c46b5cefa22c1708de8a9e0524d93d36af10f40456277ee25d98e292a94d4dca",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/comparison_summary.csv",
+      "sha256": "345c70561e73404df4f36f77460f4d7ce60398d07f9fe78d48d57dd9e176b704",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/preference_group_metrics.csv",
+      "sha256": "c9e08a9c9767789633e053a0537025e7fd674eca78cf1f4842ae21063a9836c2",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/aggregation_history.csv",
+      "sha256": "f6da6eb2162f534fd882915692ae5849add033425721cf417d951c4e95f86a55",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/README.md",
+      "sha256": "6b044111ebc0d2b3f6c6afa25ab52529a4a3ff8cd88924d2ffab18790691feaf",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/fedavg_loss_by_aggregation.png",
+      "sha256": "8465db7be5e8898936cb49ce69a3028a80dd0aa253d2b1f15d06182e1b2f730f",
+      "verified": true
+    },
+    {
+      "file": "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/comparison/source_support_diagnostics.json",
+      "sha256": "34d8f228db9e5ac62e795acfc61f6242dd37f54efe3bdf0549da0b629a584196",
+      "verified": true
+    }
+  ],
+  "additional_sources": {
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/preference_summary.csv": "e8cdd3993e660b3694da4fef51e93c4fbd049280897394f1f23408c82f6ef529",
+    "notebooks/plan/masterdocument/Recording_16_16_2_Implementation_Roadmap.docx": "c0ab2072c0ba375b95bf164528bddd6b48f5c97bb37039467902522a6125e4ee",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/recovery_001/final_validation.json": "9a068423c30e878136e65142b63be110e77ccdc0453fc68edb3acdbc6a8f3684"
+  },
+  "builder_sha256": "41e81ca0ff476c84418c5a959fc3f8f136e74f2637b3bca42805dfeae1147d19",
+  "derived_metrics": "Weighted by actual group vehicle-slot counts; population SD ddof=0; descriptive final-20-round OLS slope; no hypothesis tests or resampling",
+  "limitations": [
+    "Single seed",
+    "Correlated vehicle-slot observations",
+    "Three evaluated preference levels only",
+    "No intermediate frozen utility trajectory",
+    "No empirical satisfaction-band contract"
+  ],
+  "runtime": "Existing analysis environment plus temporary document dependencies; no scientific environment installs",
+  "additional_source_fingerprints": {
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop1/training_metrics.csv": "b0378d27071ca27db55db2f1cb8ba1febf77fbf3e58fde43e2ab954b475d5477",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop1/evaluation/slot_0000.csv": "5c64c424404bc29c8b460a2001e787bf0862d1928a20633e58274100fb1e11c4",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop1/frozen_configuration.json": "d0e92209299863551d8ebbc80d1c9bec94377dde0ba8e52dcc1d7bd7b46b19b1",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop1/complete.json": "7caf9c21e7bf3ff50e0c6095d25ef4606b97e246a7474b73d0750a83b70d41e1",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop1/evaluation_complete.json": "9626c1053c4bdcb347c9a146849c116c436190afa740f6bc9785ba14fc6aa4f0",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop1/arm_validation.json": "f762d4f67c549eed17f2ef880756556959339417a97b767bb100fe8eacbf3a66",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop2/training_metrics.csv": "a4037296b89ca8f00479b1bb31b3f5263097f89a3012bffbb556a3b593788e69",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop2/evaluation/slot_0000.csv": "1c52669a07afd11322a887ab3860c9b8e837337061ccf93ee729410ca8ca9d39",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop2/frozen_configuration.json": "e788c88e411533d486282dfc797549e7159de900bff2053a971ef1d45c595982",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop2/complete.json": "a7fb30359356850bcfe39bd5f95ce85bfa19aab2aaa24a562311ebbb755a9c89",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop2/evaluation_complete.json": "4ec62ec3dced5463913fcc7505d56f38c4195ad65d3d8b56cc75c905bc0e5780",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop2/arm_validation.json": "d42a144ae3a4c5dbd43de0036aa1abc5def592fdf280f595883e20610dc0bd50",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop3/training_metrics.csv": "cd988326a7d75eaf99fa97508aaebd2cff5f38f158e892083a7c9dafd14850d0",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop3/evaluation/slot_0000.csv": "2b28dcf18b0711d376bb20414b602c30aef60dd459f71e6943c4f8578e7326d8",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop3/frozen_configuration.json": "96aa73f607f96f20d1778b5a67abc97a29473b739187172995024337f3bf508c",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop3/complete.json": "c3645272646725208e5c236d6c126ca174c2267948dae6c037f48f56113131c5",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop3/evaluation_complete.json": "20897b2be33773dca42721f6ecaa6b2adb02f95b2bd4e3886cd15929fa24a0c3",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/comparison_campaign_v1/hop3/arm_validation.json": "b01dc4925d331b9e709b62397704e5fcaed65c2f44fcbde63e24ba853265ed5b"
+  }
+}

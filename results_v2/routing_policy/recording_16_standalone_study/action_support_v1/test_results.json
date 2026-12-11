@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "tests": 68,
+  "new_support_tests": 9,
+  "seconds": 16.009,
+  "changed_example_reference_checks": 100,
+  "optimizer_updates": 0,
+  "prior_sources_unchanged": true,
+  "command": "python -m unittest tests.test_recording16_action_support tests.test_recording16_frozen_protocol tests.test_recording16_price_bundle tests.test_recording16_routing_study.CoreTests tests.test_operational_routing tests.test_master_od_math tests.test_distance_pricing tests.test_md3_weather_cluster_correction -q"
+}

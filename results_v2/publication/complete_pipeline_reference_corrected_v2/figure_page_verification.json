@@ -1,0 +1,178 @@
+[
+  {
+    "kind": "figure",
+    "number": "1",
+    "title": "Action counts by committed slot (1\u201316 Episode 1; 17\u201332 Episode 2)",
+    "file": "figures/actions.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/actions.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/action_counts.csv",
+    "columns": "sequence,episode,slot,action,count",
+    "sha256": "64a70aeea4ac6e26d58eb5869e427612064efd336cfbe0946254b2c35dc1531e",
+    "corrected_pdf_page": 12
+  },
+  {
+    "kind": "figure",
+    "number": "2",
+    "title": "Fraction of contexts permitting each action",
+    "file": "figures/masks.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/masks.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/mask_distance_counts.csv",
+    "columns": "episode,slot,distance_category,action,available,contexts",
+    "sha256": "1437e677ae26e723c9957b874b8679a4af7c22ca590804b7dd5dbb3c34b5b0cf",
+    "corrected_pdf_page": 12
+  },
+  {
+    "kind": "figure",
+    "number": "3",
+    "title": "Selected factors by distance category (counts)",
+    "file": "figures/factors.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/factors.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/factor_distance_counts.csv",
+    "columns": "episode,slot,distance_category,action,factor,count",
+    "sha256": "3242020b9a88e6a0cba9999b3c20c35790a153297c2b3b904c1774c5c38cf6aa",
+    "corrected_pdf_page": 13
+  },
+  {
+    "kind": "figure",
+    "number": "4",
+    "title": "Successful-dispatch reward by slot (USD)",
+    "file": "figures/reward.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/reward.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/slots.csv",
+    "columns": "sequence,episode,slot,start_utc,end_utc,source,eligible,excluded,accepted,rejected,assigned,accepted_unmatched,revenue_usd,replay_reward_usd,fallback_revenue_usd,contexts,replay_size,pricing_updates,local_updates,federation_round,global_version,epsilon,charging_added_kwh,energy_consumed_kwh,energy_start_kwh,energy_end_kwh,charging_coverage",
+    "sha256": "121609d667209414f7d25dde239a6c95c3d137a6a260fd414e26af322190693e",
+    "corrected_pdf_page": 13
+  },
+  {
+    "kind": "figure",
+    "number": "5",
+    "title": "Recorded pricing optimizer loss; no convergence claim",
+    "file": "figures/loss.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/loss.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/losses.csv",
+    "columns": "sequence,update,loss,performed,batch_size,gradient_norm,positive_reward_count,sampled_indices",
+    "sha256": "41bf19362e0a89b87513c27122975e0aba91210afae9d28d31e3a04d5145227a",
+    "corrected_pdf_page": 14
+  },
+  {
+    "kind": "figure",
+    "number": "6",
+    "title": "Configured epsilon at slot start; branch outcomes unavailable",
+    "file": "figures/epsilon.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/epsilon.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/slots.csv",
+    "columns": "sequence,episode,slot,start_utc,end_utc,source,eligible,excluded,accepted,rejected,assigned,accepted_unmatched,revenue_usd,replay_reward_usd,fallback_revenue_usd,contexts,replay_size,pricing_updates,local_updates,federation_round,global_version,epsilon,charging_added_kwh,energy_consumed_kwh,energy_start_kwh,energy_end_kwh,charging_coverage",
+    "sha256": "fa79ed5759826df0d21afad07e5192cba8671d9ca24741b8e918607a1a190199",
+    "corrected_pdf_page": 14
+  },
+  {
+    "kind": "figure",
+    "number": "7",
+    "title": "Zero versus nonzero OD-context rewards",
+    "file": "figures/reward_composition.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/reward_composition.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/reward_composition.csv",
+    "columns": "sequence,zero,nonzero",
+    "sha256": "1d28629a92328db31b7fb72a8f122cace9927b010f019eed84cf0300a8c8c070",
+    "corrected_pdf_page": 15
+  },
+  {
+    "kind": "figure",
+    "number": "8",
+    "title": "Routing input mu: previous-slot estimates available to decisions",
+    "file": "figures/grid_mu.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/grid_mu.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/grid_statistics_all.csv",
+    "columns": "episode,slot,sequence,coefficient,equation,field,grid,no_observation_path,observation,observation_count,observation_timestamp,observed_zero,previous,units,updated",
+    "sha256": "1fde07ca1636022dbf3f459e23c16d9b8ecc625f129820b96aa58dfe294bd39b",
+    "corrected_pdf_page": 15
+  },
+  {
+    "kind": "figure",
+    "number": "9",
+    "title": "Routing input sigma: previous-slot estimates available to decisions",
+    "file": "figures/grid_sigma.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/grid_sigma.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/grid_statistics_all.csv",
+    "columns": "episode,slot,sequence,coefficient,equation,field,grid,no_observation_path,observation,observation_count,observation_timestamp,observed_zero,previous,units,updated",
+    "sha256": "12cb6a781348c6cf3257a169b7b458362492e002138a45711439607f4a910045",
+    "corrected_pdf_page": 16
+  },
+  {
+    "kind": "figure",
+    "number": "10",
+    "title": "Routing input F_hat: previous-slot estimates available to decisions",
+    "file": "figures/grid_F_hat.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/grid_F_hat.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/grid_statistics_all.csv",
+    "columns": "episode,slot,sequence,coefficient,equation,field,grid,no_observation_path,observation,observation_count,observation_timestamp,observed_zero,previous,units,updated",
+    "sha256": "f1f46732c59e8eb99b57dc215d321ef62255be045c18a88f03068a400fabb426",
+    "corrected_pdf_page": 16
+  },
+  {
+    "kind": "figure",
+    "number": "11",
+    "title": "Routing input H_hat: previous-slot estimates available to decisions",
+    "file": "figures/grid_H_hat.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/grid_H_hat.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/grid_statistics_all.csv",
+    "columns": "episode,slot,sequence,coefficient,equation,field,grid,no_observation_path,observation,observation_count,observation_timestamp,observed_zero,previous,units,updated",
+    "sha256": "a7202035f6d7cfeead1b29caf9d9c5dc4107123943a0e3cc85b82cb5c8eaaabd",
+    "corrected_pdf_page": 17
+  },
+  {
+    "kind": "figure",
+    "number": "12",
+    "title": "Episode 1: beginning-of-slot idle vehicle supply",
+    "file": "figures/supply_ep1.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/supply_ep1.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/episode_01_slot_start_idle_supply_matrix.csv",
+    "columns": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141",
+    "sha256": "c4b75f7a30e01cde405ea726b68fd3db88f9b6555eca655f998cb3be5b6f0ab9",
+    "corrected_pdf_page": 17
+  },
+  {
+    "kind": "figure",
+    "number": "13",
+    "title": "Episode 2: beginning-of-slot idle vehicle supply",
+    "file": "figures/supply_ep2.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/supply_ep2.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/episode_02_slot_start_idle_supply_matrix.csv",
+    "columns": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141",
+    "sha256": "cf2de2465219f9db297225d5791ca9eb1e0bb8e4b69b96c0e3683524e928d621",
+    "corrected_pdf_page": 18
+  },
+  {
+    "kind": "figure",
+    "number": "14",
+    "title": "Start idle supply, forecast demand and later eligible arrivals",
+    "file": "figures/supply_demand.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/supply_demand.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/grid_supply_demand_movement.csv",
+    "columns": "episode,slot,sequence,grid_id,idle_vehicle_count,idle_end,predicted_demand,source_pickups,eligible_demand,inflow,outflow,assignments,imbalance",
+    "sha256": "9a0848d7e09f54a430416f600b1d3dad292e8b4a0e2cc1552eda41e4aa235074",
+    "corrected_pdf_page": 18
+  },
+  {
+    "kind": "figure",
+    "number": "15",
+    "title": "Idle supply minus eligible arrivals (descriptive, different times)",
+    "file": "figures/imbalance.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/imbalance.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/grid_supply_demand_movement.csv",
+    "columns": "episode,slot,sequence,grid_id,idle_vehicle_count,idle_end,predicted_demand,source_pickups,eligible_demand,inflow,outflow,assignments,imbalance",
+    "sha256": "0f06abedb5868a8e2502d510af245766b4fbce0ecc38097710740fecb7f29449",
+    "corrected_pdf_page": 19
+  },
+  {
+    "kind": "figure",
+    "number": "16",
+    "title": "Recorded grid inflows/outflows; not reconstructed trajectories",
+    "file": "figures/movement.png",
+    "source": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/figures/movement.png",
+    "data": "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/tables/grid_supply_demand_movement.csv",
+    "columns": "episode,slot,sequence,grid_id,idle_vehicle_count,idle_end,predicted_demand,source_pickups,eligible_demand,inflow,outflow,assignments,imbalance",
+    "sha256": "3851f8961184d2ddc40431026bf447dfe16b5e97f93f3b95b8d476ce8bc956af",
+    "corrected_pdf_page": 19
+  }
+]

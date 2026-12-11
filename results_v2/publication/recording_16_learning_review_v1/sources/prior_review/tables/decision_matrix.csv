@@ -1,0 +1,11 @@
+requirement,status,evidence_or_gap
+Three-hop NONPRIVATE loss comparison,COMPLETE,129 actual FedAvg rounds per arm; exact three-curve figure.
+Scientific convergence claim,PARTIAL,"Loss declines; no stationarity, validation-trajectory or multi-seed evidence."
+Mean price utility and regret,COMPLETE,"624,000 vehicle-slots per arm; achieved and target metrics separated."
+Satisfaction distribution,PENDING,Do not reinterpret mean U1 as an observed satisfied-driver percentage; band mapping not frozen.
+Six preference levels,PARTIAL,Six-level support audit; only 0.5/1.0/1.5 learned-policy performance.
+Homogeneous/heterogeneous comparison,PARTIAL,Homogeneous 1.0 training and heterogeneous evaluation; no matched homogeneous frozen rollouts.
+Differential privacy comparison,PENDING,All completed arms are explicitly NONPRIVATE.
+Greedy baseline and full-system ablations,PENDING,No matched closed-loop greedy baseline; no pricing/dispatch/charging ablations here.
+Normalization and causal observations,COMPLETE,Frozen bundle and normalization identity; documented offline-fit window caveat.
+Two/three-hop physical movement,COMPLETE,Observation expansion only; all executed actions remain one-hop.

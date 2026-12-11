@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "arms": [
+    {
+      "hop": 1,
+      "exact_weights": true,
+      "deterministic_inference": true,
+      "training_feature_order_checks": 192,
+      "training_original_rows": 192000,
+      "training_unique_inputs": 802,
+      "development_contexts": 7384,
+      "checkpoint_hash_unchanged": true,
+      "preference_input_and_prediction_invariance": true,
+      "optimizer_constructed": false
+    },
+    {
+      "hop": 2,
+      "exact_weights": true,
+      "deterministic_inference": true,
+      "training_feature_order_checks": 192,
+      "training_original_rows": 192000,
+      "training_unique_inputs": 767,
+      "development_contexts": 7384,
+      "checkpoint_hash_unchanged": true,
+      "preference_input_and_prediction_invariance": true,
+      "optimizer_constructed": false
+    },
+    {
+      "hop": 3,
+      "exact_weights": true,
+      "deterministic_inference": true,
+      "training_feature_order_checks": 192,
+      "training_original_rows": 192000,
+      "training_unique_inputs": 896,
+      "development_contexts": 7384,
+      "checkpoint_hash_unchanged": true,
+      "preference_input_and_prediction_invariance": true,
+      "optimizer_constructed": false
+    }
+  ],
+  "analytical_tests": 3,
+  "python_numpy_tensorflow_rng_unchanged": true,
+  "optimizer_updates": 0,
+  "optimizer_created": false,
+  "protected_data_access": false,
+  "new_trajectories": false,
+  "scientific_files_modified": false,
+  "original_training_labels_used": true,
+  "development_inputs": "NEW_DIAGNOSTIC_INPUTS",
+  "excluded_contexts": 0,
+  "stay_logit_strictly_greatest_whenever_supported": true,
+  "training_metric_reconciliation": [
+    {
+      "hop": 1,
+      "previous_training_accuracy_reproduced": true,
+      "previous_training_ce_difference": 1.3321796998866375e-09
+    },
+    {
+      "hop": 2,
+      "previous_training_accuracy_reproduced": true,
+      "previous_training_ce_difference": -1.4545706417123938e-08
+    },
+    {
+      "hop": 3,
+      "previous_training_accuracy_reproduced": true,
+      "previous_training_ce_difference": -1.091929169305672e-08
+    }
+  ],
+  "matched_contexts_identical_across_hops": true,
+  "relative_links_validated": 18,
+  "original_published_artifacts_unchanged": 7,
+  "original_scientific_sources_unchanged": true,
+  "figures_visually_inspected": 1
+}

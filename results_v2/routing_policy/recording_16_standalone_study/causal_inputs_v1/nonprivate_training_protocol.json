@@ -1,0 +1,65 @@
+{
+  "status": "PROPOSED_PENDING_APPROVAL_NO_GO",
+  "mode": "NONPRIVATE",
+  "split": {
+    "train": "2026-01-01 through 2026-02-15 New York",
+    "development": "2026-02-16 through 2026-02-28 New York",
+    "justification": "Contiguous Jan-Feb split avoids March/protected periods; both previously exposed, development comparison only",
+    "approved": false
+  },
+  "schedule": {
+    "episodes": 12,
+    "slots_per_episode": 16,
+    "total_slots": 192,
+    "dates": "Jan6-Jan17, 00:00-08:00 New York",
+    "actual_federation_round": "One equal-client aggregation following a slot with at least one eligible local optimizer update",
+    "expected_aggregations": 129,
+    "seed": 42,
+    "fleet": 1000,
+    "ev": 0,
+    "preferences": "Homogeneous Pbase=22.354198442390455 in all matched training arms; separate frozen heterogeneous diagnostics",
+    "local_optimizer": "Existing Adam .001, one latest-64 local minibatch per eligible driver per slot, persistent local moments",
+    "early_failures": [
+      "missing supported candidate set",
+      "nonfinite statistics/loss",
+      "normalization exceedance",
+      "source/checkpoint mismatch",
+      "disk/resource guard"
+    ]
+  },
+  "hop_dimensions": [
+    18,
+    50,
+    98
+  ],
+  "actions": 9,
+  "objective": "masked CE; U1-only labels; no dispatch/U2/U3",
+  "comparability": "Same source, decision times, seed and preferences; initialization rule identical, dimensions prevent identical tensors",
+  "diagnostics": [
+    "masked action accuracy",
+    "population action frequencies",
+    "preference-group accuracy",
+    "achieved first-hop U1",
+    "maximum reachable U1",
+    "reachable-optimum minus achieved-first-hop U1 (information-horizon gap, not pure classifier regret)",
+    "best feasible one-hop U1 minus achieved U1 (one-hop regret)",
+    "local CE",
+    "global parameter change"
+  ],
+  "evaluation": "Frozen Feb16-Feb28, no replay/optimizer changes; no test-based tuning",
+  "personalization": "Public prices do not identify private Pmin; no personalized optimality claim",
+  "resources": {
+    "minimum_free_GiB": 2,
+    "maximum_run_GiB": 4,
+    "wall_time": "unmeasured; no campaign authorized"
+  },
+  "open_decisions": [
+    "Approve proposed chronological development split",
+    "Approve 180-minute window, ddof0 and support>=1",
+    "Approve causal grid prior for missing windows, warm-start handling and any never-observed grid handling",
+    "Freeze fallback-specific training normalization and explicit evaluation exceedance policy",
+    "Approve 192-slot horizon and local-64 warm-up"
+  ],
+  "bundle": "statistics.npz",
+  "bundle_status": "Complete raw mask-only candidate inputs; no approved fallback applied"
+}

@@ -1,0 +1,100 @@
+{
+  "pdf_sha256": "5481119972fd4555ec0deba0ee5fa5c580d988f835331d022653192c98bef028",
+  "master_sha256": "c9598f2ed19b0523cc031d523f36cbdc1f40ce9e8393dbf0abcdd538c50a9664",
+  "git_head": "12623c24e2002a1102cae09f34ca29f8ebbe9533",
+  "git_status": " M .DS_Store\n M notebooks/.DS_Store\n M notebooks/plan/.DS_Store\n?? notebooks/plan/Corrected_MD3_Complete_Implementation_Status_and_Results.pdf\n?? notebooks/plan/Corrected_MD3_Two_Episode_Review_Readable.docx\n?? results_v2/publication/complete_pipeline_pdf_audit/\n",
+  "identity": {
+    "contract": {
+      "version": "CORRECTED_MD3_TWO_EPISODE_REVIEW_V1",
+      "total_episodes": 2,
+      "slots_per_episode": 16,
+      "total_training_slots": 32,
+      "fleet_size": 5000,
+      "ev_count": 500,
+      "seed": 42,
+      "sensitivity_seed": 43,
+      "diagnostic_budget_bytes": 2147483648
+    },
+    "campaign_identity": {
+      "version": "CORRECTED_MD3_MULTIPASS_CAMPAIGN_V1",
+      "experiment_id": "CORRECTED_MD3_TWO_EPISODE_REVIEW_SEED42",
+      "sensitivity": {
+        "version": "JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2",
+        "artifact_sha256": "9ce6dc81b5dc0ff1758e5bc34caf2ff004a7cb12916d39c2f739b0dea365e653"
+      },
+      "civil_time_contract": {
+        "version": "AUDITED_INVALID_CIVIL_TIMESTAMP_EXCLUSION_V1",
+        "source_dataset": "/Users/prajwalhk/Keerthi/Implementation/data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet",
+        "source_sha256": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+        "policy_sha256": "babd7c8388ed98896e4b9373f5db655fdda61a4d497dc46bf7598f565a4fdeeb",
+        "approval_manifest": "results_v2/pricing_dqn/2026-11-26_md3_episode03_ep50_continuation/civil_time_policy/policy_manifest.json",
+        "approval_manifest_sha256": "2af2702569b1a06b04166dea7c8e35633b2f5d59ad57fcc5ed803d42ff1e7169",
+        "timezone": "America/New_York",
+        "elapsed_time": "UTC",
+        "eligibility_precedence": "invalid civil timestamp first; existing numeric/duration exclusions only among resolved rows"
+      },
+      "sources": {
+        "src/simulation/multi_episode_od.py": "4a6720d515f3913ee134b0e3fddfd6c210c65d42b8840f8e834a0afc134305fa",
+        "src/simulation/multi_episode_rng.py": "323c7607e1d047b330e6e2cb4334051bd400f17e4269499d92a420ca021b47cb",
+        "src/routing/online_provenance.py": "68e8fc06c6054c1d8237f24c31e967bcad4239a46ebacf4150333abdba386526",
+        "src/routing/research_hierarchy.py": "d1765b6059ecdd77b27610006cad330f922267dda4794693b63c2c250d81f683",
+        "src/pricing/distance_pricing.py": "85bb929fa4521372233e95fa00b0734f481201421bf108aa5e2f51d73c71bf5f",
+        "src/pricing/distance_request.py": "20a6d26f0669c0a6ad49907fca9cc5d967eb076adbef62cc1c1771960c2c66a4",
+        "src/rl/distance_pricing_dqn.py": "e4b38e0ec4464ebf00fe5304b5ed94e01e19cafa92a8e3bc6237fe77de2b5045",
+        "src/simulation/distance_pricing_runtime.py": "6116208524406f4717264072f61144fb32879e36af756ed51d6811092076fe97",
+        "src/simulation/distance_pricing_checkpoint.py": "492d77d7c2998c7059ab22c83a0c7bef92ce80887ad7b480b4458b81ec382ae5",
+        "src/simulation/od_pricing_runtime.py": "01c361d9f8dcccbc2f4398fcb47fc665b2b713219afb3dc5e6c00ddc20a0636b",
+        "src/simulation/final_production.py": "01a2e127bdfc920607c8e62ac05c5ab56fa43a2031119fc7ae323ccb3ff153a6",
+        "src/dispatch/dispatch.py": "ecb943269f29d91cdd60803dc1ae33ce1e3f950724de67144e58f1faa09d0bba",
+        "src/routing/multipass_exposure.py": "39938bacc7ac99d876dc1f86eb60131af142e23af31d5f575aa82d53bae76caa",
+        "src/simulation/corrected_md3_campaign.py": "c3a86bfb40dfa396a0bdb8ead706aa5a0f0aa6c45a479e0b104301fe9589cec3",
+        "src/simulation/corrected_md3_evaluation.py": "2ed63406f006d15bb9b957f427462fdaf4466bbc38bbf1167eaec5ee29c4184f",
+        "src/simulation/corrected_md3_civil.py": "0b91cb2d744b957a4d4feac73ce39ab533fcf458cb5336d37b57c7fb8efea29b",
+        "src/simulation/civil_timestamp_policy.py": "babd7c8388ed98896e4b9373f5db655fdda61a4d497dc46bf7598f565a4fdeeb",
+        "src/simulation/historical_request_replay.py": "238c409787ca96687e9cef99021a61406968558370c9b05a6e87944fe93e803c"
+      }
+    },
+    "review_sources": {
+      "src/simulation/md3_two_episode_review.py": "fafceb7dd024d52cd79f3cf7cda0634e30e941c9e32d5ab25f60674ab27fe555",
+      "src/simulation/md3_review_evidence.py": "6185a7f94bca8377464782fa43809f1692421cc2b59ab87dbb819a3af4a614ee"
+    }
+  },
+  "partition_hashes": {
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000001/manifest.json": "848b2ffdae9d9a25488dcc27b3f5c03f4e9f22a4411c8d93a8a4e89b3b7e901e",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000002/manifest.json": "1feb3d45e551a20ccb1d3aff629f9e7b592eeeea39f54a274c11558ea23dc68f",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000003/manifest.json": "7bdfe207365414c7f8f0d9ad9086cb837008861c67431363e931e0c62b71ae6d",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000004/manifest.json": "2104bab1995933d846a7d37f1475af3182d87fd05f4dbcaabd6b34cbc2eee943",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000005/manifest.json": "5bfb5b15bf5a9e4bf25850f645a2adb2df8992f132e03f3ec06988698bc459b1",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000006/manifest.json": "4f7d1181231e2f7b6c271be09ce6817a23307bd042093f4244a8d7ea72d37630",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000007/manifest.json": "4fe6d35c0f8b3fc13b8e3fea5c5b53a0e9bdb8b1afb840b8e7152c4833ebc11a",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000008/manifest.json": "7efab0f35b237d93f9da140f0c368a785454cfd27ddc9c866e29b34aee867010",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000009/manifest.json": "5c97a9883a40d237b66c8b6d25d89e91ce6c57fca87da2596d146810aa8b3fb1",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000010/manifest.json": "f59f7aad9c9ed5d01d9358be6868a4eae3706c4425c385dae9df8cb1ee024761",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000011/manifest.json": "68c6a4bf5b05af87e870fe4b0620a38e44fa0c5b9803a4f92dee0e95134710a7",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000012/manifest.json": "3d405b22347e771a3bad2b46445e411bea9e26c19f05d50a051198864f2a19af",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000013/manifest.json": "56e4d8f80e5651f6294d847eb505a367159221e4691d81b791dd8eff579873df",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000014/manifest.json": "406d2d8b6b97470323888b07226d2fdf5a3a21ec84c628b4b852525ed375e9f3",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000015/manifest.json": "d0473abc991e0253cf5d961251af30f4e2cb905e9519dbc9cfe41b3ee66a0b8b",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000016/manifest.json": "f412b6cd83a4d8ab56f6ace8ccf23eccc9192f3cac81645a3beece6ad0c1eebf",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000017/manifest.json": "860141188d65a2800e98405cb9e86761b583d8b363f7e3072d078c3606d0847e",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000018/manifest.json": "2296762e78ee3748d12539d949a3d9d5786d311e642a7319e93107e0d8f69f12",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000019/manifest.json": "49d3f78820df6c5475fc361916dfa4309048eb4bc5bbd2a5d0a540de79105603",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000020/manifest.json": "c1a05929143e9877d578f888de753c03347a13d1d55fd505174521e0627b6613",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000021/manifest.json": "0deff8241b862ac32c6f7024b7064885a27d8b7df1e9795cc69dd337c56e5f04",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000022/manifest.json": "7c8287850608a5f61404701fe4644bd2297769b1235f07faf007c1b4d474779e",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000023/manifest.json": "971178c875ecaed9c752b74821cb8e125f4691957f8ca46d73d7a7f2645a485c",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000024/manifest.json": "1ca425aaee053ebef78b6c4725e9ca7decc129f0fa0a6971e7bd4c8f3f27c953",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000025/manifest.json": "bd775f7995c1295f6da1ca6bd8dca737f8470c821d65ca9a6f644a6e0e626611",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000026/manifest.json": "ea95b1862cda8969aa092b23b9a80c8783cfab1504014e04ff16dcd485a4c3fe",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000027/manifest.json": "94c8137f46977eb66d1d8a1afed8b8bd65b8d879c6c191f4e74511489e21d22a",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000028/manifest.json": "42c762deb4416b5de25109f9c00552ad9bf04ff33d08cf1d23e07ddef25165ee",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000029/manifest.json": "d47b0ddce42bc787b1cb606b078437b966c9018d311198ffe614e9981641eefd",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000030/manifest.json": "edde977a7c800372b2eba48ae1c93cd63f6b7cdd038b2f16c8f3d538ba3e8acd",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000031/manifest.json": "1451805d88c68753345e3895caa0165ef55f1d5443d1aa2455080766cdd0b363",
+    "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001/scientific/review/000032/manifest.json": "0f0b485f38894a9eb68d5bc26b347974dbdfb05f912b01792708bbc3bdf05749"
+  },
+  "current_bound_source_mismatches": [],
+  "final_checkpoint_manifest_sha256": "46c72e488aa2a94d0b40ae9c735f25bf060704f82a56e1fb0f5ca869e0570382",
+  "postprocessing_only": true,
+  "protected_labels_accessed": false
+}

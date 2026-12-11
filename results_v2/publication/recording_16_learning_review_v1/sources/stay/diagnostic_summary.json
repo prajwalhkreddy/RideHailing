@@ -1,0 +1,128 @@
+[
+  {
+    "hop": 1,
+    "train_stay_fraction": 0.6451770833333333,
+    "train_nonstay_fraction": 0.35482291666666665,
+    "train_entropy_bits": 1.9912298105422943,
+    "train_ties": {
+      "multiple_optimal_actions": 49810,
+      "stay_label_with_equal_nonstay": 45295
+    },
+    "evaluation_metrics": {
+      "accuracy": 0.14785096153846153,
+      "balanced_accuracy_observed": 0.11111905908684117,
+      "macro_recall_all9": 0.11111905908684117,
+      "macro_precision_zero_division0": 0.03558484589411148,
+      "macro_f1_zero_division0": 0.02863942091548309,
+      "stay_precision": 0.14784981994355506,
+      "stay_recall": 1.0,
+      "always_stay_label_agreement": 0.14784294871794873,
+      "majority_label": 4,
+      "majority_label_accuracy": 0.15342948717948718
+    },
+    "supported_stay_subset_metrics": {
+      "accuracy": 0.14784981994355506,
+      "balanced_accuracy_observed": 0.1111111111111111,
+      "macro_recall_all9": 0.1111111111111111,
+      "macro_precision_zero_division0": 0.016427757771506117,
+      "macro_f1_zero_division0": 0.02862353155626917,
+      "stay_precision": 0.14784981994355506,
+      "stay_recall": 1.0,
+      "always_stay_label_agreement": 0.14784981994355506,
+      "majority_label": 4,
+      "majority_label_accuracy": 0.15341578374636
+    },
+    "forced_first_slot_moves": 29,
+    "post_first_nonstay_available": 623000,
+    "post_first_teacher_nonstay": 530858,
+    "origin_price_changes": 47631,
+    "comparable_origin_time_pairs": 85974,
+    "spatial_total_variation": 0.6422648237179487,
+    "grid_counts_initial_vs_postmove_differ": 8,
+    "source_summary_reconciled": true
+  },
+  {
+    "hop": 2,
+    "train_stay_fraction": 0.6698958333333334,
+    "train_nonstay_fraction": 0.33010416666666664,
+    "train_entropy_bits": 1.891293053196616,
+    "train_ties": {
+      "multiple_optimal_actions": 122495,
+      "stay_label_with_equal_nonstay": 98551
+    },
+    "evaluation_metrics": {
+      "accuracy": 0.09197596153846153,
+      "balanced_accuracy_observed": 0.11111594291131424,
+      "macro_recall_all9": 0.11111594291131424,
+      "macro_precision_zero_division0": 0.12133024700756215,
+      "macro_f1_zero_division0": 0.01872650538655954,
+      "stay_precision": 0.09197222306805926,
+      "stay_recall": 1.0,
+      "always_stay_label_agreement": 0.09196794871794872,
+      "majority_label": 4,
+      "majority_label_accuracy": 0.18426121794871794
+    },
+    "supported_stay_subset_metrics": {
+      "accuracy": 0.09197222306805926,
+      "balanced_accuracy_observed": 0.1111111111111111,
+      "macro_recall_all9": 0.1111111111111111,
+      "macro_precision_zero_division0": 0.010219135896451029,
+      "macro_f1_zero_division0": 0.018716842206368284,
+      "stay_precision": 0.09197222306805926,
+      "stay_recall": 1.0,
+      "always_stay_label_agreement": 0.09197222306805926,
+      "majority_label": 4,
+      "majority_label_accuracy": 0.18424574218994152
+    },
+    "forced_first_slot_moves": 29,
+    "post_first_nonstay_available": 623000,
+    "post_first_teacher_nonstay": 565684,
+    "origin_price_changes": 47631,
+    "comparable_origin_time_pairs": 85974,
+    "spatial_total_variation": 0.7244379006410256,
+    "grid_counts_initial_vs_postmove_differ": 8,
+    "source_summary_reconciled": true
+  },
+  {
+    "hop": 3,
+    "train_stay_fraction": 0.6666770833333333,
+    "train_nonstay_fraction": 0.3333229166666667,
+    "train_entropy_bits": 1.8836413181478142,
+    "train_ties": {
+      "multiple_optimal_actions": 154239,
+      "stay_label_with_equal_nonstay": 118345
+    },
+    "evaluation_metrics": {
+      "accuracy": 0.08512019230769231,
+      "balanced_accuracy_observed": 0.11112436681901894,
+      "macro_recall_all9": 0.11112436681901894,
+      "macro_precision_zero_division0": 0.12056667875768443,
+      "macro_f1_zero_division0": 0.017454518018937947,
+      "stay_precision": 0.08510010881915986,
+      "stay_recall": 1.0,
+      "always_stay_label_agreement": 0.08509615384615385,
+      "majority_label": 2,
+      "majority_label_accuracy": 0.20415705128205128
+    },
+    "supported_stay_subset_metrics": {
+      "accuracy": 0.08510010881915986,
+      "balanced_accuracy_observed": 0.1111111111111111,
+      "macro_recall_all9": 0.1111111111111111,
+      "macro_precision_zero_division0": 0.009455567646573317,
+      "macro_f1_zero_division0": 0.017428009765593267,
+      "stay_precision": 0.08510010881915986,
+      "stay_recall": 1.0,
+      "always_stay_label_agreement": 0.08510010881915986,
+      "majority_label": 2,
+      "majority_label_accuracy": 0.2041665397911121
+    },
+    "forced_first_slot_moves": 29,
+    "post_first_nonstay_available": 623000,
+    "post_first_teacher_nonstay": 569970,
+    "origin_price_changes": 47631,
+    "comparable_origin_time_pairs": 85974,
+    "spatial_total_variation": 0.7082848557692307,
+    "grid_counts_initial_vs_postmove_differ": 7,
+    "source_summary_reconciled": true
+  }
+]

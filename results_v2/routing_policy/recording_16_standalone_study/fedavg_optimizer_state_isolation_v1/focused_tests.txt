@@ -1,0 +1,17 @@
+<frozen importlib._bootstrap>:488: DeprecationWarning: Type google._upb._message.MessageMapContainer uses PyType_Spec with a metaclass that has custom tp_new. This is deprecated and will no longer be allowed in Python 3.14.
+<frozen importlib._bootstrap>:488: DeprecationWarning: Type google._upb._message.ScalarMapContainer uses PyType_Spec with a metaclass that has custom tp_new. This is deprecated and will no longer be allowed in Python 3.14.
+/Users/prajwalhk/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/ks/zx55ck690yzct8xpxz06zwl40000gn/T/matplotlib-vxmmo6il because there was an issue with the default path ({configdir}); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Matplotlib is building the font cache; this may take a moment.
+======================================================================
+FAIL: test_checkpoint_resume_and_rejection (tests.test_recording16_optimizer_state_control.OptimizerTests.test_checkpoint_resume_and_rejection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/tests/test_recording16_optimizer_state_control.py", line 70, in test_checkpoint_resume_and_rejection
+    self.assertEqual(pickle.dumps(l.state(),protocol=5),pickle.dumps(b.state(),protocol=5))
+AssertionError: b'\x80\x05\x95G\x02\x01\x00\x00\x00\x00\x00}\x94(\x8c\tdime[300234 chars]94u.' != b'\x80\x05\x95G\x03\x01\x00\x00\x00\x00\x00}\x94(\x8c\tdime[300106 chars]94u.'
+
+----------------------------------------------------------------------
+Ran 10 tests in 22.103s
+
+FAILED (failures=1)

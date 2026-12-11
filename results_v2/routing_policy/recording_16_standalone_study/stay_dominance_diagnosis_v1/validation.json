@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "arms": 3,
+  "train_rows_per_arm": 192000,
+  "evaluation_rows_per_arm": 624000,
+  "rounds_per_arm": 129,
+  "checkpoint_payload_hashes": true,
+  "all_training_partition_hashes": true,
+  "prediction_label_and_mask_checks": true,
+  "trajectory_continuity": true,
+  "utility_reconciled": true,
+  "labels_regenerated": false,
+  "inference": false,
+  "training": false,
+  "protected_access": false,
+  "missing": [
+    "Evaluation logits/probability vectors",
+    "Persisted evaluation normalized state tensors",
+    "Persisted evaluation full action masks",
+    "Matched counterfactual greedy or STAY trajectory"
+  ],
+  "analytical_tests_run": 3,
+  "analytical_test_failures": 0,
+  "relative_links_validated": 22,
+  "figures_visually_inspected": 3,
+  "scope": "SAVED_EVIDENCE_DIAGNOSIS_ONLY",
+  "confirmed_code_defect": false,
+  "mechanistic_attribution": "UNRESOLVED",
+  "readme_links": [
+    {
+      "document": "README.md",
+      "target": "validation.json"
+    },
+    {
+      "document": "README.md",
+      "target": "provenance.json"
+    },
+    {
+      "document": "README.md",
+      "target": "action_confusion_by_hop.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "per_action_metrics.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "figures/teacher_shift.png"
+    },
+    {
+      "document": "README.md",
+      "target": "figures/confusion.png"
+    },
+    {
+      "document": "README.md",
+      "target": "evaluation_grid_occupancy.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "figures/temporal_teacher.png"
+    },
+    {
+      "document": "README.md",
+      "target": "public_private_label_conflicts.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "public_private_summary.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "train_eval_shift.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "utility_interpretation.md"
+    },
+    {
+      "document": "README.md",
+      "target": "scientific_code_findings.md"
+    },
+    {
+      "document": "README.md",
+      "target": "teacher_action_distribution.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "teacher_labels_by_grid.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "teacher_labels_by_price_support.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "per_slot_action_diagnostics.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "preference_group_diagnostics.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "mask_availability_summary.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "diagnostic_summary.json"
+    },
+    {
+      "document": "README.md",
+      "target": "analyze.py"
+    },
+    {
+      "document": "README.md",
+      "target": "analytical_tests.txt"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PROPOSED_SPLIT_NOT_ACTIVATED",
+  "zero_minima": [
+    0,
+    0
+  ],
+  "positive_denominators": [
+    499.99999999999994,
+    362.94515722841044
+  ],
+  "fit_window": "Jan1-Feb15 2026 inclusive",
+  "development_window": "Feb16-Feb28 2026 inclusive",
+  "refit_on_development": false,
+  "quantization": false,
+  "missing": "NaN in stored statistics; not a zero fare",
+  "out_of_range_development_by_channel": [
+    0,
+    0
+  ],
+  "policy": "REJECT; no silent clipping",
+  "fallback_bounds": "Not fitted: candidate fallback policies remain non-executing",
+  "train_in_range": true
+}

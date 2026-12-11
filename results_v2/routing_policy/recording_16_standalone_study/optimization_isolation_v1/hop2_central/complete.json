@@ -1,0 +1,25 @@
+{
+  "state": "COMPLETE",
+  "identity": "1fe5f76b51bb7eaf4830e256cf4e8ff6083d902ed45388b29b46de0d26e98680",
+  "updates": 129000,
+  "presentations": 8256000,
+  "distinct_examples": 192000,
+  "aggregation_rounds": 0,
+  "optimization_seconds": 1376.125170340063,
+  "current_invocation_arm_wall_seconds": 1378.1910087089054,
+  "rss_high_water_bytes": 2655453184,
+  "checkpoint": {
+    "file": "slot_0192.pkl.gz",
+    "sha256": "0f9208adf5e7dc39510dc501fa438a42388ba0277f39004d6c3a14c3a3a7b8f3",
+    "identity": "1fe5f76b51bb7eaf4830e256cf4e8ff6083d902ed45388b29b46de0d26e98680",
+    "slot": 192
+  },
+  "artifacts": {
+    "class_gradients_initial.csv": "d0e353b4c65b89989f06ea8a900c0d199ddcdcdfcfea66d9a1d3890e52557cb2",
+    "metrics.csv": "49a83984e30a8cb3ab5c0bc9630279ee0acb7196348ca5c7f604a5ef229333b2",
+    "confusion.csv": "08d48c73f5ecb23e50bcde25ec512617143106750c48e5e79a541f0ca397a3ae",
+    "classwise.csv": "80275877295640976fbd18d5510cf334b059e030c892f20df83ee9cb8cabe57f",
+    "slot_metrics.csv": "b2368c9dab4f6b1766cb6511d77b80571b5710a9f7086ec05bdb3c3386f55d68",
+    "class_gradients_final.csv": "bd1275010f6883491fde4e867ecd7f88853ba55ef3473712266fa7a3f8073b98"
+  }
+}

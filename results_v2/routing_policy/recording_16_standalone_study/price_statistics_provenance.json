@@ -1,0 +1,48 @@
+{
+  "version": "RECORDING16_U1_HOP_STUDY_V1",
+  "source": "data/processed/spatial_3km_jan_mar_2026/trips_jan_mar_2026.parquet",
+  "source_sha256": "40749c9aec5fec0fd1235dea6fc0c87fb97fa830a7235707933548467f12afe4",
+  "source_fields": [
+    "tpep_pickup_datetime",
+    "tpep_dropoff_datetime",
+    "PUGridID",
+    "fare_amount",
+    "source_file_month",
+    "source_prepared_row"
+  ],
+  "units": "USD; origin PUGridID; aware UTC with NY civil conversion",
+  "bounded_input_rows": 3348,
+  "bounded_windows": [
+    {
+      "decision": "2026-01-05 08:00:00+00:00",
+      "window_minutes": 180,
+      "statistic": "POPULATION_SD_DDOF0",
+      "source_rows": 3348,
+      "eligible": 2991,
+      "excluded": 357,
+      "identity_hash": "f968c4e143fa6c31fc8a2aba6da913195f11a47400b9a6839b8b8d768614b0f2",
+      "empty_grids": 68,
+      "availability_assumption": "completed_by_decision; not verified publication latency"
+    },
+    {
+      "decision": "2026-01-05 08:30:00+00:00",
+      "window_minutes": 180,
+      "statistic": "POPULATION_SD_DDOF0",
+      "source_rows": 3348,
+      "eligible": 2152,
+      "excluded": 1196,
+      "identity_hash": "16abb40f288b7919ed594f47adceb9d3510e7fbff9bb5f3bb59ff7061f3ca510",
+      "empty_grids": 71,
+      "availability_assumption": "completed_by_decision; not verified publication latency"
+    }
+  ],
+  "definition": "Arithmetic mean and population SD (ddof=0) of valid nonnegative completed-trip fares for pickups in preceding 180 minutes and dropoff <= decision",
+  "distinction": "Not EWMA MAD; completed-trip price proxy, not observed simulator dispatch price",
+  "window_status": "Explicit proposed standalone setting, not asserted supervisor-specified",
+  "empty_grid": "Missing; mask candidate. No supported reachable candidate fails closed.",
+  "train": "Jan1-Feb15 inclusive; before 2026-02-16T05:00Z",
+  "evaluation": "Feb16-Feb28 inclusive; before 2026-03-01T05:00Z",
+  "prior_exposure": "All periods previously used in historical research; development-only frozen evaluation, not independent final test",
+  "availability": "Immediate completed-record availability assumed; TLC publication latency not verified",
+  "full_population_prepared": false
+}

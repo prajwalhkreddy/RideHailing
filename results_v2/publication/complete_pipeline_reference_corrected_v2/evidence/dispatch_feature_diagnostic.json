@@ -1,0 +1,197 @@
+{
+  "interpretation": "This is a float64-reference versus stored float32 diagnostic, not a semantic mismatch count. Maximum absolute difference is 6.624e-6 requests per slot, consistent with float32 rounding. Final OD feature 1 uses 30 * F_hat; the initial raw-ledger value is overwritten by od_states. No dispatch-feature defect identified.",
+  "rows": [
+    {
+      "sequence": 1,
+      "origin_rows": 137,
+      "max_abs_difference": 0.0,
+      "absolute_difference_above_1e_minus6": 0
+    },
+    {
+      "sequence": 2,
+      "origin_rows": 137,
+      "max_abs_difference": 1.5258789147765128e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 3,
+      "origin_rows": 137,
+      "max_abs_difference": 9.155273446026513e-07,
+      "absolute_difference_above_1e_minus6": 0
+    },
+    {
+      "sequence": 4,
+      "origin_rows": 137,
+      "max_abs_difference": 2.075195283168796e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 5,
+      "origin_rows": 137,
+      "max_abs_difference": 3.1250000347426976e-06,
+      "absolute_difference_above_1e_minus6": 2
+    },
+    {
+      "sequence": 6,
+      "origin_rows": 137,
+      "max_abs_difference": 2.6538085933225375e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 7,
+      "origin_rows": 137,
+      "max_abs_difference": 2.1308593431967893e-06,
+      "absolute_difference_above_1e_minus6": 2
+    },
+    {
+      "sequence": 8,
+      "origin_rows": 137,
+      "max_abs_difference": 2.285449198780043e-06,
+      "absolute_difference_above_1e_minus6": 2
+    },
+    {
+      "sequence": 9,
+      "origin_rows": 137,
+      "max_abs_difference": 6.585273467862862e-06,
+      "absolute_difference_above_1e_minus6": 2
+    },
+    {
+      "sequence": 10,
+      "origin_rows": 137,
+      "max_abs_difference": 6.135570345122687e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 11,
+      "origin_rows": 137,
+      "max_abs_difference": 2.7690203552310777e-06,
+      "absolute_difference_above_1e_minus6": 2
+    },
+    {
+      "sequence": 12,
+      "origin_rows": 137,
+      "max_abs_difference": 1.6725461620126225e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 13,
+      "origin_rows": 137,
+      "max_abs_difference": 2.7630530610167625e-06,
+      "absolute_difference_above_1e_minus6": 2
+    },
+    {
+      "sequence": 14,
+      "origin_rows": 137,
+      "max_abs_difference": 1.88056013428195e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 15,
+      "origin_rows": 137,
+      "max_abs_difference": 1.256514131853237e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 16,
+      "origin_rows": 137,
+      "max_abs_difference": 1.4092584734726188e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 17,
+      "origin_rows": 137,
+      "max_abs_difference": 0.0,
+      "absolute_difference_above_1e_minus6": 0
+    },
+    {
+      "sequence": 18,
+      "origin_rows": 137,
+      "max_abs_difference": 1.907348643470641e-07,
+      "absolute_difference_above_1e_minus6": 0
+    },
+    {
+      "sequence": 19,
+      "origin_rows": 137,
+      "max_abs_difference": 1.5258789005656581e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 20,
+      "origin_rows": 137,
+      "max_abs_difference": 1.2207031332422957e-06,
+      "absolute_difference_above_1e_minus6": 1
+    },
+    {
+      "sequence": 21,
+      "origin_rows": 137,
+      "max_abs_difference": 1.1840820235420324e-06,
+      "absolute_difference_above_1e_minus6": 2
+    },
+    {
+      "sequence": 22,
+      "origin_rows": 137,
+      "max_abs_difference": 1.5917968596568244e-06,
+      "absolute_difference_above_1e_minus6": 3
+    },
+    {
+      "sequence": 23,
+      "origin_rows": 137,
+      "max_abs_difference": 3.273925784696985e-06,
+      "absolute_difference_above_1e_minus6": 4
+    },
+    {
+      "sequence": 24,
+      "origin_rows": 137,
+      "max_abs_difference": 1.5288085819520347e-06,
+      "absolute_difference_above_1e_minus6": 2
+    },
+    {
+      "sequence": 25,
+      "origin_rows": 137,
+      "max_abs_difference": 5.796289087811601e-06,
+      "absolute_difference_above_1e_minus6": 3
+    },
+    {
+      "sequence": 26,
+      "origin_rows": 137,
+      "max_abs_difference": 6.62374995386017e-06,
+      "absolute_difference_above_1e_minus6": 5
+    },
+    {
+      "sequence": 27,
+      "origin_rows": 137,
+      "max_abs_difference": 3.1800585702512763e-06,
+      "absolute_difference_above_1e_minus6": 3
+    },
+    {
+      "sequence": 28,
+      "origin_rows": 137,
+      "max_abs_difference": 6.5199875223243e-06,
+      "absolute_difference_above_1e_minus6": 5
+    },
+    {
+      "sequence": 29,
+      "origin_rows": 137,
+      "max_abs_difference": 2.5500499702957313e-06,
+      "absolute_difference_above_1e_minus6": 4
+    },
+    {
+      "sequence": 30,
+      "origin_rows": 137,
+      "max_abs_difference": 3.5190732603496144e-06,
+      "absolute_difference_above_1e_minus6": 5
+    },
+    {
+      "sequence": 31,
+      "origin_rows": 137,
+      "max_abs_difference": 3.2536441096908675e-06,
+      "absolute_difference_above_1e_minus6": 4
+    },
+    {
+      "sequence": 32,
+      "origin_rows": 137,
+      "max_abs_difference": 1.4799998098169453e-06,
+      "absolute_difference_above_1e_minus6": 2
+    }
+  ]
+}
