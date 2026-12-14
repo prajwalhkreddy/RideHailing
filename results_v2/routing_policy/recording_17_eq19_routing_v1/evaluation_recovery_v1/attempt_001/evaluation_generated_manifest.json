@@ -1,0 +1,27 @@
+{
+  "status": "PENDING_INDEPENDENT_VALIDATION",
+  "identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+  "rounds": 500,
+  "optimizer_updates": 500000,
+  "presentations": 32000000,
+  "development_contexts": 7384,
+  "response_scenarios": 4,
+  "valid_responses_per_context": 1000,
+  "frozen_state_unchanged": true,
+  "source_hashes_unchanged": true,
+  "protected_data_access": false,
+  "privacy": "NONPRIVATE",
+  "artifacts": {
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/aggregation_history.csv": "ce67bb82bc2dbe01b4ff1c9c619111ae9c450291559dc98623ee184d000e6325",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/evaluation_metrics.csv": "38ae313035c35a09301cb03f7399b08d8cebe78c192c38623d9de8b2929ba293",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/action_confusion.csv": "61ec6c7287115d5c6de1f37efa5e3465b7396323d1fce180cf85faa145dc9d50",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/response_distributions.csv": "aa2ddd764a23eb3071a27ae6b29f5be2623c40c9ba40168c4072a3ebc976093c",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/preference_utility_summary.csv": "aaf0a132eddd60c7ddb1bc55c32526301a90a548a76fbd7529bd7bd3eff43728",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/training_outputs.npz": "b7a7fe114e5ddd5e093418a63c4dc672c89fed92a7861f5592582f0759a67dc2",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/development_outputs.npz": "f4b5c59c83e5a0e30d03ee50375af00eee409f7c4c4b397d6424620c0081422e",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/figures/response_distributions.png": "0568134b72980579a81506ab70f2a45739b50c4624aa163410320dddf1307441",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/figures/equation19_loss.png": "15727ee6836c7f2996e392b595b8494964b1dc6d81fe6a04efbb4ed135a1ca1e",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/figures/multiple_context_response_examples.png": "f783ff22e95461291cc8df209e6089490a2c4ba3af415897ab0cb4107104eb22",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/attempt_001/figures/response_and_utility_summary.png": "8fbddf48d7596e1eaf1b7e9d3fbdd80530c58f6da253a00005f36609d8cc229c"
+  }
+}

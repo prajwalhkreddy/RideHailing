@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "version": "MASKED_LOGIT_SPACE_CE_V1",
+  "specialization": "Y only; no Z or OR",
+  "tested": "Stable masked sparse logit CE equals one-hot categorical CE on all-action states; finite positive gradients; masked gradients zero; 10000-logit-gap loss finite; valid labels and probability normalization",
+  "reduction": "Mean over64 local examples BEFORE each local update; equal-client scalar mean logged separately from Eq21 parameter average",
+  "softmax": "Linear9 logits; single conditional masked softmax inside loss/prediction, no double softmax",
+  "test": "tests/test_recording17_routing_study.py::LearnerTests.test_eq19_one_hot_and_masked_gradient"
+}

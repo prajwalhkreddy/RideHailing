@@ -1,0 +1,86 @@
+{
+  "version": "TRAIN_FEATURE_MIDPOINT_10_V1",
+  "bins": 10,
+  "fit": "Per-relative-feature supported training values only",
+  "low": [
+    [
+      0.7000000000001236,
+      0.0
+    ],
+    [
+      0.7000000000001236,
+      0.0
+    ],
+    [
+      0.010000000000007106,
+      0.0
+    ],
+    [
+      6.330000000000084,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.7000000000001236,
+      0.0
+    ],
+    [
+      0.7000000000001236,
+      0.0
+    ],
+    [
+      0.7000000000001236,
+      0.0
+    ],
+    [
+      0.7000000000001236,
+      0.0
+    ]
+  ],
+  "high": [
+    [
+      145.0,
+      84.00067789355323
+    ],
+    [
+      119.2,
+      166.36326585217066
+    ],
+    [
+      119.6,
+      76.58886597355594
+    ],
+    [
+      119.2,
+      75.98489313745728
+    ],
+    [
+      119.2,
+      81.55441400168884
+    ],
+    [
+      119.2,
+      75.98489313745728
+    ],
+    [
+      145.0,
+      86.01000000000033
+    ],
+    [
+      119.2,
+      75.98489313745728
+    ],
+    [
+      119.2,
+      75.98489313745728
+    ]
+  ],
+  "edges": "Left closed/right open; final right endpoint included; under/overflow map to edge-bin midpoint and are counted explicitly",
+  "constant_features": "Preserve constant value",
+  "missing": "Retain missing observation mask; zero model encoding",
+  "utility": "Always raw; never quantized",
+  "execution": "Implemented/tested; E4 not launched"
+}

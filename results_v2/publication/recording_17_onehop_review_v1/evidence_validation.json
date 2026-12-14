@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "arms": {
+    "E1": {
+      "status": "PASS",
+      "identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+      "checkpoint_sha256": "34f4e103a38a18fbc33d08f547147a979603c721b9af53e9ae6255733cd27787",
+      "rounds": 500,
+      "clients_per_round": 1000,
+      "local_updates": 500000,
+      "presentations": 32000000,
+      "original_examples": 192000,
+      "development_contexts": 7384,
+      "published_artifacts_verified": 13,
+      "same_schedule": true,
+      "finite_metrics": true,
+      "counts_masks_probabilities_and_ce_reconciled": true
+    },
+    "E4": {
+      "status": "PASS",
+      "identity": "fb63125c9c93d346a47dad6d16cf075c8825ef2da0abb29823e94ae63dffa223",
+      "checkpoint_sha256": "6519d188dda02385d4896c58738e5d7b19834ff8dd195b73f03293d7e1bd406f",
+      "rounds": 500,
+      "clients_per_round": 1000,
+      "local_updates": 500000,
+      "presentations": 32000000,
+      "original_examples": 192000,
+      "development_contexts": 7384,
+      "published_artifacts_verified": 24,
+      "same_schedule": true,
+      "finite_metrics": true,
+      "counts_masks_probabilities_and_ce_reconciled": true
+    },
+    "E7": {
+      "status": "PASS",
+      "identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+      "checkpoint_sha256": "feda340c291353bb635ef3354a7bcc2aef606dbf2f04141b6109f78868b9aea8",
+      "rounds": 500,
+      "clients_per_round": 1000,
+      "local_updates": 500000,
+      "presentations": 32000000,
+      "original_examples": 192000,
+      "development_contexts": 7384,
+      "published_artifacts_verified": 28,
+      "same_schedule": true,
+      "finite_metrics": true,
+      "counts_masks_probabilities_and_ce_reconciled": true
+    }
+  },
+  "original_examples": 192000,
+  "memory_examples": 20,
+  "representative_context_ids": [
+    0,
+    3692,
+    7383
+  ],
+  "response_example_rows": 36,
+  "all_saved_numeric_metrics_reconciled": true,
+  "exact_shared_sampling": true,
+  "source_files_verified": 1829,
+  "published_artifacts_verified": 65,
+  "limitations": [
+    "One seed",
+    "Fixed February contexts",
+    "No stationary convergence test",
+    "No closed-loop physical utility evidence",
+    "36D/54D unresolved",
+    "North-first/master left-first discrepancy retained"
+  ]
+}

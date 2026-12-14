@@ -1,0 +1,21 @@
+{
+  "python": "3.12.13 | packaged by conda-forge | (main, Aug 11 2026, 10:25:41) [Clang 19.1.7 ]",
+  "executable": "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/bin/python",
+  "tensorflow": "2.16.2",
+  "numpy": "1.26.4",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "seed": 42,
+  "initialization": "Keras GlorotUniform kernels, zero biases; keras.utils.set_random_seed(42)",
+  "adam": {
+    "learning_rate": 0.001,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "epsilon": 1e-07,
+    "amsgrad": false
+  },
+  "deterministic_ops": true,
+  "interop_threads": 1,
+  "intraop_threads": 1,
+  "omp_threads": 1,
+  "source_version": "New additive recording17 module/script only; all bound Recording16 implementation hashes unchanged"
+}

@@ -1,0 +1,8 @@
+{
+  "state": "FAILED",
+  "pid": 39455,
+  "exception": "ValueError",
+  "message": "Object arrays cannot be loaded when allow_pickle=False",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/prajwalhk/Keerthi/Implementation/scripts/recording17_routing_study.py\", line 397, in worker\n    evaluate(l,c,identity,history,start)\n  File \"/Users/prajwalhk/Keerthi/Implementation/scripts/recording17_routing_study.py\", line 289, in evaluate\n    raw=f['raw'];x=f['x'];ys=f['y'];m=f['masks'];origins=f['origins'];times=f['times']\n                                                                            ~^^^^^^^^^\n  File \"/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/numpy/lib/npyio.py\", line 256, in __getitem__\n    return format.read_array(bytes,\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/numpy/lib/format.py\", line 795, in read_array\n    raise ValueError(\"Object arrays cannot be loaded when \"\nValueError: Object arrays cannot be loaded when allow_pickle=False\n",
+  "checkpoint": "results_v2/routing_policy/recording_17_eq19_routing_v1/checkpoints/current.json"
+}

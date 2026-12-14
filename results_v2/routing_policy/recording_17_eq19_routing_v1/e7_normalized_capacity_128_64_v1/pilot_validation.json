@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+  "initial_weights_sha256": "bd4c42cc7baca742b8e910362436ef9a8e9c6730bacfa5c035f959498bd9a48e",
+  "independent_rounds": 2,
+  "resumed_rounds": 1,
+  "total_technical_local_updates": 3000,
+  "exact_resume": true,
+  "full_clients": 1000,
+  "finite_gradients": true,
+  "full_export_validation": true,
+  "evaluation_contexts": 7384,
+  "architecture": [
+    18,
+    128,
+    64,
+    9
+  ],
+  "parameter_count": 11273,
+  "first_round_seconds": 3.642553917132318,
+  "estimated_500_round_seconds": 1821.276958566159,
+  "resources": {
+    "peak_rss_bytes": 1209729024,
+    "output_bytes": 80866875,
+    "free_bytes": 134448472064
+  },
+  "evaluation_manifest_sha256": "705ff5daa5a02703ffc70c95694e1bdb359ffe61795d04aae9554c0a34968951"
+}

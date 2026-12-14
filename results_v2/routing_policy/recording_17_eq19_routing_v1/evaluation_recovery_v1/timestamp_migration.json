@@ -1,0 +1,27 @@
+{
+  "protocol": "RECORDING17_UTC_ISO_TIMESTAMP_SERIALIZATION_V1",
+  "rows": 7384,
+  "source_sha256": "f65b0ef5c4e5edd8a3e75494c90a0adbeb5be81cb791ffcfe6113978812e0d3e",
+  "corrected_sha256": "30cfa89c581681f631fa1472848d4dcc7079ff734ace0bed71f75e6fbbb63891",
+  "before_dtype": "object |O",
+  "after_dtype": "<U25",
+  "timezone": "UTC",
+  "auxiliary_units": "ns since Unix epoch",
+  "original_precision": "seconds",
+  "local_calendar": "America/New_York",
+  "first_utc": "2026-02-16T05:00:00+00:00",
+  "last_utc": "2026-02-28T23:00:00+00:00",
+  "identical_timestamp_instants": true,
+  "identical_context_order": true,
+  "scientific_members_byte_identical": [
+    "raw",
+    "x",
+    "masks",
+    "grids",
+    "y",
+    "origins"
+  ],
+  "all_members_nonobject": true,
+  "legacy_reader": "Pinned archive SHA256 plus restricted NumPy unpickler; exact string element validation",
+  "evaluation_loader": "numpy.load(allow_pickle=False)"
+}

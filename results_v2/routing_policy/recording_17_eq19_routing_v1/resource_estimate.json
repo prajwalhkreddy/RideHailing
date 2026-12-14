@@ -1,0 +1,12 @@
+{
+  "pilot_peak_rss_bytes": 900186112,
+  "conservative_storage_estimate_bytes": 536870912,
+  "pilot_extrapolation_training_seconds": 1748.2985829701647,
+  "estimate_limitation": "Single first-round timing; excludes full checkpoint I/O and final evaluation; not a duration guarantee",
+  "hard_limits": {
+    "minimum_free_bytes": 5368709120,
+    "maximum_rss_bytes": 6442450944,
+    "maximum_output_bytes": 4294967296,
+    "maximum_worker_seconds": 86400
+  }
+}

@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording17_routing_study.py", line 397, in worker
+    evaluate(l,c,identity,history,start)
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording17_routing_study.py", line 289, in evaluate
+    raw=f['raw'];x=f['x'];ys=f['y'];m=f['masks'];origins=f['origins'];times=f['times']
+                                                                            ~^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/numpy/lib/npyio.py", line 256, in __getitem__
+    return format.read_array(bytes,
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/numpy/lib/format.py", line 795, in read_array
+    raise ValueError("Object arrays cannot be loaded when "
+ValueError: Object arrays cannot be loaded when allow_pickle=False
+
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording17_routing_study.py", line 439, in <module>
+    {'prepare':prepare,'pilot':pilot,'worker':lambda:worker(a.resume),'launch':lambda:launch(a.resume)}[a.command]()
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording17_routing_study.py", line 439, in <lambda>
+    {'prepare':prepare,'pilot':pilot,'worker':lambda:worker(a.resume),'launch':lambda:launch(a.resume)}[a.command]()
+                                                     ^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording17_routing_study.py", line 397, in worker
+    evaluate(l,c,identity,history,start)
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording17_routing_study.py", line 289, in evaluate
+    raw=f['raw'];x=f['x'];ys=f['y'];m=f['masks'];origins=f['origins'];times=f['times']
+                                                                            ~^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/numpy/lib/npyio.py", line 256, in __getitem__
+    return format.read_array(bytes,
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/numpy/lib/format.py", line 795, in read_array
+    raise ValueError("Object arrays cannot be loaded when "
+ValueError: Object arrays cannot be loaded when allow_pickle=False

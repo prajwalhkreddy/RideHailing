@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "technical_only": true,
+  "published_experiment": false,
+  "full_clients": 1000,
+  "independent_rounds_executed": 2,
+  "resumed_rounds_executed": 1,
+  "exact_resume": true,
+  "first_round_seconds": 3.4965971659403294,
+  "estimated_500_round_seconds": 1748.2985829701647,
+  "initial_weights_sha256": "de408902a2a1ce4c9e3454c4271d3e7bc75f0aefa860348aa911093e3719c947",
+  "teacher_classes": 9,
+  "mean_gradient": 0.7305747881829738,
+  "finite_probe_metrics": {
+    "N": 1000.0,
+    "input_rows": 1000,
+    "accuracy": 0.156,
+    "balanced_accuracy": 0.15639091105267575,
+    "stay_fraction": 0.022,
+    "nonstay_recall": 0.18587360594795538,
+    "masked_ce": 1.9162320576378633,
+    "teacher_probability": 0.15942632302977894,
+    "prediction_entropy": 1.9171300278409085,
+    "invalid_action_fraction": 0.0,
+    "zero_teacher_probability_fraction": 0.0,
+    "probability_rounds_to_float32_zero_fraction": 0.0,
+    "median_ce": 2.0461883730945454,
+    "p99_ce": 2.2855320242869515,
+    "max_ce": 2.3654966131102717
+  },
+  "resources": {
+    "peak_rss_bytes": 900186112,
+    "output_bytes": 25370305,
+    "free_bytes": 135582556160
+  },
+  "checkpoint_bytes": 22801922
+}

@@ -1,0 +1,200 @@
+{
+  "version": "RECORDING17_GEOMETRY_SOURCE_DECISION_V1",
+  "date": "2026-12-14",
+  "status": "BLOCKED_GEOMETRY_SPECIFICATION",
+  "scope": "Read-only source and immutable-input verification; only three requested audit records added",
+  "requirement": {
+    "positions": {
+      "1hop": 9,
+      "2hop": 18,
+      "3hop": 27
+    },
+    "features": {
+      "1hop": 18,
+      "2hop": 36,
+      "3hop": 54
+    },
+    "feature_order": "Interleaved mean USD, population SD USD",
+    "actions": 9
+  },
+  "exact_36d_offsets": null,
+  "exact_54d_offsets": null,
+  "builders_36d_54d_implemented": false,
+  "existing_18d": {
+    "status": "VERIFIED_EXISTING_IMPLEMENTATION; SOURCE_NUMBERING_DISCREPANCY",
+    "offsets_and_index_translation": [
+      {
+        "active_code": 0,
+        "active_one_based": 1,
+        "direction": "STAY",
+        "relative_row": 0,
+        "relative_column": 0,
+        "distance_m": 0.0,
+        "master_left_first_one_based": 1
+      },
+      {
+        "active_code": 1,
+        "active_one_based": 2,
+        "direction": "N",
+        "relative_row": -1,
+        "relative_column": 0,
+        "distance_m": 3000.0,
+        "master_left_first_one_based": 4
+      },
+      {
+        "active_code": 2,
+        "active_one_based": 3,
+        "direction": "NE",
+        "relative_row": -1,
+        "relative_column": 1,
+        "distance_m": 4242.640687119286,
+        "master_left_first_one_based": 5
+      },
+      {
+        "active_code": 3,
+        "active_one_based": 4,
+        "direction": "E",
+        "relative_row": 0,
+        "relative_column": 1,
+        "distance_m": 3000.0,
+        "master_left_first_one_based": 6
+      },
+      {
+        "active_code": 4,
+        "active_one_based": 5,
+        "direction": "SE",
+        "relative_row": 1,
+        "relative_column": 1,
+        "distance_m": 4242.640687119286,
+        "master_left_first_one_based": 7
+      },
+      {
+        "active_code": 5,
+        "active_one_based": 6,
+        "direction": "S",
+        "relative_row": 1,
+        "relative_column": 0,
+        "distance_m": 3000.0,
+        "master_left_first_one_based": 8
+      },
+      {
+        "active_code": 6,
+        "active_one_based": 7,
+        "direction": "SW",
+        "relative_row": 1,
+        "relative_column": -1,
+        "distance_m": 4242.640687119286,
+        "master_left_first_one_based": 9
+      },
+      {
+        "active_code": 7,
+        "active_one_based": 8,
+        "direction": "W",
+        "relative_row": 0,
+        "relative_column": -1,
+        "distance_m": 3000.0,
+        "master_left_first_one_based": 2
+      },
+      {
+        "active_code": 8,
+        "active_one_based": 9,
+        "direction": "NW",
+        "relative_row": -1,
+        "relative_column": -1,
+        "distance_m": 4242.640687119286,
+        "master_left_first_one_based": 3
+      }
+    ],
+    "not_a_new_runtime_contract": true
+  },
+  "previous_geometry": [
+    {
+      "hop": 1,
+      "positions": 9,
+      "dimension": 18,
+      "candidate_min": 4,
+      "candidate_max": 9
+    },
+    {
+      "hop": 2,
+      "positions": 25,
+      "dimension": 50,
+      "candidate_min": 7,
+      "candidate_max": 25
+    },
+    {
+      "hop": 3,
+      "positions": 49,
+      "dimension": 98,
+      "candidate_min": 12,
+      "candidate_max": 49
+    }
+  ],
+  "sources": [
+    {
+      "title": "Recording 17 Equation (19) guide",
+      "path": "notebooks/plan/masterdocument/Final_Routing_Policy_Implementation_Guidelines_Recordings_17_Equation19.docx",
+      "sha256": "259c389b8c228ba6eb9fc0e1e4881236ae47da24f446cc198aa843f10c84180b",
+      "locator": "\u00a72, XML paragraphs 69\u201389; \u00a74 paragraph 166",
+      "finding": "Explicit 9/18/27 positions and 18/36/54 features; interleaved mean/SD. No ordered 18/27 offset sets."
+    },
+    {
+      "title": "Combined master",
+      "path": "notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx",
+      "sha256": "c9598f2ed19b0523cc031d523f36cbdc1f40ce9e8393dbf0abcdd538c50a9664",
+      "locator": "XML paragraph 50",
+      "finding": "Current position 1; neighbours 2\u20139 clockwise starting left; fewer neighbours at boundaries."
+    },
+    {
+      "title": "Master 1",
+      "path": "notebooks/plan/masterdocument/MASTER DOCUMENT1.docx",
+      "sha256": "17ca4a5f8ad8181bb59eec418fb696e9aabd78fd3dcf32247c0627641a0b07dd",
+      "locator": "XML paragraph 50",
+      "finding": "Same left-first clockwise indexing; no exact 18/27 offset sets located."
+    },
+    {
+      "title": "Master 2",
+      "path": "notebooks/plan/masterdocument/MASTER DOCUMENT2.docx",
+      "sha256": "904925bc92d198762b6f43136445bde22e23fc7f1f8e2e6bc8ea6f86a361077d",
+      "locator": "Document text",
+      "finding": "No exact 18/27 offset specification located."
+    },
+    {
+      "title": "Recording 16/16(2) roadmap",
+      "path": "notebooks/plan/masterdocument/Recording_16_16_2_Implementation_Roadmap.docx",
+      "sha256": "c0ab2072c0ba375b95bf164528bddd6b48f5c97bb37039467902522a6125e4ee",
+      "locator": "\u00a74; XML paragraphs 63\u201381",
+      "finding": "Current plus eight neighbours; approximate expanded-neighbour counts and first-hop execution, not an exact 18/27 geometry."
+    }
+  ],
+  "unavailable_sources": {
+    "original_research_paper": "Guide-cited paper not located in bounded available source locations; no independent paper verification",
+    "recording17_transcripts": "No separate transcript located in bounded available source locations; guide is the available consolidated account",
+    "search_scope": "Known masterdocument, supervisor and paper locations and prior bounded filename search; unavailable external locations not repeatedly searched"
+  },
+  "discrepancy": {
+    "kind": "SOURCE_ACTION_NUMBERING_MISMATCH",
+    "source": "Current=1, W=2, NW=3, N=4, NE=5, E=6, SE=7, S=8, SW=9",
+    "active": "Current=1, N=2, NE=3, E=4, SE=5, S=6, SW=7, W=8, NW=9",
+    "conversion_in_code": "action_to_manuscript returns active code + 1, not the source directional translation",
+    "internally_consistent": true,
+    "source_equivalence_claim_permitted": false,
+    "left_first_tie_priority_static_label_differences": 5720,
+    "denominator": 192000,
+    "qualification": "A permutation preserving direction is distinct from changing tie priority. The masters do not explicitly require left-first argmax tie priority. The 5720 figure is a static sensitivity check, not an authorized replacement label set."
+  },
+  "minimum_clarification": [
+    "Provide an authoritative diagram or ordered list of exactly 18 and 27 distinct relative (row,column) offsets, with origin inclusion and hop/reachability definition.",
+    "Specify boundary/hole/missing-price representation without duplicate-grid filling or arbitrary count padding.",
+    "Specify target-to-first-hop path selection and utility/path tie priorities, and resolve master left-first versus active north-first numbering explicitly."
+  ],
+  "forbidden_interpretations": [
+    "9 repeated three times",
+    "Arbitrary truncation of 25/49",
+    "Padding or duplicate grids to reach 18/27",
+    "Silently permuting current labels, probabilities, weights or state channels"
+  ],
+  "runtime_change": false,
+  "new_training_authorized": false,
+  "next_action": "Obtain the missing ordered geometry and indexing/tie clarification; only then freeze an independent versioned builder without changing the current 18D experiment."
+}

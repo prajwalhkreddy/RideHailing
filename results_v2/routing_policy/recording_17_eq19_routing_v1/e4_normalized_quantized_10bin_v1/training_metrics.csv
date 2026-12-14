@@ -1,0 +1,2 @@
+population,N,input_rows,accuracy,balanced_accuracy,stay_fraction,nonstay_recall,masked_ce,teacher_probability,prediction_entropy,invalid_action_fraction,zero_teacher_probability_fraction,probability_rounds_to_float32_zero_fraction,median_ce,p99_ce,max_ce
+TRAIN,192000.0,192000,0.6123697916666667,0.17696980555273073,0.9265833333333333,0.08337692748424383,1.1195121414524147,0.45259815695339994,1.3138149067510703,0.0,0.0,0.0,0.8006360614282397,3.2328575491156766,4.139764942837246

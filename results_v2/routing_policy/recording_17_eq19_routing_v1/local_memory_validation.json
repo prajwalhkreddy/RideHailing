@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "examples": 192000,
+  "unique_source_client_slot_origin": 192000,
+  "original_teacher_and_mask_reconciliations": 192000,
+  "development_contexts": 7384,
+  "development_labels_unchanged": true,
+  "empty_masks": 0,
+  "new_mixed_teacher_counts": [
+    111714,
+    11132,
+    11645,
+    9908,
+    6267,
+    11886,
+    9429,
+    8552,
+    11467
+  ],
+  "illustrative_categories": {
+    "STAY": 111714,
+    "MOVE": 80286,
+    "TIE": 55048,
+    "SMALL_POSITIVE_GAP": 42526,
+    "LARGE_GAP": 1270,
+    "BOUNDARY": 101654,
+    "PRICE_UNAVAILABLE": 72000
+  },
+  "own_distance_or_private_features_in_network": false,
+  "source_population": "Original hop1 occupancy contexts; mixed preferences relabeled explicitly, not a new physical rollout"
+}

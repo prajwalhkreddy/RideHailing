@@ -1,0 +1,48 @@
+{
+  "version": "RECORDING17_ROUTING_Y_EQ19_V1",
+  "ce_contract": "MASKED_LOGIT_SPACE_CE_V1",
+  "action_support_contract": "APPROVED_ACTION_SUPPORT_V1",
+  "action_support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+  "source_identity_sha256": "f570f1493413853b702284f7e46d8bcfc2024c498dcdae4b800c3546d7c334a5",
+  "seed": 42,
+  "clients": 1000,
+  "dimension": 18,
+  "hidden": [
+    64,
+    32
+  ],
+  "actions": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "privacy": "NONPRIVATE",
+  "utilities": [
+    "U1"
+  ],
+  "charging_Z": false,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "local_optimizer_state": "Persistent per-client moments/iterations across global broadcasts",
+  "batch_size": 64,
+  "local_steps_per_round": 1,
+  "round_limit": 500,
+  "source_slots": 192,
+  "aggregation": "Float64 accumulation of equal-client parameters; float32 global broadcast",
+  "loss": "Mean pre-update local masked logit CE; one conditional softmax",
+  "input": "NORMALIZED_ONLY",
+  "minimum_free_bytes": 5368709120,
+  "maximum_rss_bytes": 6442450944,
+  "maximum_output_bytes": 4294967296,
+  "maximum_worker_seconds": 86400,
+  "checkpoint": "Atomic round payload + full learner/RNG checkpoint + current pointer; current and previous retained",
+  "evaluation": "Fixed 7384 development contexts, full192000 training examples; no rollout",
+  "Pbase": 22.354198442390455,
+  "additional_experiments_authorized": false
+}

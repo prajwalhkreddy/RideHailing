@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+  "architecture": [
+    18,
+    128,
+    64,
+    9
+  ],
+  "parameters": 11273,
+  "control_validation_sha256": "f7eb92db28e0a3365baaf4de33d8cefe8f478a1e457a44c41a3c0dd899f1c6da",
+  "test_validation_sha256": "de3006782f08d585fd49ab35d22375cb58f65a912271367ea381a192781351c3",
+  "pilot_validation_sha256": "b75f9559b46bd16900d334f1eec8c7b1c846b2dfbc52674d328d7d99b43030ad",
+  "pilot_artifacts_verified": 27,
+  "validated_links": 8,
+  "source_preservation": true,
+  "training_campaign_started": false,
+  "baseline_initial_weights_byte_identity_claimed": false,
+  "architecture_specific_initialization_deterministic": true,
+  "source_protocol": "Raw U1 teachers, E1 normalized unquantized public inputs, north-first ties",
+  "guards": {
+    "minimum_free_bytes": 5368709120,
+    "maximum_rss_bytes": 6442450944,
+    "maximum_output_bytes": 4294967296,
+    "maximum_worker_seconds": 86400
+  }
+}

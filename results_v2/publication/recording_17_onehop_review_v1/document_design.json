@@ -1,0 +1,19 @@
+{
+  "preset": "standard_business_brief",
+  "header": "memo_masthead",
+  "page": "Letter",
+  "margins_inches": 1,
+  "body_font": "Calibri",
+  "body_pt": 11,
+  "body_line_spacing": 1.1,
+  "table_width_dxa": 9360,
+  "table_indent_dxa": 120,
+  "overrides": {
+    "Table Text": "9pt compact numeric tables",
+    "Source Note": "9pt with4pt before/after",
+    "Equation": "Cambria Math11pt"
+  },
+  "expected_pages": 14,
+  "figures": 8,
+  "tables": 10
+}

@@ -1,0 +1,21 @@
+{
+  "training": "Heterogeneous primary population",
+  "multipliers": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "counts": [
+    500,
+    250,
+    250
+  ],
+  "assignment_seed": 42,
+  "assignment": "Independent default_rng(42) shuffle; fixed client IDs",
+  "Pbase": 22.354198442390455,
+  "prior_identity": "Same 50/25/25 group proportions and Pbase as Recording16 frozen mixture; new assignment, not identical historical trajectories",
+  "evaluation": "All same 7384 states; each supplied to 1000 simulated clients in each homogeneous group and the fixed mixture",
+  "targets": "Utility teacher only, never model-selected actions",
+  "public_features": "18 mean/SD entries; no Pmin or client ID",
+  "privacy": "NONPRIVATE; local memory, preferences and checkpoints restricted permissions; not DP"
+}

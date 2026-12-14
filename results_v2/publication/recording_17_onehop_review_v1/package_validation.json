@@ -1,0 +1,258 @@
+{
+  "status": "PASS",
+  "publication": "Recording 17 \u2014 One-Hop Interim Results",
+  "scope": "Postprocessing of existing saved evidence only",
+  "source_hashes_reverified_unchanged": 1829,
+  "original_published_artifact_hashes_verified": 65,
+  "scientific_validation": "evidence_validation.json",
+  "rounds_verified_per_arm": 500,
+  "arms": [
+    "E1",
+    "E4",
+    "E7"
+  ],
+  "pdf_pages": 14,
+  "docx_tables": 10,
+  "docx_embedded_figures": 8,
+  "pptx_slides": 10,
+  "pptx_embedded_scientific_figures": 4,
+  "markdown_links_checked": 34,
+  "links": [
+    {
+      "file": "README.md",
+      "target": "Recording_17_OneHop_Interim_Results.pdf"
+    },
+    {
+      "file": "README.md",
+      "target": "Recording_17_OneHop_Interim_Results.docx"
+    },
+    {
+      "file": "README.md",
+      "target": "Recording_17_OneHop_Interim_Slides.pptx"
+    },
+    {
+      "file": "README.md",
+      "target": "scientific_conclusions.md"
+    },
+    {
+      "file": "README.md",
+      "target": "requirement_completion.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "verified_comparison.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "verified_differences.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "verified_comparison.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "verified_differences.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "client_loss_variation.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "late_round_diagnostics.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "memory_examples.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "response_distribution_examples.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "fixed_context_examples.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "requirement_completion.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "evidence_validation.json"
+    },
+    {
+      "file": "README.md",
+      "target": "evidence_provenance_manifest.json"
+    },
+    {
+      "file": "README.md",
+      "target": "package_validation.json"
+    },
+    {
+      "file": "README.md",
+      "target": "sources/E1/"
+    },
+    {
+      "file": "README.md",
+      "target": "sources/E4/"
+    },
+    {
+      "file": "README.md",
+      "target": "sources/E7/"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/loss_E1_E4.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/loss_E1_E7.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/variation_and_late_rounds.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/action_metrics.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/response_context_0.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/response_context_3692.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/response_context_7383.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/distance_and_utility.png"
+    },
+    {
+      "file": "README.md",
+      "target": "build_evidence.py"
+    },
+    {
+      "file": "README.md",
+      "target": "build_report.py"
+    },
+    {
+      "file": "README.md",
+      "target": "build_slides.mjs"
+    },
+    {
+      "file": "README.md",
+      "target": "slide_data.json"
+    },
+    {
+      "file": "README.md",
+      "target": "document_design.json"
+    }
+  ],
+  "office_internal_relationships_checked": 89,
+  "slide_overflow_test": "PASS: slides_test.py reported no overflow",
+  "office_archives_and_xml": "PASS",
+  "docx_figure_bytes_equal_validated_pngs": true,
+  "visual_inspection": {
+    "pdf_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "result": "PASS: legible figures/tables, complete equations, no clipping or orphaned table continuations",
+    "method": "DOCX rendered to PDF and page PNGs; every final report page and artifact-tool slide PNG inspected"
+  },
+  "numerical_validation": "All source counts, CE, masks, response sums, U1 means and distances reconciled by build_evidence.py; report/slide tables generated from those CSVs; rounded values inspected",
+  "preservation": {
+    "new_training": false,
+    "new_inference": false,
+    "simulation": false,
+    "model_loading": false,
+    "protected_labels": false,
+    "historical_source_changes": false
+  },
+  "limitations": [
+    "One seed",
+    "Fixed February development states",
+    "No stationary convergence or probability calibration proof",
+    "No closed-loop movement/utility proof",
+    "36D/54D geometry unresolved",
+    "North-first/master left-first tie discrepancy retained",
+    "Z, DP and integration pending"
+  ],
+  "output_sha256": {
+    "README.md": "6f510bbe717483c3309d92f71a59238f40b7d7f3fd7101a59485ab4c2903b85c",
+    "Recording_17_OneHop_Interim_Results.docx": "267b5c73a219b88fe3df566daba297cff9ff12b86a6ae80bc68917199c432d43",
+    "Recording_17_OneHop_Interim_Results.pdf": "7f739b86770f05edb2a5cc27d2dbead4c4bdf166fe475881ce6770c46c441992",
+    "Recording_17_OneHop_Interim_Slides.pptx": "9980fce9351c6d0ced16759a06616279034277d1a0c1ffc7f2ac172acc3ed2f7",
+    "build_evidence.py": "8b330d1f0e6c8d8376e3671705feb01f32a008ea5638b2ff0233980101f880fb",
+    "build_report.py": "982b16e70406a0a81344623726ff98e04c35a31d8f2461cd7d950f52f79e582a",
+    "build_slides.mjs": "e160f0756005625d84077fcdbfe580c6bc362814e637ad43dc5c23135048806a",
+    "client_loss_variation.csv": "aff69157014a34fdf34ca3ae149d74c0f02a971d35a5429b845b3151c084a3fa",
+    "document_design.json": "85632b74373968d25d1d04436bcf56915a3f542ba6d9add7391e963d8c2d7638",
+    "evidence_provenance_manifest.json": "b807cf12967421d8e8383b030decd7755fb27b6cd9f7ed81e2ace337745c41db",
+    "evidence_validation.json": "50337470548ea6ac39b6066bfe525854b464b3e6a700db946be6992ebddd8184",
+    "figures/action_metrics.png": "39fb70d4dbf1e4eedc581e2a2cbc862cc6c59460da30054051c720fbcfd604c4",
+    "figures/distance_and_utility.png": "41608d863288f0965ba0a189b8d0673a68d9de357221f26c0369920d21e6a7db",
+    "figures/loss_E1_E4.png": "13fdaaded0fa09a9456892f4bcf2dee2c66121d6595609168fc05e4124820984",
+    "figures/loss_E1_E7.png": "fa720e757394dfa2cce41e768ad53716a480dca179fe2e86c701d346b7cec5b9",
+    "figures/response_context_0.png": "60deeb95d6920fe79e7b386eafa19b2c54bc95906d1dd28811a803554b0b16f3",
+    "figures/response_context_3692.png": "65b1d2b00267fae67989672e3a868088dd4d4b2649b31ceb692adf7deb3c261a",
+    "figures/response_context_7383.png": "ab5b02d50a9116c032539d578e93a17ba9e7cb67ff586599b141bf873fd46f81",
+    "figures/variation_and_late_rounds.png": "e6551bd2372bb1bd239746b436a2d5e4a28e87bb41fff2a473e6aadf36da8d99",
+    "fixed_context_examples.csv": "9181d89487c0e310281bec74fba13e92a8184729ca8dda4ad861d1e0d6137ba2",
+    "late_round_diagnostics.csv": "a59b16a9fa40477d7e253272cb90ba77485376172bdfc06e230083721fae6331",
+    "memory_examples.csv": "8a1ff8e90119a0c2561fa22df4fbc0037b4fdd60023a5c47e7ab80eabf1a632e",
+    "requirement_completion.csv": "a656618f8bfdd0eef24073f037c40325da25a20a9610d7bb817d3709b8897cd0",
+    "response_distribution_examples.csv": "414862b7094bbe53255bb3ee8b6ec21f859f74f2d4b9804c32fabba5dae416d9",
+    "scientific_conclusions.md": "99b8f9ace3136ee6fc893cec12b21fb7525c88b84a81cba99c8cf26ca050c0a5",
+    "slide_data.json": "7732d64a91fedb060680312eff514d2998a002df187295fafa9eda4447421f15",
+    "sources/E1/action_confusion.csv": "61ec6c7287115d5c6de1f37efa5e3465b7396323d1fce180cf85faa145dc9d50",
+    "sources/E1/aggregate_response_comparison.csv": "ed622e06f5078c128c1705e787e6b54db501d65fa009b8908ea8a76c4bae8edb",
+    "sources/E1/aggregation_history.csv": "ce67bb82bc2dbe01b4ff1c9c619111ae9c450291559dc98623ee184d000e6325",
+    "sources/E1/evaluation_metrics.csv": "38ae313035c35a09301cb03f7399b08d8cebe78c192c38623d9de8b2929ba293",
+    "sources/E1/preference_utility_summary.csv": "aaf0a132eddd60c7ddb1bc55c32526301a90a548a76fbd7529bd7bd3eff43728",
+    "sources/E4/action_confusion.csv": "2c3d0ae05a2d0f1698b2be3eb8de7416503e39dc722bf8416fcd30626bd622b6",
+    "sources/E4/aggregate_response_comparison.csv": "141e055de1e5e1e090388fc33528f27085c2c5133563a93df39baab8eaf25fea",
+    "sources/E4/aggregation_history.csv": "860722e8ed49c2098f0a082c5d7c880581d8b981ce725054c61bddb3b5c6df2f",
+    "sources/E4/evaluation_metrics.csv": "ed1977baa09a8478c74f3478984fce1c5f836134617b18fd7a8ad956e17f1274",
+    "sources/E4/preference_utility_summary.csv": "e28bc23ceb6ab0b36c2ca4adb74c8ba2a18cfb440ae1aa4ef6dd12740609a440",
+    "sources/E7/action_confusion.csv": "41db439d6e04cec4367c7f936ee812476f347c4c380f53bacc572c34c89fc34f",
+    "sources/E7/aggregate_response_comparison.csv": "ccee218c63d367a4bf254712821801c75407432761bb7ab4860b0b3f1bf40755",
+    "sources/E7/aggregation_history.csv": "90ca2999104ca87ab596db8715fa481bf9d394af3f5b93b0d88d3be68d14111f",
+    "sources/E7/evaluation_metrics.csv": "a5309ee51c335e20906f2ebc238d1ccd9a7f7b4d62488f4ef7050b31228ecbfa",
+    "sources/E7/preference_utility_summary.csv": "937162c8e49111903875f3e0a94c6405605c28fa8bf7e6173c12f92d237c8719",
+    "validate_package.py": "8bdfd7531bdf0fd340346d3e43ab1f9cc2f0202f2e3a8ec1095b4b1be9a5c74d",
+    "verified_comparison.csv": "0ced84334f401673bff1478b1d7d3a2742173b4a9b3d089871bc305474f7958f",
+    "verified_differences.csv": "348278beb7ac32c4c81c27bf96e10403908dfcc8fc51279b895f236db92a5064"
+  }
+}

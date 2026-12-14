@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "example_rows": 20,
+  "origins": 13,
+  "categories": {
+    "STAY": 3,
+    "MOVE": 3,
+    "TIE": 3,
+    "SMALL_POSITIVE_GAP": 3,
+    "BOUNDARY": 3,
+    "PRICE_UNAVAILABLE": 3,
+    "LARGE_GAP": 2
+  },
+  "independent_reference": "scipy.special.ndtr on raw mu/sigma and floor1e-6",
+  "max_abs_utility_error": 2.220446049250313e-16,
+  "selected_action_correct": true
+}

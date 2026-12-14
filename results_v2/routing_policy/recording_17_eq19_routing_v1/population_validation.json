@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "identity_examples": 192000,
+  "distinct_model_state_mask_teacher_combinations": 1165,
+  "client_rows": 192,
+  "clients": 1000,
+  "presentations": 32000000,
+  "repeated_presentations": 31808000,
+  "per_original_row_replay_multiplicity_after500_rounds": [
+    166,
+    167
+  ],
+  "empty_masks": 0,
+  "one_hop_target_equals_executed_grid": true,
+  "private_fields": "Restricted files only; public model input exactly18 statistics",
+  "source_hashes_unchanged": true
+}

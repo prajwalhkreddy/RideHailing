@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+  "bounded_regression_tests": 81,
+  "final_focused_tests": 13,
+  "distinct_tests": 81,
+  "suites": [
+    "recording17_routing_study",
+    "recording16_routing_study",
+    "recording16_price_bundle",
+    "recording16_action_support",
+    "recording16_activation",
+    "recording16_frozen_protocol",
+    "recording16_optimizer_state_control",
+    "recording16_recovery",
+    "recording16_comparison",
+    "fedavg_protocol_experiment"
+  ],
+  "source_hashes_rechecked": true,
+  "production_source_changes": false,
+  "logs": {
+    "bounded_regression.log": "0e77b4dbd7fe4f95c94ab2851a6cb48f3279e7c5767f3f6b66b7d750d7fcee9b",
+    "focused_tests.log": "3b2b58aaf6950ebb28483d4c4107d1c13105575bc4d54a90a03c821835f778df"
+  }
+}
