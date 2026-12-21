@@ -1,0 +1,164 @@
+{
+  "version": "RECORDING18_MULTIHOP_CONTRACT_TEMPLATE_V1",
+  "status": "BLOCKED_UNRESOLVED_GEOMETRY",
+  "launch_authorized": false,
+  "scope": "Template only; no existing scientific contract replaced",
+  "current_tested_onehop_reference": {
+    "input_dimension": 18,
+    "hidden_widths": [
+      128,
+      64
+    ],
+    "output_logits": 9,
+    "normalization": "training-fitted, unquantized",
+    "Adam_learning_rate": 0.001,
+    "seeds_tested": [
+      42,
+      43
+    ]
+  },
+  "geometry": {
+    "twohop_ordered_offsets": "UNRESOLVED_D1",
+    "threehop_ordered_offsets": "UNRESOLVED_D2",
+    "input_dimensions": "UNRESOLVED_D3: 36/54 versus 50/98",
+    "radius_metric_and_ring_or_cumulative": "UNRESOLVED_D1_D2",
+    "feature_order": "interleaved raw mean USD, population SD USD; normalized only for network",
+    "relative_position_order": "UNRESOLVED_D1_D2",
+    "raster_translation": "GridID lookup by Row,Column; LatticeID=Row*16+Column; no GridID arithmetic",
+    "boundary_representation": "UNRESOLVED_D6; no speculative padding, duplicates or truncation"
+  },
+  "actions": {
+    "count": 9,
+    "physical_set": [
+      "STAY",
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+    ],
+    "existing_order_reference_only": [
+      "STAY",
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+    ],
+    "new_index_order": "UNRESOLVED_D4",
+    "teacher_ties": "UNRESOLVED_D4",
+    "path_and_ties": "UNRESOLVED_D5",
+    "target_to_first_hop": "UNRESOLVED_D5; executed action must be a valid immediate neighbour or STAY",
+    "historical_rule_not_approval": "fewest graph edges, lexicographic north-first action sequence"
+  },
+  "raw_teacher": {
+    "equation": "U1=0.5*erfc((Pmin-mu)/(max(sigma,1e-6)*sqrt(2)))",
+    "inputs": "original unquantized statistics and private driver Pmin",
+    "Y": "max-raw-U1 target mapped to first-hop action; depends on D1-D6",
+    "private_Pmin_in_public_state": false,
+    "target_and_immediate_utilities": "retain separately, with distinct regrets"
+  },
+  "support": {
+    "approved_contract": "APPROVED_ACTION_SUPPORT_V1",
+    "fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+    "requires": "causal support for target AND executed first hop",
+    "masks": "geographic, price-supported and utility-evaluable kept distinct",
+    "new_geometry_binding": "UNRESOLVED_D6",
+    "empty_support": "UNRESOLVED_D6; fail closed until specified; do not fabricate fallback"
+  },
+  "matched_population": {
+    "unique_training_contexts": 192000,
+    "clients": 1000,
+    "examples_per_client": 192,
+    "source_training_start_utc": "2026-01-06 05:00:00+00:00",
+    "source_training_end_utc": "2026-01-17 12:30:00+00:00",
+    "source_development_contexts": 7384,
+    "development_start_utc": "2026-02-16T05:00:00+00:00",
+    "development_end_utc": "2026-02-28T23:00:00+00:00",
+    "source_membership": "retain frozen identity membership and chronology; do not substitute contexts",
+    "preference_counts": [
+      500,
+      250,
+      250
+    ],
+    "preference_multipliers": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "Pbase_USD": 22.354198442390455,
+    "assignment": "retain original seed42 assignment; no private IDs in network state",
+    "training_memory_sha256": "01b882e30dfc38ac32153c83246996683d202f533f74058d3b612e29168a3d55"
+  },
+  "normalization": {
+    "onehop_bounds": [
+      145.0,
+      166.36326585217066
+    ],
+    "fit_population": "192000 fixed Jan6-17 training experiences",
+    "protocol": "training-only; retain original units and explicit range diagnostics; no development refit",
+    "new_geometry_bounds_and_source_binding": "UNRESOLVED until D1-D3; do not assume expanded features have observed bounds"
+  },
+  "training_template": {
+    "privacy": "NONPRIVATE",
+    "loss": "Equation (19) routing-only mean masked -log p(Y|s); one conditional softmax, no pricing term",
+    "hidden_widths_reference": [
+      128,
+      64
+    ],
+    "learning_rate": 0.001,
+    "optimizer": "Adam with persistent per-client moments and iterations",
+    "batch_size": 64,
+    "local_updates_per_client_per_round": 1,
+    "aggregation": "equal-client float64 parameter accumulation; float32 global broadcast",
+    "rounds": 500,
+    "seed_protocol": "paired architecture-specific deterministic initialization and matched per-client memory permutations; exact new run seed UNRESOLVED",
+    "checkpoint_selection": "final round500; no development checkpoint selection"
+  },
+  "evaluation": {
+    "primary": "equal-context mean KL(q||p), nats",
+    "contexts": 7384,
+    "preferences": [
+      "H05",
+      "H10",
+      "H15",
+      "MIXED"
+    ],
+    "secondary": [
+      "mean-context Euclidean",
+      "MSE/9",
+      "stable masked CE",
+      "accuracy",
+      "balanced accuracy",
+      "non-STAY recall",
+      "greedy STAY fraction",
+      "teacher U1",
+      "policy-expected U1",
+      "policy-greedy U1",
+      "target and first-hop regrets"
+    ],
+    "responses": "utility-generated from approved new geometry; never substitute learned actions",
+    "zero_handling": "q=0 contributes zero; supported q>0,p=0 is infinite; stable log-softmax, no arbitrary clipping",
+    "higherhop_response_generation": "BLOCKED until D1-D6; do not reuse onehop teachers as higherhop labels"
+  },
+  "preservation": {
+    "existing_results": "immutable E1/E4/E7, R1/R2, negativeLR, Recording16 and MD3",
+    "new_artifacts": "new versioned paths only",
+    "checkpoint_binding": "exact source,geometry,offset order,action order,tie,path,support,normalization,preferences,loss and optimizer fingerprints; reject incompatible checkpoints",
+    "protected_March_access": false
+  },
+  "required_confirmations": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+  ]
+}

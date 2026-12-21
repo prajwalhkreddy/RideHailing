@@ -1,0 +1,49 @@
+test_actual_saved_output_comparison_and_metric_identities (tests.test_recording18_learning_rate.ExportTests.test_actual_saved_output_comparison_and_metric_identities) ... ok
+test_all_client_learning_rates_after_state_restore_and_fedavg (tests.test_recording18_learning_rate.ScheduleTests.test_all_client_learning_rates_after_state_restore_and_fedavg) ... ok
+test_exact_500_round_batch_schedule_without_updates (tests.test_recording18_learning_rate.ScheduleTests.test_exact_500_round_batch_schedule_without_updates) ... ok
+test_exact_checkpoint_recovery_and_incompatible_rejection (tests.test_recording18_learning_rate.ScheduleTests.test_exact_checkpoint_recovery_and_incompatible_rejection) ... ok
+test_guards_and_frozen_evaluation (tests.test_recording18_learning_rate.ScheduleTests.test_guards_and_frozen_evaluation) ... ok
+test_initialization_and_unchanged_adam (tests.test_recording18_learning_rate.ScheduleTests.test_initialization_and_unchanged_adam) ... ok
+test_schedule_and_hard_stop (tests.test_recording18_learning_rate.ScheduleTests.test_schedule_and_hard_stop) ... ok
+test_aggregate_not_mean_distance (tests.test_recording18_distribution_validation.DistributionTests.test_aggregate_not_mean_distance) ... ok
+test_direction_and_natural_units (tests.test_recording18_distribution_validation.DistributionTests.test_direction_and_natural_units) ... ok
+test_identity_and_no_mutation (tests.test_recording18_distribution_validation.DistributionTests.test_identity_and_no_mutation) ... ok
+test_invalid_and_empty_masks_fail (tests.test_recording18_distribution_validation.DistributionTests.test_invalid_and_empty_masks_fail) ... ok
+test_logit_shift_invariance_and_finite_overflow_failure (tests.test_recording18_distribution_validation.DistributionTests.test_logit_shift_invariance_and_finite_overflow_failure) ... ok
+test_mixed_ce_minus_entropy_not_average_homogeneous_kl (tests.test_recording18_distribution_validation.DistributionTests.test_mixed_ce_minus_entropy_not_average_homogeneous_kl) ... ok
+test_nine_action_mse_not_feasible_count (tests.test_recording18_distribution_validation.DistributionTests.test_nine_action_mse_not_feasible_count) ... ok
+test_nonfinite_and_unnormalized_rejected (tests.test_recording18_distribution_validation.DistributionTests.test_nonfinite_and_unnormalized_rejected) ... ok
+test_one_hot_kl_equals_ce (tests.test_recording18_distribution_validation.DistributionTests.test_one_hot_kl_equals_ce) ... ok
+test_true_zero_is_infinite_not_smoothed (tests.test_recording18_distribution_validation.DistributionTests.test_true_zero_is_infinite_not_smoothed) ... ok
+test_underflow_has_finite_logit_kl (tests.test_recording18_distribution_validation.DistributionTests.test_underflow_has_finite_logit_kl) ... ok
+test_weight_validation (tests.test_recording18_distribution_validation.DistributionTests.test_weight_validation) ... ok
+test_zero_weight_infinite_context_not_silently_applied (tests.test_recording18_distribution_validation.DistributionTests.test_zero_weight_infinite_context_not_silently_applied) ... ok
+test_actual_saved_logits_and_direct_probability_formula (tests.test_recording18_distribution_validation.SavedDistributionTests.test_actual_saved_logits_and_direct_probability_formula) ... ok
+test_published_population_denominators_weights_and_no_missing (tests.test_recording18_distribution_validation.SavedDistributionTests.test_published_population_denominators_weights_and_no_missing) ... ok
+test_architecture_initialization_and_logits (tests.test_recording17_e7.CapacityTests.test_architecture_initialization_and_logits) ... ok
+test_checkpoint_repair_resume_and_rejection (tests.test_recording17_e7.CapacityTests.test_checkpoint_repair_resume_and_rejection) ... ok
+test_eq19_probabilities_gradients_and_frozen_outputs (tests.test_recording17_e7.CapacityTests.test_eq19_probabilities_gradients_and_frozen_outputs) ... ok
+test_exact_equal_client_averaging_and_counts (tests.test_recording17_e7.CapacityTests.test_exact_equal_client_averaging_and_counts) ... ok
+test_schedule_all_500_rounds_matches_baseline (tests.test_recording17_e7.CapacityTests.test_schedule_all_500_rounds_matches_baseline) ... ok
+test_actual_export_serialization_and_fail_closed (tests.test_recording17_e7.EvidenceTests.test_actual_export_serialization_and_fail_closed) ... ok
+test_contract_and_source_preservation (tests.test_recording17_e7.EvidenceTests.test_contract_and_source_preservation) ... ok
+test_exact_layout_private_fields_masks_teachers_and_units (tests.test_recording17_e7.EvidenceTests.test_exact_layout_private_fields_masks_teachers_and_units) ... ok
+test_utility_response_independence_from_network (tests.test_recording17_e7.EvidenceTests.test_utility_response_independence_from_network) ... ok
+test_completion_gate_and_failure_preservation (tests.test_recording17_recovery.TimestampTests.test_completion_gate_and_failure_preservation) ... ok
+test_dst_adjacent_instants (tests.test_recording17_recovery.TimestampTests.test_dst_adjacent_instants) ... ok
+test_explicit_unicode_and_nanosecond_roundtrip (tests.test_recording17_recovery.TimestampTests.test_explicit_unicode_and_nanosecond_roundtrip) ... ok
+test_no_update_entrypoint (tests.test_recording17_recovery.TimestampTests.test_no_update_entrypoint) ... ok
+test_nonobject_safe_loader_and_order (tests.test_recording17_recovery.TimestampTests.test_nonobject_safe_loader_and_order) ... ok
+test_reject_naive_missing_and_objects (tests.test_recording17_recovery.TimestampTests.test_reject_naive_missing_and_objects) ... ok
+test_restricted_unpickler_rejects_unexpected_global (tests.test_recording17_recovery.TimestampTests.test_restricted_unpickler_rejects_unexpected_global) ... ok
+test_actual_underflow_reproduced_and_corrected (tests.test_recording16_optimizer_state_control.MetricTests.test_actual_underflow_reproduced_and_corrected) ... ok
+test_invalid_teacher_and_population (tests.test_recording16_optimizer_state_control.MetricTests.test_invalid_teacher_and_population) ... ok
+test_masked_probabilities (tests.test_recording16_optimizer_state_control.MetricTests.test_masked_probabilities) ... ok
+test_nonfinite_rejection (tests.test_recording16_optimizer_state_control.MetricTests.test_nonfinite_rejection) ... ok
+test_weights_and_confusion (tests.test_recording16_optimizer_state_control.MetricTests.test_weights_and_confusion) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 21.047s
+
+OK
+{"status": "PASS", "run": 43, "failures": 0, "errors": 0, "skipped": 0, "suites": ["tests.test_recording18_learning_rate", "tests.test_recording18_distribution_validation", "tests.test_recording17_e7", "tests.test_recording17_recovery.TimestampTests", "tests.test_recording16_optimizer_state_control.MetricTests"], "seconds": 21.04717258294113}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "run": 29,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "selected_suites": [
+    "tests.test_recording18_distribution_validation",
+    "tests.test_recording16_optimizer_state_control.MetricTests",
+    "tests.test_recording17_recovery.TimestampTests",
+    "tests.test_recording17_recovery.SavedPopulationTests.test_full7384_row_equivalence_and_source_join",
+    "tests.test_recording17_e4.MatchedEvidenceTests.test_baseline_source_identity_and_matched_contract"
+  ],
+  "excluded": "Optimizer/gradient/training/model-loading/inference/simulation tests deliberately not executed",
+  "log": "analytical_tests.log"
+}

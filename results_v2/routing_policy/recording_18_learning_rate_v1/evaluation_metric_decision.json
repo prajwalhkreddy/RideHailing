@@ -1,0 +1,34 @@
+{
+  "version": "RECORDING18_DISTRIBUTION_EVALUATION_DECISION_V1",
+  "status": "FROZEN_BY_USER_DECISION",
+  "primary": "Mean per-context KL(q || p)",
+  "direction": "utility-generated empirical responses to model",
+  "units": "nats",
+  "weights": "EQUAL_CONTEXT",
+  "contexts": 7384,
+  "scenarios": [
+    "H05",
+    "H10",
+    "H15",
+    "MIXED"
+  ],
+  "mixed_shares": [
+    0.5,
+    0.25,
+    0.25
+  ],
+  "secondary": [
+    "mean context Euclidean",
+    "MSE / 9 actions",
+    "masked CE",
+    "teacher / policy-expected / greedy modeled U1"
+  ],
+  "supplementary": "Fixed legacy Recording16 hop1 simulated occupancy, policy dependent, not observed human counts",
+  "occupancy_weights_sha256": "051d81f56f4f725daed2f20acaa0a5fb3390b254c90d7c16f7305f08d9de5878",
+  "occupancy_matching": "Exact UTC timestamp and origin grid; 52000 roster observations, 204 explicit zero contexts, no missing",
+  "occupancy_limitations": "Older STAY-dominated policy; same spatial weights for scenarios, not preference-specific trajectories",
+  "zero_policy": "q=0 contributes 0; supported q>0 and true log_p=-inf gives +inf; infeasible q>0 fails integrity. No epsilon/smoothing/clipping. Finite log_p with exp underflow remains finite KL.",
+  "identity": "KL=CE-H(q) under identical weights; homogeneous one-hot KL=CE",
+  "aggregate_vector_distance": "Not a substitute for primary mean context discrepancy",
+  "selection": "No post-result weighting or metric changes; no significance/convergence claims from one seed"
+}

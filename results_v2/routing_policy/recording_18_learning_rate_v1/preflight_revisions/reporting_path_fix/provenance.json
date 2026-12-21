@@ -1,0 +1,13 @@
+{
+  "identity": "e521815f9855c82df6ee984b723a6417c1d938a66ef2080468679cd233dacc56",
+  "reference_E7_identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+  "source_identity_sha256": "0c8c0bf8ffb6610b1f432302e83eeed6d1313a938e6ec0770d4bb85053611156",
+  "metric_decision_sha256": "04c946eadebc8ee1323f72b5333cbab31cdd82e13c7e664dbe3125d49231d905",
+  "immutable_reference": "results_v2/routing_policy/recording_17_eq19_routing_v1/e7_normalized_capacity_128_64_v1",
+  "immutable_distribution_validation": "results_v2/routing_policy/recording_18_distribution_validation_v1",
+  "changed_fields": [
+    "learning_rate"
+  ],
+  "unchanged": "Architecture, raw teachers, masks, north-first ties, client identities, memories, schedules, Adam moments and equal-client averaging",
+  "numerical_guard_policy": "Stop without tuning, clipping, replacing scientific settings or launching another arm"
+}

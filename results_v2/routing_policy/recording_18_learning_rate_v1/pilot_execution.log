@@ -1,0 +1,45 @@
+Traceback (most recent call last):
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 220, in _na_arithmetic_op
+    result = func(left, right)
+             ^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/computation/expressions.py", line 252, in evaluate
+    return _evaluate(op, op_str, left_op, right_op)  # type: ignore[misc]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/computation/expressions.py", line 83, in _evaluate_standard
+    return op(left_op, right_op)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for -: 'str' and 'str'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording18_learning_rate.py", line 367, in <module>
+    {'prepare':prepare,'pilot':pilot,'worker':lambda:worker(args.resume),'launch':launch}[args.command]()
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording18_learning_rate.py", line 274, in pilot
+    result=evaluate(a,c,identity,[r,r2],p/'evaluation',start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/recording18_learning_rate.py", line 244, in evaluate
+    delta=s.loc['E7_INVERSE_ROUND']-s.loc['E7_REFERENCE']
+          ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/ops/common.py", line 85, in new_method
+    return method(self, other)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/arraylike.py", line 198, in __sub__
+    return self._arith_method(other, operator.sub)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/series.py", line 6751, in _arith_method
+    return base.IndexOpsMixin._arith_method(self, other, op)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/base.py", line 1644, in _arith_method
+    result = ops.arithmetic_op(lvalues, rvalues, op)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 289, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 229, in _na_arithmetic_op
+    result = _masked_arith_op(left, right, op)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 165, in _masked_arith_op
+    result[mask] = op(xrav[mask], yrav[mask])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for -: 'str' and 'str'

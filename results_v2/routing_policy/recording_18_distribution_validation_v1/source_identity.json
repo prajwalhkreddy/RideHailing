@@ -1,0 +1,221 @@
+{
+  "metric_contract": "RECORDING18_SAVED_DISTRIBUTION_METRICS_V1",
+  "master_authority": "FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx",
+  "meeting_source": "Three_Recordings_Detailed_Explanation_Updated.docx",
+  "action_order": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "arms": {
+    "E1": {
+      "experiment_identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+      "checkpoint": {
+        "file": "round_0500.pkl.gz",
+        "sha256": "34f4e103a38a18fbc33d08f547147a979603c721b9af53e9ae6255733cd27787",
+        "identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+        "round": 500
+      },
+      "rounds": 500,
+      "original_examples": 192000,
+      "development_contexts": 7384,
+      "contract": {
+        "version": "RECORDING17_ROUTING_Y_EQ19_V1",
+        "ce_contract": "MASKED_LOGIT_SPACE_CE_V1",
+        "action_support_contract": "APPROVED_ACTION_SUPPORT_V1",
+        "action_support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+        "source_identity_sha256": "f570f1493413853b702284f7e46d8bcfc2024c498dcdae4b800c3546d7c334a5",
+        "seed": 42,
+        "clients": 1000,
+        "dimension": 18,
+        "hidden": [
+          64,
+          32
+        ],
+        "actions": [
+          "STAY",
+          "N",
+          "NE",
+          "E",
+          "SE",
+          "S",
+          "SW",
+          "W",
+          "NW"
+        ],
+        "privacy": "NONPRIVATE",
+        "utilities": [
+          "U1"
+        ],
+        "charging_Z": false,
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "local_optimizer_state": "Persistent per-client moments/iterations across global broadcasts",
+        "batch_size": 64,
+        "local_steps_per_round": 1,
+        "round_limit": 500,
+        "source_slots": 192,
+        "aggregation": "Float64 accumulation of equal-client parameters; float32 global broadcast",
+        "loss": "Mean pre-update local masked logit CE; one conditional softmax",
+        "input": "NORMALIZED_ONLY",
+        "minimum_free_bytes": 5368709120,
+        "maximum_rss_bytes": 6442450944,
+        "maximum_output_bytes": 4294967296,
+        "maximum_worker_seconds": 86400,
+        "checkpoint": "Atomic round payload + full learner/RNG checkpoint + current pointer; current and previous retained",
+        "evaluation": "Fixed 7384 development contexts, full192000 training examples; no rollout",
+        "Pbase": 22.354198442390455,
+        "additional_experiments_authorized": false
+      }
+    },
+    "E4": {
+      "experiment_identity": "fb63125c9c93d346a47dad6d16cf075c8825ef2da0abb29823e94ae63dffa223",
+      "checkpoint": {
+        "file": "round_0500.pkl.gz",
+        "sha256": "6519d188dda02385d4896c58738e5d7b19834ff8dd195b73f03293d7e1bd406f",
+        "identity": "fb63125c9c93d346a47dad6d16cf075c8825ef2da0abb29823e94ae63dffa223",
+        "round": 500
+      },
+      "rounds": 500,
+      "original_examples": 192000,
+      "development_contexts": 7384,
+      "contract": {
+        "version": "RECORDING17_E4_18D_QUANTIZED_10BIN_V1",
+        "ce_contract": "MASKED_LOGIT_SPACE_CE_V1",
+        "action_support_contract": "APPROVED_ACTION_SUPPORT_V1",
+        "action_support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+        "source_identity_sha256": "ecf3a913da6a7ebaeb48ceae11dc13cd2dc9e832c26e445cec8b6f808de5a987",
+        "seed": 42,
+        "clients": 1000,
+        "dimension": 18,
+        "hidden": [
+          64,
+          32
+        ],
+        "actions": [
+          "STAY",
+          "N",
+          "NE",
+          "E",
+          "SE",
+          "S",
+          "SW",
+          "W",
+          "NW"
+        ],
+        "privacy": "NONPRIVATE",
+        "utilities": [
+          "U1"
+        ],
+        "charging_Z": false,
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "local_optimizer_state": "Persistent per-client moments/iterations across global broadcasts",
+        "batch_size": 64,
+        "local_steps_per_round": 1,
+        "round_limit": 500,
+        "source_slots": 192,
+        "aggregation": "Float64 accumulation of equal-client parameters; float32 global broadcast",
+        "loss": "Mean pre-update local masked logit CE; one conditional softmax",
+        "input": "NORMALIZED_QUANTIZED_10BIN",
+        "minimum_free_bytes": 5368709120,
+        "maximum_rss_bytes": 6442450944,
+        "maximum_output_bytes": 4294967296,
+        "maximum_worker_seconds": 86400,
+        "checkpoint": "Atomic round payload + full learner/RNG checkpoint + current pointer; current and previous retained",
+        "evaluation": "Fixed 7384 development contexts, full192000 training examples; no rollout",
+        "Pbase": 22.354198442390455,
+        "additional_experiments_authorized": false,
+        "baseline_identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+        "quantization_bounds_sha256": "ab32024467e99edf908986ed50fb57b846f429c282a58228ddb3a0d3d275eb62",
+        "sigma_floor": 1e-06,
+        "only_scientific_change": "Ten-bin midpoint quantization of training-fitted normalized public features",
+        "higher_hop": "BLOCKED; no offsets authorized",
+        "indexing": "STAY,N,NE,E,SE,S,SW,W,NW; preserve E1 ties",
+        "source_indexing_limitation": "Master left-first differs; alternate tie priority changes5720 historical labels; no remapping"
+      }
+    },
+    "E7": {
+      "experiment_identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+      "checkpoint": {
+        "file": "round_0500.pkl.gz",
+        "sha256": "feda340c291353bb635ef3354a7bcc2aef606dbf2f04141b6109f78868b9aea8",
+        "identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+        "round": 500
+      },
+      "rounds": 500,
+      "original_examples": 192000,
+      "development_contexts": 7384,
+      "contract": {
+        "version": "RECORDING17_E7_18D_NORMALIZED_CAPACITY_128_64_V1",
+        "ce_contract": "MASKED_LOGIT_SPACE_CE_V1",
+        "action_support_contract": "APPROVED_ACTION_SUPPORT_V1",
+        "action_support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+        "source_identity_sha256": "a260d6bbde31bbd2d62c74213e6c39e426ba400aaddeb97d18d8afa7b4ee6d70",
+        "seed": 42,
+        "clients": 1000,
+        "dimension": 18,
+        "hidden": [
+          128,
+          64
+        ],
+        "actions": [
+          "STAY",
+          "N",
+          "NE",
+          "E",
+          "SE",
+          "S",
+          "SW",
+          "W",
+          "NW"
+        ],
+        "privacy": "NONPRIVATE",
+        "utilities": [
+          "U1"
+        ],
+        "charging_Z": false,
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "local_optimizer_state": "Persistent per-client moments/iterations across global broadcasts",
+        "batch_size": 64,
+        "local_steps_per_round": 1,
+        "round_limit": 500,
+        "source_slots": 192,
+        "aggregation": "Float64 accumulation of equal-client parameters; float32 global broadcast",
+        "loss": "Mean pre-update local masked logit CE; one conditional softmax",
+        "input": "NORMALIZED_ONLY",
+        "minimum_free_bytes": 5368709120,
+        "maximum_rss_bytes": 6442450944,
+        "maximum_output_bytes": 4294967296,
+        "maximum_worker_seconds": 86400,
+        "checkpoint": "Atomic round payload + full learner/RNG checkpoint + current pointer; current and previous retained",
+        "evaluation": "Fixed 7384 development contexts, full192000 training examples; no rollout",
+        "Pbase": 22.354198442390455,
+        "additional_experiments_authorized": false,
+        "baseline_identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+        "E4_identity": "fb63125c9c93d346a47dad6d16cf075c8825ef2da0abb29823e94ae63dffa223",
+        "parameter_count": 11273,
+        "baseline_parameter_count": 3593,
+        "only_scientific_change": "Hidden widths64/32 to128/64; normalized unquantized E1 inputs",
+        "initialization": "Architecture-specific deterministic Keras seed42; different tensor shapes from E1",
+        "higher_hop": "BLOCKED; no offsets authorized",
+        "indexing": "STAY,N,NE,E,SE,S,SW,W,NW; preserve E1 ties",
+        "source_indexing_limitation": "Master left-first differs; alternate tie priority changes5720 historical labels; no remapping"
+      }
+    }
+  },
+  "development_context_sha256": "30cfa89c581681f631fa1472848d4dcc7079ff734ace0bed71f75e6fbbb63891",
+  "first_utc": "2026-02-16T05:00:00+00:00",
+  "last_utc": "2026-02-28T23:00:00+00:00",
+  "contexts": 7384,
+  "source_examples": 192000,
+  "model_loading": false,
+  "new_inference": false
+}

@@ -1,0 +1,53 @@
+{
+  "identity": "b311d0db46f8125f49c518a5269c3d63150cede2e79d3e9a2398a8bce39188a8",
+  "references": {
+    "E1": {
+      "identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+      "checkpoint": {
+        "file": "round_0500.pkl.gz",
+        "sha256": "34f4e103a38a18fbc33d08f547147a979603c721b9af53e9ae6255733cd27787",
+        "identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+        "round": 500
+      },
+      "rounds": 500,
+      "updates": 500000
+    },
+    "E7": {
+      "identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+      "checkpoint": {
+        "file": "round_0500.pkl.gz",
+        "sha256": "feda340c291353bb635ef3354a7bcc2aef606dbf2f04141b6109f78868b9aea8",
+        "identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+        "round": 500
+      },
+      "rounds": 500,
+      "updates": 500000
+    },
+    "NEGATIVE_LR": {
+      "identity": "fbf5a20ed69f21a1f1660019eecd3b0f8b61f94618f0ef7ac9936113ce9987d7",
+      "checkpoint": {
+        "file": "round_0500.pkl.gz",
+        "sha256": "f368a44b45ff46f0635f3976663aa7e093ee9d33e7ea773da32c5f0af1d31cfc",
+        "identity": "fbf5a20ed69f21a1f1660019eecd3b0f8b61f94618f0ef7ac9936113ce9987d7",
+        "round": 500
+      },
+      "rounds": 500,
+      "updates": 500000
+    }
+  },
+  "reference_identities_sha256": "bad3ddead066c87376ed611da9f3a2ede52d70d1c937fbdf4238ef1d47a84650",
+  "source_preservation": true,
+  "protected_data_access": false,
+  "raw_teachers_unchanged": true,
+  "private_preferences_unchanged": true,
+  "new_seed_applies_to": [
+    "model initialization",
+    "local fixed-memory permutations"
+  ],
+  "new_seed_does_not_apply_to": [
+    "preferences",
+    "utility teachers",
+    "input sources",
+    "development contexts"
+  ]
+}

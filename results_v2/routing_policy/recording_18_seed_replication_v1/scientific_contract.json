@@ -1,0 +1,72 @@
+{
+  "version": "RECORDING18_PAIRED_CAPACITY_SEED43_V1",
+  "seed": 43,
+  "arms": {
+    "R1": [
+      64,
+      32
+    ],
+    "R2": [
+      128,
+      64
+    ]
+  },
+  "dimension": 18,
+  "actions": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "privacy": "NONPRIVATE",
+  "clients": 1000,
+  "preference_composition": [
+    500,
+    250,
+    250
+  ],
+  "preference_assignment": "UNCHANGED_ORIGINAL_ASSIGNMENT",
+  "source_examples": 192000,
+  "development_contexts": 7384,
+  "input": "NORMALIZED_ONLY_TRAINING_FIT",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "local_optimizer_state": "Persistent per-client moments/iterations across global broadcasts",
+  "aggregation": "Float64 accumulation of equal-client parameters; float32 global broadcast",
+  "source_slots": 192,
+  "local_steps_per_round": 1,
+  "round_limit_each": 500,
+  "combined_round_limit": 1000,
+  "updates_each": 500000,
+  "combined_updates": 1000000,
+  "presentations_each": 32000000,
+  "action_support_contract": "APPROVED_ACTION_SUPPORT_V1",
+  "action_support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+  "Pbase": 22.354198442390455,
+  "indexing": "STAY,N,NE,E,SE,S,SW,W,NW; original first-maximum ties, known left-first discrepancy unchanged",
+  "primary": "Equal-context mean KL(q || p), nats",
+  "scenarios": [
+    "H05",
+    "H10",
+    "H15",
+    "MIXED"
+  ],
+  "selection": "Final round500 only; never development-selected",
+  "seed_interpretation": "One new paired seed; architecture-specific fresh initialization; no significance or repeated-context independence CI",
+  "minimum_free_bytes": 5368709120,
+  "maximum_rss_bytes": 6442450944,
+  "maximum_output_bytes": 4294967296,
+  "maximum_worker_seconds": 86400,
+  "execution": "Sequential R1 then R2; R2 starts only after verified R1 terminal success; no further arms",
+  "reference_identities_sha256": "bad3ddead066c87376ed611da9f3a2ede52d70d1c937fbdf4238ef1d47a84650",
+  "evaluation_reference_sha256": "a8ba82735ac1ffafcc18165cb0eee2ac04d983f1fd0a012267b6fc8d2b979a97",
+  "schedule_sha256": "67e6dace7bc0225cfd064fd4c2ff871a081d513d1f656466c053ce5766477163",
+  "pilot": "Two full-client rounds per architecture plus one resumed round per architecture; separate from campaign budgets",
+  "metric_decision_sha256": "04c946eadebc8ee1323f72b5333cbab31cdd82e13c7e664dbe3125d49231d905"
+}

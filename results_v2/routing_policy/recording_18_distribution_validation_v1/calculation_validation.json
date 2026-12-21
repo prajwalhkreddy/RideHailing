@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "contexts_per_arm_scenario": 7384,
+  "per_context_rows": 88608,
+  "scenarios": [
+    "H05",
+    "H10",
+    "H15",
+    "MIXED"
+  ],
+  "arms": [
+    {
+      "arm": "E1",
+      "same_masks_labels_and_probabilities": true,
+      "directed_kl_finite": true,
+      "minimum_kl": 6.7853833432715944e-09,
+      "numerical_underflow_actions": 0,
+      "true_zero_response_actions": 0,
+      "mixed_ce_minus_entropy_identity": true,
+      "onehot_kl_ce_identity": true
+    },
+    {
+      "arm": "E4",
+      "same_masks_labels_and_probabilities": true,
+      "directed_kl_finite": true,
+      "minimum_kl": 0.005322423713907396,
+      "numerical_underflow_actions": 0,
+      "true_zero_response_actions": 0,
+      "mixed_ce_minus_entropy_identity": true,
+      "onehot_kl_ce_identity": true
+    },
+    {
+      "arm": "E7",
+      "same_masks_labels_and_probabilities": true,
+      "directed_kl_finite": true,
+      "minimum_kl": 6.661338147750937e-16,
+      "numerical_underflow_actions": 0,
+      "true_zero_response_actions": 0,
+      "mixed_ce_minus_entropy_identity": true,
+      "onehot_kl_ce_identity": true
+    }
+  ],
+  "source_hashes_preserved": 1931,
+  "occupancy_weighting": "VALID_SAVED_POLICY_DEPENDENT_OCCUPANCY",
+  "original_euclidean_reconciled": true,
+  "nine_action_mse_reconciled": true,
+  "nonfinite_kl_contexts": 0,
+  "no_inference_or_training": true
+}

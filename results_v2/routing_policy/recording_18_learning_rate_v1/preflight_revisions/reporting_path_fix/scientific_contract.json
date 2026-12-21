@@ -1,0 +1,83 @@
+{
+  "version": "RECORDING18_E7_ADAM_INVERSE_ROUND_V1",
+  "ce_contract": "MASKED_LOGIT_SPACE_CE_V1",
+  "action_support_contract": "APPROVED_ACTION_SUPPORT_V1",
+  "action_support_fingerprint": "46ca7d9b6740ea2728d38f924d68e01834b8c53b219d2f87f0e1b0966b385f08",
+  "source_identity_sha256": "0c8c0bf8ffb6610b1f432302e83eeed6d1313a938e6ec0770d4bb85053611156",
+  "seed": 42,
+  "clients": 1000,
+  "dimension": 18,
+  "hidden": [
+    128,
+    64
+  ],
+  "actions": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "privacy": "NONPRIVATE",
+  "utilities": [
+    "U1"
+  ],
+  "charging_Z": false,
+  "optimizer": "Adam",
+  "learning_rate": {
+    "formula": "0.1 / actual_fedavg_round",
+    "numerator": 0.1,
+    "first_round": 1,
+    "last_round": 500
+  },
+  "local_optimizer_state": "Persistent per-client moments/iterations across global broadcasts",
+  "batch_size": 64,
+  "local_steps_per_round": 1,
+  "round_limit": 500,
+  "source_slots": 192,
+  "aggregation": "Float64 accumulation of equal-client parameters; float32 global broadcast",
+  "loss": "Mean pre-update local masked logit CE; one conditional softmax",
+  "input": "NORMALIZED_ONLY",
+  "minimum_free_bytes": 5368709120,
+  "maximum_rss_bytes": 6442450944,
+  "maximum_output_bytes": 4294967296,
+  "maximum_worker_seconds": 86400,
+  "checkpoint": "Atomic round payload + full learner/RNG checkpoint + current pointer; current and previous retained",
+  "evaluation": "Fixed 7384 development contexts, full192000 training examples; no rollout",
+  "Pbase": 22.354198442390455,
+  "additional_experiments_authorized": false,
+  "baseline_identity": "69199cb364932dbf2f3be52d0d851f9d73213aff31c4f2d975f1ce1381f4e0f1",
+  "E4_identity": "fb63125c9c93d346a47dad6d16cf075c8825ef2da0abb29823e94ae63dffa223",
+  "parameter_count": 11273,
+  "baseline_parameter_count": 3593,
+  "only_scientific_change": "Constant Adam0.001 -> one common rate0.1/r at actual communication round r=1..500",
+  "initialization": "Fresh identical E7 architecture and seed42; never trained reference weights",
+  "higher_hop": "BLOCKED; no offsets authorized",
+  "indexing": "STAY,N,NE,E,SE,S,SW,W,NW; preserve E1 ties",
+  "source_indexing_limitation": "Master left-first differs; alternate tie priority changes5720 historical labels; no remapping",
+  "evaluation_metric_decision_sha256": "04c946eadebc8ee1323f72b5333cbab31cdd82e13c7e664dbe3125d49231d905",
+  "reference_E7_identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+  "treatment_status": "One user-authorized test of a suggested schedule; not optimized or established as effective",
+  "divergence_guards": {
+    "maximum_local_ce": 1000000.0,
+    "maximum_gradient_l2": 1000000.0,
+    "maximum_absolute_parameter": 10000.0,
+    "maximum_global_change_l2": 10000.0
+  },
+  "pilot": "Two full-client rounds plus exact resumed round2; complete7384-context evaluation",
+  "divergence_guard_interpretation": "Predeclared catastrophic numerical stops, not clipping or statistical convergence thresholds",
+  "optimizer_parameters": {
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "epsilon": 1e-07,
+    "weight_decay": null,
+    "amsgrad": false,
+    "clipnorm": null,
+    "clipvalue": null,
+    "global_clipnorm": null
+  }
+}

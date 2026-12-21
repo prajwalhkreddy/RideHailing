@@ -1,0 +1,35 @@
+{
+  "status": "COMPLETE",
+  "comparison_ready": true,
+  "identity": "b311d0db46f8125f49c518a5269c3d63150cede2e79d3e9a2398a8bce39188a8",
+  "arms": {
+    "R1": "9204f6fdb91deff3e381321d6aa39c3ff10def9d97727ce7365c8ff80e13d8f3",
+    "R2": "7ce07f42e95bf7b825cfca38865114d4dddbeb31e7b1fcb72ae71a6c516505af"
+  },
+  "combined_rounds": 1000,
+  "combined_optimizer_updates": 1000000,
+  "combined_presentations": 64000000,
+  "seed": 43,
+  "reference_seed": 42,
+  "primary": "EQUAL_CONTEXT_MEAN_KL_Q_P",
+  "contexts": 7384,
+  "teacher_responses_unchanged": true,
+  "reference_metrics_reconciled": true,
+  "protected_data_access": false,
+  "source_hashes_unchanged": true,
+  "no_additional_arms": true,
+  "artifacts": {
+    "results_v2/routing_policy/recording_18_seed_replication_v1/development_metrics.csv": "65938d337c54adb5e575b9b7c94430b6e26d7bf214b348d6172a98c8669df610",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/preference_utility_comparison.csv": "c92d1ca1bb26cb84d2dabd785f450254f3a3502ce9af49b2f4073286d3264016",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/seed_pair_comparison.csv": "fcc25338432090fbf965e7184a1abede74dfa1c2c46705c2a659ae27857fa755",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/per_arm_training_history.csv": "f743d46fb559a5fd0e51385d99a976b81fe69053718e1a73a302c13a7fcbc9d4",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/late_round_trends.csv": "f51608a9b40c4bea11cf3b00cea1d2af1430a3e447ed5561abbcb26c7894dd7a",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/uniform_reference.csv": "faeeff784be94c59ebbe4693bd64d421676fd789c3c02039ffc5d10a0157cb12",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/figures/policy_expected_u1.png": "d79d69ae51844ef2dced77680822133424e5f20d89312224ccedd889f3a90008",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/figures/policy_greedy_u1.png": "c8c832e6f26988cb1cd7fd382384dd27b3b467c2282f7654ccf95f20b6c2a25b",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/figures/paired_raw_loss_variation.png": "7dd4526671678303b7acfccc9f8ec2feb4e9534af58c0d8543c294646b55b0cf",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/figures/kl_q_p.png": "84b2bf69221fd49babaf40cd1e91fdca8fe2f703b9f66cd65089da64a4f25330",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/figures/euclidean.png": "a4eb7bbdb8c3455babfcd700a225093221c5ea003ae4a8f6992c08c9b1e7a4cf",
+    "results_v2/routing_policy/recording_18_seed_replication_v1/scientific_report.md": "5d82a20c337a602c8e99d5bef05a7414ccc1782396883637eb8efc44348522bb"
+  }
+}

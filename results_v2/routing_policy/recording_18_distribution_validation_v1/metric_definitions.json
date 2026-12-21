@@ -1,0 +1,78 @@
+{
+  "contract": "RECORDING18_SAVED_DISTRIBUTION_METRICS_V1",
+  "proposal_status": "KL is proposed research metric, not finalized by the meeting",
+  "q": "Saved raw-U1 teacher-response counts / 1000",
+  "p": "Stable masked log-softmax of saved logits; saved probability arrays independently reconciled",
+  "action_order": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "context_population": "Same 7384 February16\u201328 fixed contexts, 52 UTC times x142 origins",
+  "preference_scenarios": {
+    "H05": [
+      1000,
+      0,
+      0
+    ],
+    "H10": [
+      0,
+      1000,
+      0
+    ],
+    "H15": [
+      0,
+      0,
+      1000
+    ],
+    "MIXED": [
+      500,
+      250,
+      250
+    ]
+  },
+  "primary_weighting": "Equal contexts (1/7384)",
+  "secondary_weighting": "Historical Recording16 one-hop vehicle-count /52000; separate policy-dependent estimand",
+  "metrics": {
+    "kl_q_p": {
+      "definition": "sum_a:q_a>0 q_a*(ln(q_a)-ln(p_a))",
+      "unit": "nats",
+      "denominator": "Mean over 7384 contexts; no division by 9"
+    },
+    "euclidean": {
+      "definition": "mean_context sqrt(sum_9_actions (p-q)^2)",
+      "unit": "dimensionless",
+      "denominator": "7384 contexts"
+    },
+    "aggregate_euclidean": {
+      "definition": "L2 norm(mean_context p - mean_context q)",
+      "unit": "dimensionless",
+      "denominator": "7384 in each mean, then one norm"
+    },
+    "mse_per_action": {
+      "definition": "sum_context sum_9_actions (p-q)^2 / (7384*9)",
+      "unit": "squared probability",
+      "denominator": 66456
+    },
+    "cross_entropy": {
+      "definition": "-sum_a:q_a>0 q_a ln(p_a)",
+      "unit": "nats"
+    },
+    "response_entropy": {
+      "definition": "-sum_a:q_a>0 q_a ln(q_a)",
+      "unit": "nats"
+    }
+  },
+  "mixed_identity": "CE(MIXED)=0.5CE(H05)+0.25CE(H10)+0.25CE(H15); KL(MIXED)=CE(MIXED)-H(q_MIXED). Do not average homogeneous KL as MIXED KL.",
+  "zero_policy": "q=0 contributes 0; supported q>0 and true log_p=-inf gives +inf; infeasible q>0 fails integrity. No epsilon/smoothing/clipping. Finite log_p with exp underflow remains finite KL.",
+  "nonfinite_policy": "NaN/+inf logits rejected; actual unexpected nonfinite KL stops publication; analytical routine preserves mathematical +inf explicitly.",
+  "tolerance": 1e-12,
+  "quantiles": "Empirical inverse CDF (inverted_cdf), equal context only",
+  "csv_nonfinite_representation": "Representative masked log-probabilities use -inf (exact mask zero); metric CSVs must be finite for this dataset."
+}

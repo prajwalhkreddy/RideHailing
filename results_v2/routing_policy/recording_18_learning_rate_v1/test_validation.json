@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "run": 44,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    "tests.test_recording18_learning_rate",
+    "tests.test_recording18_distribution_validation",
+    "tests.test_recording17_e7",
+    "tests.test_recording17_recovery.TimestampTests",
+    "tests.test_recording16_optimizer_state_control.MetricTests"
+  ],
+  "identity": "fbf5a20ed69f21a1f1660019eecd3b0f8b61f94618f0ef7ac9936113ce9987d7",
+  "log": "final_regression_tests.log"
+}

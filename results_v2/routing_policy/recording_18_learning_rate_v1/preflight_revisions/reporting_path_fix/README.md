@@ -1,0 +1,1 @@
+Pre-pilot reporting-only revision: failure records use an absolute checkpoint path so reporting also works in relocated validation fixtures. No pilot or campaign had started. Scientific settings unchanged. Previous manifests retained here; current manifests bind the corrected reporter.

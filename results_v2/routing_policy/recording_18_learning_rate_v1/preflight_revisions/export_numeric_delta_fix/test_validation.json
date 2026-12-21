@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "run": 44,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    "tests.test_recording18_learning_rate",
+    "tests.test_recording18_distribution_validation",
+    "tests.test_recording17_e7",
+    "tests.test_recording17_recovery.TimestampTests",
+    "tests.test_recording16_optimizer_state_control.MetricTests"
+  ],
+  "seconds": 21.04717258294113,
+  "additional_test": "tests.test_recording18_learning_rate.ExportTests.test_actual_worker_failure_markers_are_terminal",
+  "identity": "f36110b7e0baaf74a0a8546ca50234a3b0d69666165639cc8bec537742cef937",
+  "execution_batches": [
+    {
+      "passed": 43,
+      "log": "regression_tests.log"
+    },
+    {
+      "passed": 1,
+      "log": "failure_marker_test.log"
+    }
+  ]
+}

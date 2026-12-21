@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "contract": "RECORDING18_SAVED_DISTRIBUTION_METRICS_V1",
+  "metric_status": "PROPOSED_RESEARCH_METRIC",
+  "arms": [
+    "E1",
+    "E4",
+    "E7"
+  ],
+  "committed_rounds_each": 500,
+  "contexts_each": 7384,
+  "per_context_metric_rows": 88608,
+  "summary_rows": 24,
+  "nonfinite_kl_rows": 0,
+  "source_sha256_reverified": 1931,
+  "original_euclidean_reconciliation": "PASS for all twelve arm/scenario combinations",
+  "mse_denominator": 66456,
+  "mixed_ce_minus_entropy_identity": "PASS",
+  "weighting": "Equal context primary; 52000 verified saved simulated-vehicle observations secondary; no real-world occupancy claim",
+  "tests": {
+    "passed": 29,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "figures_visually_checked": [
+    "figures/context_kl_distribution.png",
+    "figures/kl_by_preference.png",
+    "figures/kl_vs_euclidean.png",
+    "figures/response_context_0.png",
+    "figures/response_context_3692.png",
+    "figures/response_context_7383.png"
+  ],
+  "visual_result": "Readable six figures; no crowded legends or clipped captions; nine actions and teacher/student categories explicit",
+  "links_checked": 23,
+  "links": [
+    {
+      "file": "README.md",
+      "target": "scientific_findings.md"
+    },
+    {
+      "file": "README.md",
+      "target": "scientific_scope.md"
+    },
+    {
+      "file": "README.md",
+      "target": "metric_definitions.json"
+    },
+    {
+      "file": "README.md",
+      "target": "source_identity.json"
+    },
+    {
+      "file": "README.md",
+      "target": "per_context_metrics.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "preference_group_comparison.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "metric_comparison.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "euclidean_reconciliation.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "paired_context_comparison.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "context_weighting_evidence.json"
+    },
+    {
+      "file": "README.md",
+      "target": "vehicle_context_weights.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "representative_response_examples.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "requirement_traceability.csv"
+    },
+    {
+      "file": "README.md",
+      "target": "provenance.json"
+    },
+    {
+      "file": "README.md",
+      "target": "calculation_validation.json"
+    },
+    {
+      "file": "README.md",
+      "target": "test_results.json"
+    },
+    {
+      "file": "README.md",
+      "target": "final_validation.json"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/kl_by_preference.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/kl_vs_euclidean.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/context_kl_distribution.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/response_context_0.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/response_context_3692.png"
+    },
+    {
+      "file": "README.md",
+      "target": "figures/response_context_7383.png"
+    }
+  ],
+  "preservation": {
+    "original_sources_unchanged": true,
+    "training": false,
+    "inference": false,
+    "optimizer_updates": false,
+    "simulation": false,
+    "protected_label_access": false,
+    "teacher_regeneration": false
+  },
+  "validator_sha256": "8813ee417a7ac2edff9a1e575312cfdc3b9657655b2f44f327b1e689cd7e3ee8",
+  "artifacts": {
+    "README.md": "6c1945dd62eb0d6a8656d3e1d1a746574d31bafffbe6538647a558db32fb46fd",
+    "analytical_tests.log": "f34ff4562ad373a26bbcef875a6b7bcbe0a66659cb684805efd7ffc950aa48e3",
+    "calculation_validation.json": "2a1d883a1377ce50dfc88fe3b4df18cb7c0aa6504730a2214f318bc4e42b5818",
+    "context_weighting_evidence.json": "b59e5fb56a1929698b8b0bf6a405ec4807ebbf4c340f283d66ff8ec620da40b4",
+    "euclidean_reconciliation.csv": "6f94ff499ff17a93db7f84c39e8979b9c629b29b0cd730afb9014dd5e190f709",
+    "figures/context_kl_distribution.png": "e04bc94a6a61fe2428e07ee26172466202f2f7799ec55cdc2f232137d96a44a7",
+    "figures/kl_by_preference.png": "c48fec849f65d24dc26bcaea4fcf05dd98c1f6d06578ad69bc23ab12d9bc74f0",
+    "figures/kl_vs_euclidean.png": "b4816f04391024455e0960ee6a5556fec67a828dd73a7ab3aa98d9d4c128553a",
+    "figures/response_context_0.png": "64ec97d36c359cc80a67ceb65127488d6c86816d582a776ef4c0bb23cfada6e3",
+    "figures/response_context_3692.png": "efead711c87cff87a4ad72fc401915500cc5224dc1daa7cc5df0521f44d0e064",
+    "figures/response_context_7383.png": "9093731ae07fdacf5d4082aed2fe4f31ad430df4f9ce619dace5278955d3022a",
+    "metric_comparison.csv": "5934435cb034410590e42b34ae467c660e14af3392c54cef6e85ddcdc7cd9b02",
+    "metric_definitions.json": "657ca43ed04dea0844ba4fb4d84c22896bfd984d4805a7dc564b4921e8f451fc",
+    "paired_context_comparison.csv": "057f803b9a1c8f113737a65bd28f494322a809453f1e4ec93cdb743ec8b070f6",
+    "per_context_metrics.csv": "8a76667b57f5f0502111889755e706a875507caa9b8af6361d852b148d4465cd",
+    "preference_group_comparison.csv": "e7e2c7e969e3e50146369d16c0f22ec2375d83562bd58e187ae0cc5169bb7982",
+    "provenance.json": "f7f50b8a8c99aad3571438b7656baff8e1d44c38af4d32ae3186fb8fe73ebe3e",
+    "representative_response_examples.csv": "2c7da3fc8f82a742b8fb12bf667f23cbd6cf0022e07a294c940b325d8f957074",
+    "requirement_traceability.csv": "38682923abe7c84917001a62514c5f3ba08ce4884ee24a0bac76099455c81c6a",
+    "scientific_findings.md": "af122427953cf94345cd7033ba321bfbd40dbb9e0247743f6d7648db74801c38",
+    "scientific_scope.md": "da6686dc416081947f6666c66047777d788fb351dc8703f25c437b95bd15b212",
+    "source_identity.json": "98aeab684a5c6e7eb47442390865babe977b3db8b2b78ae8f732e77194388505",
+    "test_results.json": "b236a1f51fb91a6d5fbba5a829b395c7cb9c07e0e3d92d65116f2568f72754ee",
+    "vehicle_context_weights.csv": "051d81f56f4f725daed2f20acaa0a5fb3390b254c90d7c16f7305f08d9de5878"
+  }
+}

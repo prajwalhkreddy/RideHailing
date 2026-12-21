@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "run": 42,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    "tests.test_recording18_seed_replication",
+    "tests.test_recording18_distribution_validation",
+    "tests.test_recording17_e7.CapacityTests",
+    "tests.test_recording17_recovery.TimestampTests",
+    "tests.test_recording16_optimizer_state_control.MetricTests"
+  ],
+  "identity": "b311d0db46f8125f49c518a5269c3d63150cede2e79d3e9a2398a8bce39188a8",
+  "log": "regression_tests.log"
+}
