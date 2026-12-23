@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "source_records": 192000,
+  "unique_contexts": 1754,
+  "exact_saved_onehop_labels_matched": 192000,
+  "exact_saved_raw_utility_rows_matched": 192000,
+  "exact_saved_states_masks_grids_matched": 192000,
+  "clients": 1000,
+  "preference_composition": [
+    500,
+    250,
+    250
+  ],
+  "original_array_hashes_verified": {
+    "raw": "95f3668a7d00e241ca64a8f4b82c93393f67d42d3cac5a976750dce3925eeb14",
+    "x": "eeb88518a63a895d0996605c5a7b95b55964a23c34e43d0bcabab4613350c187",
+    "masks": "9cb315fbf74177507a98f499de6c8d70f3fc997a8c1ee61d42b59b49e3fb0e61",
+    "utilities": "2faa8ca1724d0400c8d67aa7670fa670c20cec42c78d6c589e6750160c66684d",
+    "y": "ecc087660ed42cfe3c31d3651d374b7f14754ee74d4c4e9af62d65781a3d47ac",
+    "pmin": "b24aa0fd2af003ac80c415259f0546794c64fbf763607c450e5e132288375b4e",
+    "preference_multipliers": "9096e0133d0489be6f07b037641a08ca5f2141aed36c57a87e9d266a7f5f0121",
+    "grids": "2826abb14754c8b1a0c0bebab3c7cc507ebd52448f8a9c2473bdfd36300c5656",
+    "selected_target": "bf526020cba37e59928c1cdc0f9a4557a934d527cd4e6b809855fdeb05f08fc4",
+    "executed_next_grid": "bf526020cba37e59928c1cdc0f9a4557a934d527cd4e6b809855fdeb05f08fc4"
+  },
+  "preference_assignment_seed42_exact": true,
+  "first_utc": "2026-01-06T05:00:00+00:00",
+  "last_utc": "2026-01-17T12:30:00+00:00",
+  "cutoffs_causal": true,
+  "validation": "Read-only verification of saved January rows and static proposed decisions; no historical data regeneration",
+  "new_training_memories_written": false,
+  "development_contexts_read": false,
+  "protected_labels_read": false,
+  "trained_models_loaded": false,
+  "per_hop_summary": [
+    {
+      "hops": 1,
+      "unique_contexts": 1754,
+      "actual_context_preference_pairs": 4801,
+      "client_slot_records": 192000,
+      "exact_ties_client_records": 55048,
+      "first_max_vs_old_tie_action_changes": 0,
+      "first_max_vs_old_tie_target_changes": 0,
+      "expanded_vs_saved_onehop_action_changes": 0,
+      "eligible_target_pairs": 31421,
+      "normalized_above_one_scalar_features": 0
+    },
+    {
+      "hops": 2,
+      "unique_contexts": 1754,
+      "actual_context_preference_pairs": 4801,
+      "client_slot_records": 192000,
+      "exact_ties_client_records": 82981,
+      "first_max_vs_old_tie_action_changes": 129,
+      "first_max_vs_old_tie_target_changes": 129,
+      "expanded_vs_saved_onehop_action_changes": 36517,
+      "eligible_target_pairs": 52502,
+      "normalized_above_one_scalar_features": 7
+    },
+    {
+      "hops": 3,
+      "unique_contexts": 1754,
+      "actual_context_preference_pairs": 4801,
+      "client_slot_records": 192000,
+      "exact_ties_client_records": 99076,
+      "first_max_vs_old_tie_action_changes": 257,
+      "first_max_vs_old_tie_target_changes": 282,
+      "expanded_vs_saved_onehop_action_changes": 46302,
+      "eligible_target_pairs": 69518,
+      "normalized_above_one_scalar_features": 8
+    }
+  ]
+}

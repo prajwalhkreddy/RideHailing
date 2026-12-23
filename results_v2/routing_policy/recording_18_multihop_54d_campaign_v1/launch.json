@@ -1,0 +1,17 @@
+{
+  "supervisor_pid": 95974,
+  "caffeinate_pid": 95975,
+  "command": [
+    "/Users/prajwalhk/miniconda3/envs/ridehailing-phd/bin/python",
+    "/Users/prajwalhk/Keerthi/Implementation/scripts/recording18_54d_campaign.py",
+    "supervise"
+  ],
+  "scientific_fingerprint": "65857d8bb003dc069ba1566bd6668fdf1c3e854c67b6b559941887f5d34dec10",
+  "run_directory": "/Users/prajwalhk/Keerthi/Implementation/results_v2/routing_policy/recording_18_multihop_54d_campaign_v1",
+  "at": "2026-12-22T14:51:51.240871+00:00",
+  "status": "CAMPAIGN_RUNNING",
+  "worker_pid": 95982,
+  "completed_rounds": 0,
+  "optimizer_updates": 0,
+  "presentations": 0
+}

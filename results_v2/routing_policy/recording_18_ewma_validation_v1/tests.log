@@ -1,0 +1,46 @@
+test_abs_deviation_is_not_population_sd (tests.test_recording18_ewma_validation.PriceReferenceTests.test_abs_deviation_is_not_population_sd) ... ok
+test_deterministic_and_input_preservation (tests.test_recording18_ewma_validation.PriceReferenceTests.test_deterministic_and_input_preservation) ... ok
+test_existing_master_output_unchanged (tests.test_recording18_ewma_validation.PriceReferenceTests.test_existing_master_output_unchanged) ... ok
+test_hand_calculated_previous_mean (tests.test_recording18_ewma_validation.PriceReferenceTests.test_hand_calculated_previous_mean) ... ok
+test_invalid_coefficients (tests.test_recording18_ewma_validation.PriceReferenceTests.test_invalid_coefficients) ... ok
+test_invalid_measurements_and_overflow (tests.test_recording18_ewma_validation.PriceReferenceTests.test_invalid_measurements_and_overflow) ... ok
+test_multiple_destinations_successes_only (tests.test_recording18_ewma_validation.PriceReferenceTests.test_multiple_destinations_successes_only) ... ok
+test_no_success_zero_denominator (tests.test_recording18_ewma_validation.PriceReferenceTests.test_no_success_zero_denominator) ... ok
+test_reuses_existing_reference (tests.test_recording18_ewma_validation.PriceReferenceTests.test_reuses_existing_reference) ... ok
+test_sequential_updates_use_each_previous_mean (tests.test_recording18_ewma_validation.PriceReferenceTests.test_sequential_updates_use_each_previous_mean) ... ok
+test_valid_coefficient_endpoints (tests.test_recording18_ewma_validation.PriceReferenceTests.test_valid_coefficient_endpoints) ... ok
+test_zero_deviation_and_single_success (tests.test_recording18_ewma_validation.PriceReferenceTests.test_zero_deviation_and_single_success) ... ok
+test_explicit_timezone_and_dst_elapsed_window (tests.test_recording18_ewma_validation.SavedOutcomeBoundaryTests.test_explicit_timezone_and_dst_elapsed_window) ... ok
+test_future_and_old_requests_rejected (tests.test_recording18_ewma_validation.SavedOutcomeBoundaryTests.test_future_and_old_requests_rejected) ... ok
+test_incomplete_slot_or_wrong_update_rejected (tests.test_recording18_ewma_validation.SavedOutcomeBoundaryTests.test_incomplete_slot_or_wrong_update_rejected) ... ok
+test_original_tlc_fare_never_used (tests.test_recording18_ewma_validation.SavedOutcomeBoundaryTests.test_original_tlc_fare_never_used) ... ok
+test_reward_and_outcome_consistency (tests.test_recording18_ewma_validation.SavedOutcomeBoundaryTests.test_reward_and_outcome_consistency) ... ok
+test_slot_grid_and_identity (tests.test_recording18_ewma_validation.SavedOutcomeBoundaryTests.test_slot_grid_and_identity) ... ok
+test_exact_flow (tests.test_research_observability.ObservabilityTests.test_exact_flow) ... ok
+test_fail_unknown_and_non_ev_charging (tests.test_research_observability.ObservabilityTests.test_fail_unknown_and_non_ev_charging) ... ok
+test_recurrences (tests.test_research_observability.ObservabilityTests.test_recurrences) ... ok
+test_sampling_independent_of_rng (tests.test_research_observability.ObservabilityTests.test_sampling_independent_of_rng) ... ok
+test_snapshot_read_only_rng_and_roundtrip (tests.test_research_observability.ObservabilityTests.test_snapshot_read_only_rng_and_roundtrip) ... ok
+test_wait_unavailable_vs_observed_zero (tests.test_research_observability.ObservabilityTests.test_wait_unavailable_vs_observed_zero) ... ok
+test_bad_grid_and_atomicity (tests.test_operational_grid_state.OperationalTests.test_bad_grid_and_atomicity) ... ok
+test_colocated_stations (tests.test_operational_grid_state.OperationalTests.test_colocated_stations) ... ok
+test_empty (tests.test_operational_grid_state.OperationalTests.test_empty) ... ok
+test_explicit_config (tests.test_operational_grid_state.OperationalTests.test_explicit_config) ... ok
+test_floor_does_not_change_sigma (tests.test_operational_grid_state.OperationalTests.test_floor_does_not_change_sigma) ... ok
+test_no_future_prior_and_legacy_domain (tests.test_operational_grid_state.OperationalTests.test_no_future_prior_and_legacy_domain) ... ok
+test_recurrences_and_population (tests.test_operational_grid_state.OperationalTests.test_recurrences_and_population) ... ok
+test_timing (tests.test_operational_grid_state.OperationalTests.test_timing) ... ok
+test_charging_missing_and_routing_feature_export (tests.test_statistics.OperationalStatisticsTests.test_charging_missing_and_routing_feature_export) ... ok
+test_configured_alpha_changes_result_and_invalid_alpha_rejected (tests.test_statistics.OperationalStatisticsTests.test_configured_alpha_changes_result_and_invalid_alpha_rejected) ... ok
+test_fare_and_wait_means_population_stds_and_separate_counts (tests.test_statistics.OperationalStatisticsTests.test_fare_and_wait_means_population_stds_and_separate_counts) ... ok
+test_first_observation_and_exact_incremental_ewma_formula (tests.test_statistics.OperationalStatisticsTests.test_first_observation_and_exact_incremental_ewma_formula) ... ok
+test_invalid_grid_and_negative_observations_are_rejected (tests.test_statistics.OperationalStatisticsTests.test_invalid_grid_and_negative_observations_are_rejected) ... ok
+test_multiple_grids_are_independent_and_deterministic (tests.test_statistics.OperationalStatisticsTests.test_multiple_grids_are_independent_and_deterministic) ... ok
+test_no_observation_carries_existing_ewma_and_never_observed_remains_missing (tests.test_statistics.OperationalStatisticsTests.test_no_observation_carries_existing_ewma_and_never_observed_remains_missing) ... ok
+test_only_successful_fares_and_assigned_waits_are_included (tests.test_statistics.OperationalStatisticsTests.test_only_successful_fares_and_assigned_waits_are_included) ... ok
+test_previous_mean_deviation (tests.test_master_od_math.MasterMathTests.test_previous_mean_deviation) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.294s
+
+OK

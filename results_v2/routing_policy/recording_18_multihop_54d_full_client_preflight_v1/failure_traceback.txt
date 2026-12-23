@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_recording18_54d_full_client.py", line 426, in <module>
+    run()
+  File "/Users/prajwalhk/Keerthi/Implementation/scripts/validate_recording18_54d_full_client.py", line 378, in run
+    if any(not (OUT/link).exists() for link in links): raise ValueError('README link missing')
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: README link missing

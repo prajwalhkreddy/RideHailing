@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "reason": "README final_validation link checked before manifest creation",
+  "execution_source_unchanged": true,
+  "checkpoint_unchanged": true,
+  "additional_optimizer_updates": 0,
+  "additional_model_inference": 0,
+  "original_traceback_sha256": "b4e35412188f1d81d913bf491de95b6fbea99991608d0677c3e9dbd2a3ee4073",
+  "reporting_source_sha256": {
+    "scripts/finalize_recording18_54d_full_client.py": "d865fce0e7c2db011e9dd7aeab9b8c594c66ea05e742ce994c47cbadb42ad920",
+    "tests/test_recording18_full_client_reporting.py": "7cfe47fa0c40e7533fc2731bfbf5b0bebabebc5db9e52e0fc4f51d0da42f625f"
+  }
+}

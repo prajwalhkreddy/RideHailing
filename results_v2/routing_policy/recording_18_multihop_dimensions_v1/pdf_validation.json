@@ -1,0 +1,19 @@
+{
+  "pages": 3,
+  "renderer": "PyMuPDF; system Poppler unavailable",
+  "render_scale": 1.5,
+  "rendered_pages": {
+    "/private/tmp/recording18_dimensions_pdf_review/page-1.png": "958a57f355c10a576daa33fa96cf632328536869095bb7b7827e809897c4f660",
+    "/private/tmp/recording18_dimensions_pdf_review/page-2.png": "b443a4dcab795afc8d8c4a57241cf04a5f9b569c79f7a71776038549df447d49",
+    "/private/tmp/recording18_dimensions_pdf_review/page-3.png": "9521e17d1ff5b1d8b576bb9225a020b7d20f8d931c876f4b42238a1e356f4b7b"
+  },
+  "pdf_sha256": "bb442d4800d1a23feb1bdd40e3af1a416591d882f4a2d76fc9feea81bdd9588c",
+  "visual_inspection": "PASS",
+  "publication_dependencies": "/private/tmp/recording18_publication_deps",
+  "pages_visually_inspected": [
+    1,
+    2,
+    3
+  ],
+  "findings": "All three rendered pages inspected: labels, coordinates, diagrams, source notes and page boundaries legible; no clipping or overlap."
+}

@@ -1,0 +1,97 @@
+{
+  "status": "DIMENSIONS_FROZEN_CONFIGURABLE_BUILDERS_VALIDATED",
+  "tests_passed": 78,
+  "failures": 0,
+  "selected_dimensions": [
+    18,
+    36,
+    54
+  ],
+  "exact_higherhop_offsets_frozen": false,
+  "training_authorized": false,
+  "source_hashes_unchanged": 66,
+  "historical_checkpoints_hash_verified": 5,
+  "links_checked": 15,
+  "links": [
+    {
+      "document": "README.md",
+      "target": "../../../src/routing_study/multihop_dimensions.py"
+    },
+    {
+      "document": "README.md",
+      "target": "numbered_grid_reference.pdf"
+    },
+    {
+      "document": "README.md",
+      "target": "spatial_offset_selection.md"
+    },
+    {
+      "document": "README.md",
+      "target": "dimension_contract.json"
+    },
+    {
+      "document": "README.md",
+      "target": "configurable_builder_validation.json"
+    },
+    {
+      "document": "README.md",
+      "target": "tests.json"
+    },
+    {
+      "document": "README.md",
+      "target": "tests.log"
+    },
+    {
+      "document": "README.md",
+      "target": "spatial_reference_cells.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "grid_connectivity.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "provenance.json"
+    },
+    {
+      "document": "README.md",
+      "target": "pdf_validation.json"
+    },
+    {
+      "document": "README.md",
+      "target": "final_validation.json"
+    },
+    {
+      "document": "README.md",
+      "target": "../../../scripts/validate_recording18_dimensions.py"
+    },
+    {
+      "document": "spatial_offset_selection.md",
+      "target": "numbered_grid_reference.pdf"
+    },
+    {
+      "document": "spatial_offset_selection.md",
+      "target": "spatial_reference_cells.csv"
+    }
+  ],
+  "pdf_pages": 3,
+  "artifacts": {
+    "numbered_grid_reference.pdf": "bb442d4800d1a23feb1bdd40e3af1a416591d882f4a2d76fc9feea81bdd9588c",
+    "spatial_reference_cells.csv": "b211b8d362663238ce3b1664bb4e6aa07c063176607c2ea2428d4ed5b467e68b",
+    "tests.json": "1509dea777ea2d48c67ec67d1f929e25410a2bf6c1e63ca200e0fa0bc0f50efd",
+    "provenance.json": "97d8672d1bc0e6c2538d04c56f458bb98be286ba4bc4bd46d1c0d2f72249bcbe",
+    "spatial_offset_selection.md": "5988a687fe69d5cac862c121ce0bd5f6d2bc1770232ad14f40389133a4087307",
+    "configurable_builder_validation.json": "a9af6679d0047a5f9cfe7e74f6eab74ea124b68a9849cc184731d96114dab2cf",
+    "README.md": "83bbbfb71859f121649ef6e0c847c7f19d387e6e5ddf93587399b6fcd23a1ea7",
+    "pdf_validation.json": "0c4a7a652a65c7e32be294311b74a0b5026b8eba729c77574e8108ca0a9fd0e0",
+    "dimension_contract.json": "9f0da15352b23def77ed65f93ccdbfbd4ba1579cffc1047297025aae9e68026a",
+    "grid_connectivity.csv": "72b84ae01673d4b495aa63019ef2e729d341da2cb2dd425f4c84a5cd91ef5cb2",
+    "tests.log": "d1f12943f827d55c0cd200719ffb8699430467710224c058928885a37a6759e9"
+  },
+  "training": false,
+  "inference": false,
+  "simulation": false,
+  "protected_label_access": false,
+  "integrated_md3_modified": false,
+  "visual_qa": "PASS"
+}

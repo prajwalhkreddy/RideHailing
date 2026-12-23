@@ -1,0 +1,161 @@
+{
+  "version": "RECORDING18_EXPLICIT_OFFSET_DIMENSIONS_V1",
+  "status": "DIMENSIONS_SELECTED_OFFSETS_AND_PATHS_PENDING",
+  "authority": "Explicit user scientific decision in this task, 21 December 2026",
+  "position_counts": {
+    "1hop": 9,
+    "2hop": 18,
+    "3hop": 27
+  },
+  "input_dimensions": {
+    "1hop": 18,
+    "2hop": 36,
+    "3hop": 54
+  },
+  "networks": {
+    "1": {
+      "input": 18,
+      "hidden": [
+        128,
+        64
+      ],
+      "hidden_activation": "ReLU",
+      "output_logits": 9,
+      "output_actions": [
+        "STAY",
+        "N",
+        "NE",
+        "E",
+        "SE",
+        "S",
+        "SW",
+        "W",
+        "NW"
+      ],
+      "masked_softmax_count": 1,
+      "parameter_count": 11273
+    },
+    "2": {
+      "input": 36,
+      "hidden": [
+        128,
+        64
+      ],
+      "hidden_activation": "ReLU",
+      "output_logits": 9,
+      "output_actions": [
+        "STAY",
+        "N",
+        "NE",
+        "E",
+        "SE",
+        "S",
+        "SW",
+        "W",
+        "NW"
+      ],
+      "masked_softmax_count": 1,
+      "parameter_count": 13577
+    },
+    "3": {
+      "input": 54,
+      "hidden": [
+        128,
+        64
+      ],
+      "hidden_activation": "ReLU",
+      "output_logits": 9,
+      "output_actions": [
+        "STAY",
+        "N",
+        "NE",
+        "E",
+        "SE",
+        "S",
+        "SW",
+        "W",
+        "NW"
+      ],
+      "masked_softmax_count": 1,
+      "parameter_count": 15881
+    }
+  },
+  "feature_order": "For each explicitly ordered position: raw mean USD, raw population SD ddof0 USD; normalized model pairs preserve this order",
+  "private_preference_in_public_state": false,
+  "output_actions": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "onehop_ordered_offsets": [
+    [
+      0,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      -1,
+      -1
+    ]
+  ],
+  "twohop_ordered_offsets": null,
+  "threehop_ordered_offsets": null,
+  "historical_50d_98d_substitution": false,
+  "automatic_subset_selection": false,
+  "representation": "raw missing pairs NaN; fixed zero-encoded model slots plus separate mandatory observation/geometry masks",
+  "physical_support": "Nine physical actions computed independently of represented offset order; target AND executed first-hop causal support",
+  "input_normalization": "Reuse frozen PriceSnapshot/FrozenScale interfaces; no fitting, clipping or quantization. Future higher-hop normalization protocol still requires explicit binding.",
+  "path_rules_available": [
+    "UNIQUE_SHORTEST_ONLY (reject ties)",
+    "HISTORICAL_FEWEST_EDGES_LEXICOGRAPHIC (explicit opt-in, not new approval)",
+    "EXPLICIT_GRAPH_PATHS (full origin/target path entries, all edges checked)"
+  ],
+  "approved_higherhop_path_rule": null,
+  "approved_target_tie_rule": null,
+  "utility": "Original raw U1 = 1-Phi((Pmin-mean)/max(population_sd,1e-6)); no U2/U3 or cost",
+  "onehop_history": "North-first deterministic labels unchanged; master left-first discrepancy and historical 5720 tie-sensitive labels retained",
+  "training_authorized": false,
+  "model_constructed": false,
+  "remaining": [
+    "Exact ordered 18 offsets",
+    "Exact ordered 27 offsets",
+    "Origin/immediate-neighbour inclusion",
+    "First-hop path objective and equal-path ties",
+    "Target-utility tie priority",
+    "Boundary/missing-price and normalization binding"
+  ],
+  "fingerprint": "a13bc974756c4110a8c306b16a78315c06836c3ed468bfdad399443017e6701e"
+}

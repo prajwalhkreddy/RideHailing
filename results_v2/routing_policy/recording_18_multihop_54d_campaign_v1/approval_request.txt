@@ -1,0 +1,488 @@
+
+TASK:
+Freeze the user-approved Recording 18 three-hop 54D
+scientific contract and launch exactly ONE detached,
+unattended 500-round FedAvg campaign.
+
+The user has explicitly approved:
+1. The complete proposed 54D scientific convention.
+2. One full seed-42, 500-round training campaign.
+3. Unattended execution with deterministic recovery.
+4. Automatic frozen evaluation after training.
+
+Do not ask for another approval.
+
+REPOSITORY:
+/Users/prajwalhk/Keerthi/Implementation
+
+AUTHORITATIVE INPUTS:
+
+- Combined Master Implementation Roadmap
+- Recording 17 Equation (19) guidelines
+- Recording 18 methodology
+- recording_18_multihop_contract_v1
+- recording_18_multihop_54d_preflight_v1
+- recording_18_multihop_54d_full_client_preflight_v1
+- recording_18_multihop_36d_campaign_v1
+- recording_18_18d_36d_matched_comparison_v1
+- Frozen Recording 17 E7 evidence
+
+EXPECTED APPROVED SCIENTIFIC FINGERPRINT:
+
+65857d8bb003dc069ba1566bd6668fdf1c3e854c67b6b559941887f5d34dec10
+
+Recompute and verify the fingerprint against the
+approved preflight contract.
+
+If anything differs unexpectedly, STOP.
+Do not silently create a different experiment.
+
+==================================================
+A. APPROVED SCIENTIFIC CONTRACT
+==================================================
+
+GEOMETRY
+
+Three-hop observation:
+27 ordered positions / 54 features.
+
+Use the EXACT ordered offsets from the previously
+validated recording_18_multihop_contract_v1.
+
+The third-hop set is cumulative:
+- nine original one-hop positions;
+- nine additional two-hop positions;
+- nine additional three-hop positions.
+
+The third-hop addition includes R36 (-1,+3).
+
+Do not reorder, replace or expand these offsets.
+Do not use historical 49-position/98D geometry.
+
+STATE FEATURES
+
+For each represented position:
+- historical price mean;
+- population standard deviation.
+
+Preserve the exact interleaved feature order.
+
+Private Pmin and driver identity must NOT enter
+the public neural-network input.
+
+NETWORK
+
+54 inputs
+128 ReLU
+64 ReLU
+9 logits
+one masked softmax
+
+Expected parameter count: 15,881.
+
+OUTPUT ACTION ORDER
+
+STAY, N, NE, E, SE, S, SW, W, NW.
+
+All nine output actions represent immediate
+physical movements, not distant destinations.
+
+TEACHER
+
+- Selected 27-position candidate destination set.
+- Geographic and causal support constraints.
+- Raw unquantized U1.
+- Historical cross-target utility tie rule.
+- Do NOT substitute the alternative first-maximum rule.
+
+Use the exact semantics already validated by the
+54D implementation and preflight.
+
+PATHS
+
+- Fewest physical graph edges.
+- Historical lexicographic shortest-path rule.
+- Execute the first physically valid neighbouring hop.
+- No direct jumps across multiple grids.
+
+SUPPORT
+
+- Valid target price support.
+- Valid executable first-hop price support.
+- Existing geographic and availability masks.
+- Existing missing-data conventions.
+
+No invented prices or fallback movements.
+Unexpected empty feasible-action sets fail closed.
+
+NORMALIZATION
+
+Reuse the frozen January-fitted E7 scales.
+
+- No refitting.
+- No clipping.
+- No February leakage.
+- Preserve missing-value treatment.
+- Report normalized values outside [0,1].
+
+LEARNING
+
+Routing-only Equation (19), Y objective.
+
+- 1,000 participating clients.
+- 500 H05, 250 H10, 250 H15.
+- Private Pmin multipliers 0.5/1.0/1.5.
+- Adam learning rate 0.001.
+- Batch size 64.
+- Persistent local optimizer states.
+- Equal-client NONPRIVATE FedAvg.
+- Fresh seed 42 initialization.
+- 500 genuine communication rounds.
+
+Reuse exactly the validated local update,
+participation and aggregation semantics.
+
+Do not initialize from:
+- E7 weights;
+- 36D weights;
+- 54D technical pilot weights.
+
+==================================================
+B. VERIFY EXISTING PREFLIGHT
+==================================================
+
+Before launch, inspect the completed:
+
+recording_18_multihop_54d_full_client_preflight_v1
+
+Confirm:
+- final validation passed;
+- 150 regression tests passed;
+- 1,000-client pilot passed;
+- exact recovery equivalence passed;
+- frozen export passed;
+- unchanged resource guards;
+- historical sources preserved;
+- proposed fingerprint matches.
+
+Treat the saved full-client pilot as validated
+preflight evidence.
+
+Do not repeat its expensive full-client execution
+unless an actual implementation or identity change
+makes revalidation necessary.
+
+Reconcile the pilot's:
+- 1,000 logically committed updates;
+- 64,000 logically committed presentations;
+- 2,000 physically executed updates with replay.
+
+Recovery replay must not count as extra
+scientific training.
+
+If no relevant code or contract changed, proceed
+directly to campaign binding and launch.
+
+==================================================
+C. FREEZE CAMPAIGN
+==================================================
+
+Create a new versioned directory:
+
+results_v2/routing_policy/
+recording_18_multihop_54d_campaign_v1/
+
+Freeze:
+
+- approved contract;
+- exact offset ordering;
+- network architecture;
+- teacher and path rules;
+- causal support masks;
+- normalization lineage;
+- training population;
+- data and minibatch ordering;
+- optimizer and aggregation;
+- training seed;
+- evaluation contexts;
+- scientific fingerprint;
+- source provenance hashes.
+
+Reject incompatible 18D, 36D or pilot checkpoints.
+
+Create an exclusive campaign lock.
+
+If a matching 54D campaign already exists,
+inspect its state and resume only if authorized
+by the exact frozen identity.
+
+Never launch duplicate independent workers.
+
+==================================================
+D. DETACHED UNATTENDED EXECUTION
+==================================================
+
+Launch ONE fresh 54D campaign only after all
+mandatory identity and source checks pass.
+
+Use the proven 36D supervisor/worker approach,
+adapted to the validated 54D implementation.
+
+On macOS:
+- Run independently of the Codex session.
+- Use the established sleep-prevention mechanism.
+- Record supervisor PID and worker PID.
+- Record the launch command and timestamps.
+- Maintain persistent status and error logs.
+
+Intended scientific budget:
+
+500 committed FedAvg rounds.
+500,000 committed local optimizer updates.
+32,000,000 committed example presentations.
+
+Reconcile these numbers against the real code.
+
+Never count:
+- preflight/pilot updates;
+- recovery replay;
+- failed or uncommitted rounds.
+
+CHECKPOINTING
+
+- Atomic checkpoint commits.
+- Full optimizer state.
+- Client/local RNG states.
+- Global model state.
+- Data cursors.
+- Participation and aggregation state.
+- Scientific fingerprint.
+- Exact completed counters.
+
+Enable guarded deterministic recovery from
+recoverable interruptions.
+
+Resume only from fully validated checkpoints.
+
+Resource or scientific-integrity failures must
+stop execution safely.
+
+Use the previously validated RAM, CPU, disk and
+process guards without relaxing them.
+
+Do not create or launch a second campaign to
+recover from the first.
+
+==================================================
+E. AUTOMATIC FROZEN EVALUATION
+==================================================
+
+After exactly 500 validated committed rounds:
+
+1. Verify the final checkpoint and counters.
+2. Run frozen February development evaluation.
+3. Export complete scientific metrics.
+4. Validate provenance and output artifacts.
+5. Mark COMPLETE_VALIDATED only after every
+   required validation gate succeeds.
+
+EVALUATION POPULATION
+
+- Original 7,384 February public contexts.
+- Same established 142-grid spatial scope.
+- H05, H10, H15 and MIXED scenarios.
+- No February training.
+- No protected March-label access.
+
+PRIMARY METRIC
+
+Equal-context KL(q||p).
+
+Compute empirical q from independently evaluated
+raw-U1 private teacher responses.
+
+Use one valid masked softmax distribution p.
+
+SECONDARY METRICS
+
+- Cross-entropy.
+- Response entropy.
+- Mean context Euclidean distance.
+- Per-action MSE.
+- Action accuracy.
+- Balanced accuracy.
+- Non-STAY recall.
+- Greedy STAY fraction.
+- Per-action precision/recall.
+- Expected modeled immediate U1.
+- Greedy modeled immediate U1.
+- Teacher selected-target U1.
+- Teacher first-hop U1.
+- Policy target opportunity U1.
+- Physical movement/path diagnostics.
+- Causal support diagnostics.
+- Late-round training loss and stability.
+
+Report all relevant metrics for each preference group.
+
+==================================================
+F. CONTROLLED THREE-WAY COMPARISON
+==================================================
+
+After the 54D evaluation, prepare a read-only,
+matched comparison with completed 18D E7 and 36D.
+
+Use existing frozen outputs whenever possible.
+
+For all three models, verify:
+- same 7,384 contexts;
+- same timestamps and origin IDs;
+- identical action indexing;
+- compatible physical masks;
+- identical raw immediate utility definitions.
+
+Distinguish the three teacher contracts:
+- one-hop;
+- two-hop;
+- three-hop.
+
+Evaluate policy distribution matching against
+fixed teacher-response distributions wherever
+support compatibility is established.
+
+If any masks differ, explicitly report the
+difference and use a separately labeled
+common-support comparison.
+
+DO NOT:
+- silently mix incompatible estimands;
+- declare improvements based only on changed
+  teacher distributions;
+- equate distant target utility with executable
+  immediate utility.
+
+Report matched immediate expected and greedy U1
+across all three policies.
+
+Preserve the established finding that the 36D
+model had lower immediate modeled utility than E7
+under the completed matched comparison.
+
+Do not alter the 54D objective to force a more
+favourable scientific outcome.
+
+If the optional three-way comparison encounters
+a recoverable export issue, preserve the fully
+validated 54D campaign results independently
+and report the comparison blocker.
+
+==================================================
+G. OUTPUTS
+==================================================
+
+Under the versioned 54D campaign directory,
+create genuine artifacts for completed stages.
+
+Expected outputs:
+
+README.md
+approved_contract.json
+scientific_fingerprint.json
+preflight_validation.json
+training_status.json
+supervisor_status.json
+execution.log
+error.log
+checkpoints/current.json
+checkpoint_manifest.json
+training_history.csv
+evaluation_summary.json
+preference_metrics.csv
+action_diagnostics.csv
+teacher_response_changes.csv
+movement_paths.csv
+support_diagnostics.csv
+late_round_stability.json
+source_preservation_final.json
+final_validation.json
+
+Generate three-way comparison artifacts in a
+separate versioned comparison directory.
+
+Never fabricate artifacts for stages that
+have not completed.
+
+Track statuses explicitly:
+
+PREFLIGHT_FAILED
+CAMPAIGN_RUNNING
+CAMPAIGN_RECOVERABLE
+CAMPAIGN_FAILED
+TRAINING_COMPLETE_EVALUATION_PENDING
+COMPLETE_VALIDATED
+
+Do not report COMPLETE_VALIDATED unless training,
+evaluation, checkpoint verification, artifact
+integrity and provenance all pass.
+
+==================================================
+H. PRESERVATION
+==================================================
+
+Must remain unchanged:
+
+- historical Recording 16 results;
+- E1/E4/E7 experiments;
+- seed42/43 replications;
+- completed 36D campaign;
+- previous matched comparison;
+- 54D technical preflight packages;
+- historical checkpoints;
+- pricing DQN;
+- integrated MD3;
+- original results/;
+- existing source datasets.
+
+No 18D or 36D retraining.
+No second 54D campaign.
+No hyperparameter sweep.
+No alternative teacher rule.
+No extra offsets.
+No differential privacy.
+No charging/Z experiments.
+No integrated MD3 changes.
+
+Add or update focused tests only if necessary
+for the newly bound execution paths.
+Keep the applicable regression suite passing.
+
+==================================================
+I. FINAL CODEX REPORT
+==================================================
+
+Return ONE concise report:
+
+1. Approved 54D scientific fingerprint.
+2. Contract and preflight verification.
+3. Launch status.
+4. Worker and supervisor PIDs.
+5. Persistent status/log/checkpoint locations.
+6. Committed rounds, updates and presentations.
+7. Recovery status.
+8. Final evaluation results IF completed.
+9. Preservation results.
+10. Exact blocker IF any.
+
+If the detached campaign is still running,
+report CAMPAIGN_RUNNING truthfully.
+
+Do not claim future metrics are already available.
+
+Do not repeatedly monitor the background worker
+inside Codex.
+
+The supervisor is responsible for unattended
+execution, recovery, final evaluation and reporting.
+
+No further approval request is required.
+Do not launch any additional research campaigns.

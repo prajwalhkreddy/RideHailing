@@ -1,0 +1,5 @@
+example,origin_grid,target_grid,hop_limit,action_path,grid_path,first_action_index,first_action,next_grid,edge_count,path_distance_m,centre_distance_m,selected_by_candidate_rule,new_scientific_approval,price_evaluation
+ACTUAL_RASTER_HISTORICAL_CANDIDATE,0,1,1,[3],"[0, 1]",3,E,1,1,3000.0,3000.0,True,False,NONE_GEOMETRY_ONLY
+ACTUAL_RASTER_HISTORICAL_CANDIDATE,0,10,2,"[4, 5]","[0, 4, 10]",4,SE,4,2,7242.640687119286,6708.203932499369,True,False,NONE_GEOMETRY_ONLY
+ACTUAL_RASTER_HISTORICAL_CANDIDATE,0,6,3,"[3, 3, 4]","[0, 1, 2, 6]",3,E,1,3,10242.640687119285,9486.832980505138,True,False,NONE_GEOMETRY_ONLY
+ACTUAL_GRID0_GRID10_EQUAL_ALTERNATIVE,0,10,2,"[5, 4]","[0, 3, 10]",5,S,3,2,7242.640687119286,6708.203932499369,False,False,NONE_GEOMETRY_ONLY

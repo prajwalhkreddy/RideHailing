@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "initial_checkpoint": {
+    "identity": "cccd6d5470051aa545d7a244b45ab7a730ad144df33f90fbbddc444f7b9c814e",
+    "file": "round_0000.pkl.gz",
+    "sha256": "384955ff4e16fe6a0694897cfa42c31a11ed4b13516688734ffab27214f9bc81",
+    "round": 0,
+    "optimizer_updates": 0
+  },
+  "checkpoint": {
+    "identity": "cccd6d5470051aa545d7a244b45ab7a730ad144df33f90fbbddc444f7b9c814e",
+    "file": "round_0001.pkl.gz",
+    "sha256": "dedd20c1aad6c509120c8aed9056f4aac21e1611d51db95cf3dedffd316d2f7c",
+    "round": 1,
+    "optimizer_updates": 1000
+  },
+  "exact_round_records": true,
+  "exact_client_records": true,
+  "exact_indices": true,
+  "exact_full_state": true,
+  "full_state_digest": "6cb7a33e5191514162b45f0b0bd1509a9683f7f76634472b6b9e8f238e34b9bf",
+  "nonzero_1000_client_adam_restored": true,
+  "python_numpy_tensorflow_rng_restored": true,
+  "terminal_recovery_mode": "EVALUATION_ONLY",
+  "additional_full_round_rejected": true,
+  "subsequent_nonzero_adam_update_equivalence": "Covered by preserved three-client/two-round evidence and regression tests; no second full-client round"
+}

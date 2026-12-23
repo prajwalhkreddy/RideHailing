@@ -1,0 +1,1 @@
+Initial new-test fixture constructed None % 3 before invoking the tested function. Fixed the fixture to pass request_id=None on an otherwise valid record. No existing test, scientific implementation or source evidence changed.

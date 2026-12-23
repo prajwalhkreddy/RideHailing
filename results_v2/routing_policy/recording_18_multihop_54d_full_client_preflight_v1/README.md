@@ -1,0 +1,27 @@
+# Recording 18 three-hop 54D full-client technical preflight
+
+**Technical preflight passed. Scientific status: PROPOSED_54D. No 500-round campaign is authorized or launched.**
+
+[Proposed contract](proposed_54d_contract.json) · [Scientific fingerprint](scientific_fingerprint.json) · [Pilot results](full_client_pilot_validation.json) · [Recovery](recovery_validation.json) · [Frozen export validation](evaluation_adapter_validation.json) · [Resource checks](resource_validation.json) · [Tests](tests.json) · [Preservation](source_preservation.json) · [Final validation](final_validation.json)
+
+Proposed scientific fingerprint: `65857d8bb003dc069ba1566bd6668fdf1c3e854c67b6b559941887f5d34dec10`.
+
+Exactly 27 confirmed ordered positions, ending in R36 (-1,+3), produce interleaved mean/population-SD inputs. Architecture: 54→128 ReLU→64 ReLU→9 logits, 15,881 parameters. Historical maximum-raw-U1/shortest/lexicographic target ties and fewest-edge lexicographic paths are retained as **proposed 54D** conventions. Outputs remain STAY,N,NE,E,SE,S,SW,W,NW; only the first graph edge executes. Both target and first hop require causal prices. Boundary, missing-price and utility-evaluable masks remain distinct. No private preference enters the public input.
+
+The original January population has 192,000 client-slot examples, 1,000 identities and 500/250/250 private preferences. All 142 origins and 1,754 unique January public contexts validate. The first 18 normalized features and nine physical masks match original data; the three prior pilot clients match byte for byte. Raw 27-target labels differ from historical one-hop labels in 46,295 cases; historical labels were not rewritten. Frozen January-fitted E7 channel scales are reused without refit, clipping or quantization. [Input checks](input_validation.json) · [Origin layouts](all_origin_layouts.csv) · [Utility examples](raw_utility_examples.csv)
+
+One logical seed43 technical round performs 1,000 genuine local Adam updates and 64,000 presentations. Exact replay from the committed initial checkpoint adds 1,000 recovery-test updates: **2,000 actual updates / 128,000 actual presentations**, with only 1,000 unique updates committed. All-client equal parameter averaging is independently checked. Full weights, 1,000 persistent Adam states, memory orders/cursor and Python/NumPy/TensorFlow RNG restore exactly. A second full-client round is rejected; terminal recovery permits evaluation only. The preserved two-round three-client tests additionally cover updates using restored nonzero moments. No pilot weights may initialize a future campaign.
+
+The preserved 54D kernel has an internal two-round ceiling; a separately fingerprinted execution envelope imposes a stricter one-round limit. Checkpoints bind both identities and reject E7/36D or different pilot contracts. Existing recovery and atomic generation code is reused unchanged. Proposed fresh seed42 initialization is deterministic and distinct from pilot weights; initialization checks perform no optimizer update or inference.
+
+Frozen export validation covers the identical 7,384 February16–28 development contexts and four preference groups (29,536 rows), with zero optimizer updates. These are one-round **technical** diagnostics, not trained-campaign findings. Nine model probabilities and independent utility-response frequencies are exported separately. [Client losses](pilot_client_metrics.csv) · [Technical metrics](pilot_evaluation_metrics.csv) · [Response distributions](pilot_response_distributions.csv) · [Utility metrics](pilot_utility_metrics.csv)
+
+Target opportunity, selected teacher target, selected teacher first-hop, policy-expected immediate and policy-greedy immediate U1 are distinct. Mixed teacher utility retains each private group's own action/utility pairing. The completed [matched 18D/36D comparison](../recording_18_18d_36d_matched_comparison_v1/README.md) found lower immediate modeled U1 for 36D in every group: mixed expected Δ=-0.0112981853 and greedy Δ=-0.0272962740. A larger neighbourhood does not guarantee higher immediate utility. No objective, teacher or reward was changed for this preflight.
+
+147 focused and applicable regression tests pass. Existing physical-disk (5 GiB minimum), RSS (6 GiB), output (4 GiB) and wall-clock (86,400s) guards are unchanged; CPU library threads remain one. Measured peak RSS: 1,975,140,352 bytes. Resource or scientific violations fail closed and preserve the last committed checkpoint.
+
+Remaining limitations: proposed 54D conventions need explicit approval; fresh 500-round execution needs separate authorization and a versioned campaign lifecycle binding. This technical endpoint cannot launch it. North-first indexing retains the documented master-left-first discrepancy (5,720 historical labels). Historical raster lineage is not a prospective January-only construction claim. No protected March labels, E7/36D retraining, DP, pricing-DQN, integrated MD3 changes or campaign execution occurred.
+
+## Reporting validation
+
+The initial link check ran before the linked final manifest was written. This reporting-order error was recovered from already validated saved outputs, without repeating updates or inference. The original [traceback](failure_traceback.txt), [failure status](reporting_recovery/initial_status.json) and [reporting provenance](reporting_recovery/provenance.json) are preserved. 147 scientific/interface regression tests plus 3 focused reporting tests pass (150 total). [Reporting tests](reporting_recovery/tests.json).

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "purpose": "FULL_TECHNICAL_EXPORT_ONLY",
+  "contexts": 7384,
+  "groups": [
+    "H05",
+    "H10",
+    "H15",
+    "MIXED"
+  ],
+  "export_rows": 29536,
+  "source_sha256": "30cfa89c581681f631fa1472848d4dcc7079ff734ace0bed71f75e6fbbb63891",
+  "context_identity": "716c32ed8a192dcb3048e6f511af1738411c0e7f7f2503b923644b0993e81cd7",
+  "finite_metrics": true,
+  "nine_action_masks_match_E7": true,
+  "raw_unquantized_teacher": true,
+  "utility_estimands_separated": true,
+  "optimizer_updates": 0,
+  "checkpoint_unchanged": true,
+  "protected_data_access": false
+}

@@ -1,0 +1,22 @@
+{
+  "version": "RECORDING18_JANUARY_MAXIMUM_SUPPORT_OFFSET_PROPOSAL_V1",
+  "approval_status": "NOT_APPROVED",
+  "predeclared_before_candidate_counts": true,
+  "one_hop_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "two_hop_fixed_ray_ids": [12, 14, 18, 25, 23, 21, 17, 10],
+  "three_hop_fixed_ray_ids": [29, 32, 38, 49, 46, 43, 37, 26],
+  "two_hop_remaining_candidate_ids": [11, 13, 15, 16, 19, 20, 22, 24],
+  "three_hop_remaining_candidate_ids": [27, 28, 30, 31, 33, 34, 35, 36, 39, 40, 41, 42, 44, 45, 47, 48],
+  "population": "Original Recording 17 training_memory.npz origins and times only; 192 slots x 1000 clients, January 6-17 2026",
+  "primary_unit": "Unique (UTC decision timestamp, origin GridID); collapse repeated client occupancy at the same time and origin",
+  "score": "Count primary units whose candidate target is a valid raster GridID, reachable within that ring's graph-hop budget, and has finite nonnegative causal mean and population SD",
+  "selection": "Choose exactly one remaining candidate per ring by descending integer score; break exact score ties by ascending numeric R reference ID",
+  "secondary_metrics_not_used_for_selection": ["192000 client-slot weighted coverage", "coverage over all 142 spatial origins", "paired support changes versus other candidates"],
+  "first_hop_support": "Report separately under the explicit historical path candidate; not part of the selection score, because path/tie approval remains pending",
+  "missing_policy": "Outside-raster, unused-cell, unreachable and missing-price cases remain distinct; no replacement cells, prices or contexts",
+  "ordering": "18 = core + two-hop fixed rays + selected two-hop extra; 27 = ordered 18 + three-hop fixed rays + selected three-hop extra",
+  "causality": "Use only the original January training timestamps and price rows with observation cutoff <= decision; reject non-January inputs",
+  "forbidden_inputs": ["February labels", "February price rows for selection", "teacher labels", "private Pmin", "model predictions", "protected March labels"],
+  "interpretation": "Coverage optimization in the saved January occupancy population; not a routing-utility or generalization result",
+  "training_authorized": false
+}

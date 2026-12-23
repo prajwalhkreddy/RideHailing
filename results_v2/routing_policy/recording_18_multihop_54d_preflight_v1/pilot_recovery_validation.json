@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "purpose": "ISOLATED_TECHNICAL_PILOT_NOT_CAMPAIGN",
+  "seed": 43,
+  "sampling_seed": 42,
+  "original_client_ids": [
+    4,
+    5,
+    0
+  ],
+  "clients": 3,
+  "logical_rounds": 2,
+  "unique_committed_updates": 6,
+  "actual_updates_including_recovery_replay": 9,
+  "committed_presentations": 384,
+  "actual_presentations": 576,
+  "architecture_parameters": 15881,
+  "finite_gradients": true,
+  "exact_nonzero_adam_resume": true,
+  "full_rng_orders_cursor_restored": true,
+  "checkpoint": {
+    "identity": "b884aa4627d68941fd908ec606a2e2c9fc4be6791789c9f7132923679bae88c1",
+    "file": "round_0002.pkl.gz",
+    "sha256": "b85fc5ab9c50530d9f86f100dfbee942cb60f41dcca449c1e36f57d054d1fd78",
+    "round": 2,
+    "optimizer_updates": 6
+  },
+  "frozen_export_contexts": 8,
+  "frozen_export_updates": 0,
+  "evaluation_population": "January technical contexts only; not published February performance",
+  "campaign_rounds": 0,
+  "resources": {
+    "peak_rss_bytes": 648953856,
+    "output_bytes": 2109105,
+    "free_bytes": 122561286144
+  },
+  "seconds": 4.888086665887386
+}

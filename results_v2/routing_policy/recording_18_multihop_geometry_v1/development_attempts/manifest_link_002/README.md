@@ -1,0 +1,1 @@
+Validation checked the README self-link before the final manifest was created. The writer now materializes a pending manifest before checking links, then records success only after checks pass. Scientific tests had passed; historical artifacts were untouched.

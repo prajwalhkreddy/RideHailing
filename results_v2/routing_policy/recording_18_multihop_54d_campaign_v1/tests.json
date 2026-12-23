@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "tests_run": 160,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "seconds": 13.894727000035346,
+  "selection": [
+    "tests.test_recording18_matched_threehop",
+    "tests.test_recording18_campaign",
+    "tests.test_recording18_multihop_learner",
+    "tests.test_recording18_multihop_contract",
+    "tests.test_recording18_multihop_dimensions",
+    "tests.test_recording18_multihop_geometry",
+    "tests.test_recording18_offset_proposal",
+    "tests.test_recording18_distribution_validation",
+    "tests.test_recording17_routing_study",
+    "tests.test_recording17_recovery.TimestampTests",
+    "tests.test_recording17_e7.CapacityTests.test_architecture_initialization_and_logits",
+    "tests.test_recording17_e7.CapacityTests.test_eq19_probabilities_gradients_and_frozen_outputs",
+    "tests.test_recording17_e7.CapacityTests.test_exact_equal_client_averaging_and_counts",
+    "tests.test_recording17_e7.CapacityTests.test_checkpoint_repair_resume_and_rejection",
+    "tests.test_recording17_e7.EvidenceTests.test_contract_and_source_preservation",
+    "tests.test_recording18_full_client_preflight",
+    "tests.test_recording18_full_client_reporting",
+    "tests.test_recording18_54d_campaign"
+  ],
+  "code_sha256": {
+    "src/routing_study/recording18_54d_campaign.py": "8e9fe08daabeff74a0066ee9ebdc01aa162457668538f4774f93546f3bf61edf",
+    "scripts/recording18_54d_campaign.py": "2dcb3179f0cf0468eef5682228bb1154107b4bce81a943e4acb9c80674872299",
+    "tests/test_recording18_54d_campaign.py": "8f948ff14a66919eeb34bfb95038a404c76318036fd97d68bec93b3ca1a5b0a3"
+  }
+}

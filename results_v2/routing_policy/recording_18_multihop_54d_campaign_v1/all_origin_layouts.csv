@@ -1,0 +1,3835 @@
+origin,reference,dr,dc,grid,reachable,observed,path,first_action,next_grid
+0,R01,0,0,0,True,True,(),0,0
+0,R02,-1,0,,False,False,None,,
+0,R03,-1,1,,False,False,None,,
+0,R04,0,1,1,True,True,"(3,)",3,1
+0,R05,1,1,4,True,True,"(4,)",4,4
+0,R06,1,0,3,True,True,"(5,)",5,3
+0,R07,1,-1,,False,False,None,,
+0,R08,0,-1,,False,False,None,,
+0,R09,-1,-1,,False,False,None,,
+0,R12,-2,0,,False,False,None,,
+0,R14,-2,2,,False,False,None,,
+0,R18,0,2,2,True,True,"(3, 3)",3,1
+0,R25,2,2,11,True,True,"(4, 4)",4,4
+0,R23,2,0,9,True,True,"(4, 6)",4,4
+0,R21,2,-2,,False,False,None,,
+0,R17,0,-2,,False,False,None,,
+0,R10,-2,-2,,False,False,None,,
+0,R13,-2,1,,False,False,None,,
+0,R29,-3,0,,False,False,None,,
+0,R32,-3,3,,False,False,None,,
+0,R38,0,3,,False,False,None,,
+0,R49,3,3,18,True,True,"(4, 4, 4)",4,4
+0,R46,3,0,15,True,True,"(4, 5, 6)",4,4
+0,R43,3,-3,,False,False,None,,
+0,R37,0,-3,,False,False,None,,
+0,R26,-3,-3,,False,False,None,,
+0,R36,-1,3,,False,False,None,,
+1,R01,0,0,1,True,True,(),0,1
+1,R02,-1,0,,False,False,None,,
+1,R03,-1,1,,False,False,None,,
+1,R04,0,1,2,True,True,"(3,)",3,2
+1,R05,1,1,5,True,True,"(4,)",4,5
+1,R06,1,0,4,True,True,"(5,)",5,4
+1,R07,1,-1,3,True,True,"(6,)",6,3
+1,R08,0,-1,0,True,True,"(7,)",7,0
+1,R09,-1,-1,,False,False,None,,
+1,R12,-2,0,,False,False,None,,
+1,R14,-2,2,,False,False,None,,
+1,R18,0,2,,False,False,None,,
+1,R25,2,2,12,True,True,"(4, 4)",4,5
+1,R23,2,0,10,True,True,"(4, 6)",4,5
+1,R21,2,-2,8,True,True,"(6, 6)",6,3
+1,R17,0,-2,,False,False,None,,
+1,R10,-2,-2,,False,False,None,,
+1,R13,-2,1,,False,False,None,,
+1,R29,-3,0,,False,False,None,,
+1,R32,-3,3,,False,False,None,,
+1,R38,0,3,,False,False,None,,
+1,R49,3,3,19,True,True,"(4, 4, 4)",4,5
+1,R46,3,0,16,True,True,"(4, 5, 6)",4,5
+1,R43,3,-3,,False,False,None,,
+1,R37,0,-3,,False,False,None,,
+1,R26,-3,-3,,False,False,None,,
+1,R36,-1,3,,False,False,None,,
+2,R01,0,0,2,True,True,(),0,2
+2,R02,-1,0,,False,False,None,,
+2,R03,-1,1,,False,False,None,,
+2,R04,0,1,,False,False,None,,
+2,R05,1,1,6,True,True,"(4,)",4,6
+2,R06,1,0,5,True,True,"(5,)",5,5
+2,R07,1,-1,4,True,True,"(6,)",6,4
+2,R08,0,-1,1,True,True,"(7,)",7,1
+2,R09,-1,-1,,False,False,None,,
+2,R12,-2,0,,False,False,None,,
+2,R14,-2,2,,False,False,None,,
+2,R18,0,2,,False,False,None,,
+2,R25,2,2,13,True,True,"(4, 4)",4,6
+2,R23,2,0,11,True,True,"(4, 6)",4,6
+2,R21,2,-2,9,True,True,"(6, 6)",6,4
+2,R17,0,-2,0,True,True,"(6, 8)",6,4
+2,R10,-2,-2,,False,False,None,,
+2,R13,-2,1,,False,False,None,,
+2,R29,-3,0,,False,False,None,,
+2,R32,-3,3,,False,False,None,,
+2,R38,0,3,,False,False,None,,
+2,R49,3,3,,False,False,None,,
+2,R46,3,0,17,True,True,"(4, 5, 6)",4,6
+2,R43,3,-3,14,True,True,"(6, 6, 6)",6,4
+2,R37,0,-3,,False,False,None,,
+2,R26,-3,-3,,False,False,None,,
+2,R36,-1,3,,False,False,None,,
+3,R01,0,0,3,True,True,(),0,3
+3,R02,-1,0,0,True,True,"(1,)",1,0
+3,R03,-1,1,1,True,True,"(2,)",2,1
+3,R04,0,1,4,True,True,"(3,)",3,4
+3,R05,1,1,10,True,True,"(4,)",4,10
+3,R06,1,0,9,True,True,"(5,)",5,9
+3,R07,1,-1,8,True,True,"(6,)",6,8
+3,R08,0,-1,,False,False,None,,
+3,R09,-1,-1,,False,False,None,,
+3,R12,-2,0,,False,False,None,,
+3,R14,-2,2,,False,False,None,,
+3,R18,0,2,5,True,True,"(2, 4)",2,1
+3,R25,2,2,17,True,True,"(4, 4)",4,10
+3,R23,2,0,15,True,True,"(4, 6)",4,10
+3,R21,2,-2,,False,False,None,,
+3,R17,0,-2,,False,False,None,,
+3,R10,-2,-2,,False,False,None,,
+3,R13,-2,1,,False,False,None,,
+3,R29,-3,0,,False,False,None,,
+3,R32,-3,3,,False,False,None,,
+3,R38,0,3,6,True,True,"(2, 3, 4)",2,1
+3,R49,3,3,25,True,True,"(4, 4, 4)",4,10
+3,R46,3,0,22,True,True,"(4, 5, 6)",4,10
+3,R43,3,-3,,False,False,None,,
+3,R37,0,-3,,False,False,None,,
+3,R26,-3,-3,,False,False,None,,
+3,R36,-1,3,,False,False,None,,
+4,R01,0,0,4,True,True,(),0,4
+4,R02,-1,0,1,True,True,"(1,)",1,1
+4,R03,-1,1,2,True,True,"(2,)",2,2
+4,R04,0,1,5,True,True,"(3,)",3,5
+4,R05,1,1,11,True,True,"(4,)",4,11
+4,R06,1,0,10,True,True,"(5,)",5,10
+4,R07,1,-1,9,True,True,"(6,)",6,9
+4,R08,0,-1,3,True,True,"(7,)",7,3
+4,R09,-1,-1,0,True,True,"(8,)",8,0
+4,R12,-2,0,,False,False,None,,
+4,R14,-2,2,,False,False,None,,
+4,R18,0,2,6,True,True,"(2, 4)",2,2
+4,R25,2,2,18,True,True,"(4, 4)",4,11
+4,R23,2,0,16,True,True,"(4, 6)",4,11
+4,R21,2,-2,14,True,True,"(6, 6)",6,9
+4,R17,0,-2,,False,False,None,,
+4,R10,-2,-2,,False,False,None,,
+4,R13,-2,1,,False,False,None,,
+4,R29,-3,0,,False,False,None,,
+4,R32,-3,3,,False,False,None,,
+4,R38,0,3,7,True,True,"(2, 4, 3)",2,2
+4,R49,3,3,26,True,True,"(4, 4, 4)",4,11
+4,R46,3,0,23,True,True,"(4, 5, 6)",4,11
+4,R43,3,-3,20,True,True,"(6, 6, 6)",6,9
+4,R37,0,-3,,False,False,None,,
+4,R26,-3,-3,,False,False,None,,
+4,R36,-1,3,,False,False,None,,
+5,R01,0,0,5,True,True,(),0,5
+5,R02,-1,0,2,True,True,"(1,)",1,2
+5,R03,-1,1,,False,False,None,,
+5,R04,0,1,6,True,True,"(3,)",3,6
+5,R05,1,1,12,True,True,"(4,)",4,12
+5,R06,1,0,11,True,True,"(5,)",5,11
+5,R07,1,-1,10,True,True,"(6,)",6,10
+5,R08,0,-1,4,True,True,"(7,)",7,4
+5,R09,-1,-1,1,True,True,"(8,)",8,1
+5,R12,-2,0,,False,False,None,,
+5,R14,-2,2,,False,False,None,,
+5,R18,0,2,7,True,True,"(3, 3)",3,6
+5,R25,2,2,19,True,True,"(4, 4)",4,12
+5,R23,2,0,17,True,True,"(4, 6)",4,12
+5,R21,2,-2,15,True,True,"(6, 6)",6,10
+5,R17,0,-2,3,True,True,"(6, 8)",6,10
+5,R10,-2,-2,,False,False,None,,
+5,R13,-2,1,,False,False,None,,
+5,R29,-3,0,,False,False,None,,
+5,R32,-3,3,,False,False,None,,
+5,R38,0,3,,False,False,None,,
+5,R49,3,3,,False,False,None,,
+5,R46,3,0,24,True,True,"(4, 5, 6)",4,12
+5,R43,3,-3,21,True,True,"(6, 6, 6)",6,10
+5,R37,0,-3,,False,False,None,,
+5,R26,-3,-3,,False,False,None,,
+5,R36,-1,3,,False,False,None,,
+6,R01,0,0,6,True,True,(),0,6
+6,R02,-1,0,,False,False,None,,
+6,R03,-1,1,,False,False,None,,
+6,R04,0,1,7,True,True,"(3,)",3,7
+6,R05,1,1,13,True,True,"(4,)",4,13
+6,R06,1,0,12,True,True,"(5,)",5,12
+6,R07,1,-1,11,True,True,"(6,)",6,11
+6,R08,0,-1,5,True,True,"(7,)",7,5
+6,R09,-1,-1,2,True,True,"(8,)",8,2
+6,R12,-2,0,,False,False,None,,
+6,R14,-2,2,,False,False,None,,
+6,R18,0,2,,False,False,None,,
+6,R25,2,2,,False,False,None,,
+6,R23,2,0,18,True,True,"(4, 6)",4,13
+6,R21,2,-2,16,True,True,"(6, 6)",6,11
+6,R17,0,-2,4,True,True,"(6, 8)",6,11
+6,R10,-2,-2,,False,False,None,,
+6,R13,-2,1,,False,False,None,,
+6,R29,-3,0,,False,False,None,,
+6,R32,-3,3,,False,False,None,,
+6,R38,0,3,,False,False,None,,
+6,R49,3,3,,False,False,None,,
+6,R46,3,0,25,True,True,"(4, 5, 6)",4,13
+6,R43,3,-3,22,True,True,"(6, 6, 6)",6,11
+6,R37,0,-3,3,True,True,"(6, 7, 8)",6,11
+6,R26,-3,-3,,False,False,None,,
+6,R36,-1,3,,False,False,None,,
+7,R01,0,0,7,True,True,(),0,7
+7,R02,-1,0,,False,False,None,,
+7,R03,-1,1,,False,False,None,,
+7,R04,0,1,,False,False,None,,
+7,R05,1,1,,False,False,None,,
+7,R06,1,0,13,True,True,"(5,)",5,13
+7,R07,1,-1,12,True,True,"(6,)",6,12
+7,R08,0,-1,6,True,True,"(7,)",7,6
+7,R09,-1,-1,,False,False,None,,
+7,R12,-2,0,,False,False,None,,
+7,R14,-2,2,,False,False,None,,
+7,R18,0,2,,False,False,None,,
+7,R25,2,2,,False,False,None,,
+7,R23,2,0,19,True,True,"(5, 5)",5,13
+7,R21,2,-2,17,True,True,"(6, 6)",6,12
+7,R17,0,-2,5,True,True,"(6, 8)",6,12
+7,R10,-2,-2,,False,False,None,,
+7,R13,-2,1,,False,False,None,,
+7,R29,-3,0,,False,False,None,,
+7,R32,-3,3,,False,False,None,,
+7,R38,0,3,,False,False,None,,
+7,R49,3,3,,False,False,None,,
+7,R46,3,0,26,True,True,"(5, 5, 5)",5,13
+7,R43,3,-3,23,True,True,"(6, 6, 6)",6,12
+7,R37,0,-3,4,True,True,"(6, 7, 8)",6,12
+7,R26,-3,-3,,False,False,None,,
+7,R36,-1,3,,False,False,None,,
+8,R01,0,0,8,True,True,(),0,8
+8,R02,-1,0,,False,False,None,,
+8,R03,-1,1,3,True,True,"(2,)",2,3
+8,R04,0,1,9,True,True,"(3,)",3,9
+8,R05,1,1,15,True,True,"(4,)",4,15
+8,R06,1,0,14,True,True,"(5,)",5,14
+8,R07,1,-1,,False,False,None,,
+8,R08,0,-1,,False,False,None,,
+8,R09,-1,-1,,False,False,None,,
+8,R12,-2,0,,False,False,None,,
+8,R14,-2,2,1,True,True,"(2, 2)",2,3
+8,R18,0,2,10,True,True,"(2, 4)",2,3
+8,R25,2,2,23,True,True,"(4, 4)",4,15
+8,R23,2,0,21,True,True,"(4, 6)",4,15
+8,R21,2,-2,,False,False,None,,
+8,R17,0,-2,,False,False,None,,
+8,R10,-2,-2,,False,False,None,,
+8,R13,-2,1,0,True,True,"(2, 1)",2,3
+8,R29,-3,0,,False,False,None,,
+8,R32,-3,3,,False,False,None,,
+8,R38,0,3,11,True,True,"(2, 3, 4)",2,3
+8,R49,3,3,31,True,True,"(4, 4, 4)",4,15
+8,R46,3,0,28,True,True,"(4, 5, 6)",4,15
+8,R43,3,-3,,False,False,None,,
+8,R37,0,-3,,False,False,None,,
+8,R26,-3,-3,,False,False,None,,
+8,R36,-1,3,5,True,True,"(2, 2, 4)",2,3
+9,R01,0,0,9,True,True,(),0,9
+9,R02,-1,0,3,True,True,"(1,)",1,3
+9,R03,-1,1,4,True,True,"(2,)",2,4
+9,R04,0,1,10,True,True,"(3,)",3,10
+9,R05,1,1,16,True,True,"(4,)",4,16
+9,R06,1,0,15,True,True,"(5,)",5,15
+9,R07,1,-1,14,True,True,"(6,)",6,14
+9,R08,0,-1,8,True,True,"(7,)",7,8
+9,R09,-1,-1,,False,False,None,,
+9,R12,-2,0,0,True,True,"(1, 1)",1,3
+9,R14,-2,2,2,True,True,"(2, 2)",2,4
+9,R18,0,2,11,True,True,"(2, 4)",2,4
+9,R25,2,2,24,True,True,"(4, 4)",4,16
+9,R23,2,0,22,True,True,"(4, 6)",4,16
+9,R21,2,-2,20,True,True,"(6, 6)",6,14
+9,R17,0,-2,,False,False,None,,
+9,R10,-2,-2,,False,False,None,,
+9,R13,-2,1,1,True,True,"(1, 2)",1,3
+9,R29,-3,0,,False,False,None,,
+9,R32,-3,3,,False,False,None,,
+9,R38,0,3,12,True,True,"(2, 3, 4)",2,4
+9,R49,3,3,32,True,True,"(4, 4, 4)",4,16
+9,R46,3,0,29,True,True,"(4, 5, 6)",4,16
+9,R43,3,-3,,False,False,None,,
+9,R37,0,-3,,False,False,None,,
+9,R26,-3,-3,,False,False,None,,
+9,R36,-1,3,6,True,True,"(2, 2, 4)",2,4
+10,R01,0,0,10,True,True,(),0,10
+10,R02,-1,0,4,True,True,"(1,)",1,4
+10,R03,-1,1,5,True,True,"(2,)",2,5
+10,R04,0,1,11,True,True,"(3,)",3,11
+10,R05,1,1,17,True,True,"(4,)",4,17
+10,R06,1,0,16,True,True,"(5,)",5,16
+10,R07,1,-1,15,True,True,"(6,)",6,15
+10,R08,0,-1,9,True,True,"(7,)",7,9
+10,R09,-1,-1,3,True,True,"(8,)",8,3
+10,R12,-2,0,1,True,True,"(1, 1)",1,4
+10,R14,-2,2,,False,False,None,,
+10,R18,0,2,12,True,True,"(2, 4)",2,5
+10,R25,2,2,25,True,True,"(4, 4)",4,17
+10,R23,2,0,23,True,True,"(4, 6)",4,17
+10,R21,2,-2,21,True,True,"(6, 6)",6,15
+10,R17,0,-2,8,True,True,"(6, 8)",6,15
+10,R10,-2,-2,,False,False,None,,
+10,R13,-2,1,2,True,True,"(1, 2)",1,4
+10,R29,-3,0,,False,False,None,,
+10,R32,-3,3,,False,False,None,,
+10,R38,0,3,13,True,True,"(2, 3, 4)",2,5
+10,R49,3,3,33,True,True,"(4, 4, 4)",4,17
+10,R46,3,0,30,True,True,"(4, 5, 6)",4,17
+10,R43,3,-3,27,True,True,"(6, 6, 6)",6,15
+10,R37,0,-3,,False,False,None,,
+10,R26,-3,-3,,False,False,None,,
+10,R36,-1,3,7,True,True,"(2, 3, 3)",2,5
+11,R01,0,0,11,True,True,(),0,11
+11,R02,-1,0,5,True,True,"(1,)",1,5
+11,R03,-1,1,6,True,True,"(2,)",2,6
+11,R04,0,1,12,True,True,"(3,)",3,12
+11,R05,1,1,18,True,True,"(4,)",4,18
+11,R06,1,0,17,True,True,"(5,)",5,17
+11,R07,1,-1,16,True,True,"(6,)",6,16
+11,R08,0,-1,10,True,True,"(7,)",7,10
+11,R09,-1,-1,4,True,True,"(8,)",8,4
+11,R12,-2,0,2,True,True,"(1, 1)",1,5
+11,R14,-2,2,,False,False,None,,
+11,R18,0,2,13,True,True,"(2, 4)",2,6
+11,R25,2,2,26,True,True,"(4, 4)",4,18
+11,R23,2,0,24,True,True,"(4, 6)",4,18
+11,R21,2,-2,22,True,True,"(6, 6)",6,16
+11,R17,0,-2,9,True,True,"(6, 8)",6,16
+11,R10,-2,-2,0,True,True,"(8, 8)",8,4
+11,R13,-2,1,,False,False,None,,
+11,R29,-3,0,,False,False,None,,
+11,R32,-3,3,,False,False,None,,
+11,R38,0,3,,False,False,None,,
+11,R49,3,3,34,True,True,"(4, 4, 4)",4,18
+11,R46,3,0,31,True,True,"(4, 5, 6)",4,18
+11,R43,3,-3,28,True,True,"(6, 6, 6)",6,16
+11,R37,0,-3,8,True,True,"(6, 7, 8)",6,16
+11,R26,-3,-3,,False,False,None,,
+11,R36,-1,3,,False,False,None,,
+12,R01,0,0,12,True,True,(),0,12
+12,R02,-1,0,6,True,True,"(1,)",1,6
+12,R03,-1,1,7,True,True,"(2,)",2,7
+12,R04,0,1,13,True,True,"(3,)",3,13
+12,R05,1,1,19,True,True,"(4,)",4,19
+12,R06,1,0,18,True,True,"(5,)",5,18
+12,R07,1,-1,17,True,True,"(6,)",6,17
+12,R08,0,-1,11,True,True,"(7,)",7,11
+12,R09,-1,-1,5,True,True,"(8,)",8,5
+12,R12,-2,0,,False,False,None,,
+12,R14,-2,2,,False,False,None,,
+12,R18,0,2,,False,False,None,,
+12,R25,2,2,,False,False,None,,
+12,R23,2,0,25,True,True,"(4, 6)",4,19
+12,R21,2,-2,23,True,True,"(6, 6)",6,17
+12,R17,0,-2,10,True,True,"(6, 8)",6,17
+12,R10,-2,-2,1,True,True,"(8, 8)",8,5
+12,R13,-2,1,,False,False,None,,
+12,R29,-3,0,,False,False,None,,
+12,R32,-3,3,,False,False,None,,
+12,R38,0,3,,False,False,None,,
+12,R49,3,3,,False,False,None,,
+12,R46,3,0,32,True,True,"(4, 5, 6)",4,19
+12,R43,3,-3,29,True,True,"(6, 6, 6)",6,17
+12,R37,0,-3,9,True,True,"(6, 7, 8)",6,17
+12,R26,-3,-3,,False,False,None,,
+12,R36,-1,3,,False,False,None,,
+13,R01,0,0,13,True,True,(),0,13
+13,R02,-1,0,7,True,True,"(1,)",1,7
+13,R03,-1,1,,False,False,None,,
+13,R04,0,1,,False,False,None,,
+13,R05,1,1,,False,False,None,,
+13,R06,1,0,19,True,True,"(5,)",5,19
+13,R07,1,-1,18,True,True,"(6,)",6,18
+13,R08,0,-1,12,True,True,"(7,)",7,12
+13,R09,-1,-1,6,True,True,"(8,)",8,6
+13,R12,-2,0,,False,False,None,,
+13,R14,-2,2,,False,False,None,,
+13,R18,0,2,,False,False,None,,
+13,R25,2,2,,False,False,None,,
+13,R23,2,0,26,True,True,"(5, 5)",5,19
+13,R21,2,-2,24,True,True,"(6, 6)",6,18
+13,R17,0,-2,11,True,True,"(6, 8)",6,18
+13,R10,-2,-2,2,True,True,"(8, 8)",8,6
+13,R13,-2,1,,False,False,None,,
+13,R29,-3,0,,False,False,None,,
+13,R32,-3,3,,False,False,None,,
+13,R38,0,3,,False,False,None,,
+13,R49,3,3,,False,False,None,,
+13,R46,3,0,33,True,True,"(5, 5, 5)",5,19
+13,R43,3,-3,30,True,True,"(6, 6, 6)",6,18
+13,R37,0,-3,10,True,True,"(6, 7, 8)",6,18
+13,R26,-3,-3,,False,False,None,,
+13,R36,-1,3,,False,False,None,,
+14,R01,0,0,14,True,True,(),0,14
+14,R02,-1,0,8,True,True,"(1,)",1,8
+14,R03,-1,1,9,True,True,"(2,)",2,9
+14,R04,0,1,15,True,True,"(3,)",3,15
+14,R05,1,1,22,True,True,"(4,)",4,22
+14,R06,1,0,21,True,True,"(5,)",5,21
+14,R07,1,-1,20,True,True,"(6,)",6,20
+14,R08,0,-1,,False,False,None,,
+14,R09,-1,-1,,False,False,None,,
+14,R12,-2,0,,False,False,None,,
+14,R14,-2,2,4,True,True,"(2, 2)",2,9
+14,R18,0,2,16,True,True,"(2, 4)",2,9
+14,R25,2,2,30,True,True,"(4, 4)",4,22
+14,R23,2,0,28,True,True,"(4, 6)",4,22
+14,R21,2,-2,,False,False,None,,
+14,R17,0,-2,,False,False,None,,
+14,R10,-2,-2,,False,False,None,,
+14,R13,-2,1,3,True,True,"(1, 2)",1,8
+14,R29,-3,0,,False,False,None,,
+14,R32,-3,3,2,True,True,"(2, 2, 2)",2,9
+14,R38,0,3,17,True,True,"(2, 3, 4)",2,9
+14,R49,3,3,40,True,True,"(4, 4, 4)",4,22
+14,R46,3,0,37,True,True,"(4, 5, 6)",4,22
+14,R43,3,-3,,False,False,None,,
+14,R37,0,-3,,False,False,None,,
+14,R26,-3,-3,,False,False,None,,
+14,R36,-1,3,11,True,True,"(2, 2, 4)",2,9
+15,R01,0,0,15,True,True,(),0,15
+15,R02,-1,0,9,True,True,"(1,)",1,9
+15,R03,-1,1,10,True,True,"(2,)",2,10
+15,R04,0,1,16,True,True,"(3,)",3,16
+15,R05,1,1,23,True,True,"(4,)",4,23
+15,R06,1,0,22,True,True,"(5,)",5,22
+15,R07,1,-1,21,True,True,"(6,)",6,21
+15,R08,0,-1,14,True,True,"(7,)",7,14
+15,R09,-1,-1,8,True,True,"(8,)",8,8
+15,R12,-2,0,3,True,True,"(1, 1)",1,9
+15,R14,-2,2,5,True,True,"(2, 2)",2,10
+15,R18,0,2,17,True,True,"(2, 4)",2,10
+15,R25,2,2,31,True,True,"(4, 4)",4,23
+15,R23,2,0,29,True,True,"(4, 6)",4,23
+15,R21,2,-2,27,True,True,"(6, 6)",6,21
+15,R17,0,-2,,False,False,None,,
+15,R10,-2,-2,,False,False,None,,
+15,R13,-2,1,4,True,True,"(1, 2)",1,9
+15,R29,-3,0,0,True,True,"(1, 1, 1)",1,9
+15,R32,-3,3,,False,False,None,,
+15,R38,0,3,18,True,True,"(2, 3, 4)",2,10
+15,R49,3,3,41,True,True,"(4, 4, 4)",4,23
+15,R46,3,0,38,True,True,"(4, 5, 6)",4,23
+15,R43,3,-3,35,True,True,"(6, 6, 6)",6,21
+15,R37,0,-3,,False,False,None,,
+15,R26,-3,-3,,False,False,None,,
+15,R36,-1,3,12,True,True,"(2, 2, 4)",2,10
+16,R01,0,0,16,True,True,(),0,16
+16,R02,-1,0,10,True,True,"(1,)",1,10
+16,R03,-1,1,11,True,True,"(2,)",2,11
+16,R04,0,1,17,True,True,"(3,)",3,17
+16,R05,1,1,24,True,True,"(4,)",4,24
+16,R06,1,0,23,True,True,"(5,)",5,23
+16,R07,1,-1,22,True,True,"(6,)",6,22
+16,R08,0,-1,15,True,True,"(7,)",7,15
+16,R09,-1,-1,9,True,True,"(8,)",8,9
+16,R12,-2,0,4,True,True,"(1, 1)",1,10
+16,R14,-2,2,6,True,True,"(2, 2)",2,11
+16,R18,0,2,18,True,True,"(2, 4)",2,11
+16,R25,2,2,32,True,True,"(4, 4)",4,24
+16,R23,2,0,30,True,True,"(4, 6)",4,24
+16,R21,2,-2,28,True,True,"(6, 6)",6,22
+16,R17,0,-2,14,True,True,"(6, 8)",6,22
+16,R10,-2,-2,,False,False,None,,
+16,R13,-2,1,5,True,True,"(1, 2)",1,10
+16,R29,-3,0,1,True,True,"(1, 1, 1)",1,10
+16,R32,-3,3,,False,False,None,,
+16,R38,0,3,19,True,True,"(2, 3, 4)",2,11
+16,R49,3,3,42,True,True,"(4, 4, 4)",4,24
+16,R46,3,0,39,True,True,"(4, 5, 6)",4,24
+16,R43,3,-3,36,True,True,"(6, 6, 6)",6,22
+16,R37,0,-3,,False,False,None,,
+16,R26,-3,-3,,False,False,None,,
+16,R36,-1,3,13,True,True,"(2, 2, 4)",2,11
+17,R01,0,0,17,True,True,(),0,17
+17,R02,-1,0,11,True,True,"(1,)",1,11
+17,R03,-1,1,12,True,True,"(2,)",2,12
+17,R04,0,1,18,True,True,"(3,)",3,18
+17,R05,1,1,25,True,True,"(4,)",4,25
+17,R06,1,0,24,True,True,"(5,)",5,24
+17,R07,1,-1,23,True,True,"(6,)",6,23
+17,R08,0,-1,16,True,True,"(7,)",7,16
+17,R09,-1,-1,10,True,True,"(8,)",8,10
+17,R12,-2,0,5,True,True,"(1, 1)",1,11
+17,R14,-2,2,7,True,True,"(2, 2)",2,12
+17,R18,0,2,19,True,True,"(2, 4)",2,12
+17,R25,2,2,33,True,True,"(4, 4)",4,25
+17,R23,2,0,31,True,True,"(4, 6)",4,25
+17,R21,2,-2,29,True,True,"(6, 6)",6,23
+17,R17,0,-2,15,True,True,"(6, 8)",6,23
+17,R10,-2,-2,3,True,True,"(8, 8)",8,10
+17,R13,-2,1,6,True,True,"(1, 2)",1,11
+17,R29,-3,0,2,True,True,"(1, 1, 1)",1,11
+17,R32,-3,3,,False,False,None,,
+17,R38,0,3,,False,False,None,,
+17,R49,3,3,43,True,True,"(4, 4, 4)",4,25
+17,R46,3,0,40,True,True,"(4, 5, 6)",4,25
+17,R43,3,-3,37,True,True,"(6, 6, 6)",6,23
+17,R37,0,-3,14,True,True,"(6, 7, 8)",6,23
+17,R26,-3,-3,,False,False,None,,
+17,R36,-1,3,,False,False,None,,
+18,R01,0,0,18,True,True,(),0,18
+18,R02,-1,0,12,True,True,"(1,)",1,12
+18,R03,-1,1,13,True,True,"(2,)",2,13
+18,R04,0,1,19,True,True,"(3,)",3,19
+18,R05,1,1,26,True,True,"(4,)",4,26
+18,R06,1,0,25,True,True,"(5,)",5,25
+18,R07,1,-1,24,True,True,"(6,)",6,24
+18,R08,0,-1,17,True,True,"(7,)",7,17
+18,R09,-1,-1,11,True,True,"(8,)",8,11
+18,R12,-2,0,6,True,True,"(1, 1)",1,12
+18,R14,-2,2,,False,False,None,,
+18,R18,0,2,,False,False,None,,
+18,R25,2,2,34,True,True,"(4, 4)",4,26
+18,R23,2,0,32,True,True,"(4, 6)",4,26
+18,R21,2,-2,30,True,True,"(6, 6)",6,24
+18,R17,0,-2,16,True,True,"(6, 8)",6,24
+18,R10,-2,-2,4,True,True,"(8, 8)",8,11
+18,R13,-2,1,7,True,True,"(1, 2)",1,12
+18,R29,-3,0,,False,False,None,,
+18,R32,-3,3,,False,False,None,,
+18,R38,0,3,,False,False,None,,
+18,R49,3,3,44,True,True,"(4, 4, 4)",4,26
+18,R46,3,0,41,True,True,"(4, 5, 6)",4,26
+18,R43,3,-3,38,True,True,"(6, 6, 6)",6,24
+18,R37,0,-3,15,True,True,"(6, 7, 8)",6,24
+18,R26,-3,-3,0,True,True,"(8, 8, 8)",8,11
+18,R36,-1,3,,False,False,None,,
+19,R01,0,0,19,True,True,(),0,19
+19,R02,-1,0,13,True,True,"(1,)",1,13
+19,R03,-1,1,,False,False,None,,
+19,R04,0,1,,False,False,None,,
+19,R05,1,1,,False,False,None,,
+19,R06,1,0,26,True,True,"(5,)",5,26
+19,R07,1,-1,25,True,True,"(6,)",6,25
+19,R08,0,-1,18,True,True,"(7,)",7,18
+19,R09,-1,-1,12,True,True,"(8,)",8,12
+19,R12,-2,0,7,True,True,"(1, 1)",1,13
+19,R14,-2,2,,False,False,None,,
+19,R18,0,2,,False,False,None,,
+19,R25,2,2,,False,False,None,,
+19,R23,2,0,33,True,True,"(5, 5)",5,26
+19,R21,2,-2,31,True,True,"(6, 6)",6,25
+19,R17,0,-2,17,True,True,"(6, 8)",6,25
+19,R10,-2,-2,5,True,True,"(8, 8)",8,12
+19,R13,-2,1,,False,False,None,,
+19,R29,-3,0,,False,False,None,,
+19,R32,-3,3,,False,False,None,,
+19,R38,0,3,,False,False,None,,
+19,R49,3,3,,False,False,None,,
+19,R46,3,0,42,True,True,"(5, 4, 6)",5,26
+19,R43,3,-3,39,True,True,"(6, 6, 6)",6,25
+19,R37,0,-3,16,True,True,"(6, 7, 8)",6,25
+19,R26,-3,-3,1,True,True,"(8, 8, 8)",8,12
+19,R36,-1,3,,False,False,None,,
+20,R01,0,0,20,True,True,(),0,20
+20,R02,-1,0,,False,False,None,,
+20,R03,-1,1,14,True,True,"(2,)",2,14
+20,R04,0,1,21,True,True,"(3,)",3,21
+20,R05,1,1,28,True,True,"(4,)",4,28
+20,R06,1,0,27,True,True,"(5,)",5,27
+20,R07,1,-1,,False,False,None,,
+20,R08,0,-1,,False,False,None,,
+20,R09,-1,-1,,False,False,None,,
+20,R12,-2,0,,False,False,None,,
+20,R14,-2,2,9,True,True,"(2, 2)",2,14
+20,R18,0,2,22,True,True,"(2, 4)",2,14
+20,R25,2,2,38,True,True,"(4, 4)",4,28
+20,R23,2,0,36,True,True,"(4, 6)",4,28
+20,R21,2,-2,,False,False,None,,
+20,R17,0,-2,,False,False,None,,
+20,R10,-2,-2,,False,False,None,,
+20,R13,-2,1,8,True,True,"(2, 1)",2,14
+20,R29,-3,0,,False,False,None,,
+20,R32,-3,3,4,True,True,"(2, 2, 2)",2,14
+20,R38,0,3,23,True,True,"(2, 3, 4)",2,14
+20,R49,3,3,49,True,True,"(4, 4, 4)",4,28
+20,R46,3,0,46,True,True,"(4, 5, 6)",4,28
+20,R43,3,-3,,False,False,None,,
+20,R37,0,-3,,False,False,None,,
+20,R26,-3,-3,,False,False,None,,
+20,R36,-1,3,16,True,True,"(2, 2, 4)",2,14
+21,R01,0,0,21,True,True,(),0,21
+21,R02,-1,0,14,True,True,"(1,)",1,14
+21,R03,-1,1,15,True,True,"(2,)",2,15
+21,R04,0,1,22,True,True,"(3,)",3,22
+21,R05,1,1,29,True,True,"(4,)",4,29
+21,R06,1,0,28,True,True,"(5,)",5,28
+21,R07,1,-1,27,True,True,"(6,)",6,27
+21,R08,0,-1,20,True,True,"(7,)",7,20
+21,R09,-1,-1,,False,False,None,,
+21,R12,-2,0,8,True,True,"(1, 1)",1,14
+21,R14,-2,2,10,True,True,"(2, 2)",2,15
+21,R18,0,2,23,True,True,"(2, 4)",2,15
+21,R25,2,2,39,True,True,"(4, 4)",4,29
+21,R23,2,0,37,True,True,"(4, 6)",4,29
+21,R21,2,-2,35,True,True,"(6, 6)",6,27
+21,R17,0,-2,,False,False,None,,
+21,R10,-2,-2,,False,False,None,,
+21,R13,-2,1,9,True,True,"(1, 2)",1,14
+21,R29,-3,0,,False,False,None,,
+21,R32,-3,3,5,True,True,"(2, 2, 2)",2,15
+21,R38,0,3,24,True,True,"(2, 3, 4)",2,15
+21,R49,3,3,50,True,True,"(4, 4, 4)",4,29
+21,R46,3,0,47,True,True,"(4, 5, 6)",4,29
+21,R43,3,-3,,False,False,None,,
+21,R37,0,-3,,False,False,None,,
+21,R26,-3,-3,,False,False,None,,
+21,R36,-1,3,17,True,True,"(2, 2, 4)",2,15
+22,R01,0,0,22,True,True,(),0,22
+22,R02,-1,0,15,True,True,"(1,)",1,15
+22,R03,-1,1,16,True,True,"(2,)",2,16
+22,R04,0,1,23,True,True,"(3,)",3,23
+22,R05,1,1,30,True,True,"(4,)",4,30
+22,R06,1,0,29,True,True,"(5,)",5,29
+22,R07,1,-1,28,True,True,"(6,)",6,28
+22,R08,0,-1,21,True,True,"(7,)",7,21
+22,R09,-1,-1,14,True,True,"(8,)",8,14
+22,R12,-2,0,9,True,True,"(1, 1)",1,15
+22,R14,-2,2,11,True,True,"(2, 2)",2,16
+22,R18,0,2,24,True,True,"(2, 4)",2,16
+22,R25,2,2,40,True,True,"(4, 4)",4,30
+22,R23,2,0,38,True,True,"(4, 6)",4,30
+22,R21,2,-2,36,True,True,"(6, 6)",6,28
+22,R17,0,-2,20,True,True,"(6, 8)",6,28
+22,R10,-2,-2,,False,False,None,,
+22,R13,-2,1,10,True,True,"(1, 2)",1,15
+22,R29,-3,0,3,True,True,"(1, 1, 1)",1,15
+22,R32,-3,3,6,True,True,"(2, 2, 2)",2,16
+22,R38,0,3,25,True,True,"(2, 3, 4)",2,16
+22,R49,3,3,51,True,True,"(4, 4, 4)",4,30
+22,R46,3,0,48,True,True,"(4, 5, 6)",4,30
+22,R43,3,-3,45,True,True,"(6, 6, 6)",6,28
+22,R37,0,-3,,False,False,None,,
+22,R26,-3,-3,,False,False,None,,
+22,R36,-1,3,18,True,True,"(2, 2, 4)",2,16
+23,R01,0,0,23,True,True,(),0,23
+23,R02,-1,0,16,True,True,"(1,)",1,16
+23,R03,-1,1,17,True,True,"(2,)",2,17
+23,R04,0,1,24,True,True,"(3,)",3,24
+23,R05,1,1,31,True,True,"(4,)",4,31
+23,R06,1,0,30,True,True,"(5,)",5,30
+23,R07,1,-1,29,True,True,"(6,)",6,29
+23,R08,0,-1,22,True,True,"(7,)",7,22
+23,R09,-1,-1,15,True,True,"(8,)",8,15
+23,R12,-2,0,10,True,True,"(1, 1)",1,16
+23,R14,-2,2,12,True,True,"(2, 2)",2,17
+23,R18,0,2,25,True,True,"(2, 4)",2,17
+23,R25,2,2,41,True,True,"(4, 4)",4,31
+23,R23,2,0,39,True,True,"(4, 6)",4,31
+23,R21,2,-2,37,True,True,"(6, 6)",6,29
+23,R17,0,-2,21,True,True,"(6, 8)",6,29
+23,R10,-2,-2,8,True,True,"(8, 8)",8,15
+23,R13,-2,1,11,True,True,"(1, 2)",1,16
+23,R29,-3,0,4,True,True,"(1, 1, 1)",1,16
+23,R32,-3,3,7,True,True,"(2, 2, 2)",2,17
+23,R38,0,3,26,True,True,"(2, 3, 4)",2,17
+23,R49,3,3,52,True,True,"(4, 4, 4)",4,31
+23,R46,3,0,49,True,True,"(4, 5, 6)",4,31
+23,R43,3,-3,46,True,True,"(6, 6, 6)",6,29
+23,R37,0,-3,20,True,True,"(6, 7, 8)",6,29
+23,R26,-3,-3,,False,False,None,,
+23,R36,-1,3,19,True,True,"(2, 2, 4)",2,17
+24,R01,0,0,24,True,True,(),0,24
+24,R02,-1,0,17,True,True,"(1,)",1,17
+24,R03,-1,1,18,True,True,"(2,)",2,18
+24,R04,0,1,25,True,True,"(3,)",3,25
+24,R05,1,1,32,True,True,"(4,)",4,32
+24,R06,1,0,31,True,True,"(5,)",5,31
+24,R07,1,-1,30,True,True,"(6,)",6,30
+24,R08,0,-1,23,True,True,"(7,)",7,23
+24,R09,-1,-1,16,True,True,"(8,)",8,16
+24,R12,-2,0,11,True,True,"(1, 1)",1,17
+24,R14,-2,2,13,True,True,"(2, 2)",2,18
+24,R18,0,2,26,True,True,"(2, 4)",2,18
+24,R25,2,2,42,True,True,"(4, 4)",4,32
+24,R23,2,0,40,True,True,"(4, 6)",4,32
+24,R21,2,-2,38,True,True,"(6, 6)",6,30
+24,R17,0,-2,22,True,True,"(6, 8)",6,30
+24,R10,-2,-2,9,True,True,"(8, 8)",8,16
+24,R13,-2,1,12,True,True,"(1, 2)",1,17
+24,R29,-3,0,5,True,True,"(1, 1, 1)",1,17
+24,R32,-3,3,,False,False,None,,
+24,R38,0,3,,False,False,None,,
+24,R49,3,3,53,True,True,"(4, 4, 4)",4,32
+24,R46,3,0,50,True,True,"(4, 5, 6)",4,32
+24,R43,3,-3,47,True,True,"(6, 6, 6)",6,30
+24,R37,0,-3,21,True,True,"(6, 7, 8)",6,30
+24,R26,-3,-3,,False,False,None,,
+24,R36,-1,3,,False,False,None,,
+25,R01,0,0,25,True,True,(),0,25
+25,R02,-1,0,18,True,True,"(1,)",1,18
+25,R03,-1,1,19,True,True,"(2,)",2,19
+25,R04,0,1,26,True,True,"(3,)",3,26
+25,R05,1,1,33,True,True,"(4,)",4,33
+25,R06,1,0,32,True,True,"(5,)",5,32
+25,R07,1,-1,31,True,True,"(6,)",6,31
+25,R08,0,-1,24,True,True,"(7,)",7,24
+25,R09,-1,-1,17,True,True,"(8,)",8,17
+25,R12,-2,0,12,True,True,"(1, 1)",1,18
+25,R14,-2,2,,False,False,None,,
+25,R18,0,2,,False,False,None,,
+25,R25,2,2,43,True,True,"(4, 4)",4,33
+25,R23,2,0,41,True,True,"(4, 6)",4,33
+25,R21,2,-2,39,True,True,"(6, 6)",6,31
+25,R17,0,-2,23,True,True,"(6, 8)",6,31
+25,R10,-2,-2,10,True,True,"(8, 8)",8,17
+25,R13,-2,1,13,True,True,"(1, 2)",1,18
+25,R29,-3,0,6,True,True,"(1, 1, 1)",1,18
+25,R32,-3,3,,False,False,None,,
+25,R38,0,3,,False,False,None,,
+25,R49,3,3,54,True,True,"(4, 4, 4)",4,33
+25,R46,3,0,51,True,True,"(4, 5, 6)",4,33
+25,R43,3,-3,48,True,True,"(6, 6, 6)",6,31
+25,R37,0,-3,22,True,True,"(6, 7, 8)",6,31
+25,R26,-3,-3,3,True,True,"(8, 8, 8)",8,17
+25,R36,-1,3,,False,False,None,,
+26,R01,0,0,26,True,True,(),0,26
+26,R02,-1,0,19,True,True,"(1,)",1,19
+26,R03,-1,1,,False,False,None,,
+26,R04,0,1,,False,False,None,,
+26,R05,1,1,34,True,True,"(4,)",4,34
+26,R06,1,0,33,True,True,"(5,)",5,33
+26,R07,1,-1,32,True,True,"(6,)",6,32
+26,R08,0,-1,25,True,True,"(7,)",7,25
+26,R09,-1,-1,18,True,True,"(8,)",8,18
+26,R12,-2,0,13,True,True,"(1, 1)",1,19
+26,R14,-2,2,,False,False,None,,
+26,R18,0,2,,False,False,None,,
+26,R25,2,2,44,True,True,"(4, 4)",4,34
+26,R23,2,0,42,True,True,"(4, 6)",4,34
+26,R21,2,-2,40,True,True,"(6, 6)",6,32
+26,R17,0,-2,24,True,True,"(6, 8)",6,32
+26,R10,-2,-2,11,True,True,"(8, 8)",8,18
+26,R13,-2,1,,False,False,None,,
+26,R29,-3,0,7,True,True,"(1, 1, 1)",1,19
+26,R32,-3,3,,False,False,None,,
+26,R38,0,3,,False,False,None,,
+26,R49,3,3,,False,False,None,,
+26,R46,3,0,52,True,True,"(4, 5, 6)",4,34
+26,R43,3,-3,49,True,True,"(6, 6, 6)",6,32
+26,R37,0,-3,23,True,True,"(6, 7, 8)",6,32
+26,R26,-3,-3,4,True,True,"(8, 8, 8)",8,18
+26,R36,-1,3,,False,False,None,,
+27,R01,0,0,27,True,True,(),0,27
+27,R02,-1,0,20,True,True,"(1,)",1,20
+27,R03,-1,1,21,True,True,"(2,)",2,21
+27,R04,0,1,28,True,True,"(3,)",3,28
+27,R05,1,1,37,True,True,"(4,)",4,37
+27,R06,1,0,36,True,True,"(5,)",5,36
+27,R07,1,-1,35,True,True,"(6,)",6,35
+27,R08,0,-1,,False,False,None,,
+27,R09,-1,-1,,False,False,None,,
+27,R12,-2,0,,False,False,None,,
+27,R14,-2,2,15,True,True,"(2, 2)",2,21
+27,R18,0,2,29,True,True,"(2, 4)",2,21
+27,R25,2,2,48,True,True,"(4, 4)",4,37
+27,R23,2,0,46,True,True,"(4, 6)",4,37
+27,R21,2,-2,,False,False,None,,
+27,R17,0,-2,,False,False,None,,
+27,R10,-2,-2,,False,False,None,,
+27,R13,-2,1,14,True,True,"(1, 2)",1,20
+27,R29,-3,0,,False,False,None,,
+27,R32,-3,3,10,True,True,"(2, 2, 2)",2,21
+27,R38,0,3,30,True,True,"(2, 3, 4)",2,21
+27,R49,3,3,62,True,True,"(4, 4, 4)",4,37
+27,R46,3,0,59,True,True,"(4, 5, 6)",4,37
+27,R43,3,-3,,False,False,None,,
+27,R37,0,-3,,False,False,None,,
+27,R26,-3,-3,,False,False,None,,
+27,R36,-1,3,23,True,True,"(2, 2, 4)",2,21
+28,R01,0,0,28,True,True,(),0,28
+28,R02,-1,0,21,True,True,"(1,)",1,21
+28,R03,-1,1,22,True,True,"(2,)",2,22
+28,R04,0,1,29,True,True,"(3,)",3,29
+28,R05,1,1,38,True,True,"(4,)",4,38
+28,R06,1,0,37,True,True,"(5,)",5,37
+28,R07,1,-1,36,True,True,"(6,)",6,36
+28,R08,0,-1,27,True,True,"(7,)",7,27
+28,R09,-1,-1,20,True,True,"(8,)",8,20
+28,R12,-2,0,14,True,True,"(1, 1)",1,21
+28,R14,-2,2,16,True,True,"(2, 2)",2,22
+28,R18,0,2,30,True,True,"(2, 4)",2,22
+28,R25,2,2,49,True,True,"(4, 4)",4,38
+28,R23,2,0,47,True,True,"(4, 6)",4,38
+28,R21,2,-2,45,True,True,"(6, 6)",6,36
+28,R17,0,-2,,False,False,None,,
+28,R10,-2,-2,,False,False,None,,
+28,R13,-2,1,15,True,True,"(1, 2)",1,21
+28,R29,-3,0,8,True,True,"(1, 1, 1)",1,21
+28,R32,-3,3,11,True,True,"(2, 2, 2)",2,22
+28,R38,0,3,31,True,True,"(2, 3, 4)",2,22
+28,R49,3,3,63,True,True,"(4, 4, 4)",4,38
+28,R46,3,0,60,True,True,"(4, 5, 6)",4,38
+28,R43,3,-3,57,True,False,"(6, 6, 6)",6,36
+28,R37,0,-3,,False,False,None,,
+28,R26,-3,-3,,False,False,None,,
+28,R36,-1,3,24,True,True,"(2, 2, 4)",2,22
+29,R01,0,0,29,True,True,(),0,29
+29,R02,-1,0,22,True,True,"(1,)",1,22
+29,R03,-1,1,23,True,True,"(2,)",2,23
+29,R04,0,1,30,True,True,"(3,)",3,30
+29,R05,1,1,39,True,True,"(4,)",4,39
+29,R06,1,0,38,True,True,"(5,)",5,38
+29,R07,1,-1,37,True,True,"(6,)",6,37
+29,R08,0,-1,28,True,True,"(7,)",7,28
+29,R09,-1,-1,21,True,True,"(8,)",8,21
+29,R12,-2,0,15,True,True,"(1, 1)",1,22
+29,R14,-2,2,17,True,True,"(2, 2)",2,23
+29,R18,0,2,31,True,True,"(2, 4)",2,23
+29,R25,2,2,50,True,True,"(4, 4)",4,39
+29,R23,2,0,48,True,True,"(4, 6)",4,39
+29,R21,2,-2,46,True,True,"(6, 6)",6,37
+29,R17,0,-2,27,True,True,"(6, 8)",6,37
+29,R10,-2,-2,,False,False,None,,
+29,R13,-2,1,16,True,True,"(1, 2)",1,22
+29,R29,-3,0,9,True,True,"(1, 1, 1)",1,22
+29,R32,-3,3,12,True,True,"(2, 2, 2)",2,23
+29,R38,0,3,32,True,True,"(2, 3, 4)",2,23
+29,R49,3,3,64,True,True,"(4, 4, 4)",4,39
+29,R46,3,0,61,True,True,"(4, 5, 6)",4,39
+29,R43,3,-3,58,True,True,"(6, 6, 6)",6,37
+29,R37,0,-3,,False,False,None,,
+29,R26,-3,-3,,False,False,None,,
+29,R36,-1,3,25,True,True,"(2, 2, 4)",2,23
+30,R01,0,0,30,True,True,(),0,30
+30,R02,-1,0,23,True,True,"(1,)",1,23
+30,R03,-1,1,24,True,True,"(2,)",2,24
+30,R04,0,1,31,True,True,"(3,)",3,31
+30,R05,1,1,40,True,True,"(4,)",4,40
+30,R06,1,0,39,True,True,"(5,)",5,39
+30,R07,1,-1,38,True,True,"(6,)",6,38
+30,R08,0,-1,29,True,True,"(7,)",7,29
+30,R09,-1,-1,22,True,True,"(8,)",8,22
+30,R12,-2,0,16,True,True,"(1, 1)",1,23
+30,R14,-2,2,18,True,True,"(2, 2)",2,24
+30,R18,0,2,32,True,True,"(2, 4)",2,24
+30,R25,2,2,51,True,True,"(4, 4)",4,40
+30,R23,2,0,49,True,True,"(4, 6)",4,40
+30,R21,2,-2,47,True,True,"(6, 6)",6,38
+30,R17,0,-2,28,True,True,"(6, 8)",6,38
+30,R10,-2,-2,14,True,True,"(8, 8)",8,22
+30,R13,-2,1,17,True,True,"(1, 2)",1,23
+30,R29,-3,0,10,True,True,"(1, 1, 1)",1,23
+30,R32,-3,3,13,True,True,"(2, 2, 2)",2,24
+30,R38,0,3,33,True,True,"(2, 3, 4)",2,24
+30,R49,3,3,65,True,True,"(4, 4, 4)",4,40
+30,R46,3,0,62,True,True,"(4, 5, 6)",4,40
+30,R43,3,-3,59,True,True,"(6, 6, 6)",6,38
+30,R37,0,-3,27,True,True,"(6, 7, 8)",6,38
+30,R26,-3,-3,,False,False,None,,
+30,R36,-1,3,26,True,True,"(2, 2, 4)",2,24
+31,R01,0,0,31,True,True,(),0,31
+31,R02,-1,0,24,True,True,"(1,)",1,24
+31,R03,-1,1,25,True,True,"(2,)",2,25
+31,R04,0,1,32,True,True,"(3,)",3,32
+31,R05,1,1,41,True,True,"(4,)",4,41
+31,R06,1,0,40,True,True,"(5,)",5,40
+31,R07,1,-1,39,True,True,"(6,)",6,39
+31,R08,0,-1,30,True,True,"(7,)",7,30
+31,R09,-1,-1,23,True,True,"(8,)",8,23
+31,R12,-2,0,17,True,True,"(1, 1)",1,24
+31,R14,-2,2,19,True,True,"(2, 2)",2,25
+31,R18,0,2,33,True,True,"(2, 4)",2,25
+31,R25,2,2,52,True,True,"(4, 4)",4,41
+31,R23,2,0,50,True,True,"(4, 6)",4,41
+31,R21,2,-2,48,True,True,"(6, 6)",6,39
+31,R17,0,-2,29,True,True,"(6, 8)",6,39
+31,R10,-2,-2,15,True,True,"(8, 8)",8,23
+31,R13,-2,1,18,True,True,"(1, 2)",1,24
+31,R29,-3,0,11,True,True,"(1, 1, 1)",1,24
+31,R32,-3,3,,False,False,None,,
+31,R38,0,3,34,True,True,"(2, 3, 4)",2,25
+31,R49,3,3,66,True,True,"(4, 4, 4)",4,41
+31,R46,3,0,63,True,True,"(4, 5, 6)",4,41
+31,R43,3,-3,60,True,True,"(6, 6, 6)",6,39
+31,R37,0,-3,28,True,True,"(6, 7, 8)",6,39
+31,R26,-3,-3,8,True,True,"(8, 8, 8)",8,23
+31,R36,-1,3,,False,False,None,,
+32,R01,0,0,32,True,True,(),0,32
+32,R02,-1,0,25,True,True,"(1,)",1,25
+32,R03,-1,1,26,True,True,"(2,)",2,26
+32,R04,0,1,33,True,True,"(3,)",3,33
+32,R05,1,1,42,True,True,"(4,)",4,42
+32,R06,1,0,41,True,True,"(5,)",5,41
+32,R07,1,-1,40,True,True,"(6,)",6,40
+32,R08,0,-1,31,True,True,"(7,)",7,31
+32,R09,-1,-1,24,True,True,"(8,)",8,24
+32,R12,-2,0,18,True,True,"(1, 1)",1,25
+32,R14,-2,2,,False,False,None,,
+32,R18,0,2,34,True,True,"(2, 4)",2,26
+32,R25,2,2,53,True,True,"(4, 4)",4,42
+32,R23,2,0,51,True,True,"(4, 6)",4,42
+32,R21,2,-2,49,True,True,"(6, 6)",6,40
+32,R17,0,-2,30,True,True,"(6, 8)",6,40
+32,R10,-2,-2,16,True,True,"(8, 8)",8,24
+32,R13,-2,1,19,True,True,"(1, 2)",1,25
+32,R29,-3,0,12,True,True,"(1, 1, 1)",1,25
+32,R32,-3,3,,False,False,None,,
+32,R38,0,3,,False,False,None,,
+32,R49,3,3,,False,False,None,,
+32,R46,3,0,64,True,True,"(4, 5, 6)",4,42
+32,R43,3,-3,61,True,True,"(6, 6, 6)",6,40
+32,R37,0,-3,29,True,True,"(6, 7, 8)",6,40
+32,R26,-3,-3,9,True,True,"(8, 8, 8)",8,24
+32,R36,-1,3,,False,False,None,,
+33,R01,0,0,33,True,True,(),0,33
+33,R02,-1,0,26,True,True,"(1,)",1,26
+33,R03,-1,1,,False,False,None,,
+33,R04,0,1,34,True,True,"(3,)",3,34
+33,R05,1,1,43,True,True,"(4,)",4,43
+33,R06,1,0,42,True,True,"(5,)",5,42
+33,R07,1,-1,41,True,True,"(6,)",6,41
+33,R08,0,-1,32,True,True,"(7,)",7,32
+33,R09,-1,-1,25,True,True,"(8,)",8,25
+33,R12,-2,0,19,True,True,"(1, 1)",1,26
+33,R14,-2,2,,False,False,None,,
+33,R18,0,2,,False,False,None,,
+33,R25,2,2,54,True,True,"(4, 4)",4,43
+33,R23,2,0,52,True,True,"(4, 6)",4,43
+33,R21,2,-2,50,True,True,"(6, 6)",6,41
+33,R17,0,-2,31,True,True,"(6, 8)",6,41
+33,R10,-2,-2,17,True,True,"(8, 8)",8,25
+33,R13,-2,1,,False,False,None,,
+33,R29,-3,0,13,True,True,"(1, 1, 1)",1,26
+33,R32,-3,3,,False,False,None,,
+33,R38,0,3,,False,False,None,,
+33,R49,3,3,,False,False,None,,
+33,R46,3,0,65,True,True,"(4, 5, 6)",4,43
+33,R43,3,-3,62,True,True,"(6, 6, 6)",6,41
+33,R37,0,-3,30,True,True,"(6, 7, 8)",6,41
+33,R26,-3,-3,10,True,True,"(8, 8, 8)",8,25
+33,R36,-1,3,,False,False,None,,
+34,R01,0,0,34,True,True,(),0,34
+34,R02,-1,0,,False,False,None,,
+34,R03,-1,1,,False,False,None,,
+34,R04,0,1,,False,False,None,,
+34,R05,1,1,44,True,True,"(4,)",4,44
+34,R06,1,0,43,True,True,"(5,)",5,43
+34,R07,1,-1,42,True,True,"(6,)",6,42
+34,R08,0,-1,33,True,True,"(7,)",7,33
+34,R09,-1,-1,26,True,True,"(8,)",8,26
+34,R12,-2,0,,False,False,None,,
+34,R14,-2,2,,False,False,None,,
+34,R18,0,2,,False,False,None,,
+34,R25,2,2,,False,False,None,,
+34,R23,2,0,53,True,True,"(4, 6)",4,44
+34,R21,2,-2,51,True,True,"(6, 6)",6,42
+34,R17,0,-2,32,True,True,"(6, 8)",6,42
+34,R10,-2,-2,18,True,True,"(8, 8)",8,26
+34,R13,-2,1,,False,False,None,,
+34,R29,-3,0,,False,False,None,,
+34,R32,-3,3,,False,False,None,,
+34,R38,0,3,,False,False,None,,
+34,R49,3,3,,False,False,None,,
+34,R46,3,0,66,True,True,"(4, 5, 6)",4,44
+34,R43,3,-3,63,True,True,"(6, 6, 6)",6,42
+34,R37,0,-3,31,True,True,"(6, 7, 8)",6,42
+34,R26,-3,-3,11,True,True,"(8, 8, 8)",8,26
+34,R36,-1,3,,False,False,None,,
+35,R01,0,0,35,True,True,(),0,35
+35,R02,-1,0,,False,False,None,,
+35,R03,-1,1,27,True,True,"(2,)",2,27
+35,R04,0,1,36,True,True,"(3,)",3,36
+35,R05,1,1,46,True,True,"(4,)",4,46
+35,R06,1,0,45,True,True,"(5,)",5,45
+35,R07,1,-1,,False,False,None,,
+35,R08,0,-1,,False,False,None,,
+35,R09,-1,-1,,False,False,None,,
+35,R12,-2,0,,False,False,None,,
+35,R14,-2,2,21,True,True,"(2, 2)",2,27
+35,R18,0,2,37,True,True,"(2, 4)",2,27
+35,R25,2,2,60,True,True,"(4, 4)",4,46
+35,R23,2,0,58,True,True,"(4, 6)",4,46
+35,R21,2,-2,,False,False,None,,
+35,R17,0,-2,,False,False,None,,
+35,R10,-2,-2,,False,False,None,,
+35,R13,-2,1,20,True,True,"(2, 1)",2,27
+35,R29,-3,0,,False,False,None,,
+35,R32,-3,3,15,True,True,"(2, 2, 2)",2,27
+35,R38,0,3,38,True,True,"(2, 3, 4)",2,27
+35,R49,3,3,72,True,True,"(4, 4, 4)",4,46
+35,R46,3,0,69,True,True,"(4, 5, 6)",4,46
+35,R43,3,-3,,False,False,None,,
+35,R37,0,-3,,False,False,None,,
+35,R26,-3,-3,,False,False,None,,
+35,R36,-1,3,29,True,True,"(2, 2, 4)",2,27
+36,R01,0,0,36,True,True,(),0,36
+36,R02,-1,0,27,True,True,"(1,)",1,27
+36,R03,-1,1,28,True,True,"(2,)",2,28
+36,R04,0,1,37,True,True,"(3,)",3,37
+36,R05,1,1,47,True,True,"(4,)",4,47
+36,R06,1,0,46,True,True,"(5,)",5,46
+36,R07,1,-1,45,True,True,"(6,)",6,45
+36,R08,0,-1,35,True,True,"(7,)",7,35
+36,R09,-1,-1,,False,False,None,,
+36,R12,-2,0,20,True,True,"(1, 1)",1,27
+36,R14,-2,2,22,True,True,"(2, 2)",2,28
+36,R18,0,2,38,True,True,"(2, 4)",2,28
+36,R25,2,2,61,True,True,"(4, 4)",4,47
+36,R23,2,0,59,True,True,"(4, 6)",4,47
+36,R21,2,-2,57,True,False,"(6, 6)",6,45
+36,R17,0,-2,,False,False,None,,
+36,R10,-2,-2,,False,False,None,,
+36,R13,-2,1,21,True,True,"(1, 2)",1,27
+36,R29,-3,0,,False,False,None,,
+36,R32,-3,3,16,True,True,"(2, 2, 2)",2,28
+36,R38,0,3,39,True,True,"(2, 3, 4)",2,28
+36,R49,3,3,73,True,True,"(4, 4, 4)",4,47
+36,R46,3,0,70,True,True,"(4, 5, 6)",4,47
+36,R43,3,-3,,False,False,None,,
+36,R37,0,-3,,False,False,None,,
+36,R26,-3,-3,,False,False,None,,
+36,R36,-1,3,30,True,True,"(2, 2, 4)",2,28
+37,R01,0,0,37,True,True,(),0,37
+37,R02,-1,0,28,True,True,"(1,)",1,28
+37,R03,-1,1,29,True,True,"(2,)",2,29
+37,R04,0,1,38,True,True,"(3,)",3,38
+37,R05,1,1,48,True,True,"(4,)",4,48
+37,R06,1,0,47,True,True,"(5,)",5,47
+37,R07,1,-1,46,True,True,"(6,)",6,46
+37,R08,0,-1,36,True,True,"(7,)",7,36
+37,R09,-1,-1,27,True,True,"(8,)",8,27
+37,R12,-2,0,21,True,True,"(1, 1)",1,28
+37,R14,-2,2,23,True,True,"(2, 2)",2,29
+37,R18,0,2,39,True,True,"(2, 4)",2,29
+37,R25,2,2,62,True,True,"(4, 4)",4,48
+37,R23,2,0,60,True,True,"(4, 6)",4,48
+37,R21,2,-2,58,True,True,"(6, 6)",6,46
+37,R17,0,-2,35,True,True,"(6, 8)",6,46
+37,R10,-2,-2,,False,False,None,,
+37,R13,-2,1,22,True,True,"(1, 2)",1,28
+37,R29,-3,0,14,True,True,"(1, 1, 1)",1,28
+37,R32,-3,3,17,True,True,"(2, 2, 2)",2,29
+37,R38,0,3,40,True,True,"(2, 3, 4)",2,29
+37,R49,3,3,74,True,True,"(4, 4, 4)",4,48
+37,R46,3,0,71,True,True,"(4, 5, 6)",4,48
+37,R43,3,-3,,False,False,None,,
+37,R37,0,-3,,False,False,None,,
+37,R26,-3,-3,,False,False,None,,
+37,R36,-1,3,31,True,True,"(2, 2, 4)",2,29
+38,R01,0,0,38,True,True,(),0,38
+38,R02,-1,0,29,True,True,"(1,)",1,29
+38,R03,-1,1,30,True,True,"(2,)",2,30
+38,R04,0,1,39,True,True,"(3,)",3,39
+38,R05,1,1,49,True,True,"(4,)",4,49
+38,R06,1,0,48,True,True,"(5,)",5,48
+38,R07,1,-1,47,True,True,"(6,)",6,47
+38,R08,0,-1,37,True,True,"(7,)",7,37
+38,R09,-1,-1,28,True,True,"(8,)",8,28
+38,R12,-2,0,22,True,True,"(1, 1)",1,29
+38,R14,-2,2,24,True,True,"(2, 2)",2,30
+38,R18,0,2,40,True,True,"(2, 4)",2,30
+38,R25,2,2,63,True,True,"(4, 4)",4,49
+38,R23,2,0,61,True,True,"(4, 6)",4,49
+38,R21,2,-2,59,True,True,"(6, 6)",6,47
+38,R17,0,-2,36,True,True,"(6, 8)",6,47
+38,R10,-2,-2,20,True,True,"(8, 8)",8,28
+38,R13,-2,1,23,True,True,"(1, 2)",1,29
+38,R29,-3,0,15,True,True,"(1, 1, 1)",1,29
+38,R32,-3,3,18,True,True,"(2, 2, 2)",2,30
+38,R38,0,3,41,True,True,"(2, 3, 4)",2,30
+38,R49,3,3,75,True,True,"(4, 4, 4)",4,49
+38,R46,3,0,72,True,True,"(4, 5, 6)",4,49
+38,R43,3,-3,69,True,True,"(6, 6, 6)",6,47
+38,R37,0,-3,35,True,True,"(6, 7, 8)",6,47
+38,R26,-3,-3,,False,False,None,,
+38,R36,-1,3,32,True,True,"(2, 2, 4)",2,30
+39,R01,0,0,39,True,True,(),0,39
+39,R02,-1,0,30,True,True,"(1,)",1,30
+39,R03,-1,1,31,True,True,"(2,)",2,31
+39,R04,0,1,40,True,True,"(3,)",3,40
+39,R05,1,1,50,True,True,"(4,)",4,50
+39,R06,1,0,49,True,True,"(5,)",5,49
+39,R07,1,-1,48,True,True,"(6,)",6,48
+39,R08,0,-1,38,True,True,"(7,)",7,38
+39,R09,-1,-1,29,True,True,"(8,)",8,29
+39,R12,-2,0,23,True,True,"(1, 1)",1,30
+39,R14,-2,2,25,True,True,"(2, 2)",2,31
+39,R18,0,2,41,True,True,"(2, 4)",2,31
+39,R25,2,2,64,True,True,"(4, 4)",4,50
+39,R23,2,0,62,True,True,"(4, 6)",4,50
+39,R21,2,-2,60,True,True,"(6, 6)",6,48
+39,R17,0,-2,37,True,True,"(6, 8)",6,48
+39,R10,-2,-2,21,True,True,"(8, 8)",8,29
+39,R13,-2,1,24,True,True,"(1, 2)",1,30
+39,R29,-3,0,16,True,True,"(1, 1, 1)",1,30
+39,R32,-3,3,19,True,True,"(2, 2, 2)",2,31
+39,R38,0,3,42,True,True,"(2, 3, 4)",2,31
+39,R49,3,3,76,True,True,"(4, 4, 4)",4,50
+39,R46,3,0,73,True,True,"(4, 5, 6)",4,50
+39,R43,3,-3,70,True,True,"(6, 6, 6)",6,48
+39,R37,0,-3,36,True,True,"(6, 7, 8)",6,48
+39,R26,-3,-3,,False,False,None,,
+39,R36,-1,3,33,True,True,"(2, 2, 4)",2,31
+40,R01,0,0,40,True,True,(),0,40
+40,R02,-1,0,31,True,True,"(1,)",1,31
+40,R03,-1,1,32,True,True,"(2,)",2,32
+40,R04,0,1,41,True,True,"(3,)",3,41
+40,R05,1,1,51,True,True,"(4,)",4,51
+40,R06,1,0,50,True,True,"(5,)",5,50
+40,R07,1,-1,49,True,True,"(6,)",6,49
+40,R08,0,-1,39,True,True,"(7,)",7,39
+40,R09,-1,-1,30,True,True,"(8,)",8,30
+40,R12,-2,0,24,True,True,"(1, 1)",1,31
+40,R14,-2,2,26,True,True,"(2, 2)",2,32
+40,R18,0,2,42,True,True,"(2, 4)",2,32
+40,R25,2,2,65,True,True,"(4, 4)",4,51
+40,R23,2,0,63,True,True,"(4, 6)",4,51
+40,R21,2,-2,61,True,True,"(6, 6)",6,49
+40,R17,0,-2,38,True,True,"(6, 8)",6,49
+40,R10,-2,-2,22,True,True,"(8, 8)",8,30
+40,R13,-2,1,25,True,True,"(1, 2)",1,31
+40,R29,-3,0,17,True,True,"(1, 1, 1)",1,31
+40,R32,-3,3,,False,False,None,,
+40,R38,0,3,43,True,True,"(2, 3, 4)",2,32
+40,R49,3,3,77,True,True,"(4, 4, 4)",4,51
+40,R46,3,0,74,True,True,"(4, 5, 6)",4,51
+40,R43,3,-3,71,True,True,"(6, 6, 6)",6,49
+40,R37,0,-3,37,True,True,"(6, 7, 8)",6,49
+40,R26,-3,-3,14,True,True,"(8, 8, 8)",8,30
+40,R36,-1,3,34,True,True,"(2, 2, 4)",2,32
+41,R01,0,0,41,True,True,(),0,41
+41,R02,-1,0,32,True,True,"(1,)",1,32
+41,R03,-1,1,33,True,True,"(2,)",2,33
+41,R04,0,1,42,True,True,"(3,)",3,42
+41,R05,1,1,52,True,True,"(4,)",4,52
+41,R06,1,0,51,True,True,"(5,)",5,51
+41,R07,1,-1,50,True,True,"(6,)",6,50
+41,R08,0,-1,40,True,True,"(7,)",7,40
+41,R09,-1,-1,31,True,True,"(8,)",8,31
+41,R12,-2,0,25,True,True,"(1, 1)",1,32
+41,R14,-2,2,,False,False,None,,
+41,R18,0,2,43,True,True,"(2, 4)",2,33
+41,R25,2,2,66,True,True,"(4, 4)",4,52
+41,R23,2,0,64,True,True,"(4, 6)",4,52
+41,R21,2,-2,62,True,True,"(6, 6)",6,50
+41,R17,0,-2,39,True,True,"(6, 8)",6,50
+41,R10,-2,-2,23,True,True,"(8, 8)",8,31
+41,R13,-2,1,26,True,True,"(1, 2)",1,32
+41,R29,-3,0,18,True,True,"(1, 1, 1)",1,32
+41,R32,-3,3,,False,False,None,,
+41,R38,0,3,44,True,True,"(2, 3, 4)",2,33
+41,R49,3,3,,False,False,None,,
+41,R46,3,0,75,True,True,"(4, 5, 6)",4,52
+41,R43,3,-3,72,True,True,"(6, 6, 6)",6,50
+41,R37,0,-3,38,True,True,"(6, 7, 8)",6,50
+41,R26,-3,-3,15,True,True,"(8, 8, 8)",8,31
+41,R36,-1,3,,False,False,None,,
+42,R01,0,0,42,True,True,(),0,42
+42,R02,-1,0,33,True,True,"(1,)",1,33
+42,R03,-1,1,34,True,True,"(2,)",2,34
+42,R04,0,1,43,True,True,"(3,)",3,43
+42,R05,1,1,53,True,True,"(4,)",4,53
+42,R06,1,0,52,True,True,"(5,)",5,52
+42,R07,1,-1,51,True,True,"(6,)",6,51
+42,R08,0,-1,41,True,True,"(7,)",7,41
+42,R09,-1,-1,32,True,True,"(8,)",8,32
+42,R12,-2,0,26,True,True,"(1, 1)",1,33
+42,R14,-2,2,,False,False,None,,
+42,R18,0,2,44,True,True,"(2, 4)",2,34
+42,R25,2,2,,False,False,None,,
+42,R23,2,0,65,True,True,"(4, 6)",4,53
+42,R21,2,-2,63,True,True,"(6, 6)",6,51
+42,R17,0,-2,40,True,True,"(6, 8)",6,51
+42,R10,-2,-2,24,True,True,"(8, 8)",8,32
+42,R13,-2,1,,False,False,None,,
+42,R29,-3,0,19,True,True,"(1, 1, 1)",1,33
+42,R32,-3,3,,False,False,None,,
+42,R38,0,3,,False,False,None,,
+42,R49,3,3,,False,False,None,,
+42,R46,3,0,76,True,True,"(4, 5, 6)",4,53
+42,R43,3,-3,73,True,True,"(6, 6, 6)",6,51
+42,R37,0,-3,39,True,True,"(6, 7, 8)",6,51
+42,R26,-3,-3,16,True,True,"(8, 8, 8)",8,32
+42,R36,-1,3,,False,False,None,,
+43,R01,0,0,43,True,True,(),0,43
+43,R02,-1,0,34,True,True,"(1,)",1,34
+43,R03,-1,1,,False,False,None,,
+43,R04,0,1,44,True,True,"(3,)",3,44
+43,R05,1,1,54,True,True,"(4,)",4,54
+43,R06,1,0,53,True,True,"(5,)",5,53
+43,R07,1,-1,52,True,True,"(6,)",6,52
+43,R08,0,-1,42,True,True,"(7,)",7,42
+43,R09,-1,-1,33,True,True,"(8,)",8,33
+43,R12,-2,0,,False,False,None,,
+43,R14,-2,2,,False,False,None,,
+43,R18,0,2,,False,False,None,,
+43,R25,2,2,,False,False,None,,
+43,R23,2,0,66,True,True,"(4, 6)",4,54
+43,R21,2,-2,64,True,True,"(6, 6)",6,52
+43,R17,0,-2,41,True,True,"(6, 8)",6,52
+43,R10,-2,-2,25,True,True,"(8, 8)",8,33
+43,R13,-2,1,,False,False,None,,
+43,R29,-3,0,,False,False,None,,
+43,R32,-3,3,,False,False,None,,
+43,R38,0,3,,False,False,None,,
+43,R49,3,3,,False,False,None,,
+43,R46,3,0,77,True,True,"(4, 6, 5)",4,54
+43,R43,3,-3,74,True,True,"(6, 6, 6)",6,52
+43,R37,0,-3,40,True,True,"(6, 7, 8)",6,52
+43,R26,-3,-3,17,True,True,"(8, 8, 8)",8,33
+43,R36,-1,3,,False,False,None,,
+44,R01,0,0,44,True,True,(),0,44
+44,R02,-1,0,,False,False,None,,
+44,R03,-1,1,,False,False,None,,
+44,R04,0,1,,False,False,None,,
+44,R05,1,1,,False,False,None,,
+44,R06,1,0,54,True,True,"(5,)",5,54
+44,R07,1,-1,53,True,True,"(6,)",6,53
+44,R08,0,-1,43,True,True,"(7,)",7,43
+44,R09,-1,-1,34,True,True,"(8,)",8,34
+44,R12,-2,0,,False,False,None,,
+44,R14,-2,2,,False,False,None,,
+44,R18,0,2,,False,False,None,,
+44,R25,2,2,,False,False,None,,
+44,R23,2,0,,False,False,None,,
+44,R21,2,-2,65,True,True,"(6, 6)",6,53
+44,R17,0,-2,42,True,True,"(6, 8)",6,53
+44,R10,-2,-2,26,True,True,"(8, 8)",8,34
+44,R13,-2,1,,False,False,None,,
+44,R29,-3,0,,False,False,None,,
+44,R32,-3,3,,False,False,None,,
+44,R38,0,3,,False,False,None,,
+44,R49,3,3,,False,False,None,,
+44,R46,3,0,,False,False,None,,
+44,R43,3,-3,75,True,True,"(6, 6, 6)",6,53
+44,R37,0,-3,41,True,True,"(6, 7, 8)",6,53
+44,R26,-3,-3,18,True,True,"(8, 8, 8)",8,34
+44,R36,-1,3,,False,False,None,,
+45,R01,0,0,45,True,True,(),0,45
+45,R02,-1,0,35,True,True,"(1,)",1,35
+45,R03,-1,1,36,True,True,"(2,)",2,36
+45,R04,0,1,46,True,True,"(3,)",3,46
+45,R05,1,1,59,True,True,"(4,)",4,59
+45,R06,1,0,58,True,True,"(5,)",5,58
+45,R07,1,-1,57,True,False,"(6,)",6,57
+45,R08,0,-1,,False,False,None,,
+45,R09,-1,-1,,False,False,None,,
+45,R12,-2,0,,False,False,None,,
+45,R14,-2,2,28,True,True,"(2, 2)",2,36
+45,R18,0,2,47,True,True,"(2, 4)",2,36
+45,R25,2,2,71,True,True,"(4, 4)",4,59
+45,R23,2,0,69,True,True,"(4, 6)",4,59
+45,R21,2,-2,,False,False,None,,
+45,R17,0,-2,,False,False,None,,
+45,R10,-2,-2,,False,False,None,,
+45,R13,-2,1,27,True,True,"(1, 2)",1,35
+45,R29,-3,0,,False,False,None,,
+45,R32,-3,3,22,True,True,"(2, 2, 2)",2,36
+45,R38,0,3,48,True,True,"(2, 3, 4)",2,36
+45,R49,3,3,86,True,True,"(4, 4, 4)",4,59
+45,R46,3,0,83,True,True,"(4, 5, 6)",4,59
+45,R43,3,-3,80,False,False,None,,
+45,R37,0,-3,,False,False,None,,
+45,R26,-3,-3,,False,False,None,,
+45,R36,-1,3,38,True,True,"(2, 2, 4)",2,36
+46,R01,0,0,46,True,True,(),0,46
+46,R02,-1,0,36,True,True,"(1,)",1,36
+46,R03,-1,1,37,True,True,"(2,)",2,37
+46,R04,0,1,47,True,True,"(3,)",3,47
+46,R05,1,1,60,True,True,"(4,)",4,60
+46,R06,1,0,59,True,True,"(5,)",5,59
+46,R07,1,-1,58,True,True,"(6,)",6,58
+46,R08,0,-1,45,True,True,"(7,)",7,45
+46,R09,-1,-1,35,True,True,"(8,)",8,35
+46,R12,-2,0,27,True,True,"(1, 1)",1,36
+46,R14,-2,2,29,True,True,"(2, 2)",2,37
+46,R18,0,2,48,True,True,"(2, 4)",2,37
+46,R25,2,2,72,True,True,"(4, 4)",4,60
+46,R23,2,0,70,True,True,"(4, 6)",4,60
+46,R21,2,-2,,False,False,None,,
+46,R17,0,-2,,False,False,None,,
+46,R10,-2,-2,,False,False,None,,
+46,R13,-2,1,28,True,True,"(1, 2)",1,36
+46,R29,-3,0,20,True,True,"(1, 1, 1)",1,36
+46,R32,-3,3,23,True,True,"(2, 2, 2)",2,37
+46,R38,0,3,49,True,True,"(2, 3, 4)",2,37
+46,R49,3,3,87,True,True,"(4, 4, 4)",4,60
+46,R46,3,0,84,True,True,"(4, 5, 6)",4,60
+46,R43,3,-3,81,False,False,None,,
+46,R37,0,-3,,False,False,None,,
+46,R26,-3,-3,,False,False,None,,
+46,R36,-1,3,39,True,True,"(2, 2, 4)",2,37
+47,R01,0,0,47,True,True,(),0,47
+47,R02,-1,0,37,True,True,"(1,)",1,37
+47,R03,-1,1,38,True,True,"(2,)",2,38
+47,R04,0,1,48,True,True,"(3,)",3,48
+47,R05,1,1,61,True,True,"(4,)",4,61
+47,R06,1,0,60,True,True,"(5,)",5,60
+47,R07,1,-1,59,True,True,"(6,)",6,59
+47,R08,0,-1,46,True,True,"(7,)",7,46
+47,R09,-1,-1,36,True,True,"(8,)",8,36
+47,R12,-2,0,28,True,True,"(1, 1)",1,37
+47,R14,-2,2,30,True,True,"(2, 2)",2,38
+47,R18,0,2,49,True,True,"(2, 4)",2,38
+47,R25,2,2,73,True,True,"(4, 4)",4,61
+47,R23,2,0,71,True,True,"(4, 6)",4,61
+47,R21,2,-2,69,True,True,"(6, 6)",6,59
+47,R17,0,-2,45,True,True,"(6, 8)",6,59
+47,R10,-2,-2,,False,False,None,,
+47,R13,-2,1,29,True,True,"(1, 2)",1,37
+47,R29,-3,0,21,True,True,"(1, 1, 1)",1,37
+47,R32,-3,3,24,True,True,"(2, 2, 2)",2,38
+47,R38,0,3,50,True,True,"(2, 3, 4)",2,38
+47,R49,3,3,88,True,True,"(4, 4, 4)",4,61
+47,R46,3,0,85,True,True,"(4, 5, 6)",4,61
+47,R43,3,-3,82,True,True,"(6, 6, 6)",6,59
+47,R37,0,-3,,False,False,None,,
+47,R26,-3,-3,,False,False,None,,
+47,R36,-1,3,40,True,True,"(2, 2, 4)",2,38
+48,R01,0,0,48,True,True,(),0,48
+48,R02,-1,0,38,True,True,"(1,)",1,38
+48,R03,-1,1,39,True,True,"(2,)",2,39
+48,R04,0,1,49,True,True,"(3,)",3,49
+48,R05,1,1,62,True,True,"(4,)",4,62
+48,R06,1,0,61,True,True,"(5,)",5,61
+48,R07,1,-1,60,True,True,"(6,)",6,60
+48,R08,0,-1,47,True,True,"(7,)",7,47
+48,R09,-1,-1,37,True,True,"(8,)",8,37
+48,R12,-2,0,29,True,True,"(1, 1)",1,38
+48,R14,-2,2,31,True,True,"(2, 2)",2,39
+48,R18,0,2,50,True,True,"(2, 4)",2,39
+48,R25,2,2,74,True,True,"(4, 4)",4,62
+48,R23,2,0,72,True,True,"(4, 6)",4,62
+48,R21,2,-2,70,True,True,"(6, 6)",6,60
+48,R17,0,-2,46,True,True,"(6, 8)",6,60
+48,R10,-2,-2,27,True,True,"(8, 8)",8,37
+48,R13,-2,1,30,True,True,"(1, 2)",1,38
+48,R29,-3,0,22,True,True,"(1, 1, 1)",1,38
+48,R32,-3,3,25,True,True,"(2, 2, 2)",2,39
+48,R38,0,3,51,True,True,"(2, 3, 4)",2,39
+48,R49,3,3,89,True,True,"(4, 4, 4)",4,62
+48,R46,3,0,86,True,True,"(4, 5, 6)",4,62
+48,R43,3,-3,83,True,True,"(6, 6, 6)",6,60
+48,R37,0,-3,45,True,True,"(6, 7, 8)",6,60
+48,R26,-3,-3,,False,False,None,,
+48,R36,-1,3,41,True,True,"(2, 2, 4)",2,39
+49,R01,0,0,49,True,True,(),0,49
+49,R02,-1,0,39,True,True,"(1,)",1,39
+49,R03,-1,1,40,True,True,"(2,)",2,40
+49,R04,0,1,50,True,True,"(3,)",3,50
+49,R05,1,1,63,True,True,"(4,)",4,63
+49,R06,1,0,62,True,True,"(5,)",5,62
+49,R07,1,-1,61,True,True,"(6,)",6,61
+49,R08,0,-1,48,True,True,"(7,)",7,48
+49,R09,-1,-1,38,True,True,"(8,)",8,38
+49,R12,-2,0,30,True,True,"(1, 1)",1,39
+49,R14,-2,2,32,True,True,"(2, 2)",2,40
+49,R18,0,2,51,True,True,"(2, 4)",2,40
+49,R25,2,2,75,True,True,"(4, 4)",4,63
+49,R23,2,0,73,True,True,"(4, 6)",4,63
+49,R21,2,-2,71,True,True,"(6, 6)",6,61
+49,R17,0,-2,47,True,True,"(6, 8)",6,61
+49,R10,-2,-2,28,True,True,"(8, 8)",8,38
+49,R13,-2,1,31,True,True,"(1, 2)",1,39
+49,R29,-3,0,23,True,True,"(1, 1, 1)",1,39
+49,R32,-3,3,26,True,True,"(2, 2, 2)",2,40
+49,R38,0,3,52,True,True,"(2, 3, 4)",2,40
+49,R49,3,3,90,True,True,"(4, 4, 4)",4,63
+49,R46,3,0,87,True,True,"(4, 5, 6)",4,63
+49,R43,3,-3,84,True,True,"(6, 6, 6)",6,61
+49,R37,0,-3,46,True,True,"(6, 7, 8)",6,61
+49,R26,-3,-3,20,True,True,"(8, 8, 8)",8,38
+49,R36,-1,3,42,True,True,"(2, 2, 4)",2,40
+50,R01,0,0,50,True,True,(),0,50
+50,R02,-1,0,40,True,True,"(1,)",1,40
+50,R03,-1,1,41,True,True,"(2,)",2,41
+50,R04,0,1,51,True,True,"(3,)",3,51
+50,R05,1,1,64,True,True,"(4,)",4,64
+50,R06,1,0,63,True,True,"(5,)",5,63
+50,R07,1,-1,62,True,True,"(6,)",6,62
+50,R08,0,-1,49,True,True,"(7,)",7,49
+50,R09,-1,-1,39,True,True,"(8,)",8,39
+50,R12,-2,0,31,True,True,"(1, 1)",1,40
+50,R14,-2,2,33,True,True,"(2, 2)",2,41
+50,R18,0,2,52,True,True,"(2, 4)",2,41
+50,R25,2,2,76,True,True,"(4, 4)",4,64
+50,R23,2,0,74,True,True,"(4, 6)",4,64
+50,R21,2,-2,72,True,True,"(6, 6)",6,62
+50,R17,0,-2,48,True,True,"(6, 8)",6,62
+50,R10,-2,-2,29,True,True,"(8, 8)",8,39
+50,R13,-2,1,32,True,True,"(1, 2)",1,40
+50,R29,-3,0,24,True,True,"(1, 1, 1)",1,40
+50,R32,-3,3,,False,False,None,,
+50,R38,0,3,53,True,True,"(2, 3, 4)",2,41
+50,R49,3,3,91,True,True,"(4, 4, 4)",4,64
+50,R46,3,0,88,True,True,"(4, 5, 6)",4,64
+50,R43,3,-3,85,True,True,"(6, 6, 6)",6,62
+50,R37,0,-3,47,True,True,"(6, 7, 8)",6,62
+50,R26,-3,-3,21,True,True,"(8, 8, 8)",8,39
+50,R36,-1,3,43,True,True,"(2, 2, 4)",2,41
+51,R01,0,0,51,True,True,(),0,51
+51,R02,-1,0,41,True,True,"(1,)",1,41
+51,R03,-1,1,42,True,True,"(2,)",2,42
+51,R04,0,1,52,True,True,"(3,)",3,52
+51,R05,1,1,65,True,True,"(4,)",4,65
+51,R06,1,0,64,True,True,"(5,)",5,64
+51,R07,1,-1,63,True,True,"(6,)",6,63
+51,R08,0,-1,50,True,True,"(7,)",7,50
+51,R09,-1,-1,40,True,True,"(8,)",8,40
+51,R12,-2,0,32,True,True,"(1, 1)",1,41
+51,R14,-2,2,34,True,True,"(2, 2)",2,42
+51,R18,0,2,53,True,True,"(2, 4)",2,42
+51,R25,2,2,77,True,True,"(4, 4)",4,65
+51,R23,2,0,75,True,True,"(4, 6)",4,65
+51,R21,2,-2,73,True,True,"(6, 6)",6,63
+51,R17,0,-2,49,True,True,"(6, 8)",6,63
+51,R10,-2,-2,30,True,True,"(8, 8)",8,40
+51,R13,-2,1,33,True,True,"(1, 2)",1,41
+51,R29,-3,0,25,True,True,"(1, 1, 1)",1,41
+51,R32,-3,3,,False,False,None,,
+51,R38,0,3,54,True,True,"(2, 3, 4)",2,42
+51,R49,3,3,,False,False,None,,
+51,R46,3,0,89,True,True,"(4, 5, 6)",4,65
+51,R43,3,-3,86,True,True,"(6, 6, 6)",6,63
+51,R37,0,-3,48,True,True,"(6, 7, 8)",6,63
+51,R26,-3,-3,22,True,True,"(8, 8, 8)",8,40
+51,R36,-1,3,44,True,True,"(2, 2, 4)",2,42
+52,R01,0,0,52,True,True,(),0,52
+52,R02,-1,0,42,True,True,"(1,)",1,42
+52,R03,-1,1,43,True,True,"(2,)",2,43
+52,R04,0,1,53,True,True,"(3,)",3,53
+52,R05,1,1,66,True,True,"(4,)",4,66
+52,R06,1,0,65,True,True,"(5,)",5,65
+52,R07,1,-1,64,True,True,"(6,)",6,64
+52,R08,0,-1,51,True,True,"(7,)",7,51
+52,R09,-1,-1,41,True,True,"(8,)",8,41
+52,R12,-2,0,33,True,True,"(1, 1)",1,42
+52,R14,-2,2,,False,False,None,,
+52,R18,0,2,54,True,True,"(2, 4)",2,43
+52,R25,2,2,,False,False,None,,
+52,R23,2,0,76,True,True,"(4, 6)",4,66
+52,R21,2,-2,74,True,True,"(6, 6)",6,64
+52,R17,0,-2,50,True,True,"(6, 8)",6,64
+52,R10,-2,-2,31,True,True,"(8, 8)",8,41
+52,R13,-2,1,34,True,True,"(1, 2)",1,42
+52,R29,-3,0,26,True,True,"(1, 1, 1)",1,42
+52,R32,-3,3,,False,False,None,,
+52,R38,0,3,,False,False,None,,
+52,R49,3,3,,False,False,None,,
+52,R46,3,0,90,True,True,"(4, 5, 6)",4,66
+52,R43,3,-3,87,True,True,"(6, 6, 6)",6,64
+52,R37,0,-3,49,True,True,"(6, 7, 8)",6,64
+52,R26,-3,-3,23,True,True,"(8, 8, 8)",8,41
+52,R36,-1,3,,False,False,None,,
+53,R01,0,0,53,True,True,(),0,53
+53,R02,-1,0,43,True,True,"(1,)",1,43
+53,R03,-1,1,44,True,True,"(2,)",2,44
+53,R04,0,1,54,True,True,"(3,)",3,54
+53,R05,1,1,,False,False,None,,
+53,R06,1,0,66,True,True,"(5,)",5,66
+53,R07,1,-1,65,True,True,"(6,)",6,65
+53,R08,0,-1,52,True,True,"(7,)",7,52
+53,R09,-1,-1,42,True,True,"(8,)",8,42
+53,R12,-2,0,34,True,True,"(1, 1)",1,43
+53,R14,-2,2,,False,False,None,,
+53,R18,0,2,,False,False,None,,
+53,R25,2,2,,False,False,None,,
+53,R23,2,0,77,True,True,"(5, 5)",5,66
+53,R21,2,-2,75,True,True,"(6, 6)",6,65
+53,R17,0,-2,51,True,True,"(6, 8)",6,65
+53,R10,-2,-2,32,True,True,"(8, 8)",8,42
+53,R13,-2,1,,False,False,None,,
+53,R29,-3,0,,False,False,None,,
+53,R32,-3,3,,False,False,None,,
+53,R38,0,3,,False,False,None,,
+53,R49,3,3,,False,False,None,,
+53,R46,3,0,91,True,True,"(5, 5, 5)",5,66
+53,R43,3,-3,88,True,True,"(6, 6, 6)",6,65
+53,R37,0,-3,50,True,True,"(6, 7, 8)",6,65
+53,R26,-3,-3,24,True,True,"(8, 8, 8)",8,42
+53,R36,-1,3,,False,False,None,,
+54,R01,0,0,54,True,True,(),0,54
+54,R02,-1,0,44,True,True,"(1,)",1,44
+54,R03,-1,1,,False,False,None,,
+54,R04,0,1,,False,False,None,,
+54,R05,1,1,,False,False,None,,
+54,R06,1,0,,False,False,None,,
+54,R07,1,-1,66,True,True,"(6,)",6,66
+54,R08,0,-1,53,True,True,"(7,)",7,53
+54,R09,-1,-1,43,True,True,"(8,)",8,43
+54,R12,-2,0,,False,False,None,,
+54,R14,-2,2,,False,False,None,,
+54,R18,0,2,,False,False,None,,
+54,R25,2,2,,False,False,None,,
+54,R23,2,0,,False,False,None,,
+54,R21,2,-2,76,True,True,"(6, 6)",6,66
+54,R17,0,-2,52,True,True,"(6, 8)",6,66
+54,R10,-2,-2,33,True,True,"(8, 8)",8,43
+54,R13,-2,1,,False,False,None,,
+54,R29,-3,0,,False,False,None,,
+54,R32,-3,3,,False,False,None,,
+54,R38,0,3,,False,False,None,,
+54,R49,3,3,,False,False,None,,
+54,R46,3,0,,False,False,None,,
+54,R43,3,-3,89,True,True,"(6, 6, 6)",6,66
+54,R37,0,-3,51,True,True,"(6, 7, 8)",6,66
+54,R26,-3,-3,25,True,True,"(8, 8, 8)",8,43
+54,R36,-1,3,,False,False,None,,
+55,R01,0,0,55,True,True,(),0,55
+55,R02,-1,0,,False,False,None,,
+55,R03,-1,1,,False,False,None,,
+55,R04,0,1,56,True,True,"(3,)",3,56
+55,R05,1,1,68,True,True,"(4,)",4,68
+55,R06,1,0,67,True,True,"(5,)",5,67
+55,R07,1,-1,,False,False,None,,
+55,R08,0,-1,,False,False,None,,
+55,R09,-1,-1,,False,False,None,,
+55,R12,-2,0,,False,False,None,,
+55,R14,-2,2,,False,False,None,,
+55,R18,0,2,,False,False,None,,
+55,R25,2,2,80,True,True,"(4, 4)",4,68
+55,R23,2,0,78,True,True,"(4, 6)",4,68
+55,R21,2,-2,,False,False,None,,
+55,R17,0,-2,,False,False,None,,
+55,R10,-2,-2,,False,False,None,,
+55,R13,-2,1,,False,False,None,,
+55,R29,-3,0,,False,False,None,,
+55,R32,-3,3,,False,False,None,,
+55,R38,0,3,,False,False,None,,
+55,R49,3,3,95,True,True,"(4, 4, 4)",4,68
+55,R46,3,0,92,True,True,"(4, 5, 6)",4,68
+55,R43,3,-3,,False,False,None,,
+55,R37,0,-3,,False,False,None,,
+55,R26,-3,-3,,False,False,None,,
+55,R36,-1,3,,False,False,None,,
+56,R01,0,0,56,True,True,(),0,56
+56,R02,-1,0,,False,False,None,,
+56,R03,-1,1,,False,False,None,,
+56,R04,0,1,,False,False,None,,
+56,R05,1,1,,False,False,None,,
+56,R06,1,0,68,True,True,"(5,)",5,68
+56,R07,1,-1,67,True,True,"(6,)",6,67
+56,R08,0,-1,55,True,True,"(7,)",7,55
+56,R09,-1,-1,,False,False,None,,
+56,R12,-2,0,,False,False,None,,
+56,R14,-2,2,,False,False,None,,
+56,R18,0,2,,False,False,None,,
+56,R25,2,2,81,True,True,"(5, 4, 3)",5,68
+56,R23,2,0,79,True,False,"(5, 5)",5,68
+56,R21,2,-2,,False,False,None,,
+56,R17,0,-2,,False,False,None,,
+56,R10,-2,-2,,False,False,None,,
+56,R13,-2,1,,False,False,None,,
+56,R29,-3,0,,False,False,None,,
+56,R32,-3,3,,False,False,None,,
+56,R38,0,3,57,False,False,None,,
+56,R49,3,3,96,False,False,None,,
+56,R46,3,0,93,True,True,"(5, 4, 6)",5,68
+56,R43,3,-3,,False,False,None,,
+56,R37,0,-3,,False,False,None,,
+56,R26,-3,-3,,False,False,None,,
+56,R36,-1,3,,False,False,None,,
+57,R01,0,0,57,True,False,(),0,57
+57,R02,-1,0,,False,False,None,,
+57,R03,-1,1,45,True,True,"(2,)",2,45
+57,R04,0,1,58,True,True,"(3,)",3,58
+57,R05,1,1,69,True,True,"(4,)",4,69
+57,R06,1,0,,False,False,None,,
+57,R07,1,-1,,False,False,None,,
+57,R08,0,-1,,False,False,None,,
+57,R09,-1,-1,,False,False,None,,
+57,R12,-2,0,,False,False,None,,
+57,R14,-2,2,36,True,True,"(2, 2)",2,45
+57,R18,0,2,59,True,True,"(2, 4)",2,45
+57,R25,2,2,84,True,True,"(4, 4)",4,69
+57,R23,2,0,82,True,True,"(4, 6)",4,69
+57,R21,2,-2,80,False,False,None,,
+57,R17,0,-2,,False,False,None,,
+57,R10,-2,-2,,False,False,None,,
+57,R13,-2,1,35,True,True,"(2, 1)",2,45
+57,R29,-3,0,,False,False,None,,
+57,R32,-3,3,28,True,True,"(2, 2, 2)",2,45
+57,R38,0,3,60,True,True,"(2, 3, 4)",2,45
+57,R49,3,3,99,True,True,"(4, 4, 4)",4,69
+57,R46,3,0,96,True,True,"(4, 5, 6)",4,69
+57,R43,3,-3,93,False,False,None,,
+57,R37,0,-3,56,False,False,None,,
+57,R26,-3,-3,,False,False,None,,
+57,R36,-1,3,47,True,True,"(2, 2, 4)",2,45
+58,R01,0,0,58,True,True,(),0,58
+58,R02,-1,0,45,True,True,"(1,)",1,45
+58,R03,-1,1,46,True,True,"(2,)",2,46
+58,R04,0,1,59,True,True,"(3,)",3,59
+58,R05,1,1,70,True,True,"(4,)",4,70
+58,R06,1,0,69,True,True,"(5,)",5,69
+58,R07,1,-1,,False,False,None,,
+58,R08,0,-1,57,True,False,"(7,)",7,57
+58,R09,-1,-1,,False,False,None,,
+58,R12,-2,0,35,True,True,"(1, 1)",1,45
+58,R14,-2,2,37,True,True,"(2, 2)",2,46
+58,R18,0,2,60,True,True,"(2, 4)",2,46
+58,R25,2,2,85,True,True,"(4, 4)",4,70
+58,R23,2,0,83,True,True,"(4, 6)",4,70
+58,R21,2,-2,81,True,True,"(5, 6, 7)",5,69
+58,R17,0,-2,,False,False,None,,
+58,R10,-2,-2,,False,False,None,,
+58,R13,-2,1,36,True,True,"(1, 2)",1,45
+58,R29,-3,0,,False,False,None,,
+58,R32,-3,3,29,True,True,"(2, 2, 2)",2,46
+58,R38,0,3,61,True,True,"(2, 3, 4)",2,46
+58,R49,3,3,100,True,True,"(4, 4, 4)",4,70
+58,R46,3,0,97,True,True,"(4, 5, 6)",4,70
+58,R43,3,-3,94,False,False,None,,
+58,R37,0,-3,,False,False,None,,
+58,R26,-3,-3,,False,False,None,,
+58,R36,-1,3,48,True,True,"(2, 2, 4)",2,46
+59,R01,0,0,59,True,True,(),0,59
+59,R02,-1,0,46,True,True,"(1,)",1,46
+59,R03,-1,1,47,True,True,"(2,)",2,47
+59,R04,0,1,60,True,True,"(3,)",3,60
+59,R05,1,1,71,True,True,"(4,)",4,71
+59,R06,1,0,70,True,True,"(5,)",5,70
+59,R07,1,-1,69,True,True,"(6,)",6,69
+59,R08,0,-1,58,True,True,"(7,)",7,58
+59,R09,-1,-1,45,True,True,"(8,)",8,45
+59,R12,-2,0,36,True,True,"(1, 1)",1,46
+59,R14,-2,2,38,True,True,"(2, 2)",2,47
+59,R18,0,2,61,True,True,"(2, 4)",2,47
+59,R25,2,2,86,True,True,"(4, 4)",4,71
+59,R23,2,0,84,True,True,"(4, 6)",4,71
+59,R21,2,-2,82,True,True,"(6, 6)",6,69
+59,R17,0,-2,57,True,False,"(6, 8)",6,69
+59,R10,-2,-2,,False,False,None,,
+59,R13,-2,1,37,True,True,"(1, 2)",1,46
+59,R29,-3,0,27,True,True,"(1, 1, 1)",1,46
+59,R32,-3,3,30,True,True,"(2, 2, 2)",2,47
+59,R38,0,3,62,True,True,"(2, 3, 4)",2,47
+59,R49,3,3,101,True,True,"(4, 4, 4)",4,71
+59,R46,3,0,98,True,True,"(4, 5, 6)",4,71
+59,R43,3,-3,95,True,True,"(6, 6, 6)",6,69
+59,R37,0,-3,,False,False,None,,
+59,R26,-3,-3,,False,False,None,,
+59,R36,-1,3,49,True,True,"(2, 2, 4)",2,47
+60,R01,0,0,60,True,True,(),0,60
+60,R02,-1,0,47,True,True,"(1,)",1,47
+60,R03,-1,1,48,True,True,"(2,)",2,48
+60,R04,0,1,61,True,True,"(3,)",3,61
+60,R05,1,1,72,True,True,"(4,)",4,72
+60,R06,1,0,71,True,True,"(5,)",5,71
+60,R07,1,-1,70,True,True,"(6,)",6,70
+60,R08,0,-1,59,True,True,"(7,)",7,59
+60,R09,-1,-1,46,True,True,"(8,)",8,46
+60,R12,-2,0,37,True,True,"(1, 1)",1,47
+60,R14,-2,2,39,True,True,"(2, 2)",2,48
+60,R18,0,2,62,True,True,"(2, 4)",2,48
+60,R25,2,2,87,True,True,"(4, 4)",4,72
+60,R23,2,0,85,True,True,"(4, 6)",4,72
+60,R21,2,-2,83,True,True,"(6, 6)",6,70
+60,R17,0,-2,58,True,True,"(6, 8)",6,70
+60,R10,-2,-2,35,True,True,"(8, 8)",8,46
+60,R13,-2,1,38,True,True,"(1, 2)",1,47
+60,R29,-3,0,28,True,True,"(1, 1, 1)",1,47
+60,R32,-3,3,31,True,True,"(2, 2, 2)",2,48
+60,R38,0,3,63,True,True,"(2, 3, 4)",2,48
+60,R49,3,3,102,True,False,"(4, 4, 4)",4,72
+60,R46,3,0,99,True,True,"(4, 5, 6)",4,72
+60,R43,3,-3,96,True,True,"(6, 6, 6)",6,70
+60,R37,0,-3,57,True,False,"(6, 7, 8)",6,70
+60,R26,-3,-3,,False,False,None,,
+60,R36,-1,3,50,True,True,"(2, 2, 4)",2,48
+61,R01,0,0,61,True,True,(),0,61
+61,R02,-1,0,48,True,True,"(1,)",1,48
+61,R03,-1,1,49,True,True,"(2,)",2,49
+61,R04,0,1,62,True,True,"(3,)",3,62
+61,R05,1,1,73,True,True,"(4,)",4,73
+61,R06,1,0,72,True,True,"(5,)",5,72
+61,R07,1,-1,71,True,True,"(6,)",6,71
+61,R08,0,-1,60,True,True,"(7,)",7,60
+61,R09,-1,-1,47,True,True,"(8,)",8,47
+61,R12,-2,0,38,True,True,"(1, 1)",1,48
+61,R14,-2,2,40,True,True,"(2, 2)",2,49
+61,R18,0,2,63,True,True,"(2, 4)",2,49
+61,R25,2,2,88,True,True,"(4, 4)",4,73
+61,R23,2,0,86,True,True,"(4, 6)",4,73
+61,R21,2,-2,84,True,True,"(6, 6)",6,71
+61,R17,0,-2,59,True,True,"(6, 8)",6,71
+61,R10,-2,-2,36,True,True,"(8, 8)",8,47
+61,R13,-2,1,39,True,True,"(1, 2)",1,48
+61,R29,-3,0,29,True,True,"(1, 1, 1)",1,48
+61,R32,-3,3,32,True,True,"(2, 2, 2)",2,49
+61,R38,0,3,64,True,True,"(2, 3, 4)",2,49
+61,R49,3,3,103,True,False,"(4, 4, 4)",4,73
+61,R46,3,0,100,True,True,"(4, 5, 6)",4,73
+61,R43,3,-3,97,True,True,"(6, 6, 6)",6,71
+61,R37,0,-3,58,True,True,"(6, 7, 8)",6,71
+61,R26,-3,-3,,False,False,None,,
+61,R36,-1,3,51,True,True,"(2, 2, 4)",2,49
+62,R01,0,0,62,True,True,(),0,62
+62,R02,-1,0,49,True,True,"(1,)",1,49
+62,R03,-1,1,50,True,True,"(2,)",2,50
+62,R04,0,1,63,True,True,"(3,)",3,63
+62,R05,1,1,74,True,True,"(4,)",4,74
+62,R06,1,0,73,True,True,"(5,)",5,73
+62,R07,1,-1,72,True,True,"(6,)",6,72
+62,R08,0,-1,61,True,True,"(7,)",7,61
+62,R09,-1,-1,48,True,True,"(8,)",8,48
+62,R12,-2,0,39,True,True,"(1, 1)",1,49
+62,R14,-2,2,41,True,True,"(2, 2)",2,50
+62,R18,0,2,64,True,True,"(2, 4)",2,50
+62,R25,2,2,89,True,True,"(4, 4)",4,74
+62,R23,2,0,87,True,True,"(4, 6)",4,74
+62,R21,2,-2,85,True,True,"(6, 6)",6,72
+62,R17,0,-2,60,True,True,"(6, 8)",6,72
+62,R10,-2,-2,37,True,True,"(8, 8)",8,48
+62,R13,-2,1,40,True,True,"(1, 2)",1,49
+62,R29,-3,0,30,True,True,"(1, 1, 1)",1,49
+62,R32,-3,3,33,True,True,"(2, 2, 2)",2,50
+62,R38,0,3,65,True,True,"(2, 3, 4)",2,50
+62,R49,3,3,104,True,True,"(4, 4, 4)",4,74
+62,R46,3,0,101,True,True,"(4, 5, 6)",4,74
+62,R43,3,-3,98,True,True,"(6, 6, 6)",6,72
+62,R37,0,-3,59,True,True,"(6, 7, 8)",6,72
+62,R26,-3,-3,27,True,True,"(8, 8, 8)",8,48
+62,R36,-1,3,52,True,True,"(2, 2, 4)",2,50
+63,R01,0,0,63,True,True,(),0,63
+63,R02,-1,0,50,True,True,"(1,)",1,50
+63,R03,-1,1,51,True,True,"(2,)",2,51
+63,R04,0,1,64,True,True,"(3,)",3,64
+63,R05,1,1,75,True,True,"(4,)",4,75
+63,R06,1,0,74,True,True,"(5,)",5,74
+63,R07,1,-1,73,True,True,"(6,)",6,73
+63,R08,0,-1,62,True,True,"(7,)",7,62
+63,R09,-1,-1,49,True,True,"(8,)",8,49
+63,R12,-2,0,40,True,True,"(1, 1)",1,50
+63,R14,-2,2,42,True,True,"(2, 2)",2,51
+63,R18,0,2,65,True,True,"(2, 4)",2,51
+63,R25,2,2,90,True,True,"(4, 4)",4,75
+63,R23,2,0,88,True,True,"(4, 6)",4,75
+63,R21,2,-2,86,True,True,"(6, 6)",6,73
+63,R17,0,-2,61,True,True,"(6, 8)",6,73
+63,R10,-2,-2,38,True,True,"(8, 8)",8,49
+63,R13,-2,1,41,True,True,"(1, 2)",1,50
+63,R29,-3,0,31,True,True,"(1, 1, 1)",1,50
+63,R32,-3,3,34,True,True,"(2, 2, 2)",2,51
+63,R38,0,3,66,True,True,"(2, 3, 4)",2,51
+63,R49,3,3,105,True,True,"(4, 4, 4)",4,75
+63,R46,3,0,102,True,False,"(4, 5, 6)",4,75
+63,R43,3,-3,99,True,True,"(6, 6, 6)",6,73
+63,R37,0,-3,60,True,True,"(6, 7, 8)",6,73
+63,R26,-3,-3,28,True,True,"(8, 8, 8)",8,49
+63,R36,-1,3,53,True,True,"(2, 2, 4)",2,51
+64,R01,0,0,64,True,True,(),0,64
+64,R02,-1,0,51,True,True,"(1,)",1,51
+64,R03,-1,1,52,True,True,"(2,)",2,52
+64,R04,0,1,65,True,True,"(3,)",3,65
+64,R05,1,1,76,True,True,"(4,)",4,76
+64,R06,1,0,75,True,True,"(5,)",5,75
+64,R07,1,-1,74,True,True,"(6,)",6,74
+64,R08,0,-1,63,True,True,"(7,)",7,63
+64,R09,-1,-1,50,True,True,"(8,)",8,50
+64,R12,-2,0,41,True,True,"(1, 1)",1,51
+64,R14,-2,2,43,True,True,"(2, 2)",2,52
+64,R18,0,2,66,True,True,"(2, 4)",2,52
+64,R25,2,2,91,True,True,"(4, 4)",4,76
+64,R23,2,0,89,True,True,"(4, 6)",4,76
+64,R21,2,-2,87,True,True,"(6, 6)",6,74
+64,R17,0,-2,62,True,True,"(6, 8)",6,74
+64,R10,-2,-2,39,True,True,"(8, 8)",8,50
+64,R13,-2,1,42,True,True,"(1, 2)",1,51
+64,R29,-3,0,32,True,True,"(1, 1, 1)",1,51
+64,R32,-3,3,,False,False,None,,
+64,R38,0,3,,False,False,None,,
+64,R49,3,3,,False,False,None,,
+64,R46,3,0,103,True,False,"(4, 5, 6)",4,76
+64,R43,3,-3,100,True,True,"(6, 6, 6)",6,74
+64,R37,0,-3,61,True,True,"(6, 7, 8)",6,74
+64,R26,-3,-3,29,True,True,"(8, 8, 8)",8,50
+64,R36,-1,3,54,True,True,"(2, 2, 4)",2,52
+65,R01,0,0,65,True,True,(),0,65
+65,R02,-1,0,52,True,True,"(1,)",1,52
+65,R03,-1,1,53,True,True,"(2,)",2,53
+65,R04,0,1,66,True,True,"(3,)",3,66
+65,R05,1,1,77,True,True,"(4,)",4,77
+65,R06,1,0,76,True,True,"(5,)",5,76
+65,R07,1,-1,75,True,True,"(6,)",6,75
+65,R08,0,-1,64,True,True,"(7,)",7,64
+65,R09,-1,-1,51,True,True,"(8,)",8,51
+65,R12,-2,0,42,True,True,"(1, 1)",1,52
+65,R14,-2,2,44,True,True,"(2, 2)",2,53
+65,R18,0,2,,False,False,None,,
+65,R25,2,2,,False,False,None,,
+65,R23,2,0,90,True,True,"(4, 6)",4,77
+65,R21,2,-2,88,True,True,"(6, 6)",6,75
+65,R17,0,-2,63,True,True,"(6, 8)",6,75
+65,R10,-2,-2,40,True,True,"(8, 8)",8,51
+65,R13,-2,1,43,True,True,"(1, 2)",1,52
+65,R29,-3,0,33,True,True,"(1, 1, 1)",1,52
+65,R32,-3,3,,False,False,None,,
+65,R38,0,3,,False,False,None,,
+65,R49,3,3,,False,False,None,,
+65,R46,3,0,104,True,True,"(4, 5, 6)",4,77
+65,R43,3,-3,101,True,True,"(6, 6, 6)",6,75
+65,R37,0,-3,62,True,True,"(6, 7, 8)",6,75
+65,R26,-3,-3,30,True,True,"(8, 8, 8)",8,51
+65,R36,-1,3,,False,False,None,,
+66,R01,0,0,66,True,True,(),0,66
+66,R02,-1,0,53,True,True,"(1,)",1,53
+66,R03,-1,1,54,True,True,"(2,)",2,54
+66,R04,0,1,,False,False,None,,
+66,R05,1,1,,False,False,None,,
+66,R06,1,0,77,True,True,"(5,)",5,77
+66,R07,1,-1,76,True,True,"(6,)",6,76
+66,R08,0,-1,65,True,True,"(7,)",7,65
+66,R09,-1,-1,52,True,True,"(8,)",8,52
+66,R12,-2,0,43,True,True,"(1, 1)",1,53
+66,R14,-2,2,,False,False,None,,
+66,R18,0,2,,False,False,None,,
+66,R25,2,2,,False,False,None,,
+66,R23,2,0,91,True,True,"(5, 5)",5,77
+66,R21,2,-2,89,True,True,"(6, 6)",6,76
+66,R17,0,-2,64,True,True,"(6, 8)",6,76
+66,R10,-2,-2,41,True,True,"(8, 8)",8,52
+66,R13,-2,1,44,True,True,"(1, 2)",1,53
+66,R29,-3,0,34,True,True,"(1, 1, 1)",1,53
+66,R32,-3,3,,False,False,None,,
+66,R38,0,3,,False,False,None,,
+66,R49,3,3,,False,False,None,,
+66,R46,3,0,105,True,True,"(5, 5, 5)",5,77
+66,R43,3,-3,102,True,False,"(6, 6, 6)",6,76
+66,R37,0,-3,63,True,True,"(6, 7, 8)",6,76
+66,R26,-3,-3,31,True,True,"(8, 8, 8)",8,52
+66,R36,-1,3,,False,False,None,,
+67,R01,0,0,67,True,True,(),0,67
+67,R02,-1,0,55,True,True,"(1,)",1,55
+67,R03,-1,1,56,True,True,"(2,)",2,56
+67,R04,0,1,68,True,True,"(3,)",3,68
+67,R05,1,1,79,True,False,"(4,)",4,79
+67,R06,1,0,78,True,True,"(5,)",5,78
+67,R07,1,-1,,False,False,None,,
+67,R08,0,-1,,False,False,None,,
+67,R09,-1,-1,,False,False,None,,
+67,R12,-2,0,,False,False,None,,
+67,R14,-2,2,,False,False,None,,
+67,R18,0,2,,False,False,None,,
+67,R25,2,2,94,True,True,"(4, 4)",4,79
+67,R23,2,0,92,True,True,"(4, 6)",4,79
+67,R21,2,-2,,False,False,None,,
+67,R17,0,-2,,False,False,None,,
+67,R10,-2,-2,,False,False,None,,
+67,R13,-2,1,,False,False,None,,
+67,R29,-3,0,,False,False,None,,
+67,R32,-3,3,,False,False,None,,
+67,R38,0,3,,False,False,None,,
+67,R49,3,3,109,True,True,"(4, 4, 4)",4,79
+67,R46,3,0,106,True,True,"(4, 5, 6)",4,79
+67,R43,3,-3,,False,False,None,,
+67,R37,0,-3,,False,False,None,,
+67,R26,-3,-3,,False,False,None,,
+67,R36,-1,3,,False,False,None,,
+68,R01,0,0,68,True,True,(),0,68
+68,R02,-1,0,56,True,True,"(1,)",1,56
+68,R03,-1,1,,False,False,None,,
+68,R04,0,1,,False,False,None,,
+68,R05,1,1,80,True,True,"(4,)",4,80
+68,R06,1,0,79,True,False,"(5,)",5,79
+68,R07,1,-1,78,True,True,"(6,)",6,78
+68,R08,0,-1,67,True,True,"(7,)",7,67
+68,R09,-1,-1,55,True,True,"(8,)",8,55
+68,R12,-2,0,,False,False,None,,
+68,R14,-2,2,,False,False,None,,
+68,R18,0,2,,False,False,None,,
+68,R25,2,2,95,True,True,"(4, 4)",4,80
+68,R23,2,0,93,True,True,"(4, 6)",4,80
+68,R21,2,-2,,False,False,None,,
+68,R17,0,-2,,False,False,None,,
+68,R10,-2,-2,,False,False,None,,
+68,R13,-2,1,,False,False,None,,
+68,R29,-3,0,,False,False,None,,
+68,R32,-3,3,,False,False,None,,
+68,R38,0,3,,False,False,None,,
+68,R49,3,3,110,True,True,"(4, 4, 4)",4,80
+68,R46,3,0,107,True,True,"(4, 5, 6)",4,80
+68,R43,3,-3,,False,False,None,,
+68,R37,0,-3,,False,False,None,,
+68,R26,-3,-3,,False,False,None,,
+68,R36,-1,3,57,False,False,None,,
+69,R01,0,0,69,True,True,(),0,69
+69,R02,-1,0,58,True,True,"(1,)",1,58
+69,R03,-1,1,59,True,True,"(2,)",2,59
+69,R04,0,1,70,True,True,"(3,)",3,70
+69,R05,1,1,84,True,True,"(4,)",4,84
+69,R06,1,0,83,True,True,"(5,)",5,83
+69,R07,1,-1,82,True,True,"(6,)",6,82
+69,R08,0,-1,,False,False,None,,
+69,R09,-1,-1,57,True,False,"(8,)",8,57
+69,R12,-2,0,45,True,True,"(1, 1)",1,58
+69,R14,-2,2,47,True,True,"(2, 2)",2,59
+69,R18,0,2,71,True,True,"(2, 4)",2,59
+69,R25,2,2,99,True,True,"(4, 4)",4,84
+69,R23,2,0,97,True,True,"(4, 6)",4,84
+69,R21,2,-2,95,True,True,"(6, 6)",6,82
+69,R17,0,-2,,False,False,None,,
+69,R10,-2,-2,,False,False,None,,
+69,R13,-2,1,46,True,True,"(1, 2)",1,58
+69,R29,-3,0,35,True,True,"(1, 1, 1)",1,58
+69,R32,-3,3,38,True,True,"(2, 2, 2)",2,59
+69,R38,0,3,72,True,True,"(2, 3, 4)",2,59
+69,R49,3,3,114,True,True,"(4, 4, 4)",4,84
+69,R46,3,0,111,True,True,"(4, 5, 6)",4,84
+69,R43,3,-3,108,True,True,"(6, 6, 6)",6,82
+69,R37,0,-3,,False,False,None,,
+69,R26,-3,-3,,False,False,None,,
+69,R36,-1,3,61,True,True,"(2, 2, 4)",2,59
+70,R01,0,0,70,True,True,(),0,70
+70,R02,-1,0,59,True,True,"(1,)",1,59
+70,R03,-1,1,60,True,True,"(2,)",2,60
+70,R04,0,1,71,True,True,"(3,)",3,71
+70,R05,1,1,85,True,True,"(4,)",4,85
+70,R06,1,0,84,True,True,"(5,)",5,84
+70,R07,1,-1,83,True,True,"(6,)",6,83
+70,R08,0,-1,69,True,True,"(7,)",7,69
+70,R09,-1,-1,58,True,True,"(8,)",8,58
+70,R12,-2,0,46,True,True,"(1, 1)",1,59
+70,R14,-2,2,48,True,True,"(2, 2)",2,60
+70,R18,0,2,72,True,True,"(2, 4)",2,60
+70,R25,2,2,100,True,True,"(4, 4)",4,85
+70,R23,2,0,98,True,True,"(4, 6)",4,85
+70,R21,2,-2,96,True,True,"(6, 6)",6,83
+70,R17,0,-2,,False,False,None,,
+70,R10,-2,-2,,False,False,None,,
+70,R13,-2,1,47,True,True,"(1, 2)",1,59
+70,R29,-3,0,36,True,True,"(1, 1, 1)",1,59
+70,R32,-3,3,39,True,True,"(2, 2, 2)",2,60
+70,R38,0,3,73,True,True,"(2, 3, 4)",2,60
+70,R49,3,3,115,True,False,"(4, 4, 4)",4,85
+70,R46,3,0,112,True,True,"(4, 5, 6)",4,85
+70,R43,3,-3,109,True,True,"(6, 6, 6)",6,83
+70,R37,0,-3,,False,False,None,,
+70,R26,-3,-3,,False,False,None,,
+70,R36,-1,3,62,True,True,"(2, 2, 4)",2,60
+71,R01,0,0,71,True,True,(),0,71
+71,R02,-1,0,60,True,True,"(1,)",1,60
+71,R03,-1,1,61,True,True,"(2,)",2,61
+71,R04,0,1,72,True,True,"(3,)",3,72
+71,R05,1,1,86,True,True,"(4,)",4,86
+71,R06,1,0,85,True,True,"(5,)",5,85
+71,R07,1,-1,84,True,True,"(6,)",6,84
+71,R08,0,-1,70,True,True,"(7,)",7,70
+71,R09,-1,-1,59,True,True,"(8,)",8,59
+71,R12,-2,0,47,True,True,"(1, 1)",1,60
+71,R14,-2,2,49,True,True,"(2, 2)",2,61
+71,R18,0,2,73,True,True,"(2, 4)",2,61
+71,R25,2,2,101,True,True,"(4, 4)",4,86
+71,R23,2,0,99,True,True,"(4, 6)",4,86
+71,R21,2,-2,97,True,True,"(6, 6)",6,84
+71,R17,0,-2,69,True,True,"(6, 8)",6,84
+71,R10,-2,-2,45,True,True,"(8, 8)",8,59
+71,R13,-2,1,48,True,True,"(1, 2)",1,60
+71,R29,-3,0,37,True,True,"(1, 1, 1)",1,60
+71,R32,-3,3,40,True,True,"(2, 2, 2)",2,61
+71,R38,0,3,74,True,True,"(2, 3, 4)",2,61
+71,R49,3,3,116,True,True,"(4, 4, 4)",4,86
+71,R46,3,0,113,True,True,"(4, 5, 6)",4,86
+71,R43,3,-3,110,True,True,"(6, 6, 6)",6,84
+71,R37,0,-3,,False,False,None,,
+71,R26,-3,-3,,False,False,None,,
+71,R36,-1,3,63,True,True,"(2, 2, 4)",2,61
+72,R01,0,0,72,True,True,(),0,72
+72,R02,-1,0,61,True,True,"(1,)",1,61
+72,R03,-1,1,62,True,True,"(2,)",2,62
+72,R04,0,1,73,True,True,"(3,)",3,73
+72,R05,1,1,87,True,True,"(4,)",4,87
+72,R06,1,0,86,True,True,"(5,)",5,86
+72,R07,1,-1,85,True,True,"(6,)",6,85
+72,R08,0,-1,71,True,True,"(7,)",7,71
+72,R09,-1,-1,60,True,True,"(8,)",8,60
+72,R12,-2,0,48,True,True,"(1, 1)",1,61
+72,R14,-2,2,50,True,True,"(2, 2)",2,62
+72,R18,0,2,74,True,True,"(2, 4)",2,62
+72,R25,2,2,102,True,False,"(4, 4)",4,87
+72,R23,2,0,100,True,True,"(4, 6)",4,87
+72,R21,2,-2,98,True,True,"(6, 6)",6,85
+72,R17,0,-2,70,True,True,"(6, 8)",6,85
+72,R10,-2,-2,46,True,True,"(8, 8)",8,60
+72,R13,-2,1,49,True,True,"(1, 2)",1,61
+72,R29,-3,0,38,True,True,"(1, 1, 1)",1,61
+72,R32,-3,3,41,True,True,"(2, 2, 2)",2,62
+72,R38,0,3,75,True,True,"(2, 3, 4)",2,62
+72,R49,3,3,117,True,True,"(4, 4, 4)",4,87
+72,R46,3,0,114,True,True,"(4, 5, 6)",4,87
+72,R43,3,-3,111,True,True,"(6, 6, 6)",6,85
+72,R37,0,-3,69,True,True,"(6, 7, 8)",6,85
+72,R26,-3,-3,35,True,True,"(8, 8, 8)",8,60
+72,R36,-1,3,64,True,True,"(2, 2, 4)",2,62
+73,R01,0,0,73,True,True,(),0,73
+73,R02,-1,0,62,True,True,"(1,)",1,62
+73,R03,-1,1,63,True,True,"(2,)",2,63
+73,R04,0,1,74,True,True,"(3,)",3,74
+73,R05,1,1,88,True,True,"(4,)",4,88
+73,R06,1,0,87,True,True,"(5,)",5,87
+73,R07,1,-1,86,True,True,"(6,)",6,86
+73,R08,0,-1,72,True,True,"(7,)",7,72
+73,R09,-1,-1,61,True,True,"(8,)",8,61
+73,R12,-2,0,49,True,True,"(1, 1)",1,62
+73,R14,-2,2,51,True,True,"(2, 2)",2,63
+73,R18,0,2,75,True,True,"(2, 4)",2,63
+73,R25,2,2,103,True,False,"(4, 4)",4,88
+73,R23,2,0,101,True,True,"(4, 6)",4,88
+73,R21,2,-2,99,True,True,"(6, 6)",6,86
+73,R17,0,-2,71,True,True,"(6, 8)",6,86
+73,R10,-2,-2,47,True,True,"(8, 8)",8,61
+73,R13,-2,1,50,True,True,"(1, 2)",1,62
+73,R29,-3,0,39,True,True,"(1, 1, 1)",1,62
+73,R32,-3,3,42,True,True,"(2, 2, 2)",2,63
+73,R38,0,3,76,True,True,"(2, 3, 4)",2,63
+73,R49,3,3,118,True,True,"(4, 4, 4)",4,88
+73,R46,3,0,115,True,False,"(4, 5, 6)",4,88
+73,R43,3,-3,112,True,True,"(6, 6, 6)",6,86
+73,R37,0,-3,70,True,True,"(6, 7, 8)",6,86
+73,R26,-3,-3,36,True,True,"(8, 8, 8)",8,61
+73,R36,-1,3,65,True,True,"(2, 2, 4)",2,63
+74,R01,0,0,74,True,True,(),0,74
+74,R02,-1,0,63,True,True,"(1,)",1,63
+74,R03,-1,1,64,True,True,"(2,)",2,64
+74,R04,0,1,75,True,True,"(3,)",3,75
+74,R05,1,1,89,True,True,"(4,)",4,89
+74,R06,1,0,88,True,True,"(5,)",5,88
+74,R07,1,-1,87,True,True,"(6,)",6,87
+74,R08,0,-1,73,True,True,"(7,)",7,73
+74,R09,-1,-1,62,True,True,"(8,)",8,62
+74,R12,-2,0,50,True,True,"(1, 1)",1,63
+74,R14,-2,2,52,True,True,"(2, 2)",2,64
+74,R18,0,2,76,True,True,"(2, 4)",2,64
+74,R25,2,2,104,True,True,"(4, 4)",4,89
+74,R23,2,0,102,True,False,"(4, 6)",4,89
+74,R21,2,-2,100,True,True,"(6, 6)",6,87
+74,R17,0,-2,72,True,True,"(6, 8)",6,87
+74,R10,-2,-2,48,True,True,"(8, 8)",8,62
+74,R13,-2,1,51,True,True,"(1, 2)",1,63
+74,R29,-3,0,40,True,True,"(1, 1, 1)",1,63
+74,R32,-3,3,43,True,True,"(2, 2, 2)",2,64
+74,R38,0,3,77,True,True,"(2, 3, 4)",2,64
+74,R49,3,3,119,True,True,"(4, 4, 4)",4,89
+74,R46,3,0,116,True,True,"(4, 5, 6)",4,89
+74,R43,3,-3,113,True,True,"(6, 6, 6)",6,87
+74,R37,0,-3,71,True,True,"(6, 7, 8)",6,87
+74,R26,-3,-3,37,True,True,"(8, 8, 8)",8,62
+74,R36,-1,3,66,True,True,"(2, 2, 4)",2,64
+75,R01,0,0,75,True,True,(),0,75
+75,R02,-1,0,64,True,True,"(1,)",1,64
+75,R03,-1,1,65,True,True,"(2,)",2,65
+75,R04,0,1,76,True,True,"(3,)",3,76
+75,R05,1,1,90,True,True,"(4,)",4,90
+75,R06,1,0,89,True,True,"(5,)",5,89
+75,R07,1,-1,88,True,True,"(6,)",6,88
+75,R08,0,-1,74,True,True,"(7,)",7,74
+75,R09,-1,-1,63,True,True,"(8,)",8,63
+75,R12,-2,0,51,True,True,"(1, 1)",1,64
+75,R14,-2,2,53,True,True,"(2, 2)",2,65
+75,R18,0,2,77,True,True,"(2, 4)",2,65
+75,R25,2,2,105,True,True,"(4, 4)",4,90
+75,R23,2,0,103,True,False,"(4, 6)",4,90
+75,R21,2,-2,101,True,True,"(6, 6)",6,88
+75,R17,0,-2,73,True,True,"(6, 8)",6,88
+75,R10,-2,-2,49,True,True,"(8, 8)",8,63
+75,R13,-2,1,52,True,True,"(1, 2)",1,64
+75,R29,-3,0,41,True,True,"(1, 1, 1)",1,64
+75,R32,-3,3,44,True,True,"(2, 2, 2)",2,65
+75,R38,0,3,,False,False,None,,
+75,R49,3,3,,False,False,None,,
+75,R46,3,0,117,True,True,"(4, 5, 6)",4,90
+75,R43,3,-3,114,True,True,"(6, 6, 6)",6,88
+75,R37,0,-3,72,True,True,"(6, 7, 8)",6,88
+75,R26,-3,-3,38,True,True,"(8, 8, 8)",8,63
+75,R36,-1,3,,False,False,None,,
+76,R01,0,0,76,True,True,(),0,76
+76,R02,-1,0,65,True,True,"(1,)",1,65
+76,R03,-1,1,66,True,True,"(2,)",2,66
+76,R04,0,1,77,True,True,"(3,)",3,77
+76,R05,1,1,91,True,True,"(4,)",4,91
+76,R06,1,0,90,True,True,"(5,)",5,90
+76,R07,1,-1,89,True,True,"(6,)",6,89
+76,R08,0,-1,75,True,True,"(7,)",7,75
+76,R09,-1,-1,64,True,True,"(8,)",8,64
+76,R12,-2,0,52,True,True,"(1, 1)",1,65
+76,R14,-2,2,54,True,True,"(2, 2)",2,66
+76,R18,0,2,,False,False,None,,
+76,R25,2,2,,False,False,None,,
+76,R23,2,0,104,True,True,"(4, 6)",4,91
+76,R21,2,-2,102,True,False,"(6, 6)",6,89
+76,R17,0,-2,74,True,True,"(6, 8)",6,89
+76,R10,-2,-2,50,True,True,"(8, 8)",8,64
+76,R13,-2,1,53,True,True,"(1, 2)",1,65
+76,R29,-3,0,42,True,True,"(1, 1, 1)",1,65
+76,R32,-3,3,,False,False,None,,
+76,R38,0,3,,False,False,None,,
+76,R49,3,3,,False,False,None,,
+76,R46,3,0,118,True,True,"(4, 5, 6)",4,91
+76,R43,3,-3,115,True,False,"(6, 6, 6)",6,89
+76,R37,0,-3,73,True,True,"(6, 7, 8)",6,89
+76,R26,-3,-3,39,True,True,"(8, 8, 8)",8,64
+76,R36,-1,3,,False,False,None,,
+77,R01,0,0,77,True,True,(),0,77
+77,R02,-1,0,66,True,True,"(1,)",1,66
+77,R03,-1,1,,False,False,None,,
+77,R04,0,1,,False,False,None,,
+77,R05,1,1,,False,False,None,,
+77,R06,1,0,91,True,True,"(5,)",5,91
+77,R07,1,-1,90,True,True,"(6,)",6,90
+77,R08,0,-1,76,True,True,"(7,)",7,76
+77,R09,-1,-1,65,True,True,"(8,)",8,65
+77,R12,-2,0,53,True,True,"(1, 1)",1,66
+77,R14,-2,2,,False,False,None,,
+77,R18,0,2,,False,False,None,,
+77,R25,2,2,,False,False,None,,
+77,R23,2,0,105,True,True,"(5, 5)",5,91
+77,R21,2,-2,103,True,False,"(6, 6)",6,90
+77,R17,0,-2,75,True,True,"(6, 8)",6,90
+77,R10,-2,-2,51,True,True,"(8, 8)",8,65
+77,R13,-2,1,54,True,True,"(1, 2)",1,66
+77,R29,-3,0,43,True,True,"(1, 1, 1)",1,66
+77,R32,-3,3,,False,False,None,,
+77,R38,0,3,,False,False,None,,
+77,R49,3,3,,False,False,None,,
+77,R46,3,0,119,True,True,"(5, 5, 5)",5,91
+77,R43,3,-3,116,True,True,"(6, 6, 6)",6,90
+77,R37,0,-3,74,True,True,"(6, 7, 8)",6,90
+77,R26,-3,-3,40,True,True,"(8, 8, 8)",8,65
+77,R36,-1,3,,False,False,None,,
+78,R01,0,0,78,True,True,(),0,78
+78,R02,-1,0,67,True,True,"(1,)",1,67
+78,R03,-1,1,68,True,True,"(2,)",2,68
+78,R04,0,1,79,True,False,"(3,)",3,79
+78,R05,1,1,93,True,True,"(4,)",4,93
+78,R06,1,0,92,True,True,"(5,)",5,92
+78,R07,1,-1,,False,False,None,,
+78,R08,0,-1,,False,False,None,,
+78,R09,-1,-1,,False,False,None,,
+78,R12,-2,0,55,True,True,"(1, 1)",1,67
+78,R14,-2,2,,False,False,None,,
+78,R18,0,2,80,True,True,"(2, 4)",2,68
+78,R25,2,2,108,True,True,"(4, 4)",4,93
+78,R23,2,0,106,True,True,"(4, 6)",4,93
+78,R21,2,-2,,False,False,None,,
+78,R17,0,-2,,False,False,None,,
+78,R10,-2,-2,,False,False,None,,
+78,R13,-2,1,56,True,True,"(1, 2)",1,67
+78,R29,-3,0,,False,False,None,,
+78,R32,-3,3,,False,False,None,,
+78,R38,0,3,81,True,True,"(2, 4, 3)",2,68
+78,R49,3,3,124,True,True,"(4, 4, 4)",4,93
+78,R46,3,0,121,True,False,"(4, 5, 6)",4,93
+78,R43,3,-3,,False,False,None,,
+78,R37,0,-3,,False,False,None,,
+78,R26,-3,-3,,False,False,None,,
+78,R36,-1,3,,False,False,None,,
+79,R01,0,0,79,True,False,(),0,79
+79,R02,-1,0,68,True,True,"(1,)",1,68
+79,R03,-1,1,,False,False,None,,
+79,R04,0,1,80,True,True,"(3,)",3,80
+79,R05,1,1,94,True,True,"(4,)",4,94
+79,R06,1,0,93,True,True,"(5,)",5,93
+79,R07,1,-1,92,True,True,"(6,)",6,92
+79,R08,0,-1,78,True,True,"(7,)",7,78
+79,R09,-1,-1,67,True,True,"(8,)",8,67
+79,R12,-2,0,56,True,True,"(1, 1)",1,68
+79,R14,-2,2,,False,False,None,,
+79,R18,0,2,81,True,True,"(3, 3)",3,80
+79,R25,2,2,109,True,True,"(4, 4)",4,94
+79,R23,2,0,107,True,True,"(4, 6)",4,94
+79,R21,2,-2,,False,False,None,,
+79,R17,0,-2,,False,False,None,,
+79,R10,-2,-2,,False,False,None,,
+79,R13,-2,1,,False,False,None,,
+79,R29,-3,0,,False,False,None,,
+79,R32,-3,3,,False,False,None,,
+79,R38,0,3,82,True,True,"(3, 3, 3)",3,80
+79,R49,3,3,125,True,True,"(4, 4, 4)",4,94
+79,R46,3,0,122,True,True,"(4, 5, 6)",4,94
+79,R43,3,-3,,False,False,None,,
+79,R37,0,-3,,False,False,None,,
+79,R26,-3,-3,,False,False,None,,
+79,R36,-1,3,,False,False,None,,
+80,R01,0,0,80,True,True,(),0,80
+80,R02,-1,0,,False,False,None,,
+80,R03,-1,1,,False,False,None,,
+80,R04,0,1,81,True,True,"(3,)",3,81
+80,R05,1,1,95,True,True,"(4,)",4,95
+80,R06,1,0,94,True,True,"(5,)",5,94
+80,R07,1,-1,93,True,True,"(6,)",6,93
+80,R08,0,-1,79,True,False,"(7,)",7,79
+80,R09,-1,-1,68,True,True,"(8,)",8,68
+80,R12,-2,0,,False,False,None,,
+80,R14,-2,2,57,False,False,None,,
+80,R18,0,2,82,True,True,"(3, 3)",3,81
+80,R25,2,2,110,True,True,"(4, 4)",4,95
+80,R23,2,0,108,True,True,"(4, 6)",4,95
+80,R21,2,-2,106,True,True,"(6, 6)",6,93
+80,R17,0,-2,78,True,True,"(6, 8)",6,93
+80,R10,-2,-2,55,True,True,"(8, 8)",8,68
+80,R13,-2,1,,False,False,None,,
+80,R29,-3,0,,False,False,None,,
+80,R32,-3,3,45,False,False,None,,
+80,R38,0,3,83,True,True,"(3, 3, 3)",3,81
+80,R49,3,3,126,True,True,"(4, 4, 4)",4,95
+80,R46,3,0,123,True,True,"(4, 5, 6)",4,95
+80,R43,3,-3,120,True,False,"(6, 6, 6)",6,93
+80,R37,0,-3,,False,False,None,,
+80,R26,-3,-3,,False,False,None,,
+80,R36,-1,3,69,True,True,"(3, 3, 2)",3,81
+81,R01,0,0,81,True,True,(),0,81
+81,R02,-1,0,,False,False,None,,
+81,R03,-1,1,,False,False,None,,
+81,R04,0,1,82,True,True,"(3,)",3,82
+81,R05,1,1,96,True,True,"(4,)",4,96
+81,R06,1,0,95,True,True,"(5,)",5,95
+81,R07,1,-1,94,True,True,"(6,)",6,94
+81,R08,0,-1,80,True,True,"(7,)",7,80
+81,R09,-1,-1,,False,False,None,,
+81,R12,-2,0,,False,False,None,,
+81,R14,-2,2,58,True,True,"(3, 2, 1)",3,82
+81,R18,0,2,83,True,True,"(3, 3)",3,82
+81,R25,2,2,111,True,True,"(4, 4)",4,96
+81,R23,2,0,109,True,True,"(4, 6)",4,96
+81,R21,2,-2,107,True,True,"(6, 6)",6,94
+81,R17,0,-2,79,True,False,"(6, 8)",6,94
+81,R10,-2,-2,56,True,True,"(7, 8, 1)",7,80
+81,R13,-2,1,57,True,False,"(3, 2, 8)",3,82
+81,R29,-3,0,,False,False,None,,
+81,R32,-3,3,46,False,False,None,,
+81,R38,0,3,84,True,True,"(3, 2, 4)",3,82
+81,R49,3,3,127,True,True,"(4, 4, 4)",4,96
+81,R46,3,0,124,True,True,"(4, 5, 6)",4,96
+81,R43,3,-3,121,True,False,"(6, 6, 6)",6,94
+81,R37,0,-3,78,True,True,"(6, 7, 8)",6,94
+81,R26,-3,-3,,False,False,None,,
+81,R36,-1,3,70,True,True,"(3, 2, 3)",3,82
+82,R01,0,0,82,True,True,(),0,82
+82,R02,-1,0,,False,False,None,,
+82,R03,-1,1,69,True,True,"(2,)",2,69
+82,R04,0,1,83,True,True,"(3,)",3,83
+82,R05,1,1,97,True,True,"(4,)",4,97
+82,R06,1,0,96,True,True,"(5,)",5,96
+82,R07,1,-1,95,True,True,"(6,)",6,95
+82,R08,0,-1,81,True,True,"(7,)",7,81
+82,R09,-1,-1,,False,False,None,,
+82,R12,-2,0,57,True,False,"(2, 8)",2,69
+82,R14,-2,2,59,True,True,"(2, 2)",2,69
+82,R18,0,2,84,True,True,"(2, 4)",2,69
+82,R25,2,2,112,True,True,"(4, 4)",4,97
+82,R23,2,0,110,True,True,"(4, 6)",4,97
+82,R21,2,-2,108,True,True,"(6, 6)",6,95
+82,R17,0,-2,80,True,True,"(6, 8)",6,95
+82,R10,-2,-2,,False,False,None,,
+82,R13,-2,1,58,True,True,"(2, 1)",2,69
+82,R29,-3,0,,False,False,None,,
+82,R32,-3,3,47,True,True,"(2, 2, 2)",2,69
+82,R38,0,3,85,True,True,"(2, 3, 4)",2,69
+82,R49,3,3,128,True,True,"(4, 4, 4)",4,97
+82,R46,3,0,125,True,True,"(4, 5, 6)",4,97
+82,R43,3,-3,122,True,True,"(6, 6, 6)",6,95
+82,R37,0,-3,79,True,False,"(6, 7, 8)",6,95
+82,R26,-3,-3,,False,False,None,,
+82,R36,-1,3,71,True,True,"(2, 2, 4)",2,69
+83,R01,0,0,83,True,True,(),0,83
+83,R02,-1,0,69,True,True,"(1,)",1,69
+83,R03,-1,1,70,True,True,"(2,)",2,70
+83,R04,0,1,84,True,True,"(3,)",3,84
+83,R05,1,1,98,True,True,"(4,)",4,98
+83,R06,1,0,97,True,True,"(5,)",5,97
+83,R07,1,-1,96,True,True,"(6,)",6,96
+83,R08,0,-1,82,True,True,"(7,)",7,82
+83,R09,-1,-1,,False,False,None,,
+83,R12,-2,0,58,True,True,"(1, 1)",1,69
+83,R14,-2,2,60,True,True,"(2, 2)",2,70
+83,R18,0,2,85,True,True,"(2, 4)",2,70
+83,R25,2,2,113,True,True,"(4, 4)",4,98
+83,R23,2,0,111,True,True,"(4, 6)",4,98
+83,R21,2,-2,109,True,True,"(6, 6)",6,96
+83,R17,0,-2,81,True,True,"(6, 8)",6,96
+83,R10,-2,-2,,False,False,None,,
+83,R13,-2,1,59,True,True,"(1, 2)",1,69
+83,R29,-3,0,45,True,True,"(1, 1, 1)",1,69
+83,R32,-3,3,48,True,True,"(2, 2, 2)",2,70
+83,R38,0,3,86,True,True,"(2, 3, 4)",2,70
+83,R49,3,3,129,True,True,"(4, 4, 4)",4,98
+83,R46,3,0,126,True,True,"(4, 5, 6)",4,98
+83,R43,3,-3,123,True,True,"(6, 6, 6)",6,96
+83,R37,0,-3,80,True,True,"(6, 7, 8)",6,96
+83,R26,-3,-3,,False,False,None,,
+83,R36,-1,3,72,True,True,"(2, 2, 4)",2,70
+84,R01,0,0,84,True,True,(),0,84
+84,R02,-1,0,70,True,True,"(1,)",1,70
+84,R03,-1,1,71,True,True,"(2,)",2,71
+84,R04,0,1,85,True,True,"(3,)",3,85
+84,R05,1,1,99,True,True,"(4,)",4,99
+84,R06,1,0,98,True,True,"(5,)",5,98
+84,R07,1,-1,97,True,True,"(6,)",6,97
+84,R08,0,-1,83,True,True,"(7,)",7,83
+84,R09,-1,-1,69,True,True,"(8,)",8,69
+84,R12,-2,0,59,True,True,"(1, 1)",1,70
+84,R14,-2,2,61,True,True,"(2, 2)",2,71
+84,R18,0,2,86,True,True,"(2, 4)",2,71
+84,R25,2,2,114,True,True,"(4, 4)",4,99
+84,R23,2,0,112,True,True,"(4, 6)",4,99
+84,R21,2,-2,110,True,True,"(6, 6)",6,97
+84,R17,0,-2,82,True,True,"(6, 8)",6,97
+84,R10,-2,-2,57,True,False,"(8, 8)",8,69
+84,R13,-2,1,60,True,True,"(1, 2)",1,70
+84,R29,-3,0,46,True,True,"(1, 1, 1)",1,70
+84,R32,-3,3,49,True,True,"(2, 2, 2)",2,71
+84,R38,0,3,87,True,True,"(2, 3, 4)",2,71
+84,R49,3,3,130,True,True,"(4, 4, 4)",4,99
+84,R46,3,0,127,True,True,"(4, 5, 6)",4,99
+84,R43,3,-3,124,True,True,"(6, 6, 6)",6,97
+84,R37,0,-3,81,True,True,"(6, 7, 8)",6,97
+84,R26,-3,-3,,False,False,None,,
+84,R36,-1,3,73,True,True,"(2, 2, 4)",2,71
+85,R01,0,0,85,True,True,(),0,85
+85,R02,-1,0,71,True,True,"(1,)",1,71
+85,R03,-1,1,72,True,True,"(2,)",2,72
+85,R04,0,1,86,True,True,"(3,)",3,86
+85,R05,1,1,100,True,True,"(4,)",4,100
+85,R06,1,0,99,True,True,"(5,)",5,99
+85,R07,1,-1,98,True,True,"(6,)",6,98
+85,R08,0,-1,84,True,True,"(7,)",7,84
+85,R09,-1,-1,70,True,True,"(8,)",8,70
+85,R12,-2,0,60,True,True,"(1, 1)",1,71
+85,R14,-2,2,62,True,True,"(2, 2)",2,72
+85,R18,0,2,87,True,True,"(2, 4)",2,72
+85,R25,2,2,115,True,False,"(4, 4)",4,100
+85,R23,2,0,113,True,True,"(4, 6)",4,100
+85,R21,2,-2,111,True,True,"(6, 6)",6,98
+85,R17,0,-2,83,True,True,"(6, 8)",6,98
+85,R10,-2,-2,58,True,True,"(8, 8)",8,70
+85,R13,-2,1,61,True,True,"(1, 2)",1,71
+85,R29,-3,0,47,True,True,"(1, 1, 1)",1,71
+85,R32,-3,3,50,True,True,"(2, 2, 2)",2,72
+85,R38,0,3,88,True,True,"(2, 3, 4)",2,72
+85,R49,3,3,131,True,True,"(4, 4, 4)",4,100
+85,R46,3,0,128,True,True,"(4, 5, 6)",4,100
+85,R43,3,-3,125,True,True,"(6, 6, 6)",6,98
+85,R37,0,-3,82,True,True,"(6, 7, 8)",6,98
+85,R26,-3,-3,,False,False,None,,
+85,R36,-1,3,74,True,True,"(2, 2, 4)",2,72
+86,R01,0,0,86,True,True,(),0,86
+86,R02,-1,0,72,True,True,"(1,)",1,72
+86,R03,-1,1,73,True,True,"(2,)",2,73
+86,R04,0,1,87,True,True,"(3,)",3,87
+86,R05,1,1,101,True,True,"(4,)",4,101
+86,R06,1,0,100,True,True,"(5,)",5,100
+86,R07,1,-1,99,True,True,"(6,)",6,99
+86,R08,0,-1,85,True,True,"(7,)",7,85
+86,R09,-1,-1,71,True,True,"(8,)",8,71
+86,R12,-2,0,61,True,True,"(1, 1)",1,72
+86,R14,-2,2,63,True,True,"(2, 2)",2,73
+86,R18,0,2,88,True,True,"(2, 4)",2,73
+86,R25,2,2,116,True,True,"(4, 4)",4,101
+86,R23,2,0,114,True,True,"(4, 6)",4,101
+86,R21,2,-2,112,True,True,"(6, 6)",6,99
+86,R17,0,-2,84,True,True,"(6, 8)",6,99
+86,R10,-2,-2,59,True,True,"(8, 8)",8,71
+86,R13,-2,1,62,True,True,"(1, 2)",1,72
+86,R29,-3,0,48,True,True,"(1, 1, 1)",1,72
+86,R32,-3,3,51,True,True,"(2, 2, 2)",2,73
+86,R38,0,3,89,True,True,"(2, 3, 4)",2,73
+86,R49,3,3,,False,False,None,,
+86,R46,3,0,129,True,True,"(4, 5, 6)",4,101
+86,R43,3,-3,126,True,True,"(6, 6, 6)",6,99
+86,R37,0,-3,83,True,True,"(6, 7, 8)",6,99
+86,R26,-3,-3,45,True,True,"(8, 8, 8)",8,71
+86,R36,-1,3,75,True,True,"(2, 2, 4)",2,73
+87,R01,0,0,87,True,True,(),0,87
+87,R02,-1,0,73,True,True,"(1,)",1,73
+87,R03,-1,1,74,True,True,"(2,)",2,74
+87,R04,0,1,88,True,True,"(3,)",3,88
+87,R05,1,1,102,True,False,"(4,)",4,102
+87,R06,1,0,101,True,True,"(5,)",5,101
+87,R07,1,-1,100,True,True,"(6,)",6,100
+87,R08,0,-1,86,True,True,"(7,)",7,86
+87,R09,-1,-1,72,True,True,"(8,)",8,72
+87,R12,-2,0,62,True,True,"(1, 1)",1,73
+87,R14,-2,2,64,True,True,"(2, 2)",2,74
+87,R18,0,2,89,True,True,"(2, 4)",2,74
+87,R25,2,2,117,True,True,"(4, 4)",4,102
+87,R23,2,0,115,True,False,"(4, 6)",4,102
+87,R21,2,-2,113,True,True,"(6, 6)",6,100
+87,R17,0,-2,85,True,True,"(6, 8)",6,100
+87,R10,-2,-2,60,True,True,"(8, 8)",8,72
+87,R13,-2,1,63,True,True,"(1, 2)",1,73
+87,R29,-3,0,49,True,True,"(1, 1, 1)",1,73
+87,R32,-3,3,52,True,True,"(2, 2, 2)",2,74
+87,R38,0,3,90,True,True,"(2, 3, 4)",2,74
+87,R49,3,3,,False,False,None,,
+87,R46,3,0,130,True,True,"(4, 5, 6)",4,102
+87,R43,3,-3,127,True,True,"(6, 6, 6)",6,100
+87,R37,0,-3,84,True,True,"(6, 7, 8)",6,100
+87,R26,-3,-3,46,True,True,"(8, 8, 8)",8,72
+87,R36,-1,3,76,True,True,"(2, 2, 4)",2,74
+88,R01,0,0,88,True,True,(),0,88
+88,R02,-1,0,74,True,True,"(1,)",1,74
+88,R03,-1,1,75,True,True,"(2,)",2,75
+88,R04,0,1,89,True,True,"(3,)",3,89
+88,R05,1,1,103,True,False,"(4,)",4,103
+88,R06,1,0,102,True,False,"(5,)",5,102
+88,R07,1,-1,101,True,True,"(6,)",6,101
+88,R08,0,-1,87,True,True,"(7,)",7,87
+88,R09,-1,-1,73,True,True,"(8,)",8,73
+88,R12,-2,0,63,True,True,"(1, 1)",1,74
+88,R14,-2,2,65,True,True,"(2, 2)",2,75
+88,R18,0,2,90,True,True,"(2, 4)",2,75
+88,R25,2,2,118,True,True,"(4, 4)",4,103
+88,R23,2,0,116,True,True,"(4, 6)",4,103
+88,R21,2,-2,114,True,True,"(6, 6)",6,101
+88,R17,0,-2,86,True,True,"(6, 8)",6,101
+88,R10,-2,-2,61,True,True,"(8, 8)",8,73
+88,R13,-2,1,64,True,True,"(1, 2)",1,74
+88,R29,-3,0,50,True,True,"(1, 1, 1)",1,74
+88,R32,-3,3,53,True,True,"(2, 2, 2)",2,75
+88,R38,0,3,91,True,True,"(2, 3, 4)",2,75
+88,R49,3,3,,False,False,None,,
+88,R46,3,0,131,True,True,"(4, 5, 6)",4,103
+88,R43,3,-3,128,True,True,"(6, 6, 6)",6,101
+88,R37,0,-3,85,True,True,"(6, 7, 8)",6,101
+88,R26,-3,-3,47,True,True,"(8, 8, 8)",8,73
+88,R36,-1,3,77,True,True,"(2, 2, 4)",2,75
+89,R01,0,0,89,True,True,(),0,89
+89,R02,-1,0,75,True,True,"(1,)",1,75
+89,R03,-1,1,76,True,True,"(2,)",2,76
+89,R04,0,1,90,True,True,"(3,)",3,90
+89,R05,1,1,104,True,True,"(4,)",4,104
+89,R06,1,0,103,True,False,"(5,)",5,103
+89,R07,1,-1,102,True,False,"(6,)",6,102
+89,R08,0,-1,88,True,True,"(7,)",7,88
+89,R09,-1,-1,74,True,True,"(8,)",8,74
+89,R12,-2,0,64,True,True,"(1, 1)",1,75
+89,R14,-2,2,66,True,True,"(2, 2)",2,76
+89,R18,0,2,91,True,True,"(2, 4)",2,76
+89,R25,2,2,119,True,True,"(4, 4)",4,104
+89,R23,2,0,117,True,True,"(4, 6)",4,104
+89,R21,2,-2,115,True,False,"(6, 6)",6,102
+89,R17,0,-2,87,True,True,"(6, 8)",6,102
+89,R10,-2,-2,62,True,True,"(8, 8)",8,74
+89,R13,-2,1,65,True,True,"(1, 2)",1,75
+89,R29,-3,0,51,True,True,"(1, 1, 1)",1,75
+89,R32,-3,3,54,True,True,"(2, 2, 2)",2,76
+89,R38,0,3,,False,False,None,,
+89,R49,3,3,,False,False,None,,
+89,R46,3,0,,False,False,None,,
+89,R43,3,-3,129,True,True,"(6, 6, 6)",6,102
+89,R37,0,-3,86,True,True,"(6, 7, 8)",6,102
+89,R26,-3,-3,48,True,True,"(8, 8, 8)",8,74
+89,R36,-1,3,,False,False,None,,
+90,R01,0,0,90,True,True,(),0,90
+90,R02,-1,0,76,True,True,"(1,)",1,76
+90,R03,-1,1,77,True,True,"(2,)",2,77
+90,R04,0,1,91,True,True,"(3,)",3,91
+90,R05,1,1,105,True,True,"(4,)",4,105
+90,R06,1,0,104,True,True,"(5,)",5,104
+90,R07,1,-1,103,True,False,"(6,)",6,103
+90,R08,0,-1,89,True,True,"(7,)",7,89
+90,R09,-1,-1,75,True,True,"(8,)",8,75
+90,R12,-2,0,65,True,True,"(1, 1)",1,76
+90,R14,-2,2,,False,False,None,,
+90,R18,0,2,,False,False,None,,
+90,R25,2,2,,False,False,None,,
+90,R23,2,0,118,True,True,"(4, 6)",4,105
+90,R21,2,-2,116,True,True,"(6, 6)",6,103
+90,R17,0,-2,88,True,True,"(6, 8)",6,103
+90,R10,-2,-2,63,True,True,"(8, 8)",8,75
+90,R13,-2,1,66,True,True,"(1, 2)",1,76
+90,R29,-3,0,52,True,True,"(1, 1, 1)",1,76
+90,R32,-3,3,,False,False,None,,
+90,R38,0,3,,False,False,None,,
+90,R49,3,3,,False,False,None,,
+90,R46,3,0,,False,False,None,,
+90,R43,3,-3,130,True,True,"(6, 6, 6)",6,103
+90,R37,0,-3,87,True,True,"(6, 7, 8)",6,103
+90,R26,-3,-3,49,True,True,"(8, 8, 8)",8,75
+90,R36,-1,3,,False,False,None,,
+91,R01,0,0,91,True,True,(),0,91
+91,R02,-1,0,77,True,True,"(1,)",1,77
+91,R03,-1,1,,False,False,None,,
+91,R04,0,1,,False,False,None,,
+91,R05,1,1,,False,False,None,,
+91,R06,1,0,105,True,True,"(5,)",5,105
+91,R07,1,-1,104,True,True,"(6,)",6,104
+91,R08,0,-1,90,True,True,"(7,)",7,90
+91,R09,-1,-1,76,True,True,"(8,)",8,76
+91,R12,-2,0,66,True,True,"(1, 1)",1,77
+91,R14,-2,2,,False,False,None,,
+91,R18,0,2,,False,False,None,,
+91,R25,2,2,,False,False,None,,
+91,R23,2,0,119,True,True,"(5, 5)",5,105
+91,R21,2,-2,117,True,True,"(6, 6)",6,104
+91,R17,0,-2,89,True,True,"(6, 8)",6,104
+91,R10,-2,-2,64,True,True,"(8, 8)",8,76
+91,R13,-2,1,,False,False,None,,
+91,R29,-3,0,53,True,True,"(1, 1, 1)",1,77
+91,R32,-3,3,,False,False,None,,
+91,R38,0,3,,False,False,None,,
+91,R49,3,3,,False,False,None,,
+91,R46,3,0,,False,False,None,,
+91,R43,3,-3,131,True,True,"(6, 6, 6)",6,104
+91,R37,0,-3,88,True,True,"(6, 7, 8)",6,104
+91,R26,-3,-3,50,True,True,"(8, 8, 8)",8,76
+91,R36,-1,3,,False,False,None,,
+92,R01,0,0,92,True,True,(),0,92
+92,R02,-1,0,78,True,True,"(1,)",1,78
+92,R03,-1,1,79,True,False,"(2,)",2,79
+92,R04,0,1,93,True,True,"(3,)",3,93
+92,R05,1,1,107,True,True,"(4,)",4,107
+92,R06,1,0,106,True,True,"(5,)",5,106
+92,R07,1,-1,,False,False,None,,
+92,R08,0,-1,,False,False,None,,
+92,R09,-1,-1,,False,False,None,,
+92,R12,-2,0,67,True,True,"(1, 1)",1,78
+92,R14,-2,2,,False,False,None,,
+92,R18,0,2,94,True,True,"(2, 4)",2,79
+92,R25,2,2,123,True,True,"(4, 4)",4,107
+92,R23,2,0,121,True,False,"(4, 6)",4,107
+92,R21,2,-2,,False,False,None,,
+92,R17,0,-2,,False,False,None,,
+92,R10,-2,-2,,False,False,None,,
+92,R13,-2,1,68,True,True,"(1, 2)",1,78
+92,R29,-3,0,55,True,True,"(1, 1, 1)",1,78
+92,R32,-3,3,,False,False,None,,
+92,R38,0,3,95,True,True,"(2, 3, 4)",2,79
+92,R49,3,3,136,True,True,"(4, 4, 4)",4,107
+92,R46,3,0,133,True,True,"(4, 5, 6)",4,107
+92,R43,3,-3,,False,False,None,,
+92,R37,0,-3,,False,False,None,,
+92,R26,-3,-3,,False,False,None,,
+92,R36,-1,3,81,True,True,"(2, 3, 3)",2,79
+93,R01,0,0,93,True,True,(),0,93
+93,R02,-1,0,79,True,False,"(1,)",1,79
+93,R03,-1,1,80,True,True,"(2,)",2,80
+93,R04,0,1,94,True,True,"(3,)",3,94
+93,R05,1,1,108,True,True,"(4,)",4,108
+93,R06,1,0,107,True,True,"(5,)",5,107
+93,R07,1,-1,106,True,True,"(6,)",6,106
+93,R08,0,-1,92,True,True,"(7,)",7,92
+93,R09,-1,-1,78,True,True,"(8,)",8,78
+93,R12,-2,0,68,True,True,"(1, 1)",1,79
+93,R14,-2,2,,False,False,None,,
+93,R18,0,2,95,True,True,"(2, 4)",2,80
+93,R25,2,2,124,True,True,"(4, 4)",4,108
+93,R23,2,0,122,True,True,"(4, 6)",4,108
+93,R21,2,-2,120,True,False,"(6, 6)",6,106
+93,R17,0,-2,,False,False,None,,
+93,R10,-2,-2,,False,False,None,,
+93,R13,-2,1,,False,False,None,,
+93,R29,-3,0,56,True,True,"(1, 1, 1)",1,79
+93,R32,-3,3,57,False,False,None,,
+93,R38,0,3,96,True,True,"(2, 3, 4)",2,80
+93,R49,3,3,,False,False,None,,
+93,R46,3,0,134,True,False,"(4, 5, 6)",4,108
+93,R43,3,-3,,False,False,None,,
+93,R37,0,-3,,False,False,None,,
+93,R26,-3,-3,,False,False,None,,
+93,R36,-1,3,82,True,True,"(2, 3, 3)",2,80
+94,R01,0,0,94,True,True,(),0,94
+94,R02,-1,0,80,True,True,"(1,)",1,80
+94,R03,-1,1,81,True,True,"(2,)",2,81
+94,R04,0,1,95,True,True,"(3,)",3,95
+94,R05,1,1,109,True,True,"(4,)",4,109
+94,R06,1,0,108,True,True,"(5,)",5,108
+94,R07,1,-1,107,True,True,"(6,)",6,107
+94,R08,0,-1,93,True,True,"(7,)",7,93
+94,R09,-1,-1,79,True,False,"(8,)",8,79
+94,R12,-2,0,,False,False,None,,
+94,R14,-2,2,,False,False,None,,
+94,R18,0,2,96,True,True,"(2, 4)",2,81
+94,R25,2,2,125,True,True,"(4, 4)",4,109
+94,R23,2,0,123,True,True,"(4, 6)",4,109
+94,R21,2,-2,121,True,False,"(6, 6)",6,107
+94,R17,0,-2,92,True,True,"(6, 8)",6,107
+94,R10,-2,-2,67,True,True,"(8, 8)",8,79
+94,R13,-2,1,,False,False,None,,
+94,R29,-3,0,,False,False,None,,
+94,R32,-3,3,58,False,False,None,,
+94,R38,0,3,97,True,True,"(2, 3, 4)",2,81
+94,R49,3,3,,False,False,None,,
+94,R46,3,0,135,True,True,"(4, 5, 6)",4,109
+94,R43,3,-3,132,True,False,"(6, 6, 6)",6,107
+94,R37,0,-3,,False,False,None,,
+94,R26,-3,-3,,False,False,None,,
+94,R36,-1,3,83,True,True,"(2, 3, 3)",2,81
+95,R01,0,0,95,True,True,(),0,95
+95,R02,-1,0,81,True,True,"(1,)",1,81
+95,R03,-1,1,82,True,True,"(2,)",2,82
+95,R04,0,1,96,True,True,"(3,)",3,96
+95,R05,1,1,110,True,True,"(4,)",4,110
+95,R06,1,0,109,True,True,"(5,)",5,109
+95,R07,1,-1,108,True,True,"(6,)",6,108
+95,R08,0,-1,94,True,True,"(7,)",7,94
+95,R09,-1,-1,80,True,True,"(8,)",8,80
+95,R12,-2,0,,False,False,None,,
+95,R14,-2,2,69,True,True,"(2, 2)",2,82
+95,R18,0,2,97,True,True,"(2, 4)",2,82
+95,R25,2,2,126,True,True,"(4, 4)",4,110
+95,R23,2,0,124,True,True,"(4, 6)",4,110
+95,R21,2,-2,122,True,True,"(6, 6)",6,108
+95,R17,0,-2,93,True,True,"(6, 8)",6,108
+95,R10,-2,-2,68,True,True,"(8, 8)",8,80
+95,R13,-2,1,,False,False,None,,
+95,R29,-3,0,,False,False,None,,
+95,R32,-3,3,59,True,True,"(2, 2, 2)",2,82
+95,R38,0,3,98,True,True,"(2, 3, 4)",2,82
+95,R49,3,3,,False,False,None,,
+95,R46,3,0,136,True,True,"(4, 5, 6)",4,110
+95,R43,3,-3,133,True,True,"(6, 6, 6)",6,108
+95,R37,0,-3,92,True,True,"(6, 7, 8)",6,108
+95,R26,-3,-3,55,True,True,"(8, 8, 8)",8,80
+95,R36,-1,3,84,True,True,"(2, 2, 4)",2,82
+96,R01,0,0,96,True,True,(),0,96
+96,R02,-1,0,82,True,True,"(1,)",1,82
+96,R03,-1,1,83,True,True,"(2,)",2,83
+96,R04,0,1,97,True,True,"(3,)",3,97
+96,R05,1,1,111,True,True,"(4,)",4,111
+96,R06,1,0,110,True,True,"(5,)",5,110
+96,R07,1,-1,109,True,True,"(6,)",6,109
+96,R08,0,-1,95,True,True,"(7,)",7,95
+96,R09,-1,-1,81,True,True,"(8,)",8,81
+96,R12,-2,0,,False,False,None,,
+96,R14,-2,2,70,True,True,"(2, 2)",2,83
+96,R18,0,2,98,True,True,"(2, 4)",2,83
+96,R25,2,2,127,True,True,"(4, 4)",4,111
+96,R23,2,0,125,True,True,"(4, 6)",4,111
+96,R21,2,-2,123,True,True,"(6, 6)",6,109
+96,R17,0,-2,94,True,True,"(6, 8)",6,109
+96,R10,-2,-2,,False,False,None,,
+96,R13,-2,1,69,True,True,"(1, 2)",1,82
+96,R29,-3,0,57,True,False,"(1, 2, 8)",1,82
+96,R32,-3,3,60,True,True,"(2, 2, 2)",2,83
+96,R38,0,3,99,True,True,"(2, 3, 4)",2,83
+96,R49,3,3,137,True,True,"(4, 4, 4)",4,111
+96,R46,3,0,,False,False,None,,
+96,R43,3,-3,134,True,False,"(6, 6, 6)",6,109
+96,R37,0,-3,93,True,True,"(6, 7, 8)",6,109
+96,R26,-3,-3,56,False,False,None,,
+96,R36,-1,3,85,True,True,"(2, 2, 4)",2,83
+97,R01,0,0,97,True,True,(),0,97
+97,R02,-1,0,83,True,True,"(1,)",1,83
+97,R03,-1,1,84,True,True,"(2,)",2,84
+97,R04,0,1,98,True,True,"(3,)",3,98
+97,R05,1,1,112,True,True,"(4,)",4,112
+97,R06,1,0,111,True,True,"(5,)",5,111
+97,R07,1,-1,110,True,True,"(6,)",6,110
+97,R08,0,-1,96,True,True,"(7,)",7,96
+97,R09,-1,-1,82,True,True,"(8,)",8,82
+97,R12,-2,0,69,True,True,"(1, 1)",1,83
+97,R14,-2,2,71,True,True,"(2, 2)",2,84
+97,R18,0,2,99,True,True,"(2, 4)",2,84
+97,R25,2,2,128,True,True,"(4, 4)",4,112
+97,R23,2,0,126,True,True,"(4, 6)",4,112
+97,R21,2,-2,124,True,True,"(6, 6)",6,110
+97,R17,0,-2,95,True,True,"(6, 8)",6,110
+97,R10,-2,-2,,False,False,None,,
+97,R13,-2,1,70,True,True,"(1, 2)",1,83
+97,R29,-3,0,58,True,True,"(1, 1, 1)",1,83
+97,R32,-3,3,61,True,True,"(2, 2, 2)",2,84
+97,R38,0,3,100,True,True,"(2, 3, 4)",2,84
+97,R49,3,3,138,True,False,"(4, 4, 4)",4,112
+97,R46,3,0,,False,False,None,,
+97,R43,3,-3,135,True,True,"(6, 6, 6)",6,110
+97,R37,0,-3,94,True,True,"(6, 7, 8)",6,110
+97,R26,-3,-3,,False,False,None,,
+97,R36,-1,3,86,True,True,"(2, 2, 4)",2,84
+98,R01,0,0,98,True,True,(),0,98
+98,R02,-1,0,84,True,True,"(1,)",1,84
+98,R03,-1,1,85,True,True,"(2,)",2,85
+98,R04,0,1,99,True,True,"(3,)",3,99
+98,R05,1,1,113,True,True,"(4,)",4,113
+98,R06,1,0,112,True,True,"(5,)",5,112
+98,R07,1,-1,111,True,True,"(6,)",6,111
+98,R08,0,-1,97,True,True,"(7,)",7,97
+98,R09,-1,-1,83,True,True,"(8,)",8,83
+98,R12,-2,0,70,True,True,"(1, 1)",1,84
+98,R14,-2,2,72,True,True,"(2, 2)",2,85
+98,R18,0,2,100,True,True,"(2, 4)",2,85
+98,R25,2,2,129,True,True,"(4, 4)",4,113
+98,R23,2,0,127,True,True,"(4, 6)",4,113
+98,R21,2,-2,125,True,True,"(6, 6)",6,111
+98,R17,0,-2,96,True,True,"(6, 8)",6,111
+98,R10,-2,-2,,False,False,None,,
+98,R13,-2,1,71,True,True,"(1, 2)",1,84
+98,R29,-3,0,59,True,True,"(1, 1, 1)",1,84
+98,R32,-3,3,62,True,True,"(2, 2, 2)",2,85
+98,R38,0,3,101,True,True,"(2, 3, 4)",2,85
+98,R49,3,3,,False,False,None,,
+98,R46,3,0,,False,False,None,,
+98,R43,3,-3,136,True,True,"(6, 6, 6)",6,111
+98,R37,0,-3,95,True,True,"(6, 7, 8)",6,111
+98,R26,-3,-3,,False,False,None,,
+98,R36,-1,3,87,True,True,"(2, 2, 4)",2,85
+99,R01,0,0,99,True,True,(),0,99
+99,R02,-1,0,85,True,True,"(1,)",1,85
+99,R03,-1,1,86,True,True,"(2,)",2,86
+99,R04,0,1,100,True,True,"(3,)",3,100
+99,R05,1,1,114,True,True,"(4,)",4,114
+99,R06,1,0,113,True,True,"(5,)",5,113
+99,R07,1,-1,112,True,True,"(6,)",6,112
+99,R08,0,-1,98,True,True,"(7,)",7,98
+99,R09,-1,-1,84,True,True,"(8,)",8,84
+99,R12,-2,0,71,True,True,"(1, 1)",1,85
+99,R14,-2,2,73,True,True,"(2, 2)",2,86
+99,R18,0,2,101,True,True,"(2, 4)",2,86
+99,R25,2,2,130,True,True,"(4, 4)",4,114
+99,R23,2,0,128,True,True,"(4, 6)",4,114
+99,R21,2,-2,126,True,True,"(6, 6)",6,112
+99,R17,0,-2,97,True,True,"(6, 8)",6,112
+99,R10,-2,-2,69,True,True,"(8, 8)",8,84
+99,R13,-2,1,72,True,True,"(1, 2)",1,85
+99,R29,-3,0,60,True,True,"(1, 1, 1)",1,85
+99,R32,-3,3,63,True,True,"(2, 2, 2)",2,86
+99,R38,0,3,102,True,False,"(2, 3, 4)",2,86
+99,R49,3,3,,False,False,None,,
+99,R46,3,0,137,True,True,"(4, 5, 6)",4,114
+99,R43,3,-3,,False,False,None,,
+99,R37,0,-3,96,True,True,"(6, 7, 8)",6,112
+99,R26,-3,-3,57,True,False,"(8, 8, 8)",8,84
+99,R36,-1,3,88,True,True,"(2, 2, 4)",2,86
+100,R01,0,0,100,True,True,(),0,100
+100,R02,-1,0,86,True,True,"(1,)",1,86
+100,R03,-1,1,87,True,True,"(2,)",2,87
+100,R04,0,1,101,True,True,"(3,)",3,101
+100,R05,1,1,115,True,False,"(4,)",4,115
+100,R06,1,0,114,True,True,"(5,)",5,114
+100,R07,1,-1,113,True,True,"(6,)",6,113
+100,R08,0,-1,99,True,True,"(7,)",7,99
+100,R09,-1,-1,85,True,True,"(8,)",8,85
+100,R12,-2,0,72,True,True,"(1, 1)",1,86
+100,R14,-2,2,74,True,True,"(2, 2)",2,87
+100,R18,0,2,102,True,False,"(2, 4)",2,87
+100,R25,2,2,131,True,True,"(4, 4)",4,115
+100,R23,2,0,129,True,True,"(4, 6)",4,115
+100,R21,2,-2,127,True,True,"(6, 6)",6,113
+100,R17,0,-2,98,True,True,"(6, 8)",6,113
+100,R10,-2,-2,70,True,True,"(8, 8)",8,85
+100,R13,-2,1,73,True,True,"(1, 2)",1,86
+100,R29,-3,0,61,True,True,"(1, 1, 1)",1,86
+100,R32,-3,3,64,True,True,"(2, 2, 2)",2,87
+100,R38,0,3,103,True,False,"(2, 3, 4)",2,87
+100,R49,3,3,,False,False,None,,
+100,R46,3,0,138,True,False,"(4, 5, 6)",4,115
+100,R43,3,-3,,False,False,None,,
+100,R37,0,-3,97,True,True,"(6, 7, 8)",6,113
+100,R26,-3,-3,58,True,True,"(8, 8, 8)",8,85
+100,R36,-1,3,89,True,True,"(2, 2, 4)",2,87
+101,R01,0,0,101,True,True,(),0,101
+101,R02,-1,0,87,True,True,"(1,)",1,87
+101,R03,-1,1,88,True,True,"(2,)",2,88
+101,R04,0,1,102,True,False,"(3,)",3,102
+101,R05,1,1,116,True,True,"(4,)",4,116
+101,R06,1,0,115,True,False,"(5,)",5,115
+101,R07,1,-1,114,True,True,"(6,)",6,114
+101,R08,0,-1,100,True,True,"(7,)",7,100
+101,R09,-1,-1,86,True,True,"(8,)",8,86
+101,R12,-2,0,73,True,True,"(1, 1)",1,87
+101,R14,-2,2,75,True,True,"(2, 2)",2,88
+101,R18,0,2,103,True,False,"(2, 4)",2,88
+101,R25,2,2,,False,False,None,,
+101,R23,2,0,130,True,True,"(4, 6)",4,116
+101,R21,2,-2,128,True,True,"(6, 6)",6,114
+101,R17,0,-2,99,True,True,"(6, 8)",6,114
+101,R10,-2,-2,71,True,True,"(8, 8)",8,86
+101,R13,-2,1,74,True,True,"(1, 2)",1,87
+101,R29,-3,0,62,True,True,"(1, 1, 1)",1,87
+101,R32,-3,3,65,True,True,"(2, 2, 2)",2,88
+101,R38,0,3,104,True,True,"(2, 3, 4)",2,88
+101,R49,3,3,,False,False,None,,
+101,R46,3,0,,False,False,None,,
+101,R43,3,-3,,False,False,None,,
+101,R37,0,-3,98,True,True,"(6, 7, 8)",6,114
+101,R26,-3,-3,59,True,True,"(8, 8, 8)",8,86
+101,R36,-1,3,90,True,True,"(2, 2, 4)",2,88
+102,R01,0,0,102,True,False,(),0,102
+102,R02,-1,0,88,True,True,"(1,)",1,88
+102,R03,-1,1,89,True,True,"(2,)",2,89
+102,R04,0,1,103,True,False,"(3,)",3,103
+102,R05,1,1,117,True,True,"(4,)",4,117
+102,R06,1,0,116,True,True,"(5,)",5,116
+102,R07,1,-1,115,True,False,"(6,)",6,115
+102,R08,0,-1,101,True,True,"(7,)",7,101
+102,R09,-1,-1,87,True,True,"(8,)",8,87
+102,R12,-2,0,74,True,True,"(1, 1)",1,88
+102,R14,-2,2,76,True,True,"(2, 2)",2,89
+102,R18,0,2,104,True,True,"(2, 4)",2,89
+102,R25,2,2,,False,False,None,,
+102,R23,2,0,131,True,True,"(4, 6)",4,117
+102,R21,2,-2,129,True,True,"(6, 6)",6,115
+102,R17,0,-2,100,True,True,"(6, 8)",6,115
+102,R10,-2,-2,72,True,True,"(8, 8)",8,87
+102,R13,-2,1,75,True,True,"(1, 2)",1,88
+102,R29,-3,0,63,True,True,"(1, 1, 1)",1,88
+102,R32,-3,3,66,True,True,"(2, 2, 2)",2,89
+102,R38,0,3,105,True,True,"(2, 3, 4)",2,89
+102,R49,3,3,,False,False,None,,
+102,R46,3,0,,False,False,None,,
+102,R43,3,-3,137,True,True,"(6, 6, 6)",6,115
+102,R37,0,-3,99,True,True,"(6, 7, 8)",6,115
+102,R26,-3,-3,60,True,True,"(8, 8, 8)",8,87
+102,R36,-1,3,91,True,True,"(2, 2, 4)",2,89
+103,R01,0,0,103,True,False,(),0,103
+103,R02,-1,0,89,True,True,"(1,)",1,89
+103,R03,-1,1,90,True,True,"(2,)",2,90
+103,R04,0,1,104,True,True,"(3,)",3,104
+103,R05,1,1,118,True,True,"(4,)",4,118
+103,R06,1,0,117,True,True,"(5,)",5,117
+103,R07,1,-1,116,True,True,"(6,)",6,116
+103,R08,0,-1,102,True,False,"(7,)",7,102
+103,R09,-1,-1,88,True,True,"(8,)",8,88
+103,R12,-2,0,75,True,True,"(1, 1)",1,89
+103,R14,-2,2,77,True,True,"(2, 2)",2,90
+103,R18,0,2,105,True,True,"(2, 4)",2,90
+103,R25,2,2,,False,False,None,,
+103,R23,2,0,,False,False,None,,
+103,R21,2,-2,130,True,True,"(6, 6)",6,116
+103,R17,0,-2,101,True,True,"(6, 8)",6,116
+103,R10,-2,-2,73,True,True,"(8, 8)",8,88
+103,R13,-2,1,76,True,True,"(1, 2)",1,89
+103,R29,-3,0,64,True,True,"(1, 1, 1)",1,89
+103,R32,-3,3,,False,False,None,,
+103,R38,0,3,,False,False,None,,
+103,R49,3,3,,False,False,None,,
+103,R46,3,0,,False,False,None,,
+103,R43,3,-3,138,True,False,"(6, 6, 6)",6,116
+103,R37,0,-3,100,True,True,"(6, 7, 8)",6,116
+103,R26,-3,-3,61,True,True,"(8, 8, 8)",8,88
+103,R36,-1,3,,False,False,None,,
+104,R01,0,0,104,True,True,(),0,104
+104,R02,-1,0,90,True,True,"(1,)",1,90
+104,R03,-1,1,91,True,True,"(2,)",2,91
+104,R04,0,1,105,True,True,"(3,)",3,105
+104,R05,1,1,119,True,True,"(4,)",4,119
+104,R06,1,0,118,True,True,"(5,)",5,118
+104,R07,1,-1,117,True,True,"(6,)",6,117
+104,R08,0,-1,103,True,False,"(7,)",7,103
+104,R09,-1,-1,89,True,True,"(8,)",8,89
+104,R12,-2,0,76,True,True,"(1, 1)",1,90
+104,R14,-2,2,,False,False,None,,
+104,R18,0,2,,False,False,None,,
+104,R25,2,2,,False,False,None,,
+104,R23,2,0,,False,False,None,,
+104,R21,2,-2,131,True,True,"(6, 6)",6,117
+104,R17,0,-2,102,True,False,"(6, 8)",6,117
+104,R10,-2,-2,74,True,True,"(8, 8)",8,89
+104,R13,-2,1,77,True,True,"(1, 2)",1,90
+104,R29,-3,0,65,True,True,"(1, 1, 1)",1,90
+104,R32,-3,3,,False,False,None,,
+104,R38,0,3,,False,False,None,,
+104,R49,3,3,,False,False,None,,
+104,R46,3,0,,False,False,None,,
+104,R43,3,-3,,False,False,None,,
+104,R37,0,-3,101,True,True,"(6, 7, 8)",6,117
+104,R26,-3,-3,62,True,True,"(8, 8, 8)",8,89
+104,R36,-1,3,,False,False,None,,
+105,R01,0,0,105,True,True,(),0,105
+105,R02,-1,0,91,True,True,"(1,)",1,91
+105,R03,-1,1,,False,False,None,,
+105,R04,0,1,,False,False,None,,
+105,R05,1,1,,False,False,None,,
+105,R06,1,0,119,True,True,"(5,)",5,119
+105,R07,1,-1,118,True,True,"(6,)",6,118
+105,R08,0,-1,104,True,True,"(7,)",7,104
+105,R09,-1,-1,90,True,True,"(8,)",8,90
+105,R12,-2,0,77,True,True,"(1, 1)",1,91
+105,R14,-2,2,,False,False,None,,
+105,R18,0,2,,False,False,None,,
+105,R25,2,2,,False,False,None,,
+105,R23,2,0,,False,False,None,,
+105,R21,2,-2,,False,False,None,,
+105,R17,0,-2,103,True,False,"(6, 8)",6,118
+105,R10,-2,-2,75,True,True,"(8, 8)",8,90
+105,R13,-2,1,,False,False,None,,
+105,R29,-3,0,66,True,True,"(1, 1, 1)",1,91
+105,R32,-3,3,,False,False,None,,
+105,R38,0,3,,False,False,None,,
+105,R49,3,3,,False,False,None,,
+105,R46,3,0,,False,False,None,,
+105,R43,3,-3,,False,False,None,,
+105,R37,0,-3,102,True,False,"(6, 7, 8)",6,118
+105,R26,-3,-3,63,True,True,"(8, 8, 8)",8,90
+105,R36,-1,3,,False,False,None,,
+106,R01,0,0,106,True,True,(),0,106
+106,R02,-1,0,92,True,True,"(1,)",1,92
+106,R03,-1,1,93,True,True,"(2,)",2,93
+106,R04,0,1,107,True,True,"(3,)",3,107
+106,R05,1,1,122,True,True,"(4,)",4,122
+106,R06,1,0,121,True,False,"(5,)",5,121
+106,R07,1,-1,120,True,False,"(6,)",6,120
+106,R08,0,-1,,False,False,None,,
+106,R09,-1,-1,,False,False,None,,
+106,R12,-2,0,78,True,True,"(1, 1)",1,92
+106,R14,-2,2,80,True,True,"(2, 2)",2,93
+106,R18,0,2,108,True,True,"(2, 4)",2,93
+106,R25,2,2,135,True,True,"(4, 4)",4,122
+106,R23,2,0,133,True,True,"(4, 6)",4,122
+106,R21,2,-2,,False,False,None,,
+106,R17,0,-2,,False,False,None,,
+106,R10,-2,-2,,False,False,None,,
+106,R13,-2,1,79,True,False,"(1, 2)",1,92
+106,R29,-3,0,67,True,True,"(1, 1, 1)",1,92
+106,R32,-3,3,,False,False,None,,
+106,R38,0,3,109,True,True,"(2, 3, 4)",2,93
+106,R49,3,3,,False,False,None,,
+106,R46,3,0,140,True,False,"(4, 5, 6)",4,122
+106,R43,3,-3,,False,False,None,,
+106,R37,0,-3,,False,False,None,,
+106,R26,-3,-3,,False,False,None,,
+106,R36,-1,3,95,True,True,"(2, 2, 4)",2,93
+107,R01,0,0,107,True,True,(),0,107
+107,R02,-1,0,93,True,True,"(1,)",1,93
+107,R03,-1,1,94,True,True,"(2,)",2,94
+107,R04,0,1,108,True,True,"(3,)",3,108
+107,R05,1,1,123,True,True,"(4,)",4,123
+107,R06,1,0,122,True,True,"(5,)",5,122
+107,R07,1,-1,121,True,False,"(6,)",6,121
+107,R08,0,-1,106,True,True,"(7,)",7,106
+107,R09,-1,-1,92,True,True,"(8,)",8,92
+107,R12,-2,0,79,True,False,"(1, 1)",1,93
+107,R14,-2,2,81,True,True,"(2, 2)",2,94
+107,R18,0,2,109,True,True,"(2, 4)",2,94
+107,R25,2,2,136,True,True,"(4, 4)",4,123
+107,R23,2,0,134,True,False,"(4, 6)",4,123
+107,R21,2,-2,132,True,False,"(6, 6)",6,121
+107,R17,0,-2,,False,False,None,,
+107,R10,-2,-2,,False,False,None,,
+107,R13,-2,1,80,True,True,"(1, 2)",1,93
+107,R29,-3,0,68,True,True,"(1, 1, 1)",1,93
+107,R32,-3,3,,False,False,None,,
+107,R38,0,3,110,True,True,"(2, 3, 4)",2,94
+107,R49,3,3,,False,False,None,,
+107,R46,3,0,141,True,False,"(4, 5, 6)",4,123
+107,R43,3,-3,,False,False,None,,
+107,R37,0,-3,,False,False,None,,
+107,R26,-3,-3,,False,False,None,,
+107,R36,-1,3,96,True,True,"(2, 2, 4)",2,94
+108,R01,0,0,108,True,True,(),0,108
+108,R02,-1,0,94,True,True,"(1,)",1,94
+108,R03,-1,1,95,True,True,"(2,)",2,95
+108,R04,0,1,109,True,True,"(3,)",3,109
+108,R05,1,1,124,True,True,"(4,)",4,124
+108,R06,1,0,123,True,True,"(5,)",5,123
+108,R07,1,-1,122,True,True,"(6,)",6,122
+108,R08,0,-1,107,True,True,"(7,)",7,107
+108,R09,-1,-1,93,True,True,"(8,)",8,93
+108,R12,-2,0,80,True,True,"(1, 1)",1,94
+108,R14,-2,2,82,True,True,"(2, 2)",2,95
+108,R18,0,2,110,True,True,"(2, 4)",2,95
+108,R25,2,2,,False,False,None,,
+108,R23,2,0,135,True,True,"(4, 6)",4,124
+108,R21,2,-2,133,True,True,"(6, 6)",6,122
+108,R17,0,-2,106,True,True,"(6, 8)",6,122
+108,R10,-2,-2,78,True,True,"(8, 8)",8,93
+108,R13,-2,1,81,True,True,"(1, 2)",1,94
+108,R29,-3,0,,False,False,None,,
+108,R32,-3,3,69,True,True,"(2, 2, 2)",2,95
+108,R38,0,3,111,True,True,"(2, 3, 4)",2,95
+108,R49,3,3,,False,False,None,,
+108,R46,3,0,,False,False,None,,
+108,R43,3,-3,139,True,True,"(6, 6, 6)",6,122
+108,R37,0,-3,,False,False,None,,
+108,R26,-3,-3,,False,False,None,,
+108,R36,-1,3,97,True,True,"(2, 2, 4)",2,95
+109,R01,0,0,109,True,True,(),0,109
+109,R02,-1,0,95,True,True,"(1,)",1,95
+109,R03,-1,1,96,True,True,"(2,)",2,96
+109,R04,0,1,110,True,True,"(3,)",3,110
+109,R05,1,1,125,True,True,"(4,)",4,125
+109,R06,1,0,124,True,True,"(5,)",5,124
+109,R07,1,-1,123,True,True,"(6,)",6,123
+109,R08,0,-1,108,True,True,"(7,)",7,108
+109,R09,-1,-1,94,True,True,"(8,)",8,94
+109,R12,-2,0,81,True,True,"(1, 1)",1,95
+109,R14,-2,2,83,True,True,"(2, 2)",2,96
+109,R18,0,2,111,True,True,"(2, 4)",2,96
+109,R25,2,2,,False,False,None,,
+109,R23,2,0,136,True,True,"(4, 6)",4,125
+109,R21,2,-2,134,True,False,"(6, 6)",6,123
+109,R17,0,-2,107,True,True,"(6, 8)",6,123
+109,R10,-2,-2,79,True,False,"(8, 8)",8,94
+109,R13,-2,1,82,True,True,"(1, 2)",1,95
+109,R29,-3,0,,False,False,None,,
+109,R32,-3,3,70,True,True,"(2, 2, 2)",2,96
+109,R38,0,3,112,True,True,"(2, 3, 4)",2,96
+109,R49,3,3,,False,False,None,,
+109,R46,3,0,,False,False,None,,
+109,R43,3,-3,140,True,False,"(6, 6, 6)",6,123
+109,R37,0,-3,106,True,True,"(6, 7, 8)",6,123
+109,R26,-3,-3,67,True,True,"(8, 8, 8)",8,94
+109,R36,-1,3,98,True,True,"(2, 2, 4)",2,96
+110,R01,0,0,110,True,True,(),0,110
+110,R02,-1,0,96,True,True,"(1,)",1,96
+110,R03,-1,1,97,True,True,"(2,)",2,97
+110,R04,0,1,111,True,True,"(3,)",3,111
+110,R05,1,1,126,True,True,"(4,)",4,126
+110,R06,1,0,125,True,True,"(5,)",5,125
+110,R07,1,-1,124,True,True,"(6,)",6,124
+110,R08,0,-1,109,True,True,"(7,)",7,109
+110,R09,-1,-1,95,True,True,"(8,)",8,95
+110,R12,-2,0,82,True,True,"(1, 1)",1,96
+110,R14,-2,2,84,True,True,"(2, 2)",2,97
+110,R18,0,2,112,True,True,"(2, 4)",2,97
+110,R25,2,2,,False,False,None,,
+110,R23,2,0,,False,False,None,,
+110,R21,2,-2,135,True,True,"(6, 6)",6,124
+110,R17,0,-2,108,True,True,"(6, 8)",6,124
+110,R10,-2,-2,80,True,True,"(8, 8)",8,95
+110,R13,-2,1,83,True,True,"(1, 2)",1,96
+110,R29,-3,0,,False,False,None,,
+110,R32,-3,3,71,True,True,"(2, 2, 2)",2,97
+110,R38,0,3,113,True,True,"(2, 3, 4)",2,97
+110,R49,3,3,,False,False,None,,
+110,R46,3,0,,False,False,None,,
+110,R43,3,-3,141,True,False,"(6, 6, 6)",6,124
+110,R37,0,-3,107,True,True,"(6, 7, 8)",6,124
+110,R26,-3,-3,68,True,True,"(8, 8, 8)",8,95
+110,R36,-1,3,99,True,True,"(2, 2, 4)",2,97
+111,R01,0,0,111,True,True,(),0,111
+111,R02,-1,0,97,True,True,"(1,)",1,97
+111,R03,-1,1,98,True,True,"(2,)",2,98
+111,R04,0,1,112,True,True,"(3,)",3,112
+111,R05,1,1,127,True,True,"(4,)",4,127
+111,R06,1,0,126,True,True,"(5,)",5,126
+111,R07,1,-1,125,True,True,"(6,)",6,125
+111,R08,0,-1,110,True,True,"(7,)",7,110
+111,R09,-1,-1,96,True,True,"(8,)",8,96
+111,R12,-2,0,83,True,True,"(1, 1)",1,97
+111,R14,-2,2,85,True,True,"(2, 2)",2,98
+111,R18,0,2,113,True,True,"(2, 4)",2,98
+111,R25,2,2,137,True,True,"(4, 4)",4,127
+111,R23,2,0,,False,False,None,,
+111,R21,2,-2,136,True,True,"(6, 6)",6,125
+111,R17,0,-2,109,True,True,"(6, 8)",6,125
+111,R10,-2,-2,81,True,True,"(8, 8)",8,96
+111,R13,-2,1,84,True,True,"(1, 2)",1,97
+111,R29,-3,0,69,True,True,"(1, 1, 1)",1,97
+111,R32,-3,3,72,True,True,"(2, 2, 2)",2,98
+111,R38,0,3,114,True,True,"(2, 3, 4)",2,98
+111,R49,3,3,,False,False,None,,
+111,R46,3,0,,False,False,None,,
+111,R43,3,-3,,False,False,None,,
+111,R37,0,-3,108,True,True,"(6, 7, 8)",6,125
+111,R26,-3,-3,,False,False,None,,
+111,R36,-1,3,100,True,True,"(2, 2, 4)",2,98
+112,R01,0,0,112,True,True,(),0,112
+112,R02,-1,0,98,True,True,"(1,)",1,98
+112,R03,-1,1,99,True,True,"(2,)",2,99
+112,R04,0,1,113,True,True,"(3,)",3,113
+112,R05,1,1,128,True,True,"(4,)",4,128
+112,R06,1,0,127,True,True,"(5,)",5,127
+112,R07,1,-1,126,True,True,"(6,)",6,126
+112,R08,0,-1,111,True,True,"(7,)",7,111
+112,R09,-1,-1,97,True,True,"(8,)",8,97
+112,R12,-2,0,84,True,True,"(1, 1)",1,98
+112,R14,-2,2,86,True,True,"(2, 2)",2,99
+112,R18,0,2,114,True,True,"(2, 4)",2,99
+112,R25,2,2,138,True,False,"(4, 4)",4,128
+112,R23,2,0,,False,False,None,,
+112,R21,2,-2,,False,False,None,,
+112,R17,0,-2,110,True,True,"(6, 8)",6,126
+112,R10,-2,-2,82,True,True,"(8, 8)",8,97
+112,R13,-2,1,85,True,True,"(1, 2)",1,98
+112,R29,-3,0,70,True,True,"(1, 1, 1)",1,98
+112,R32,-3,3,73,True,True,"(2, 2, 2)",2,99
+112,R38,0,3,115,True,False,"(2, 3, 4)",2,99
+112,R49,3,3,,False,False,None,,
+112,R46,3,0,,False,False,None,,
+112,R43,3,-3,,False,False,None,,
+112,R37,0,-3,109,True,True,"(6, 7, 8)",6,126
+112,R26,-3,-3,,False,False,None,,
+112,R36,-1,3,101,True,True,"(2, 2, 4)",2,99
+113,R01,0,0,113,True,True,(),0,113
+113,R02,-1,0,99,True,True,"(1,)",1,99
+113,R03,-1,1,100,True,True,"(2,)",2,100
+113,R04,0,1,114,True,True,"(3,)",3,114
+113,R05,1,1,129,True,True,"(4,)",4,129
+113,R06,1,0,128,True,True,"(5,)",5,128
+113,R07,1,-1,127,True,True,"(6,)",6,127
+113,R08,0,-1,112,True,True,"(7,)",7,112
+113,R09,-1,-1,98,True,True,"(8,)",8,98
+113,R12,-2,0,85,True,True,"(1, 1)",1,99
+113,R14,-2,2,87,True,True,"(2, 2)",2,100
+113,R18,0,2,115,True,False,"(2, 4)",2,100
+113,R25,2,2,,False,False,None,,
+113,R23,2,0,137,True,True,"(4, 6)",4,129
+113,R21,2,-2,,False,False,None,,
+113,R17,0,-2,111,True,True,"(6, 8)",6,127
+113,R10,-2,-2,83,True,True,"(8, 8)",8,98
+113,R13,-2,1,86,True,True,"(1, 2)",1,99
+113,R29,-3,0,71,True,True,"(1, 1, 1)",1,99
+113,R32,-3,3,74,True,True,"(2, 2, 2)",2,100
+113,R38,0,3,116,True,True,"(2, 3, 4)",2,100
+113,R49,3,3,,False,False,None,,
+113,R46,3,0,,False,False,None,,
+113,R43,3,-3,,False,False,None,,
+113,R37,0,-3,110,True,True,"(6, 7, 8)",6,127
+113,R26,-3,-3,,False,False,None,,
+113,R36,-1,3,102,True,False,"(2, 2, 4)",2,100
+114,R01,0,0,114,True,True,(),0,114
+114,R02,-1,0,100,True,True,"(1,)",1,100
+114,R03,-1,1,101,True,True,"(2,)",2,101
+114,R04,0,1,115,True,False,"(3,)",3,115
+114,R05,1,1,130,True,True,"(4,)",4,130
+114,R06,1,0,129,True,True,"(5,)",5,129
+114,R07,1,-1,128,True,True,"(6,)",6,128
+114,R08,0,-1,113,True,True,"(7,)",7,113
+114,R09,-1,-1,99,True,True,"(8,)",8,99
+114,R12,-2,0,86,True,True,"(1, 1)",1,100
+114,R14,-2,2,88,True,True,"(2, 2)",2,101
+114,R18,0,2,116,True,True,"(2, 4)",2,101
+114,R25,2,2,,False,False,None,,
+114,R23,2,0,138,True,False,"(4, 6)",4,130
+114,R21,2,-2,,False,False,None,,
+114,R17,0,-2,112,True,True,"(6, 8)",6,128
+114,R10,-2,-2,84,True,True,"(8, 8)",8,99
+114,R13,-2,1,87,True,True,"(1, 2)",1,100
+114,R29,-3,0,72,True,True,"(1, 1, 1)",1,100
+114,R32,-3,3,75,True,True,"(2, 2, 2)",2,101
+114,R38,0,3,117,True,True,"(2, 3, 4)",2,101
+114,R49,3,3,,False,False,None,,
+114,R46,3,0,,False,False,None,,
+114,R43,3,-3,,False,False,None,,
+114,R37,0,-3,111,True,True,"(6, 7, 8)",6,128
+114,R26,-3,-3,69,True,True,"(8, 8, 8)",8,99
+114,R36,-1,3,103,True,False,"(2, 2, 4)",2,101
+115,R01,0,0,115,True,False,(),0,115
+115,R02,-1,0,101,True,True,"(1,)",1,101
+115,R03,-1,1,102,True,False,"(2,)",2,102
+115,R04,0,1,116,True,True,"(3,)",3,116
+115,R05,1,1,131,True,True,"(4,)",4,131
+115,R06,1,0,130,True,True,"(5,)",5,130
+115,R07,1,-1,129,True,True,"(6,)",6,129
+115,R08,0,-1,114,True,True,"(7,)",7,114
+115,R09,-1,-1,100,True,True,"(8,)",8,100
+115,R12,-2,0,87,True,True,"(1, 1)",1,101
+115,R14,-2,2,89,True,True,"(2, 2)",2,102
+115,R18,0,2,117,True,True,"(2, 4)",2,102
+115,R25,2,2,,False,False,None,,
+115,R23,2,0,,False,False,None,,
+115,R21,2,-2,137,True,True,"(6, 6)",6,129
+115,R17,0,-2,113,True,True,"(6, 8)",6,129
+115,R10,-2,-2,85,True,True,"(8, 8)",8,100
+115,R13,-2,1,88,True,True,"(1, 2)",1,101
+115,R29,-3,0,73,True,True,"(1, 1, 1)",1,101
+115,R32,-3,3,76,True,True,"(2, 2, 2)",2,102
+115,R38,0,3,118,True,True,"(2, 3, 4)",2,102
+115,R49,3,3,,False,False,None,,
+115,R46,3,0,,False,False,None,,
+115,R43,3,-3,,False,False,None,,
+115,R37,0,-3,112,True,True,"(6, 7, 8)",6,129
+115,R26,-3,-3,70,True,True,"(8, 8, 8)",8,100
+115,R36,-1,3,104,True,True,"(2, 2, 4)",2,102
+116,R01,0,0,116,True,True,(),0,116
+116,R02,-1,0,102,True,False,"(1,)",1,102
+116,R03,-1,1,103,True,False,"(2,)",2,103
+116,R04,0,1,117,True,True,"(3,)",3,117
+116,R05,1,1,,False,False,None,,
+116,R06,1,0,131,True,True,"(5,)",5,131
+116,R07,1,-1,130,True,True,"(6,)",6,130
+116,R08,0,-1,115,True,False,"(7,)",7,115
+116,R09,-1,-1,101,True,True,"(8,)",8,101
+116,R12,-2,0,88,True,True,"(1, 1)",1,102
+116,R14,-2,2,90,True,True,"(2, 2)",2,103
+116,R18,0,2,118,True,True,"(2, 4)",2,103
+116,R25,2,2,,False,False,None,,
+116,R23,2,0,,False,False,None,,
+116,R21,2,-2,138,True,False,"(6, 6)",6,130
+116,R17,0,-2,114,True,True,"(6, 8)",6,130
+116,R10,-2,-2,86,True,True,"(8, 8)",8,101
+116,R13,-2,1,89,True,True,"(1, 2)",1,102
+116,R29,-3,0,74,True,True,"(1, 1, 1)",1,102
+116,R32,-3,3,77,True,True,"(2, 2, 2)",2,103
+116,R38,0,3,119,True,True,"(2, 3, 4)",2,103
+116,R49,3,3,,False,False,None,,
+116,R46,3,0,,False,False,None,,
+116,R43,3,-3,,False,False,None,,
+116,R37,0,-3,113,True,True,"(6, 7, 8)",6,130
+116,R26,-3,-3,71,True,True,"(8, 8, 8)",8,101
+116,R36,-1,3,105,True,True,"(2, 2, 4)",2,103
+117,R01,0,0,117,True,True,(),0,117
+117,R02,-1,0,103,True,False,"(1,)",1,103
+117,R03,-1,1,104,True,True,"(2,)",2,104
+117,R04,0,1,118,True,True,"(3,)",3,118
+117,R05,1,1,,False,False,None,,
+117,R06,1,0,,False,False,None,,
+117,R07,1,-1,131,True,True,"(6,)",6,131
+117,R08,0,-1,116,True,True,"(7,)",7,116
+117,R09,-1,-1,102,True,False,"(8,)",8,102
+117,R12,-2,0,89,True,True,"(1, 1)",1,103
+117,R14,-2,2,91,True,True,"(2, 2)",2,104
+117,R18,0,2,119,True,True,"(2, 4)",2,104
+117,R25,2,2,,False,False,None,,
+117,R23,2,0,,False,False,None,,
+117,R21,2,-2,,False,False,None,,
+117,R17,0,-2,115,True,False,"(6, 8)",6,131
+117,R10,-2,-2,87,True,True,"(8, 8)",8,102
+117,R13,-2,1,90,True,True,"(1, 2)",1,103
+117,R29,-3,0,75,True,True,"(1, 1, 1)",1,103
+117,R32,-3,3,,False,False,None,,
+117,R38,0,3,,False,False,None,,
+117,R49,3,3,,False,False,None,,
+117,R46,3,0,,False,False,None,,
+117,R43,3,-3,,False,False,None,,
+117,R37,0,-3,114,True,True,"(6, 7, 8)",6,131
+117,R26,-3,-3,72,True,True,"(8, 8, 8)",8,102
+117,R36,-1,3,,False,False,None,,
+118,R01,0,0,118,True,True,(),0,118
+118,R02,-1,0,104,True,True,"(1,)",1,104
+118,R03,-1,1,105,True,True,"(2,)",2,105
+118,R04,0,1,119,True,True,"(3,)",3,119
+118,R05,1,1,,False,False,None,,
+118,R06,1,0,,False,False,None,,
+118,R07,1,-1,,False,False,None,,
+118,R08,0,-1,117,True,True,"(7,)",7,117
+118,R09,-1,-1,103,True,False,"(8,)",8,103
+118,R12,-2,0,90,True,True,"(1, 1)",1,104
+118,R14,-2,2,,False,False,None,,
+118,R18,0,2,,False,False,None,,
+118,R25,2,2,,False,False,None,,
+118,R23,2,0,,False,False,None,,
+118,R21,2,-2,,False,False,None,,
+118,R17,0,-2,116,True,True,"(7, 7)",7,117
+118,R10,-2,-2,88,True,True,"(8, 8)",8,103
+118,R13,-2,1,91,True,True,"(1, 2)",1,104
+118,R29,-3,0,76,True,True,"(1, 1, 1)",1,104
+118,R32,-3,3,,False,False,None,,
+118,R38,0,3,,False,False,None,,
+118,R49,3,3,,False,False,None,,
+118,R46,3,0,,False,False,None,,
+118,R43,3,-3,,False,False,None,,
+118,R37,0,-3,115,True,False,"(7, 6, 8)",7,117
+118,R26,-3,-3,73,True,True,"(8, 8, 8)",8,103
+118,R36,-1,3,,False,False,None,,
+119,R01,0,0,119,True,True,(),0,119
+119,R02,-1,0,105,True,True,"(1,)",1,105
+119,R03,-1,1,,False,False,None,,
+119,R04,0,1,,False,False,None,,
+119,R05,1,1,,False,False,None,,
+119,R06,1,0,,False,False,None,,
+119,R07,1,-1,,False,False,None,,
+119,R08,0,-1,118,True,True,"(7,)",7,118
+119,R09,-1,-1,104,True,True,"(8,)",8,104
+119,R12,-2,0,91,True,True,"(1, 1)",1,105
+119,R14,-2,2,,False,False,None,,
+119,R18,0,2,,False,False,None,,
+119,R25,2,2,,False,False,None,,
+119,R23,2,0,,False,False,None,,
+119,R21,2,-2,,False,False,None,,
+119,R17,0,-2,117,True,True,"(7, 7)",7,118
+119,R10,-2,-2,89,True,True,"(8, 8)",8,104
+119,R13,-2,1,,False,False,None,,
+119,R29,-3,0,77,True,True,"(1, 1, 1)",1,105
+119,R32,-3,3,,False,False,None,,
+119,R38,0,3,,False,False,None,,
+119,R49,3,3,,False,False,None,,
+119,R46,3,0,,False,False,None,,
+119,R43,3,-3,,False,False,None,,
+119,R37,0,-3,116,True,True,"(7, 7, 7)",7,118
+119,R26,-3,-3,74,True,True,"(8, 8, 8)",8,104
+119,R36,-1,3,,False,False,None,,
+120,R01,0,0,120,True,False,(),0,120
+120,R02,-1,0,,False,False,None,,
+120,R03,-1,1,106,True,True,"(2,)",2,106
+120,R04,0,1,121,True,False,"(3,)",3,121
+120,R05,1,1,133,True,True,"(4,)",4,133
+120,R06,1,0,132,True,False,"(5,)",5,132
+120,R07,1,-1,,False,False,None,,
+120,R08,0,-1,,False,False,None,,
+120,R09,-1,-1,,False,False,None,,
+120,R12,-2,0,,False,False,None,,
+120,R14,-2,2,93,True,True,"(2, 2)",2,106
+120,R18,0,2,122,True,True,"(2, 4)",2,106
+120,R25,2,2,141,True,False,"(4, 4)",4,133
+120,R23,2,0,139,True,True,"(4, 6)",4,133
+120,R21,2,-2,,False,False,None,,
+120,R17,0,-2,,False,False,None,,
+120,R10,-2,-2,,False,False,None,,
+120,R13,-2,1,92,True,True,"(2, 1)",2,106
+120,R29,-3,0,,False,False,None,,
+120,R32,-3,3,80,True,True,"(2, 2, 2)",2,106
+120,R38,0,3,123,True,True,"(2, 3, 4)",2,106
+120,R49,3,3,,False,False,None,,
+120,R46,3,0,,False,False,None,,
+120,R43,3,-3,,False,False,None,,
+120,R37,0,-3,,False,False,None,,
+120,R26,-3,-3,,False,False,None,,
+120,R36,-1,3,108,True,True,"(2, 2, 4)",2,106
+121,R01,0,0,121,True,False,(),0,121
+121,R02,-1,0,106,True,True,"(1,)",1,106
+121,R03,-1,1,107,True,True,"(2,)",2,107
+121,R04,0,1,122,True,True,"(3,)",3,122
+121,R05,1,1,134,True,False,"(4,)",4,134
+121,R06,1,0,133,True,True,"(5,)",5,133
+121,R07,1,-1,132,True,False,"(6,)",6,132
+121,R08,0,-1,120,True,False,"(7,)",7,120
+121,R09,-1,-1,,False,False,None,,
+121,R12,-2,0,92,True,True,"(1, 1)",1,106
+121,R14,-2,2,94,True,True,"(2, 2)",2,107
+121,R18,0,2,123,True,True,"(2, 4)",2,107
+121,R25,2,2,,False,False,None,,
+121,R23,2,0,140,True,False,"(4, 6)",4,134
+121,R21,2,-2,,False,False,None,,
+121,R17,0,-2,,False,False,None,,
+121,R10,-2,-2,,False,False,None,,
+121,R13,-2,1,93,True,True,"(1, 2)",1,106
+121,R29,-3,0,78,True,True,"(1, 1, 1)",1,106
+121,R32,-3,3,81,True,True,"(2, 2, 2)",2,107
+121,R38,0,3,124,True,True,"(2, 3, 4)",2,107
+121,R49,3,3,,False,False,None,,
+121,R46,3,0,,False,False,None,,
+121,R43,3,-3,,False,False,None,,
+121,R37,0,-3,,False,False,None,,
+121,R26,-3,-3,,False,False,None,,
+121,R36,-1,3,109,True,True,"(2, 2, 4)",2,107
+122,R01,0,0,122,True,True,(),0,122
+122,R02,-1,0,107,True,True,"(1,)",1,107
+122,R03,-1,1,108,True,True,"(2,)",2,108
+122,R04,0,1,123,True,True,"(3,)",3,123
+122,R05,1,1,135,True,True,"(4,)",4,135
+122,R06,1,0,134,True,False,"(5,)",5,134
+122,R07,1,-1,133,True,True,"(6,)",6,133
+122,R08,0,-1,121,True,False,"(7,)",7,121
+122,R09,-1,-1,106,True,True,"(8,)",8,106
+122,R12,-2,0,93,True,True,"(1, 1)",1,107
+122,R14,-2,2,95,True,True,"(2, 2)",2,108
+122,R18,0,2,124,True,True,"(2, 4)",2,108
+122,R25,2,2,,False,False,None,,
+122,R23,2,0,141,True,False,"(4, 6)",4,135
+122,R21,2,-2,139,True,True,"(6, 6)",6,133
+122,R17,0,-2,120,True,False,"(6, 8)",6,133
+122,R10,-2,-2,,False,False,None,,
+122,R13,-2,1,94,True,True,"(1, 2)",1,107
+122,R29,-3,0,79,True,False,"(1, 1, 1)",1,107
+122,R32,-3,3,82,True,True,"(2, 2, 2)",2,108
+122,R38,0,3,125,True,True,"(2, 3, 4)",2,108
+122,R49,3,3,,False,False,None,,
+122,R46,3,0,,False,False,None,,
+122,R43,3,-3,,False,False,None,,
+122,R37,0,-3,,False,False,None,,
+122,R26,-3,-3,,False,False,None,,
+122,R36,-1,3,110,True,True,"(2, 2, 4)",2,108
+123,R01,0,0,123,True,True,(),0,123
+123,R02,-1,0,108,True,True,"(1,)",1,108
+123,R03,-1,1,109,True,True,"(2,)",2,109
+123,R04,0,1,124,True,True,"(3,)",3,124
+123,R05,1,1,136,True,True,"(4,)",4,136
+123,R06,1,0,135,True,True,"(5,)",5,135
+123,R07,1,-1,134,True,False,"(6,)",6,134
+123,R08,0,-1,122,True,True,"(7,)",7,122
+123,R09,-1,-1,107,True,True,"(8,)",8,107
+123,R12,-2,0,94,True,True,"(1, 1)",1,108
+123,R14,-2,2,96,True,True,"(2, 2)",2,109
+123,R18,0,2,125,True,True,"(2, 4)",2,109
+123,R25,2,2,,False,False,None,,
+123,R23,2,0,,False,False,None,,
+123,R21,2,-2,140,True,False,"(6, 6)",6,134
+123,R17,0,-2,121,True,False,"(6, 8)",6,134
+123,R10,-2,-2,92,True,True,"(8, 8)",8,107
+123,R13,-2,1,95,True,True,"(1, 2)",1,108
+123,R29,-3,0,80,True,True,"(1, 1, 1)",1,108
+123,R32,-3,3,83,True,True,"(2, 2, 2)",2,109
+123,R38,0,3,126,True,True,"(2, 3, 4)",2,109
+123,R49,3,3,,False,False,None,,
+123,R46,3,0,,False,False,None,,
+123,R43,3,-3,,False,False,None,,
+123,R37,0,-3,120,True,False,"(6, 7, 8)",6,134
+123,R26,-3,-3,,False,False,None,,
+123,R36,-1,3,111,True,True,"(2, 2, 4)",2,109
+124,R01,0,0,124,True,True,(),0,124
+124,R02,-1,0,109,True,True,"(1,)",1,109
+124,R03,-1,1,110,True,True,"(2,)",2,110
+124,R04,0,1,125,True,True,"(3,)",3,125
+124,R05,1,1,,False,False,None,,
+124,R06,1,0,136,True,True,"(5,)",5,136
+124,R07,1,-1,135,True,True,"(6,)",6,135
+124,R08,0,-1,123,True,True,"(7,)",7,123
+124,R09,-1,-1,108,True,True,"(8,)",8,108
+124,R12,-2,0,95,True,True,"(1, 1)",1,109
+124,R14,-2,2,97,True,True,"(2, 2)",2,110
+124,R18,0,2,126,True,True,"(2, 4)",2,110
+124,R25,2,2,,False,False,None,,
+124,R23,2,0,,False,False,None,,
+124,R21,2,-2,141,True,False,"(6, 6)",6,135
+124,R17,0,-2,122,True,True,"(6, 8)",6,135
+124,R10,-2,-2,93,True,True,"(8, 8)",8,108
+124,R13,-2,1,96,True,True,"(1, 2)",1,109
+124,R29,-3,0,81,True,True,"(1, 1, 1)",1,109
+124,R32,-3,3,84,True,True,"(2, 2, 2)",2,110
+124,R38,0,3,127,True,True,"(2, 3, 4)",2,110
+124,R49,3,3,,False,False,None,,
+124,R46,3,0,,False,False,None,,
+124,R43,3,-3,,False,False,None,,
+124,R37,0,-3,121,True,False,"(6, 7, 8)",6,135
+124,R26,-3,-3,78,True,True,"(8, 8, 8)",8,108
+124,R36,-1,3,112,True,True,"(2, 2, 4)",2,110
+125,R01,0,0,125,True,True,(),0,125
+125,R02,-1,0,110,True,True,"(1,)",1,110
+125,R03,-1,1,111,True,True,"(2,)",2,111
+125,R04,0,1,126,True,True,"(3,)",3,126
+125,R05,1,1,,False,False,None,,
+125,R06,1,0,,False,False,None,,
+125,R07,1,-1,136,True,True,"(6,)",6,136
+125,R08,0,-1,124,True,True,"(7,)",7,124
+125,R09,-1,-1,109,True,True,"(8,)",8,109
+125,R12,-2,0,96,True,True,"(1, 1)",1,110
+125,R14,-2,2,98,True,True,"(2, 2)",2,111
+125,R18,0,2,127,True,True,"(2, 4)",2,111
+125,R25,2,2,,False,False,None,,
+125,R23,2,0,,False,False,None,,
+125,R21,2,-2,,False,False,None,,
+125,R17,0,-2,123,True,True,"(6, 8)",6,136
+125,R10,-2,-2,94,True,True,"(8, 8)",8,109
+125,R13,-2,1,97,True,True,"(1, 2)",1,110
+125,R29,-3,0,82,True,True,"(1, 1, 1)",1,110
+125,R32,-3,3,85,True,True,"(2, 2, 2)",2,111
+125,R38,0,3,128,True,True,"(2, 3, 4)",2,111
+125,R49,3,3,,False,False,None,,
+125,R46,3,0,,False,False,None,,
+125,R43,3,-3,,False,False,None,,
+125,R37,0,-3,122,True,True,"(6, 7, 8)",6,136
+125,R26,-3,-3,79,True,False,"(8, 8, 8)",8,109
+125,R36,-1,3,113,True,True,"(2, 2, 4)",2,111
+126,R01,0,0,126,True,True,(),0,126
+126,R02,-1,0,111,True,True,"(1,)",1,111
+126,R03,-1,1,112,True,True,"(2,)",2,112
+126,R04,0,1,127,True,True,"(3,)",3,127
+126,R05,1,1,,False,False,None,,
+126,R06,1,0,,False,False,None,,
+126,R07,1,-1,,False,False,None,,
+126,R08,0,-1,125,True,True,"(7,)",7,125
+126,R09,-1,-1,110,True,True,"(8,)",8,110
+126,R12,-2,0,97,True,True,"(1, 1)",1,111
+126,R14,-2,2,99,True,True,"(2, 2)",2,112
+126,R18,0,2,128,True,True,"(2, 4)",2,112
+126,R25,2,2,,False,False,None,,
+126,R23,2,0,,False,False,None,,
+126,R21,2,-2,,False,False,None,,
+126,R17,0,-2,124,True,True,"(7, 7)",7,125
+126,R10,-2,-2,95,True,True,"(8, 8)",8,110
+126,R13,-2,1,98,True,True,"(1, 2)",1,111
+126,R29,-3,0,83,True,True,"(1, 1, 1)",1,111
+126,R32,-3,3,86,True,True,"(2, 2, 2)",2,112
+126,R38,0,3,129,True,True,"(2, 3, 4)",2,112
+126,R49,3,3,,False,False,None,,
+126,R46,3,0,,False,False,None,,
+126,R43,3,-3,,False,False,None,,
+126,R37,0,-3,123,True,True,"(7, 6, 8)",7,125
+126,R26,-3,-3,80,True,True,"(8, 8, 8)",8,110
+126,R36,-1,3,114,True,True,"(2, 2, 4)",2,112
+127,R01,0,0,127,True,True,(),0,127
+127,R02,-1,0,112,True,True,"(1,)",1,112
+127,R03,-1,1,113,True,True,"(2,)",2,113
+127,R04,0,1,128,True,True,"(3,)",3,128
+127,R05,1,1,137,True,True,"(4,)",4,137
+127,R06,1,0,,False,False,None,,
+127,R07,1,-1,,False,False,None,,
+127,R08,0,-1,126,True,True,"(7,)",7,126
+127,R09,-1,-1,111,True,True,"(8,)",8,111
+127,R12,-2,0,98,True,True,"(1, 1)",1,112
+127,R14,-2,2,100,True,True,"(2, 2)",2,113
+127,R18,0,2,129,True,True,"(2, 4)",2,113
+127,R25,2,2,,False,False,None,,
+127,R23,2,0,,False,False,None,,
+127,R21,2,-2,,False,False,None,,
+127,R17,0,-2,125,True,True,"(7, 7)",7,126
+127,R10,-2,-2,96,True,True,"(8, 8)",8,111
+127,R13,-2,1,99,True,True,"(1, 2)",1,112
+127,R29,-3,0,84,True,True,"(1, 1, 1)",1,112
+127,R32,-3,3,87,True,True,"(2, 2, 2)",2,113
+127,R38,0,3,130,True,True,"(2, 3, 4)",2,113
+127,R49,3,3,,False,False,None,,
+127,R46,3,0,,False,False,None,,
+127,R43,3,-3,,False,False,None,,
+127,R37,0,-3,124,True,True,"(7, 7, 7)",7,126
+127,R26,-3,-3,81,True,True,"(8, 8, 8)",8,111
+127,R36,-1,3,115,True,False,"(2, 2, 4)",2,113
+128,R01,0,0,128,True,True,(),0,128
+128,R02,-1,0,113,True,True,"(1,)",1,113
+128,R03,-1,1,114,True,True,"(2,)",2,114
+128,R04,0,1,129,True,True,"(3,)",3,129
+128,R05,1,1,138,True,False,"(4,)",4,138
+128,R06,1,0,137,True,True,"(5,)",5,137
+128,R07,1,-1,,False,False,None,,
+128,R08,0,-1,127,True,True,"(7,)",7,127
+128,R09,-1,-1,112,True,True,"(8,)",8,112
+128,R12,-2,0,99,True,True,"(1, 1)",1,113
+128,R14,-2,2,101,True,True,"(2, 2)",2,114
+128,R18,0,2,130,True,True,"(2, 4)",2,114
+128,R25,2,2,,False,False,None,,
+128,R23,2,0,,False,False,None,,
+128,R21,2,-2,,False,False,None,,
+128,R17,0,-2,126,True,True,"(7, 7)",7,127
+128,R10,-2,-2,97,True,True,"(8, 8)",8,112
+128,R13,-2,1,100,True,True,"(1, 2)",1,113
+128,R29,-3,0,85,True,True,"(1, 1, 1)",1,113
+128,R32,-3,3,88,True,True,"(2, 2, 2)",2,114
+128,R38,0,3,131,True,True,"(2, 3, 4)",2,114
+128,R49,3,3,,False,False,None,,
+128,R46,3,0,,False,False,None,,
+128,R43,3,-3,,False,False,None,,
+128,R37,0,-3,125,True,True,"(7, 7, 7)",7,127
+128,R26,-3,-3,82,True,True,"(8, 8, 8)",8,112
+128,R36,-1,3,116,True,True,"(2, 2, 4)",2,114
+129,R01,0,0,129,True,True,(),0,129
+129,R02,-1,0,114,True,True,"(1,)",1,114
+129,R03,-1,1,115,True,False,"(2,)",2,115
+129,R04,0,1,130,True,True,"(3,)",3,130
+129,R05,1,1,,False,False,None,,
+129,R06,1,0,138,True,False,"(5,)",5,138
+129,R07,1,-1,137,True,True,"(6,)",6,137
+129,R08,0,-1,128,True,True,"(7,)",7,128
+129,R09,-1,-1,113,True,True,"(8,)",8,113
+129,R12,-2,0,100,True,True,"(1, 1)",1,114
+129,R14,-2,2,102,True,False,"(2, 2)",2,115
+129,R18,0,2,131,True,True,"(2, 4)",2,115
+129,R25,2,2,,False,False,None,,
+129,R23,2,0,,False,False,None,,
+129,R21,2,-2,,False,False,None,,
+129,R17,0,-2,127,True,True,"(6, 8)",6,137
+129,R10,-2,-2,98,True,True,"(8, 8)",8,113
+129,R13,-2,1,101,True,True,"(1, 2)",1,114
+129,R29,-3,0,86,True,True,"(1, 1, 1)",1,114
+129,R32,-3,3,89,True,True,"(2, 2, 2)",2,115
+129,R38,0,3,,False,False,None,,
+129,R49,3,3,,False,False,None,,
+129,R46,3,0,,False,False,None,,
+129,R43,3,-3,,False,False,None,,
+129,R37,0,-3,126,True,True,"(6, 8, 7)",6,137
+129,R26,-3,-3,83,True,True,"(8, 8, 8)",8,113
+129,R36,-1,3,117,True,True,"(2, 2, 4)",2,115
+130,R01,0,0,130,True,True,(),0,130
+130,R02,-1,0,115,True,False,"(1,)",1,115
+130,R03,-1,1,116,True,True,"(2,)",2,116
+130,R04,0,1,131,True,True,"(3,)",3,131
+130,R05,1,1,,False,False,None,,
+130,R06,1,0,,False,False,None,,
+130,R07,1,-1,138,True,False,"(6,)",6,138
+130,R08,0,-1,129,True,True,"(7,)",7,129
+130,R09,-1,-1,114,True,True,"(8,)",8,114
+130,R12,-2,0,101,True,True,"(1, 1)",1,115
+130,R14,-2,2,103,True,False,"(2, 2)",2,116
+130,R18,0,2,,False,False,None,,
+130,R25,2,2,,False,False,None,,
+130,R23,2,0,,False,False,None,,
+130,R21,2,-2,,False,False,None,,
+130,R17,0,-2,128,True,True,"(6, 8)",6,138
+130,R10,-2,-2,99,True,True,"(8, 8)",8,114
+130,R13,-2,1,102,True,False,"(1, 2)",1,115
+130,R29,-3,0,87,True,True,"(1, 1, 1)",1,115
+130,R32,-3,3,90,True,True,"(2, 2, 2)",2,116
+130,R38,0,3,,False,False,None,,
+130,R49,3,3,,False,False,None,,
+130,R46,3,0,,False,False,None,,
+130,R43,3,-3,,False,False,None,,
+130,R37,0,-3,127,True,True,"(6, 7, 8)",6,138
+130,R26,-3,-3,84,True,True,"(8, 8, 8)",8,114
+130,R36,-1,3,118,True,True,"(2, 2, 4)",2,116
+131,R01,0,0,131,True,True,(),0,131
+131,R02,-1,0,116,True,True,"(1,)",1,116
+131,R03,-1,1,117,True,True,"(2,)",2,117
+131,R04,0,1,,False,False,None,,
+131,R05,1,1,,False,False,None,,
+131,R06,1,0,,False,False,None,,
+131,R07,1,-1,,False,False,None,,
+131,R08,0,-1,130,True,True,"(7,)",7,130
+131,R09,-1,-1,115,True,False,"(8,)",8,115
+131,R12,-2,0,102,True,False,"(1, 1)",1,116
+131,R14,-2,2,104,True,True,"(2, 2)",2,117
+131,R18,0,2,,False,False,None,,
+131,R25,2,2,,False,False,None,,
+131,R23,2,0,,False,False,None,,
+131,R21,2,-2,,False,False,None,,
+131,R17,0,-2,129,True,True,"(7, 7)",7,130
+131,R10,-2,-2,100,True,True,"(8, 8)",8,115
+131,R13,-2,1,103,True,False,"(1, 2)",1,116
+131,R29,-3,0,88,True,True,"(1, 1, 1)",1,116
+131,R32,-3,3,91,True,True,"(2, 2, 2)",2,117
+131,R38,0,3,,False,False,None,,
+131,R49,3,3,,False,False,None,,
+131,R46,3,0,,False,False,None,,
+131,R43,3,-3,,False,False,None,,
+131,R37,0,-3,128,True,True,"(7, 6, 8)",7,130
+131,R26,-3,-3,85,True,True,"(8, 8, 8)",8,115
+131,R36,-1,3,119,True,True,"(2, 2, 4)",2,117
+132,R01,0,0,132,True,False,(),0,132
+132,R02,-1,0,120,True,False,"(1,)",1,120
+132,R03,-1,1,121,True,False,"(2,)",2,121
+132,R04,0,1,133,True,True,"(3,)",3,133
+132,R05,1,1,140,True,False,"(4,)",4,140
+132,R06,1,0,139,True,True,"(5,)",5,139
+132,R07,1,-1,,False,False,None,,
+132,R08,0,-1,,False,False,None,,
+132,R09,-1,-1,,False,False,None,,
+132,R12,-2,0,,False,False,None,,
+132,R14,-2,2,107,True,True,"(2, 2)",2,121
+132,R18,0,2,134,True,False,"(2, 4)",2,121
+132,R25,2,2,,False,False,None,,
+132,R23,2,0,,False,False,None,,
+132,R21,2,-2,,False,False,None,,
+132,R17,0,-2,,False,False,None,,
+132,R10,-2,-2,,False,False,None,,
+132,R13,-2,1,106,True,True,"(1, 2)",1,120
+132,R29,-3,0,,False,False,None,,
+132,R32,-3,3,94,True,True,"(2, 2, 2)",2,121
+132,R38,0,3,135,True,True,"(2, 3, 4)",2,121
+132,R49,3,3,,False,False,None,,
+132,R46,3,0,,False,False,None,,
+132,R43,3,-3,,False,False,None,,
+132,R37,0,-3,,False,False,None,,
+132,R26,-3,-3,,False,False,None,,
+132,R36,-1,3,123,True,True,"(2, 2, 4)",2,121
+133,R01,0,0,133,True,True,(),0,133
+133,R02,-1,0,121,True,False,"(1,)",1,121
+133,R03,-1,1,122,True,True,"(2,)",2,122
+133,R04,0,1,134,True,False,"(3,)",3,134
+133,R05,1,1,141,True,False,"(4,)",4,141
+133,R06,1,0,140,True,False,"(5,)",5,140
+133,R07,1,-1,139,True,True,"(6,)",6,139
+133,R08,0,-1,132,True,False,"(7,)",7,132
+133,R09,-1,-1,120,True,False,"(8,)",8,120
+133,R12,-2,0,106,True,True,"(1, 1)",1,121
+133,R14,-2,2,108,True,True,"(2, 2)",2,122
+133,R18,0,2,135,True,True,"(2, 4)",2,122
+133,R25,2,2,,False,False,None,,
+133,R23,2,0,,False,False,None,,
+133,R21,2,-2,,False,False,None,,
+133,R17,0,-2,,False,False,None,,
+133,R10,-2,-2,,False,False,None,,
+133,R13,-2,1,107,True,True,"(1, 2)",1,121
+133,R29,-3,0,92,True,True,"(1, 1, 1)",1,121
+133,R32,-3,3,95,True,True,"(2, 2, 2)",2,122
+133,R38,0,3,136,True,True,"(2, 3, 4)",2,122
+133,R49,3,3,,False,False,None,,
+133,R46,3,0,,False,False,None,,
+133,R43,3,-3,,False,False,None,,
+133,R37,0,-3,,False,False,None,,
+133,R26,-3,-3,,False,False,None,,
+133,R36,-1,3,124,True,True,"(2, 2, 4)",2,122
+134,R01,0,0,134,True,False,(),0,134
+134,R02,-1,0,122,True,True,"(1,)",1,122
+134,R03,-1,1,123,True,True,"(2,)",2,123
+134,R04,0,1,135,True,True,"(3,)",3,135
+134,R05,1,1,,False,False,None,,
+134,R06,1,0,141,True,False,"(5,)",5,141
+134,R07,1,-1,140,True,False,"(6,)",6,140
+134,R08,0,-1,133,True,True,"(7,)",7,133
+134,R09,-1,-1,121,True,False,"(8,)",8,121
+134,R12,-2,0,107,True,True,"(1, 1)",1,122
+134,R14,-2,2,109,True,True,"(2, 2)",2,123
+134,R18,0,2,136,True,True,"(2, 4)",2,123
+134,R25,2,2,,False,False,None,,
+134,R23,2,0,,False,False,None,,
+134,R21,2,-2,,False,False,None,,
+134,R17,0,-2,132,True,False,"(6, 8)",6,140
+134,R10,-2,-2,,False,False,None,,
+134,R13,-2,1,108,True,True,"(1, 2)",1,122
+134,R29,-3,0,93,True,True,"(1, 1, 1)",1,122
+134,R32,-3,3,96,True,True,"(2, 2, 2)",2,123
+134,R38,0,3,,False,False,None,,
+134,R49,3,3,,False,False,None,,
+134,R46,3,0,,False,False,None,,
+134,R43,3,-3,,False,False,None,,
+134,R37,0,-3,,False,False,None,,
+134,R26,-3,-3,,False,False,None,,
+134,R36,-1,3,125,True,True,"(2, 2, 4)",2,123
+135,R01,0,0,135,True,True,(),0,135
+135,R02,-1,0,123,True,True,"(1,)",1,123
+135,R03,-1,1,124,True,True,"(2,)",2,124
+135,R04,0,1,136,True,True,"(3,)",3,136
+135,R05,1,1,,False,False,None,,
+135,R06,1,0,,False,False,None,,
+135,R07,1,-1,141,True,False,"(6,)",6,141
+135,R08,0,-1,134,True,False,"(7,)",7,134
+135,R09,-1,-1,122,True,True,"(8,)",8,122
+135,R12,-2,0,108,True,True,"(1, 1)",1,123
+135,R14,-2,2,110,True,True,"(2, 2)",2,124
+135,R18,0,2,,False,False,None,,
+135,R25,2,2,,False,False,None,,
+135,R23,2,0,,False,False,None,,
+135,R21,2,-2,,False,False,None,,
+135,R17,0,-2,133,True,True,"(6, 8)",6,141
+135,R10,-2,-2,106,True,True,"(8, 8)",8,122
+135,R13,-2,1,109,True,True,"(1, 2)",1,123
+135,R29,-3,0,94,True,True,"(1, 1, 1)",1,123
+135,R32,-3,3,97,True,True,"(2, 2, 2)",2,124
+135,R38,0,3,,False,False,None,,
+135,R49,3,3,,False,False,None,,
+135,R46,3,0,,False,False,None,,
+135,R43,3,-3,,False,False,None,,
+135,R37,0,-3,132,True,False,"(6, 7, 8)",6,141
+135,R26,-3,-3,,False,False,None,,
+135,R36,-1,3,126,True,True,"(2, 2, 4)",2,124
+136,R01,0,0,136,True,True,(),0,136
+136,R02,-1,0,124,True,True,"(1,)",1,124
+136,R03,-1,1,125,True,True,"(2,)",2,125
+136,R04,0,1,,False,False,None,,
+136,R05,1,1,,False,False,None,,
+136,R06,1,0,,False,False,None,,
+136,R07,1,-1,,False,False,None,,
+136,R08,0,-1,135,True,True,"(7,)",7,135
+136,R09,-1,-1,123,True,True,"(8,)",8,123
+136,R12,-2,0,109,True,True,"(1, 1)",1,124
+136,R14,-2,2,111,True,True,"(2, 2)",2,125
+136,R18,0,2,,False,False,None,,
+136,R25,2,2,,False,False,None,,
+136,R23,2,0,,False,False,None,,
+136,R21,2,-2,,False,False,None,,
+136,R17,0,-2,134,True,False,"(7, 7)",7,135
+136,R10,-2,-2,107,True,True,"(8, 8)",8,123
+136,R13,-2,1,110,True,True,"(1, 2)",1,124
+136,R29,-3,0,95,True,True,"(1, 1, 1)",1,124
+136,R32,-3,3,98,True,True,"(2, 2, 2)",2,125
+136,R38,0,3,,False,False,None,,
+136,R49,3,3,,False,False,None,,
+136,R46,3,0,,False,False,None,,
+136,R43,3,-3,,False,False,None,,
+136,R37,0,-3,133,True,True,"(7, 6, 8)",7,135
+136,R26,-3,-3,92,True,True,"(8, 8, 8)",8,123
+136,R36,-1,3,127,True,True,"(2, 2, 4)",2,125
+137,R01,0,0,137,True,True,(),0,137
+137,R02,-1,0,128,True,True,"(1,)",1,128
+137,R03,-1,1,129,True,True,"(2,)",2,129
+137,R04,0,1,138,True,False,"(3,)",3,138
+137,R05,1,1,,False,False,None,,
+137,R06,1,0,,False,False,None,,
+137,R07,1,-1,,False,False,None,,
+137,R08,0,-1,,False,False,None,,
+137,R09,-1,-1,127,True,True,"(8,)",8,127
+137,R12,-2,0,113,True,True,"(1, 1)",1,128
+137,R14,-2,2,115,True,False,"(2, 2)",2,129
+137,R18,0,2,,False,False,None,,
+137,R25,2,2,,False,False,None,,
+137,R23,2,0,,False,False,None,,
+137,R21,2,-2,,False,False,None,,
+137,R17,0,-2,,False,False,None,,
+137,R10,-2,-2,111,True,True,"(8, 8)",8,127
+137,R13,-2,1,114,True,True,"(1, 2)",1,128
+137,R29,-3,0,99,True,True,"(1, 1, 1)",1,128
+137,R32,-3,3,102,True,False,"(2, 2, 2)",2,129
+137,R38,0,3,,False,False,None,,
+137,R49,3,3,,False,False,None,,
+137,R46,3,0,,False,False,None,,
+137,R43,3,-3,,False,False,None,,
+137,R37,0,-3,,False,False,None,,
+137,R26,-3,-3,96,True,True,"(8, 8, 8)",8,127
+137,R36,-1,3,131,True,True,"(2, 2, 4)",2,129
+138,R01,0,0,138,True,False,(),0,138
+138,R02,-1,0,129,True,True,"(1,)",1,129
+138,R03,-1,1,130,True,True,"(2,)",2,130
+138,R04,0,1,,False,False,None,,
+138,R05,1,1,,False,False,None,,
+138,R06,1,0,,False,False,None,,
+138,R07,1,-1,,False,False,None,,
+138,R08,0,-1,137,True,True,"(7,)",7,137
+138,R09,-1,-1,128,True,True,"(8,)",8,128
+138,R12,-2,0,114,True,True,"(1, 1)",1,129
+138,R14,-2,2,116,True,True,"(2, 2)",2,130
+138,R18,0,2,,False,False,None,,
+138,R25,2,2,,False,False,None,,
+138,R23,2,0,,False,False,None,,
+138,R21,2,-2,,False,False,None,,
+138,R17,0,-2,,False,False,None,,
+138,R10,-2,-2,112,True,True,"(8, 8)",8,128
+138,R13,-2,1,115,True,False,"(1, 2)",1,129
+138,R29,-3,0,100,True,True,"(1, 1, 1)",1,129
+138,R32,-3,3,103,True,False,"(2, 2, 2)",2,130
+138,R38,0,3,,False,False,None,,
+138,R49,3,3,,False,False,None,,
+138,R46,3,0,,False,False,None,,
+138,R43,3,-3,,False,False,None,,
+138,R37,0,-3,,False,False,None,,
+138,R26,-3,-3,97,True,True,"(8, 8, 8)",8,128
+138,R36,-1,3,,False,False,None,,
+139,R01,0,0,139,True,True,(),0,139
+139,R02,-1,0,132,True,False,"(1,)",1,132
+139,R03,-1,1,133,True,True,"(2,)",2,133
+139,R04,0,1,140,True,False,"(3,)",3,140
+139,R05,1,1,,False,False,None,,
+139,R06,1,0,,False,False,None,,
+139,R07,1,-1,,False,False,None,,
+139,R08,0,-1,,False,False,None,,
+139,R09,-1,-1,,False,False,None,,
+139,R12,-2,0,120,True,False,"(1, 1)",1,132
+139,R14,-2,2,122,True,True,"(2, 2)",2,133
+139,R18,0,2,141,True,False,"(2, 4)",2,133
+139,R25,2,2,,False,False,None,,
+139,R23,2,0,,False,False,None,,
+139,R21,2,-2,,False,False,None,,
+139,R17,0,-2,,False,False,None,,
+139,R10,-2,-2,,False,False,None,,
+139,R13,-2,1,121,True,False,"(1, 2)",1,132
+139,R29,-3,0,,False,False,None,,
+139,R32,-3,3,108,True,True,"(2, 2, 2)",2,133
+139,R38,0,3,,False,False,None,,
+139,R49,3,3,,False,False,None,,
+139,R46,3,0,,False,False,None,,
+139,R43,3,-3,,False,False,None,,
+139,R37,0,-3,,False,False,None,,
+139,R26,-3,-3,,False,False,None,,
+139,R36,-1,3,135,True,True,"(2, 2, 4)",2,133
+140,R01,0,0,140,True,False,(),0,140
+140,R02,-1,0,133,True,True,"(1,)",1,133
+140,R03,-1,1,134,True,False,"(2,)",2,134
+140,R04,0,1,141,True,False,"(3,)",3,141
+140,R05,1,1,,False,False,None,,
+140,R06,1,0,,False,False,None,,
+140,R07,1,-1,,False,False,None,,
+140,R08,0,-1,139,True,True,"(7,)",7,139
+140,R09,-1,-1,132,True,False,"(8,)",8,132
+140,R12,-2,0,121,True,False,"(1, 1)",1,133
+140,R14,-2,2,123,True,True,"(2, 2)",2,134
+140,R18,0,2,,False,False,None,,
+140,R25,2,2,,False,False,None,,
+140,R23,2,0,,False,False,None,,
+140,R21,2,-2,,False,False,None,,
+140,R17,0,-2,,False,False,None,,
+140,R10,-2,-2,,False,False,None,,
+140,R13,-2,1,122,True,True,"(1, 2)",1,133
+140,R29,-3,0,106,True,True,"(1, 1, 1)",1,133
+140,R32,-3,3,109,True,True,"(2, 2, 2)",2,134
+140,R38,0,3,,False,False,None,,
+140,R49,3,3,,False,False,None,,
+140,R46,3,0,,False,False,None,,
+140,R43,3,-3,,False,False,None,,
+140,R37,0,-3,,False,False,None,,
+140,R26,-3,-3,,False,False,None,,
+140,R36,-1,3,136,True,True,"(2, 2, 4)",2,134
+141,R01,0,0,141,True,False,(),0,141
+141,R02,-1,0,134,True,False,"(1,)",1,134
+141,R03,-1,1,135,True,True,"(2,)",2,135
+141,R04,0,1,,False,False,None,,
+141,R05,1,1,,False,False,None,,
+141,R06,1,0,,False,False,None,,
+141,R07,1,-1,,False,False,None,,
+141,R08,0,-1,140,True,False,"(7,)",7,140
+141,R09,-1,-1,133,True,True,"(8,)",8,133
+141,R12,-2,0,122,True,True,"(1, 1)",1,134
+141,R14,-2,2,124,True,True,"(2, 2)",2,135
+141,R18,0,2,,False,False,None,,
+141,R25,2,2,,False,False,None,,
+141,R23,2,0,,False,False,None,,
+141,R21,2,-2,,False,False,None,,
+141,R17,0,-2,139,True,True,"(7, 7)",7,140
+141,R10,-2,-2,120,True,False,"(8, 8)",8,133
+141,R13,-2,1,123,True,True,"(1, 2)",1,134
+141,R29,-3,0,107,True,True,"(1, 1, 1)",1,134
+141,R32,-3,3,110,True,True,"(2, 2, 2)",2,135
+141,R38,0,3,,False,False,None,,
+141,R49,3,3,,False,False,None,,
+141,R46,3,0,,False,False,None,,
+141,R43,3,-3,,False,False,None,,
+141,R37,0,-3,,False,False,None,,
+141,R26,-3,-3,,False,False,None,,
+141,R36,-1,3,,False,False,None,,

@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "network": [
+    36,
+    128,
+    64,
+    9
+  ],
+  "parameter_count": 13577,
+  "fresh_deterministic_seed": 42,
+  "technical_pilots": [
+    {
+      "rule": "HISTORICAL_MAX_U1_SHORTEST_LEXICOGRAPHIC",
+      "status": "PASS",
+      "identity": "30daf39d474342d9f95c68145173b9cf1131ec9a370d75240a81f77aad82360b",
+      "initial_weights": "fd19af1d0404a6b25364b2585871a23284e3ebfd9002c3ac9398dde5d9a126b2",
+      "source_client_ids": [
+        4,
+        5,
+        0
+      ],
+      "unique_committed_technical_rounds": 2,
+      "actual_optimizer_steps_including_replay": 9,
+      "unique_committed_updates": 6,
+      "round_metrics": [
+        {
+          "round": 1,
+          "participants": 3,
+          "mean_local_ce": 2.028187870979309,
+          "std_local_ce": 0.10684568961292594,
+          "optimizer_updates": 3,
+          "presentations": 192,
+          "campaign_rounds": 0
+        },
+        {
+          "round": 2,
+          "participants": 3,
+          "mean_local_ce": 1.980897307395935,
+          "std_local_ce": 0.09858434260576118,
+          "optimizer_updates": 6,
+          "presentations": 384,
+          "campaign_rounds": 0
+        }
+      ],
+      "finite_gradients": true,
+      "same_original_client_sampling_schedule": true,
+      "complete_optimizer_rng_state_equal": true,
+      "atomic_receipts": [
+        {
+          "identity": "30daf39d474342d9f95c68145173b9cf1131ec9a370d75240a81f77aad82360b",
+          "file": "round_0001.pkl.gz",
+          "sha256": "a4312266e875b27aa24cec38c2036ff3bf941749293c5b15a0196031ce044d31",
+          "round": 1
+        },
+        {
+          "identity": "30daf39d474342d9f95c68145173b9cf1131ec9a370d75240a81f77aad82360b",
+          "file": "round_0002.pkl.gz",
+          "sha256": "558753c49b1121d58d23fda7dd70ca85b7a2eafe23895c903dfc6461406d994c",
+          "round": 2
+        }
+      ],
+      "recovery_mode": "EVALUATION_ONLY",
+      "evaluation_only_recovery_equal": true,
+      "evaluation_probe_contexts": 8,
+      "campaign_rounds": 0,
+      "model_parameter_count": 13577
+    },
+    {
+      "rule": "FIRST_MAXIMUM_IN_ORDERED_DESTINATION_LIST_V1",
+      "status": "PASS",
+      "identity": "8b157689ecc0d9cd162dd325bd7832f9498f21896b55ba404bf0b0ec2db8f2fa",
+      "initial_weights": "fd19af1d0404a6b25364b2585871a23284e3ebfd9002c3ac9398dde5d9a126b2",
+      "source_client_ids": [
+        4,
+        5,
+        0
+      ],
+      "unique_committed_technical_rounds": 2,
+      "actual_optimizer_steps_including_replay": 9,
+      "unique_committed_updates": 6,
+      "round_metrics": [
+        {
+          "round": 1,
+          "participants": 3,
+          "mean_local_ce": 2.028187870979309,
+          "std_local_ce": 0.10684568961292594,
+          "optimizer_updates": 3,
+          "presentations": 192,
+          "campaign_rounds": 0
+        },
+        {
+          "round": 2,
+          "participants": 3,
+          "mean_local_ce": 1.9809510310490925,
+          "std_local_ce": 0.09854237961184543,
+          "optimizer_updates": 6,
+          "presentations": 384,
+          "campaign_rounds": 0
+        }
+      ],
+      "finite_gradients": true,
+      "same_original_client_sampling_schedule": true,
+      "complete_optimizer_rng_state_equal": true,
+      "atomic_receipts": [
+        {
+          "identity": "8b157689ecc0d9cd162dd325bd7832f9498f21896b55ba404bf0b0ec2db8f2fa",
+          "file": "round_0001.pkl.gz",
+          "sha256": "42898a9a92451a81ed820b781539e6d029c629afdd607d282de74c7ea3d32241",
+          "round": 1
+        },
+        {
+          "identity": "8b157689ecc0d9cd162dd325bd7832f9498f21896b55ba404bf0b0ec2db8f2fa",
+          "file": "round_0002.pkl.gz",
+          "sha256": "b60e541946888a1691a13946401707dd142bd1515cfc1e7bf52a22e9462b693b",
+          "round": 2
+        }
+      ],
+      "recovery_mode": "EVALUATION_ONLY",
+      "evaluation_only_recovery_equal": true,
+      "evaluation_probe_contexts": 8,
+      "campaign_rounds": 0,
+      "model_parameter_count": 13577
+    }
+  ],
+  "total_actual_optimizer_steps": 18,
+  "scientific_campaign_rounds": 0,
+  "historical_weights_loaded": false,
+  "resources": {
+    "peak_rss_bytes": 680951808,
+    "output_bytes": 2834067,
+    "free_bytes": 123414691840
+  },
+  "resource_limits": {
+    "minimum_free_bytes": 5368709120,
+    "maximum_rss_bytes": 6442450944,
+    "maximum_output_bytes": 4294967296,
+    "maximum_worker_seconds": 86400
+  }
+}

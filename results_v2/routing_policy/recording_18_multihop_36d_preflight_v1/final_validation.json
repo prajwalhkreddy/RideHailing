@@ -1,0 +1,63 @@
+{
+  "status": "IMPLEMENTATION_AND_TECHNICAL_PREFLIGHT_PASSED",
+  "campaign_readiness": "NOT_READY",
+  "campaign_authorized": false,
+  "selected_campaign_teacher": null,
+  "remaining": [
+    "Explicit complete teacher/candidate/path/tie/support/normalization approval",
+    "Separate campaign configuration/authorization; current version enforces technical-only two-round cap"
+  ],
+  "geometry_identity": "59c91e290b8d000ae80e49093e762466a21fcced01eb21835db5813899b9edbe",
+  "membership_fingerprint": "6b50a880cc40ac674bbe16aecb715329163efe4d065dc2c7d5973b7a1c3f456a",
+  "architecture": [
+    36,
+    128,
+    64,
+    9
+  ],
+  "parameters": 13577,
+  "original_onehop_labels_exact": 192000,
+  "teacher_action_disagreements": [
+    0,
+    129,
+    257
+  ],
+  "development_contexts_static_only": 7384,
+  "tests_passed": 119,
+  "source_hashes_unchanged": 126,
+  "historical_models_loaded": 0,
+  "technical_optimizer_steps": 18,
+  "campaign_rounds": 0,
+  "protected_label_access": false,
+  "links_checked": 19,
+  "artifacts": {
+    "source_identity.json": "805921ce1d1acf240effc900b3ddce1f3aa4c089a025f221d6ea6e8533c17a3c",
+    "tests.json": "a82d00f91e4d599aea9025110bc20c66b39f5d5142e64a1001269d8204a8d6dd",
+    "provenance.json": "075571030dc25078fa08e8c253b7d4e570fda3cb723daa3f752b33b20f585b68",
+    "population_validation.json": "13c192949ed66a3dd4f690b65ce3e95c5e7f95a8b6ef1ba688f1b85ff5def079",
+    "restricted_teacher_disagreements.csv": "daf59b33f0550ecd10cab3085c5a457bb69e2aa9672153296aab66f2f4848146",
+    "technical_probe_memory.npz": "02d08eb5dad2c6f3f5c5a38cdf89015e6d8ef5feabfc3d9b44b2d6f2ed054260",
+    "model_validation.json": "9af4db536a930dabaff443b7d663966af7945259e124b1c93ddeae42a430df83",
+    "evaluation_adapter_validation.json": "b3409893095bb3a41ad7cdd8acabcb63223f672dcfcf8f9ec08578940699fa0e",
+    "README.md": "93e6c2bbb187daa020fa53191a893e5705aaf22cb5c96692b775e4f990223f83",
+    "geometry_identity.json": "534723ac9bf6ca806ccf4380a2e104929a4ae275eb346f8d88781f2d9907d63b",
+    "teacher_rule_saturation.json": "911d56227061e66b75ea27f2d07181a87e8239be6caddbcfc7f20865b6f8d08e",
+    "tests.log": "a499d23e1dd09122922503557b27054774cac9b1362cba855221b25ae652c19b",
+    "normalization_validation.json": "2eae9ba4858741ece68156a6e7116a6ff15baaf5984889a8f56b273ec44b40e8",
+    "adapter_contract.json": "72b1159d71e8d2927fd74ead4ccc6b292056d888ea1f2811deeefd703e07371e",
+    "recovery_validation.json": "015f7e9175d6d8c84689e51a8d0e9f721643273fc7b33957269e7b4105de2709",
+    "teacher_rule_comparison.csv": "bd5b9630fb5d31d57d97d46ee4e6b093691dcbc56b33a2aa53cb834313fba1f9",
+    "technical_pilot/historical_tie/binding.json": "4eb9e0d2c1c53f22ccf6972bcdbf06acb8136005709cc541f41d7e2f2d29b81d",
+    "technical_pilot/historical_tie/evaluation_probe.json": "53baf27c6b3a3b55c088ffcfbbaf751859be8d63fe667580bc17c10586dfc745",
+    "technical_pilot/first_max_tie/binding.json": "6f7b624022423d473ee765fd8a407c8ce08ea2c46b584ada04573891dfa63b17",
+    "technical_pilot/first_max_tie/evaluation_probe.json": "5879bf789f58755471b38d033a7eeaa338277a6a5cc36912f4a8ab616578a518",
+    "technical_pilot/historical_tie/checkpoints/round_0002.pkl.gz": "558753c49b1121d58d23fda7dd70ca85b7a2eafe23895c903dfc6461406d994c",
+    "technical_pilot/historical_tie/checkpoints/current.json": "a09ea042a4c6ffe30864cfd898fbc21408a071aa2a67cd0e659354540676f4c1",
+    "technical_pilot/historical_tie/checkpoints/round_0001.pkl.gz": "a4312266e875b27aa24cec38c2036ff3bf941749293c5b15a0196031ce044d31",
+    "technical_pilot/first_max_tie/checkpoints/round_0002.pkl.gz": "b60e541946888a1691a13946401707dd142bd1515cfc1e7bf52a22e9462b693b",
+    "technical_pilot/first_max_tie/checkpoints/current.json": "0c67933bc7f3a65c58cec86d7c8152772b939e447abdf4d89ee75008ea14ec2d",
+    "technical_pilot/first_max_tie/checkpoints/round_0001.pkl.gz": "42898a9a92451a81ed820b781539e6d029c629afdd607d282de74c7ea3d32241"
+  },
+  "teacher_saturation": "All129/282 differing targets have float64 erfc U1==1.0; no utility change",
+  "documentation_addendum": "README/source-use clarification after generated validation; code and pilot checkpoint bindings unchanged"
+}

@@ -1,0 +1,10 @@
+item,status,definition
+Membership,CONFIRMED,"Exact ordered proposal arrays retained: 9/18/27, R13/R36, nested membership; no additional offsets"
+Observation versus teacher scope,PROPOSED_NOT_APPROVED,Use the same selected ordered positions as teacher destination candidates; expanded observations alone do not imply this approval
+Action indexing,PROPOSED_NOT_APPROVED,"Preserve STAY,N,NE,E,SE,S,SW,W,NW; no silent master left-first remapping"
+Utility tie,PROPOSED_NOT_APPROVED,"First eligible exact maximum raw U1 in ordered destination list; no shortest-path secondary priority across targets, rounding or tolerance ties"
+Path and first-hop tie,PROPOSED_NOT_APPROVED,"Fewest graph edges, then lexicographic full north-first action sequence; execute first hop only; valid intermediate graph cells may be unrepresented"
+Support and missing values,PROPOSED_NOT_APPROVED,Target AND first-hop causal price support; separate geographic/price/evaluable/observation masks; no price-based rerouting; raw NaN and masked zero encoding
+Normalization,PROPOSED_NOT_APPROVED,"Reuse exact January E7 channel scales without quantization, clipping or refit; retain and log finite range exceedances"
+36D learner/evaluation adapter,PENDING_ENGINEERING,"Current E7 model, compiled step, memory shape checks, logits and evaluation are hard-coded18D; prepare separate version preserving historical code"
+36D recovery and execution,NOT_READY,Future bounded technical pilot/full-state resume checks and explicit launch authorization required; current validation checks metadata only

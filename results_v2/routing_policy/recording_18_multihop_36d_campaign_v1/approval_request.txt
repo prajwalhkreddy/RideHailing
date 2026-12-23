@@ -1,0 +1,343 @@
+
+TASK:
+Freeze the APPROVED Recording 18 two-hop 36D scientific
+contract, complete a full-client execution preflight, and
+launch exactly ONE unattended 500-round FedAvg campaign
+if and only if all mandatory gates pass.
+
+REPOSITORY:
+/Users/prajwalhk/Keerthi/Implementation
+
+EXECUTION POLICY:
+Correctness first. Reuse the validated implementation.
+No repeated methodology reviews or unnecessary refactoring.
+Perform the work unattended. Do not ask for intermediate
+confirmation. Fail closed on scientific inconsistencies.
+
+AUTHORITATIVE INPUTS:
+1. Combined Master Implementation Roadmap.
+2. Recording 17 Equation (19) guidelines.
+3. Recording 18 methodology.
+4. Recording 18 selected-dimension validation.
+5. recording_18_multihop_offset_proposal_v1.
+6. recording_18_multihop_contract_v1.
+7. recording_18_multihop_36d_preflight_v1.
+8. Frozen Recording 17 E7 one-hop experiment.
+
+USER-APPROVED SCIENTIFIC CONTRACT:
+
+Geometry:
+- 18 ordered positions, 36D.
+- Use the EXACT ordered offsets in the validated
+  recording_18_multihop_contract_v1.
+- Includes R13 (-2,+1).
+- Do not regenerate, sort or modify the offsets.
+- Do not substitute historical 25-position/50D geometry.
+
+Network:
+- 36 -> 128 ReLU -> 64 ReLU -> 9 logits.
+- 13,577 trainable parameters.
+- One feasible-action masked softmax.
+- Public inputs exclude private driver preferences.
+
+Actions:
+STAY, N, NE, E, SE, S, SW, W, NW.
+
+Teacher:
+- Raw, unquantized U1.
+- Feasible destination candidates are the selected
+  18 represented positions.
+- Use the HISTORICAL cross-target tie convention
+  implemented in the 36D preflight.
+- Do NOT use the proposed first-maximum convention.
+- Keep selected target, target U1, immediate action
+  and immediate first-hop U1 distinct.
+- Farther destinations cannot be executed as jumps.
+
+Path:
+- Fewest physical graph edges.
+- Historical lexicographic path rule.
+- Execute only STAY or the first valid neighbouring hop.
+- Validate actual raster connectivity.
+
+Support:
+- Both selected target and executable first hop must
+  satisfy the existing causal price-support contract.
+- Preserve geographic, availability and price masks.
+- Missing/unsupported prices are not zero observations.
+- Never invent fallback prices or movements.
+- Fail closed on an unexpected empty feasible set.
+
+Normalization:
+- Reuse frozen January-fitted E7 channel scales.
+- Preserve exact mean/SD feature ordering.
+- No refitting, clipping or February leakage.
+- Preserve documented above-one normalized values.
+
+Training:
+- Routing-only Equation (19), Y-label objective.
+- 1,000 clients.
+- Private preference composition 500/250/250
+  for H05/H10/H15.
+- Adam learning rate 0.001.
+- Batch size 64.
+- Equal-client NONPRIVATE FedAvg.
+- Seed 42.
+- 500 genuine communication rounds.
+- Reuse the validated E7 optimizer, local-update,
+  client participation and aggregation semantics.
+- Do not silently replace them with new semantics.
+
+Data:
+- Preserve original January training examples
+  and the frozen February development boundary.
+- Use identical original training records where
+  required by the established comparison.
+- No March protected-label access.
+- Never mutate historical saved data.
+
+====================================================
+PHASE 1 — FREEZE CONTRACT IDENTITY
+====================================================
+
+Create a new versioned campaign directory:
+
+results_v2/routing_policy/
+recording_18_multihop_36d_campaign_v1/
+
+Freeze:
+- exact ordered offsets;
+- geometry/raster/source hashes;
+- action and teacher rules;
+- path convention;
+- target/first-hop support definitions;
+- normalization parameters;
+- network architecture;
+- optimizer and aggregation settings;
+- client/preference population;
+- train/development time boundaries;
+- RNG seed;
+- evaluation protocol.
+
+Produce a canonical immutable scientific fingerprint
+and a source/artifact provenance manifest.
+
+Reject any checkpoint that does not match the exact
+36D scientific, architecture and data fingerprints.
+
+Never accept an E7 18D checkpoint as a 36D checkpoint.
+
+====================================================
+PHASE 2 — FULL-CLIENT PREFLIGHT
+====================================================
+
+Run focused regression tests and applicable repository
+tests before starting any experimental worker.
+
+Verify:
+- 36D input and exactly 13,577 parameters;
+- exact offset order;
+- nine action probabilities and masks;
+- all 142 origin-grid layouts;
+- source-supported teacher targets and paths;
+- historical cross-target tie selection;
+- raw U1 and no private information in public state;
+- finite losses and gradients;
+- fixed normalization lineage;
+- reproducible client sampling/data order;
+- source and historical checkpoint preservation.
+
+Run a separate technical pilot using all 1,000 clients,
+with the real client mix and one genuine FedAvg round.
+
+This is PILOT ONLY, not campaign round 1.
+
+Validate:
+1. All clients successfully participate.
+2. Aggregation and optimizer states are correct.
+3. Real masks, training labels and numerical outputs
+   remain valid.
+4. Resource, disk, RAM and checkpoint guards work.
+5. Interrupt/resume restores optimizer, FedAvg state,
+   client/local RNG states, data cursors and counters.
+6. Resumed outputs agree with the deterministic
+   uninterrupted reference within the exact validated
+   reproducibility contract.
+7. Evaluation and export interfaces can process
+   compatible 36D checkpoints.
+
+Use a separate pilot seed/checkpoint namespace.
+Do not carry pilot weights into the real campaign.
+
+If any mandatory gate fails:
+- do not start training;
+- save diagnostic evidence;
+- report the precise blocker;
+- stop safely.
+
+====================================================
+PHASE 3 — UNATTENDED CAMPAIGN
+====================================================
+
+ONLY AFTER ALL PHASE 2 GATES PASS:
+
+Launch exactly one new seed-42 36D experiment with
+fresh initial weights.
+
+Required intended budget:
+- 500 genuine FedAvg rounds;
+- 1,000 participating clients per round;
+- 500,000 local client updates;
+- 32,000,000 example presentations,
+  if confirmed by the frozen E7 local-step contract.
+
+Reconcile these counters against actual code.
+Fail closed rather than reporting assumed counts.
+
+Run detached from the interactive Codex session.
+
+Record:
+- process PID;
+- exact command and configuration;
+- launch status and timestamps;
+- logs and checkpoint locations;
+- completed rounds and counters;
+- scientific fingerprint;
+- resource telemetry;
+- recovery events.
+
+Implement guarded automatic checkpoint/resume for
+recoverable process interruptions, with exact identity
+and counter validation.
+
+Do not start an independent second campaign.
+
+Do not claim completion unless all 500 rounds and
+required counters are reconciled and validated.
+
+Do not spend tokens repeatedly checking progress.
+Do not require interactive monitoring.
+
+====================================================
+PHASE 4 — FROZEN EVALUATION
+====================================================
+
+On successfully validated episode/round completion,
+automatically run the approved frozen evaluation.
+
+Use the original frozen February development contexts
+and the established 142-grid spatial scope.
+
+Report:
+- per-round training loss;
+- held-out cross-entropy;
+- KL(q || p), equal-context primary;
+- per-preference H05/H10/H15/MIXED KL;
+- Euclidean distribution distance;
+- per-action MSE;
+- accuracy and balanced accuracy;
+- non-STAY recall and action distribution;
+- expected modeled U1;
+- greedy modeled U1;
+- target U1 and immediate first-hop U1 separately;
+- movement, path and price-support diagnostics;
+- late-round training stability;
+- normalization exceedances.
+
+Compute empirical q from independently evaluated
+private raw-U1 teacher responses, not policy outputs.
+
+Retain comparable E7 one-hop reference results.
+Do not overwrite or retrain E7.
+
+IMPORTANT INTERPRETATION:
+The 36D condition changes both observation coverage
+and possible teacher destinations.
+
+Therefore, report changes in teacher-response
+distributions and physical first-hop outcomes.
+Do not attribute every improvement solely to
+additional neural-network information.
+
+Do not claim a preference-group improvement from
+aggregate metrics without the corresponding
+preference-specific evidence.
+
+Do not claim real-world passenger satisfaction,
+closed-loop operational gains or causal superiority
+from offline modeled utility alone.
+
+====================================================
+PHASE 5 — VALIDATION AND REPORTING
+====================================================
+
+Write:
+- README.md;
+- approved_contract.json;
+- scientific_fingerprint.json;
+- preflight_validation.json;
+- full_client_pilot_validation.json;
+- training_status.json;
+- checkpoint_manifest.json;
+- training_history.csv;
+- evaluation_summary.json;
+- preference_metrics.csv;
+- action_diagnostics.csv;
+- source_preservation.json;
+- final_validation.json.
+
+Create output files only when their generating stage
+actually executes; never fabricate missing artifacts.
+
+The report should explicitly distinguish:
+- PREFLIGHT_FAILED;
+- CAMPAIGN_RUNNING;
+- CAMPAIGN_RECOVERABLE;
+- CAMPAIGN_FAILED;
+- TRAINING_COMPLETE_EVALUATION_PENDING;
+- COMPLETE_VALIDATED.
+
+A COMPLETE_VALIDATED status requires full training,
+evaluation, numerical checks, artifact verification
+and provenance validation.
+
+Verify existing artifacts/checkpoints remain unchanged.
+
+====================================================
+STRICT NON-GOALS
+====================================================
+
+Do not:
+- alter the approved offsets;
+- change teacher or tie semantics;
+- retrain 18D E7;
+- launch 54D training;
+- run new optimizer sweeps;
+- introduce differential privacy;
+- implement charging/Z or integrated MD3 changes;
+- modify pricing DQN;
+- use March protected-label evidence;
+- overwrite results/ or historical results_v2/;
+- generate new methodology-review documents.
+
+====================================================
+FINAL RESPONSE CONTRACT
+====================================================
+
+Return ONE concise final report stating:
+
+1. Approved contract and fingerprint.
+2. Full-client preflight result.
+3. Campaign PID/status and run location.
+4. Actual completed rounds/counters.
+5. Recovery/checkpoint status.
+6. Frozen evaluation results, IF completed.
+7. Historical preservation validation.
+8. Precise blocker, IF any.
+
+If detached training remains running, report
+CAMPAIGN_RUNNING truthfully with the persistent
+status/log locations. Do not imply final metrics exist.
+
+No repeated analysis, no follow-up approval request,
+and no launch of a second independent run.

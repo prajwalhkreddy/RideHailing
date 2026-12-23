@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "source_hashes": {
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/e7_normalized_capacity_128_64_v1/final_validation.json": "083716d3eb866b176ab02bcc80b17766a5dd0df7213a38264dcb903eeaa4261f",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/e7_normalized_capacity_128_64_v1/development_outputs.npz": "b3c18c9fe3ff86c3a51d12d54849bf3f670bb90ed558463acdd0283f8e583fb4",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/e7_normalized_capacity_128_64_v1/response_distributions.csv": "a92b203786014a7e866a023408413b5895475513e288800efd088f882512d038",
+    "results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/final_validation.json": "835f8b79e6066694d8221217342e5315ca4a6e2abc86f400dbf54346934f697c",
+    "results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/development_outputs.npz": "816fcc4d44c4a8f43a4075b76690145d1572bce79d17389074094e415b5f00c7",
+    "results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/response_distributions.csv": "d1bcd7b1dae009fd19fbe331a73a2f17078616293621ee1efba70b625a33a839",
+    "results_v2/routing_policy/recording_18_multihop_54d_campaign_v1/final_validation.json": "61fff3f0efebb20042694bac24ce4981986a48d4f94bbae1d542fe4d95a9dd25",
+    "results_v2/routing_policy/recording_18_multihop_54d_campaign_v1/development_outputs.npz": "6c147033d0eeab41a274f9ca6f9630137e495255f76c367343aa1f134661a7ed",
+    "results_v2/routing_policy/recording_18_multihop_54d_campaign_v1/response_distributions.csv": "bc2b46c9eb7c63262c852181edc894ba8874f6e5304264a4169c76fd3164005a"
+  },
+  "scientific_fingerprint_54d": "65857d8bb003dc069ba1566bd6668fdf1c3e854c67b6b559941887f5d34dec10",
+  "source_identity": true,
+  "contexts": 7384,
+  "timestamps_origins_order_match": true,
+  "no_historical_inference": true,
+  "protected_label_access": false,
+  "comparison_teacher_contracts": [
+    "onehop",
+    "twohop",
+    "threehop"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "TECHNICAL_PREFLIGHT_VALIDATED_CAMPAIGN_NOT_AUTHORIZED",
+  "tests_passed": 139,
+  "source_preservation": true,
+  "linked_files": 11,
+  "artifacts": {
+    "pilot_round_history.csv": "b4e36576001633f03959e8067dccbf628af846f7aacabe5a3374c0b18eed0f40",
+    "preservation_validation.json": "9e58d78d9477751bb5c90b5ddd6ec92f31d7a1fa33e8997bc9be0ad328d41ea2",
+    "tests.json": "d5a33d7f8b2a60d51233e198b63956b37ea8e049e236f756e42ab6fffad310fb",
+    "provenance.json": "e16e9782c957aaee65c5e87b773ac2db85706ecc1e47e26902e2231c5e32901a",
+    "source_preservation.json": "c3b8da6eaad594ad5ae6ab1d5e2fd5318cea21455b08287f30f05c4dfc74377a",
+    "pilot_memory.npz": "308684d28e78401833a651d18ea83156d3b446fa7091d8f5b4ba1e342867ebe4",
+    "README.md": "bf0c06542652dec7e9b07f747d5672f13975e41b1b3360d2f7611d5f2b3b29ee",
+    "pilot_client_metrics.csv": "c354ec5162936c12576d4ba59e1ea684a82d18bb56820d72955f47a0e1467996",
+    "raw_utility_examples.csv": "dfb341be67047fdaaea4f72b29fb60ed03a43c6e3a20ccd49c37a4d682e0e1d5",
+    "static_validation.json": "ab67118f2640bb88cf041f4b91976468c8936c5cb5b1cc9bf6df346a599df519",
+    "all_origin_layouts.csv": "cb6dcd75969fc769ff2ed5aa67de8554d4e97a9f50817d42f1431804f7a0bce6",
+    "tests.log": "1d93d1593432b11188293e1c8f88f0779330b1fe351fc6c7ba3076783fe1c359",
+    "pilot_recovery_validation.json": "2d82e1e9e828b70b83ba7e4722968c4bb99fa40d254fcb61795bb384e3c371bc",
+    "technical_contract.json": "f05ab5ab6617b9ce9576f3905319a8d196d5448dde2faf8bd609a5a6636b12f6",
+    "technical_validation.json": "3aa9a5c371185ea5172d150eb1dab81236153ef54254c5ed05003d1630d979d1",
+    "pilot_evaluation_metrics.csv": "8c07f1930c64ab37f56ce32fce751bdb2320908a2f7257941fe0fd7a56fc1f2f",
+    "pilot_response_distributions.csv": "f672b701157f1d2363891e41a7b83f3d8c64238f56c477da8ef11449e885e820",
+    "pilot_checkpoints/round_0002.pkl.gz": "b85fc5ab9c50530d9f86f100dfbee942cb60f41dcca449c1e36f57d054d1fd78",
+    "pilot_checkpoints/current.json": "378e857cc4b641de09b7352248f5c743057ad2568e557c03c391f548c3fc748f",
+    "pilot_checkpoints/round_0001.pkl.gz": "501d496e309747badd5aa6a14c653ccafe83a4db36358ede7b0b2fdb1229c472"
+  },
+  "protected_data_access": false,
+  "old_model_inference": false,
+  "new_full_campaign_started": false,
+  "origins": 142,
+  "dimensions": 54,
+  "parameters": 15881,
+  "pilot_clients": 3,
+  "pilot_logical_rounds": 2,
+  "campaign_rounds": 0,
+  "campaign_authorized": false,
+  "approval_pending": [
+    "54D expanded teacher/path/tie/support/normalization continuation",
+    "Full-client preflight and separate fresh campaign authorization"
+  ]
+}

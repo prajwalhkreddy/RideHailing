@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "verified_source_count": 1978,
+  "new_code_sha256": {
+    "src/routing_study/matched_routing.py": "caea55acbb7fd5ab5159c27f5771a9dd63213295c77e626fd0bd5a34f170b383",
+    "src/routing_study/recording18_threehop.py": "6e196fad7f7556d5ead35fdd7166b60c3a2372db7fa2ce30519d6ce065626685",
+    "scripts/compare_recording18_matched.py": "e30f792fb81837bacc3d8c97e5d43046ef38383c1b8559d277e2b987de4210db",
+    "scripts/validate_recording18_54d.py": "4b4a1579aafcd572412ae1ef698578912d3eb66d27f96252348bfad9eb08460b",
+    "tests/test_recording18_matched_threehop.py": "93cedc04db55fb478a72ab84908b7511a50771b29740b4b620407a0a4e071f30",
+    "scripts/finalize_recording18_matched_preflight.py": "d89c291569230f6ee24aa2e6c136812fc5fcb0c47be74effc6e894dda1e8b10b"
+  },
+  "historical_weights_or_results_modified": false,
+  "protected_data_access": false
+}

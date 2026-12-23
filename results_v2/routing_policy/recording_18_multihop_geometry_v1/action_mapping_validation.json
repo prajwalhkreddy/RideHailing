@@ -1,0 +1,118 @@
+{
+  "status": "PASS_STATIC_ONLY",
+  "physical_actions": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "grid_count": 142,
+  "raster_shape": [
+    16,
+    16
+  ],
+  "directed_edges": 958,
+  "boundary_grids": 67,
+  "all_origins_all_hops_checked": 426,
+  "first_hop_examples": [
+    {
+      "example": "ACTUAL_RASTER_HISTORICAL_CANDIDATE",
+      "origin_grid": 0,
+      "target_grid": 1,
+      "hop_limit": 1,
+      "action_path": "[3]",
+      "grid_path": "[0, 1]",
+      "first_action_index": 3,
+      "first_action": "E",
+      "next_grid": 1,
+      "edge_count": 1,
+      "path_distance_m": 3000.0,
+      "centre_distance_m": 3000.0,
+      "selected_by_candidate_rule": true,
+      "new_scientific_approval": false,
+      "price_evaluation": "NONE_GEOMETRY_ONLY"
+    },
+    {
+      "example": "ACTUAL_RASTER_HISTORICAL_CANDIDATE",
+      "origin_grid": 0,
+      "target_grid": 10,
+      "hop_limit": 2,
+      "action_path": "[4, 5]",
+      "grid_path": "[0, 4, 10]",
+      "first_action_index": 4,
+      "first_action": "SE",
+      "next_grid": 4,
+      "edge_count": 2,
+      "path_distance_m": 7242.640687119286,
+      "centre_distance_m": 6708.203932499369,
+      "selected_by_candidate_rule": true,
+      "new_scientific_approval": false,
+      "price_evaluation": "NONE_GEOMETRY_ONLY"
+    },
+    {
+      "example": "ACTUAL_RASTER_HISTORICAL_CANDIDATE",
+      "origin_grid": 0,
+      "target_grid": 6,
+      "hop_limit": 3,
+      "action_path": "[3, 3, 4]",
+      "grid_path": "[0, 1, 2, 6]",
+      "first_action_index": 3,
+      "first_action": "E",
+      "next_grid": 1,
+      "edge_count": 3,
+      "path_distance_m": 10242.640687119285,
+      "centre_distance_m": 9486.832980505138,
+      "selected_by_candidate_rule": true,
+      "new_scientific_approval": false,
+      "price_evaluation": "NONE_GEOMETRY_ONLY"
+    },
+    {
+      "example": "ACTUAL_GRID0_GRID10_EQUAL_ALTERNATIVE",
+      "origin_grid": 0,
+      "target_grid": 10,
+      "hop_limit": 2,
+      "action_path": "[5, 4]",
+      "grid_path": "[0, 3, 10]",
+      "first_action_index": 5,
+      "first_action": "S",
+      "next_grid": 3,
+      "edge_count": 2,
+      "path_distance_m": 7242.640687119286,
+      "centre_distance_m": 6708.203932499369,
+      "selected_by_candidate_rule": false,
+      "new_scientific_approval": false,
+      "price_evaluation": "NONE_GEOMETRY_ONLY"
+    }
+  ],
+  "support_counts": {
+    "1": {
+      "origins": 142,
+      "empty_evaluable": 0,
+      "supported_targets": 1018,
+      "eligible_targets": 1018,
+      "firsthop_price_exclusions": 0
+    },
+    "2": {
+      "origins": 142,
+      "empty_evaluable": 0,
+      "supported_targets": 2532,
+      "eligible_targets": 2465,
+      "firsthop_price_exclusions": 67
+    },
+    "3": {
+      "origins": 142,
+      "empty_evaluable": 0,
+      "supported_targets": 4442,
+      "eligible_targets": 4289,
+      "firsthop_price_exclusions": 153
+    }
+  },
+  "unsupported_firsthop_policy": "exclude target; never silently reroute",
+  "decisions_require_scientific_approval": true,
+  "models_loaded": 0
+}

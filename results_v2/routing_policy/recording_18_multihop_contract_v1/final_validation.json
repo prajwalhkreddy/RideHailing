@@ -1,0 +1,42 @@
+{
+  "status": "STATIC_CONTRACT_VALIDATION_PASSED",
+  "membership_status": "CONFIRMED",
+  "convention_status": "PROPOSED_NOT_APPROVED",
+  "training_readiness": "NOT_READY",
+  "training_authorized": false,
+  "scientific_contract_fingerprint": "6b50a880cc40ac674bbe16aecb715329163efe4d065dc2c7d5973b7a1c3f456a",
+  "config_fingerprint": "93aa8b49add9cad13b305f92c544de99e8035870a4f1d1254e0198e79c214aa2",
+  "tests_passed": 57,
+  "all_origin_layouts": 426,
+  "original_january_rows_verified": 192000,
+  "exact_saved_onehop_labels_verified": 192000,
+  "preservation_hashes_checked": 109,
+  "historical_checkpoint_hashes_checked": 5,
+  "model_or_checkpoint_objects_loaded": 0,
+  "inference_calls": 0,
+  "optimizer_updates": 0,
+  "training_runs": 0,
+  "protected_label_access": false,
+  "history_rewritten": false,
+  "full_state_resume_validated": false,
+  "missing": [
+    "Complete convention approval",
+    "36D learner/memory/frozen-evaluation adapter and bounded recovery validation",
+    "Training launch authorization"
+  ],
+  "links_checked": 12,
+  "artifacts": {
+    "restricted_utility_examples.csv": "d455f879790f78e0ff878a79b1a1ee571a8340beb6409953ec5e5b54f245f21b",
+    "january_source_validation.json": "1998ec4cfa331bb521c24ef272f5fba2f7a72ffe36b9836ed004708d2acb2cd2",
+    "tests.json": "02b26973b8e17b1df4e9f9df69f959f845aad9a97f5348469891e01217c672cf",
+    "provenance.json": "e44eb8ec0a8dadb032ed2c7fa6907356e2d095eeac37b865ab65b46cdf8a6171",
+    "decision_register.csv": "d3b207258204015eac3315a1bf9dc682184f52e881bd573b843bf9d4ec97fa4b",
+    "scientific_contract.json": "970317db6cd88cbb6d3117dba8b318219ca8d4b6f0bf1e02c514076aa7395d1e",
+    "ordered_offsets.csv": "50750a6bca5abeb3b30495a2de683bf545a91040571b75e3de68d5b772085f2c",
+    "README.md": "ca0c6ca96c7d09aa1789c366a56582c85a1caee4da4f8590b4dceced06d2340a",
+    "all_origin_validation.json": "8e57fb2ad7e23a8e8af2482619be8a5283f93c580a1d3e3bf42d8f3a8077fd52",
+    "tests.log": "cf86dc9a9d9aa92b07a87589cf694486bb1e807b40b7d87190f3d1405c63f98e",
+    "experiment_36d_config.json": "d11397706d6e6321d0b6393f180879836f52ec5b7c504a75375419a18305a5b1",
+    "january_utility_summary.csv": "0c5143e7e52725fcc5888adf3d17874ac7ce7b55722fb4930c09348ced4377db"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "PASS_STATIC_CONFIGURABLE_BUILDERS",
+  "tests": 78,
+  "dimensions": {
+    "1": 18,
+    "2": 36,
+    "3": 54
+  },
+  "actual_grid_count": 142,
+  "fixture_origin_hop_cases": 426,
+  "fixture_note": "Hand-authored unit-test permutations only. No 18/27 research offsets proposed, selected or inferred.",
+  "strict_rejection": [
+    "Missing offsets",
+    "Wrong count including 25/49 substitution",
+    "Duplicates",
+    "Noninteger/out-of-radius offsets",
+    "Missing path rule",
+    "Ambiguous shortest paths in strict mode",
+    "Missing/invalid explicit paths",
+    "Unspecified utility tie priority"
+  ],
+  "preserved_interfaces": [
+    "PriceSnapshot",
+    "FrozenScale",
+    "CandidateGeometry",
+    "historical public_state",
+    "raw u1"
+  ],
+  "separate_physical_action_masks": true,
+  "private_pmin_not_in_state": true,
+  "model_construction": false,
+  "training": false,
+  "inference": false,
+  "simulation": false,
+  "actual_grid0_grid10": {
+    "historical_path": [
+      0,
+      4,
+      10
+    ],
+    "alternative_path": [
+      0,
+      3,
+      10
+    ],
+    "strict_mode": "AMBIGUOUS_SHORTEST_PATH",
+    "chosen_for_new_study": null
+  },
+  "source_hashes_unchanged": true
+}

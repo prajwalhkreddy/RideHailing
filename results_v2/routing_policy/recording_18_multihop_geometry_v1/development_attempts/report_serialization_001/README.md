@@ -1,0 +1,1 @@
+Initial static validation passed its tests but JSON report writing rejected a NumPy integer support count. Counters were corrected to sum native booleans. No scientific source, historical result or calculation was changed.

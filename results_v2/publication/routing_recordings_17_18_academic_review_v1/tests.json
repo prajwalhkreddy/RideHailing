@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "passed": 14,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "source_and_checkpoint_preservation",
+      "status": "PASS",
+      "detail": {
+        "source_hashes": 79,
+        "checkpoints": 5,
+        "loaded_models": 0
+      }
+    },
+    {
+      "check": "all_matched_distribution_numbers",
+      "status": "PASS",
+      "detail": "36 rows, exact source equality, finite metrics, 7,384 contexts each"
+    },
+    {
+      "check": "utility_and_destination_reconciliation",
+      "status": "PASS",
+      "detail": "12 authoritative utility rows; 12 target/first-hop gaps; no rerun"
+    },
+    {
+      "check": "rounds_clients_and_local_update_accounting",
+      "status": "PASS",
+      "detail": "1,500 raw curve rows and three exact campaign budgets"
+    },
+    {
+      "check": "requirement_status_and_scientific_scope",
+      "status": "PASS",
+      "detail": {
+        "COMPLETE_VALIDATED": 19,
+        "PENDING": 7,
+        "PARTIAL": 5,
+        "BLOCKED": 1,
+        "NOT_IN_CURRENT_SCOPE": 1
+      }
+    },
+    {
+      "check": "editable_docx_and_pdf_content_consistency",
+      "status": "PASS",
+      "detail": {
+        "pdf_pages": 18,
+        "word_rendered_pages": 18,
+        "editable_tables": 12,
+        "embedded_figures": 10,
+        "paragraphs_reconciled": 63
+      }
+    },
+    {
+      "check": "report_numbers_from_csv",
+      "status": "PASS",
+      "detail": "All displayed 12-policy/preference utility pairs and fixed-54D MIXED metrics verified"
+    },
+    {
+      "check": "document_table_geometry",
+      "status": "PASS",
+      "detail": "12 fixed-width editable tables, 9360 DXA, no fabricated table images"
+    },
+    {
+      "check": "presentation_content_and_numbers",
+      "status": "PASS",
+      "detail": {
+        "slides": 15,
+        "native_editable_text": true,
+        "mixed_utility_and_KL_display": "PASS"
+      }
+    },
+    {
+      "check": "all_relative_hyperlinks_and_anchors",
+      "status": "PASS",
+      "detail": {
+        "validated_relative_link_occurrences": 313,
+        "by_kind": {
+          "markdown_or_image": 305,
+          "docx": 4,
+          "pdf": 4
+        }
+      }
+    },
+    {
+      "check": "figure_table_inventory_and_hashes",
+      "status": "PASS",
+      "detail": {
+        "figure": 13,
+        "table": 21,
+        "report_table": 12
+      }
+    },
+    {
+      "check": "root_and_review_readme_scope",
+      "status": "PASS",
+      "detail": "Root history retained; current status dated once; missing arms, privacy and optional work correctly scoped"
+    },
+    {
+      "check": "repository_preservation_boundary",
+      "status": "PASS",
+      "detail": {
+        "tracked_changes": [
+          "README.md",
+          "results_v2/publication/.DS_Store",
+          "results_v2/routing_policy/.DS_Store"
+        ],
+        "preexisting_changes": [
+          "results_v2/publication/.DS_Store",
+          "results_v2/routing_policy/.DS_Store"
+        ],
+        "scientific_source_changes": 0
+      }
+    },
+    {
+      "check": "rendered_visual_validation",
+      "status": "PASS",
+      "detail": "18 pages and 15 slides inspected; actual-PPTX padded-canvas overflow test passed"
+    }
+  ],
+  "scope": "Documentation outputs only; no experiment validation campaign"
+}

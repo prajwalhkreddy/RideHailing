@@ -1,0 +1,30 @@
+{
+  "status": "STATIC_FEASIBILITY_VALIDATED_APPROVAL_REQUIRED",
+  "geographic_grids": 142,
+  "directed_edges": 958,
+  "original_contexts": 7384,
+  "unique_decision_times": 52,
+  "source_february_snapshots": 624,
+  "snapshot_gap_minutes": [
+    30.0
+  ],
+  "moving_edge_start_pairs": 49816,
+  "exact_arrival_snapshot_pairs": 0,
+  "immediate_arrival_replanning": "BLOCKED: moving arrivals lack exact source snapshots; no approved positive STAY duration",
+  "proposed_slot_synchronized_timing": "All physical edges finish before next30min boundary; exact snapshots exist for all four prefix times at all52 starts",
+  "cardinal_minutes": 12.0,
+  "diagonal_minutes": 16.970562748477143,
+  "proposed_eligible": 4948,
+  "excluded": 2436,
+  "exclusion_reason": "Potential reachable future grid lacks price support; no policy outputs used",
+  "finite_price_grid_pairs_at_original_times": 7196,
+  "original_grid_time_pairs": 7384,
+  "source_boundary": "February local; March1 UTC before05:00 is February28 local",
+  "teacher_target_path": "Independently definable using initial raw utility and approved graph paths; repeated execution and post-target STAY remain proposed",
+  "simulation": false,
+  "inference": false,
+  "training": false,
+  "new_teacher_labels": false,
+  "protected_label_access": false,
+  "contract_fingerprint": "b53a0a619958aecd1c5a7ddd1e30fc2a271c0a26656b4b49c61ada459b46ce64"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "bounds": [
+    145.0,
+    166.36326585217066
+  ],
+  "fit_start": "2026-01-06 05:00:00+00:00",
+  "fit_end": "2026-01-17 12:30:00+00:00",
+  "normalization_source_sha256": "f2f6ad44479750ae23908870fcb34f37cbd6af6cd137e411527d74303e3d379f",
+  "method": "E7 shared channel maxima; reused unchanged across all18 positions",
+  "original_training_fit_recomputed": true,
+  "refit": false,
+  "clipping": false,
+  "quantization": false,
+  "missing": "Raw NaN pairs; zero model encoding with separate availability/action masks",
+  "training": {
+    "unique_contexts": 1754,
+    "scalar_features": 63144,
+    "present_scalar_features": 37810,
+    "normalized_above_one": 7,
+    "above_one_client_weighted_scalar_features": 2270,
+    "max_normalized": 1.3103448152542114,
+    "missing_scalar_features": 25334
+  },
+  "development": {
+    "contexts": 7384,
+    "scalar_features": 265824,
+    "present_scalar_features": 205408,
+    "missing_scalar_features": 60416,
+    "normalized_above_one": 619,
+    "max_normalized": 2.889655113220215
+  },
+  "development_model_inference": false,
+  "development_teacher_generation": false,
+  "original_onehop_states_and_masks_exact": true
+}

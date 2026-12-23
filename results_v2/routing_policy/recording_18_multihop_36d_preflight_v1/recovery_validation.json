@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "rules": [
+    "HISTORICAL_MAX_U1_SHORTEST_LEXICOGRAPHIC",
+    "FIRST_MAXIMUM_IN_ORDERED_DESTINATION_LIST_V1"
+  ],
+  "complete_state_exact": true,
+  "discarded_uncommitted_round_recomputed_exactly": true,
+  "optimizer_moments_and_iterations_restored": true,
+  "python_numpy_tensorflow_and_sampler_rng_restored": true,
+  "atomic_current_pointer": true,
+  "current_previous_retention": true,
+  "automatic_evaluation_only_recovery": true,
+  "incompatible_18d_and_changed_rule_sources_rejected": "Focused regression tests",
+  "pilot_clients": 3,
+  "full_1000_client_500_round_runtime_not_executed": true
+}

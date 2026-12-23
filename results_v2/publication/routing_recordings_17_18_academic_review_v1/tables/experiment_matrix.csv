@@ -1,0 +1,10 @@
+experiment,hops,input_dimension,architecture,preprocessing,rounds,local_updates,presentations,status,evidence
+E1,1,18,64-32-9,Normalized,500,500000,32000000,COMPLETE_VALIDATED,results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/final_validation.json
+E4,1,18,64-32-9,Normalized + ten-bin midpoints,500,500000,32000000,COMPLETE_VALIDATED,results_v2/routing_policy/recording_17_eq19_routing_v1/e4_normalized_quantized_10bin_v1/final_validation.json
+E7,1,18,128-64-9,Normalized,500,500000,32000000,COMPLETE_VALIDATED,results_v2/routing_policy/recording_17_eq19_routing_v1/e7_normalized_capacity_128_64_v1/final_validation.json
+36D,2,36,128-64-9,Normalized,500,500000,32000000,COMPLETE_VALIDATED,results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/final_validation.json
+54D,3,54,128-64-9,Normalized,500,500000,32000000,COMPLETE_VALIDATED,results_v2/routing_policy/recording_18_multihop_54d_campaign_v1/final_validation.json
+E2,2,36,64-32-9,Normalized,0,0,0,PENDING,No matching validated campaign found in bounded Recording17/18 evidence inventory
+E3,3,54,64-32-9,Normalized,0,0,0,PENDING,No matching validated campaign found in bounded Recording17/18 evidence inventory
+E5,2,36,64-32-9,Normalized + quantized,0,0,0,PENDING,No matching validated campaign found in bounded Recording17/18 evidence inventory
+E6,3,54,64-32-9,Normalized + quantized,0,0,0,PENDING,No matching validated campaign found in bounded Recording17/18 evidence inventory

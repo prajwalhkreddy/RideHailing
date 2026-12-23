@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "clients": 1000,
+  "preference_counts": [
+    500,
+    250,
+    250
+  ],
+  "records": 192000,
+  "chronological_slots": 192,
+  "unique_public_contexts": 1754,
+  "origins": 142,
+  "first18_and_nine_masks_exact": true,
+  "raw_teacher_changes_vs_onehop": 46295,
+  "prior_three_client_memory_exact": true,
+  "historical_labels_overwritten": false,
+  "normalized_above_one_client_weighted": 2981,
+  "normalization_clipped": false,
+  "memory_digest": "a1cff032ec9a3b51efd1985be0f48a62c9096451d8c610780e483581d6f19881",
+  "protected_data_access": false
+}

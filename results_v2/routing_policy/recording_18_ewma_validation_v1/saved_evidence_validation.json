@@ -1,0 +1,40 @@
+{
+  "selection": "Earliest committed slot only: Episode1 Slot1; no later slot inspected",
+  "run": "results_v2/pricing_dqn/corrected_md3_two_episode_review/unattended_run_001",
+  "source_slot_start_utc": "2026-03-01 05:00:00+00:00",
+  "update_at_utc": "2026-03-01 05:30:00+00:00",
+  "source_rows": 4493,
+  "eligible": 4434,
+  "excluded": 59,
+  "outcomes": {
+    "PASSENGER_REJECTED": 3272,
+    "ACCEPTED_AND_ASSIGNED": 919,
+    "ACCEPTED_BUT_UNMATCHED": 243
+  },
+  "grids": 142,
+  "grids_with_dispatch": 57,
+  "zero_dispatch_grids": 85,
+  "successful_dispatch_revenue_usd": 21306.7,
+  "saved_alpha": [
+    0.3
+  ],
+  "saved_beta": [
+    0.3
+  ],
+  "max_abs_mu_error": 7.105427357601002e-15,
+  "max_abs_sigma_error": 1.7763568394002505e-15,
+  "comparison_tolerance": {
+    "rtol": 1e-12,
+    "atol": 1e-12
+  },
+  "all_saved_updates_match": true,
+  "scientific_checkpoint_receipt": "02323e3740ff4b1deb263bdb9bdf85311176efcad3952c356a20b2f0f57f703a",
+  "full_checkpoint_available": false,
+  "limits": [
+    "The early full checkpoint was subject to rolling retention; verified saved commit receipts, not reloaded learner state.",
+    "source_pickup is request-event time; separate exact per-passenger dispatch timestamps/vehicle IDs are not present in this export.",
+    "Final committed outcomes and prior/updated states suffice for this slot-level calculation; no missing events fabricated.",
+    "Original TLC observed_fare is not used as successful-dispatch revenue.",
+    "This checks one saved slot, not all32 slots or fleet/charging correctness."
+  ]
+}

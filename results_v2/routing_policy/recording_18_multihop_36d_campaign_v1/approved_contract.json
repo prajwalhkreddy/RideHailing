@@ -1,0 +1,280 @@
+{
+  "version": "RECORDING18_APPROVED_36D_HISTORICAL_TEACHER_CAMPAIGN_V1",
+  "approval": "USER_APPROVED_HISTORICAL_TIE_2026_12_22",
+  "status": "APPROVED",
+  "authority_sha256": "9e56f54fc75023a9733f93601c985a4c1005c3bca39ba271895ab9a2d64a597f",
+  "membership_fingerprint": "6b50a880cc40ac674bbe16aecb715329163efe4d065dc2c7d5973b7a1c3f456a",
+  "geometry_identity": "59c91e290b8d000ae80e49093e762466a21fcced01eb21835db5813899b9edbe",
+  "ordered_offsets": [
+    [
+      0,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      -2,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      -2
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      -2,
+      -2
+    ],
+    [
+      -2,
+      1
+    ]
+  ],
+  "ordered_reference_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R12",
+    "R14",
+    "R18",
+    "R25",
+    "R23",
+    "R21",
+    "R17",
+    "R10",
+    "R13"
+  ],
+  "selected_positions": 18,
+  "architecture": [
+    36,
+    128,
+    64,
+    9
+  ],
+  "parameter_count": 13577,
+  "private_network_features": [],
+  "action_order": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "teacher_rule": "HISTORICAL_MAX_U1_SHORTEST_LEXICOGRAPHIC",
+  "path_rule": "HISTORICAL_FEWEST_EDGES_LEXICOGRAPHIC",
+  "candidate_destinations": "Exactly the selected ordered18 observations",
+  "raw_u1": {
+    "formula": "U1 = 0.5 * erfc((Pmin - raw_mean) / (sqrt(2) * max(raw_population_SD, 1e-6)))",
+    "raw_units": "USD",
+    "sigma_floor": 1e-06,
+    "no_input_normalization_or_quantization_in_utility": true
+  },
+  "target_tie": "Maximum float64 raw U1; fewest edges; lexicographic full north-first action path",
+  "execution": "STAY or first physical graph edge, never distant-target jumps",
+  "support": "Reachable represented target with causal price AND causal-price-supported physical first hop; no rerouting/fallback",
+  "normalization": {
+    "status": "APPROVED_REUSE_E7_CHANNEL_SCALES_NO_REFIT",
+    "bounds": [
+      145.0,
+      166.36326585217066
+    ],
+    "fit_start": "2026-01-06 05:00:00+00:00",
+    "fit_end": "2026-01-17 12:30:00+00:00",
+    "source": "results_v2/routing_policy/recording_17_eq19_routing_v1/normalization_bounds.json",
+    "sha256": "f2f6ad44479750ae23908870fcb34f37cbd6af6cd137e411527d74303e3d379f",
+    "clipping": false,
+    "quantization": false,
+    "out_of_range": "Retain finite values; report exceedances"
+  },
+  "missing_data": {
+    "status": "APPROVED_REUSE_EXISTING_MASKS",
+    "raw": "NaN pairs for unavailable observations; separate outside/unused/unreachable/missing-price reasons",
+    "model": "Fixed zero-encoded feature slots with mandatory separate observation/action masks; no fictitious grids or price observations",
+    "empty": "Fail closed; no fabricated STAY or utility"
+  },
+  "clients": 1000,
+  "preference_counts": [
+    500,
+    250,
+    250
+  ],
+  "preferences": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "Pbase": 22.354198442390455,
+  "rounds": 500,
+  "seed": 42,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "local_steps_per_client_round": 1,
+  "optimizer_parameters": {
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "epsilon": 1e-07,
+    "amsgrad": false
+  },
+  "persistent_local_adam": true,
+  "aggregation": "Float64 accumulation of equal-client parameters; float32 global broadcast",
+  "privacy": "NONPRIVATE",
+  "charging_Z": false,
+  "input_population": {
+    "client_slot_records": 192000,
+    "slots": 192,
+    "period": "January6-17 2026 America/New_York",
+    "memory_order": "Original chronological client identities and192-slot memories; E7 seed42 permutations",
+    "public_state": "Mean/SD interleaved, exactly36D; no private preference"
+  },
+  "memory_digest": "4448583d3fddcd15265f0e750345cd09f2b74035c6a3564df53591a53240079c",
+  "execution_source_hashes": {
+    "src/routing_study/recording18_campaign.py": "e6f7fa24922c0d5918b0cdae33bd261d893e086fa419f612f54611d1d910aa23",
+    "scripts/recording18_36d_campaign.py": "ac0c055fc4b075ebc7e1f08e6f27ce2b001897b480d33a5150420036aeb8ee3e",
+    "tests/test_recording18_campaign.py": "3377d589f14508b87ef3b07280064a27e622acf6d946dc9bdda61193692c3f32",
+    "src/routing_study/core.py": "9752b0121ab5456244c2d5faa5d4801c0eb332796f54e1925a1621ede686931e",
+    "src/routing_study/action_support.py": "5a996cb60a849dd51b509f82fb8c69b4e5f82a9ff61980e368a6493be43f5a19",
+    "src/routing_study/recording17.py": "3f981407aadcb9abe8b062fa3a6de3b121088da62fd9100779a392fdac83ef09",
+    "src/routing_study/recording17_quantization.py": "c49599953c0f253e64770ceb6eca8926aa81d855ad30ead1306a97a92a56dd34",
+    "src/routing_study/checkpoint.py": "5bb4d5b5f9a433eca16b3a984c99b4216edc0c045e2ed80469fa5a080892264f",
+    "src/routing_study/learning.py": "696f507ad92ab8d6741e7b63c983ad7b04ed6a006e00e03eca7ca344cb934cde",
+    "src/routing/operational_interface.py": "800b2826cf4b5e38ddca98106c9cd14050bf142589abf387671379a983be6e81",
+    "src/routing_study/ewma_validation.py": "e4dcd0b4cf3ad87863b80aa8757b16834bd77d8f31f8816212eb55e0d02aab55",
+    "src/simulation/corrected_md3_campaign.py": "c3a86bfb40dfa396a0bdb8ead706aa5a0f0aa6c45a479e0b104301fe9589cec3",
+    "src/simulation/master_od_contract.py": "ca2fbb2af2f85602dd290f9ba70cf85f7f3b9ceaca58bb6d2a8028ec4481dba1",
+    "src/routing_study/multihop_candidate.py": "1cdcdb00e3a9d19d15feca327aff02b57ff32233bdbd8e68a9bf705b8e001852",
+    "scripts/validate_recording18_multihop.py": "d1f119bbcf528f861a105d0b0504ca60f7549b1a16c3f089cd20d9f0591e0e0c",
+    "src/routing_study/multihop_dimensions.py": "f87c1796949bcb19a63e5e77f204cb3141ea2fc8cb89cd8b34164d3bc25a81d4",
+    "scripts/validate_recording18_dimensions.py": "6f922e0103f20aeb78f8b8b2c18d7e5f3d752ee3d24e273f69cb17570420798c",
+    "src/routing_study/offset_proposal.py": "a3e9447b62c9c70914dbb8b539abd359d051c77318fd0b3c5a0fd2389717ebe5",
+    "scripts/propose_recording18_offsets.py": "6bb92d537793830d05041bb377dd84e136b305a9f66884d79d015586d4f73e66",
+    "scripts/publish_recording18_offset_proposal.py": "2357061fe4560275830e1f3008d277e0744d648ec6e4864abe243eb96f3bf7df",
+    "scripts/recording17_e7.py": "f01594dcc44c6612ed605b5bf5f4b3f3e8223799158d7443af69d5e845e1a4a1",
+    "src/routing_study/multihop_contract.py": "97f3d81ae3b53613f88272fb1a3dec1f80be167e127c1264b105cd58c24431bc",
+    "scripts/validate_recording18_contract.py": "5384b20f6dd9ec25ff28dbb22c2e82dfdcfc388805bba92a389ab846646dc39f",
+    "src/routing_study/recording18_multihop.py": "706a46ce5a298f063e7a3862fa1c33baab8722f9f17271f35e48ad3ca06b23b1",
+    "src/routing_study/recording18_multihop_evaluation.py": "3cf70ba11967cb28c388757c2eb1edc2b6efe0f01d8ef882b4bacb0071349b1d",
+    "scripts/validate_recording18_36d.py": "3554fe2292adbe3689b4541fa8c8e7ff9c9242eb0a76bc492dd87e37f2de65df",
+    "results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/inputs/training_memory_36d.npz": "336cad9de83352467648edbce6c367062d4131b97808d993d6a9a2cd76a71eb4",
+    "results_v2/routing_policy/recording_18_multihop_contract_v1/scientific_contract.json": "970317db6cd88cbb6d3117dba8b318219ca8d4b6f0bf1e02c514076aa7395d1e",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/inputs/training_memory.npz": "01b882e30dfc38ac32153c83246996683d202f533f74058d3b612e29168a3d55",
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/fixed_inputs_source_verified.npz": "036e9891816dc2777985cd2f9ee5de21094315d8dbae23c4e6f64ac43b78146a",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/normalization_bounds.json": "f2f6ad44479750ae23908870fcb34f37cbd6af6cd137e411527d74303e3d379f",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/inputs/development_contexts.npz": "30cfa89c581681f631fa1472848d4dcc7079ff734ace0bed71f75e6fbbb63891"
+  },
+  "execution_environment": {
+    "python": "3.12.13",
+    "machine": "arm64",
+    "system": "Darwin",
+    "packages": {
+      "tensorflow": "2.16.2",
+      "keras": "3.15.1",
+      "numpy": "1.26.4",
+      "pandas": "3.0.5"
+    },
+    "thread_limits": {
+      "TF_NUM_INTEROP_THREADS": "1",
+      "TF_NUM_INTRAOP_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "reference_E7_identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+  "expected_updates": 500000,
+  "expected_presentations": 32000000,
+  "evaluation": {
+    "contexts": 7384,
+    "period": "February16-28 2026 America/New_York",
+    "source": "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/inputs/development_contexts.npz",
+    "source_sha256": "30cfa89c581681f631fa1472848d4dcc7079ff734ace0bed71f75e6fbbb63891",
+    "primary": "Equal public-context KL(q||p), nats; per H05/H10/H15/MIXED",
+    "response": "Independent raw private U1 using approved expanded candidates and historical ties",
+    "physical_utility": "Immediate first-hop U1 separate from represented-target opportunity U1",
+    "context_ids_sha256": "1337b4c8e32df5b525e4472f94a93126c735925728bd222a80004b2be1d97db6"
+  },
+  "resource_guards": {
+    "minimum_free_bytes": 5368709120,
+    "maximum_rss_bytes": 6442450944,
+    "maximum_output_bytes": 4294967296,
+    "maximum_worker_seconds": 86400
+  },
+  "pilot": {
+    "initialization_seed": 43,
+    "sampling_seed": 42,
+    "round_limit": 1,
+    "clients": 1000,
+    "role": "FULL_CLIENT_PILOT; separate checkpoints, never inherited by campaign"
+  },
+  "recovery": {
+    "policy": "Only validated checkpoint recovery after signal interruptions; scientific/resource failures stop",
+    "maximum_automatic_interrupt_recoveries": 3,
+    "checkpoint_retention": "Current and previous generation; pointer is commit boundary",
+    "work_after_commit": "Discard and reproduce uncommitted local work; no counter duplication"
+  },
+  "limitations": [
+    "Expanded observations AND teacher destinations; not isolated neural-information treatment",
+    "North-first versus master left-first discrepancy;5720 historical affected labels preserved",
+    "Historical Jan-Mar raster lineage; no protected March labels read",
+    "Assumed completed-trip price availability; no observed satisfaction or closed-loop claim"
+  ],
+  "fingerprint": "236d1d09ac01a3eede38ea7a17fb596969c2c796201a7af71a75f3207bd320e0"
+}

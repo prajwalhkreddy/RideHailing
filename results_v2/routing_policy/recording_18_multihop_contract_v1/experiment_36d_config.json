@@ -1,0 +1,150 @@
+{
+  "version": "RECORDING18_36D_E7_PROTOCOL_PREPARATION_V1",
+  "status": "PREPARED_NOT_LAUNCHABLE",
+  "training_authorized": false,
+  "launch_command": null,
+  "scientific_contract_fingerprint": "6b50a880cc40ac674bbe16aecb715329163efe4d065dc2c7d5973b7a1c3f456a",
+  "E7_protocol_source": "results_v2/routing_policy/recording_17_eq19_routing_v1/e7_normalized_capacity_128_64_v1/frozen_experiment_contract.json",
+  "E7_protocol_sha256": "5b23a20f2c2a05164ec49b206664f06f8518e3f23cf2b5af45d10909686983aa",
+  "E7_identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+  "matched_E7_protocol": {
+    "ce_contract": "MASKED_LOGIT_SPACE_CE_V1",
+    "seed": 42,
+    "clients": 1000,
+    "hidden": [
+      128,
+      64
+    ],
+    "actions": [
+      "STAY",
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+    ],
+    "privacy": "NONPRIVATE",
+    "utilities": [
+      "U1"
+    ],
+    "charging_Z": false,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "local_optimizer_state": "Persistent per-client moments/iterations across global broadcasts",
+    "batch_size": 64,
+    "local_steps_per_round": 1,
+    "round_limit": 500,
+    "source_slots": 192,
+    "aggregation": "Float64 accumulation of equal-client parameters; float32 global broadcast",
+    "loss": "Mean pre-update local masked logit CE; one conditional softmax",
+    "input": "NORMALIZED_ONLY",
+    "minimum_free_bytes": 5368709120,
+    "maximum_rss_bytes": 6442450944,
+    "maximum_output_bytes": 4294967296,
+    "maximum_worker_seconds": 86400,
+    "checkpoint": "Atomic round payload + full learner/RNG checkpoint + current pointer; current and previous retained",
+    "Pbase": 22.354198442390455
+  },
+  "hops": 2,
+  "dimension": 36,
+  "hidden": [
+    128,
+    64
+  ],
+  "logits": 9,
+  "parameter_count": 13577,
+  "changed_scientific_scope": "Expanded observations AND proposed expanded teacher destinations; not a capacity-only treatment",
+  "initialization": "Fresh dimension-specific deterministic seed42 initialization; do not reuse E7 weights",
+  "action_order": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "teacher_tie": "FIRST_MAXIMUM_IN_ORDERED_DESTINATION_LIST_V1",
+  "normalization": {
+    "status": "PROPOSED_MATCH_E7; no refit",
+    "bounds": [
+      145.0,
+      166.36326585217066
+    ],
+    "fit_start": "2026-01-06 05:00:00+00:00",
+    "fit_end": "2026-01-17 12:30:00+00:00",
+    "source": "results_v2/routing_policy/recording_17_eq19_routing_v1/normalization_bounds.json",
+    "sha256": "f2f6ad44479750ae23908870fcb34f37cbd6af6cd137e411527d74303e3d379f",
+    "clipping": false,
+    "quantization": false,
+    "out_of_range": "Retain finite values; report exceedances"
+  },
+  "population": {
+    "original_examples": 192000,
+    "clients": 1000,
+    "preference_counts": [
+      500,
+      250,
+      250
+    ],
+    "preference_multipliers": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "source_sha256": "01b882e30dfc38ac32153c83246996683d202f533f74058d3b612e29168a3d55",
+    "local_memory": "Original chronological 192 slots per client; 36D states and proposed labels not materialized",
+    "sampling": "Same per-client seed42 permutations of192; 3 consecutive batches64 per epoch; all1000 participate each round",
+    "expected_optimizer_updates": 500000,
+    "expected_presentations": 32000000
+  },
+  "evaluation": {
+    "source_contexts": "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/inputs/development_contexts.npz",
+    "source_sha256": "30cfa89c581681f631fa1472848d4dcc7079ff734ace0bed71f75e6fbbb63891",
+    "contexts": 7384,
+    "period": "February16-28 development",
+    "raw_contexts": "Same contexts and preferences; 36D inputs and candidate-based utility responses pending approved adapter",
+    "context_data_read_in_this_task": false,
+    "protected_march_access": false
+  },
+  "checkpoint_binding": {
+    "version": "RECORDING18_CONFIRMED_MEMBERSHIP_PENDING_CONVENTIONS_V1",
+    "scientific_contract_fingerprint": "6b50a880cc40ac674bbe16aecb715329163efe4d065dc2c7d5973b7a1c3f456a",
+    "input_dimension": 36,
+    "ordered_offsets_fingerprint": "d2ae86c272b1eb8443aa1c5aaa1a92e54ea3a6d589d25f1c70edb60a63830099",
+    "actions": [
+      "STAY",
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+    ],
+    "hidden": [
+      128,
+      64
+    ],
+    "normalization_sha256": "f2f6ad44479750ae23908870fcb34f37cbd6af6cd137e411527d74303e3d379f",
+    "price_sha256": "036e9891816dc2777985cd2f9ee5de21094315d8dbae23c4e6f64ac43b78146a",
+    "memory_sha256": "01b882e30dfc38ac32153c83246996683d202f533f74058d3b612e29168a3d55",
+    "path_rule": "HISTORICAL_FEWEST_EDGES_LEXICOGRAPHIC",
+    "utility_tie": "FIRST_MAXIMUM_IN_ORDERED_DESTINATION_LIST_V1",
+    "convention_status": "PROPOSED_NOT_APPROVED"
+  },
+  "checkpoint_restoration_validated": false,
+  "blockers": [
+    "Explicit complete observation/teacher/path/tie/support/mask/normalization approval",
+    "Versioned 36D learner, memory and frozen-evaluation adapter: existing E7 code hard-codes18D",
+    "Future no-campaign technical pilot and deterministic full-state recovery validation",
+    "Separate explicit training launch authorization"
+  ],
+  "fingerprint": "93aa8b49add9cad13b305f92c544de99e8035870a4f1d1254e0198e79c214aa2"
+}

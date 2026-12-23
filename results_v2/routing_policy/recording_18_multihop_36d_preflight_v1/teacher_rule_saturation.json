@@ -1,0 +1,21 @@
+{
+  "status": "VERIFIED_FROM_SAVED_STATIC_DISAGREEMENTS",
+  "source": "restricted_teacher_disagreements.csv",
+  "rows": [
+    {
+      "hops": 2,
+      "context_preference_pairs": 7,
+      "target_disagreement_records": 129,
+      "action_disagreement_records": 129,
+      "all_computed_target_u1_exactly_one": true
+    },
+    {
+      "hops": 3,
+      "context_preference_pairs": 17,
+      "target_disagreement_records": 282,
+      "action_disagreement_records": 257,
+      "all_computed_target_u1_exactly_one": true
+    }
+  ],
+  "qualification": "Equality refers to the existing float64 erfc U1 outputs. No claim of equal exact real-valued tail probabilities; no higher precision, rounding, tolerance or utility rule change."
+}

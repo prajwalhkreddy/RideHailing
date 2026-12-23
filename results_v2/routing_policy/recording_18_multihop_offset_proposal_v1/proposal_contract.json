@@ -1,0 +1,378 @@
+{
+  "version": "RECORDING18_JANUARY_MAXIMUM_SUPPORT_OFFSET_PROPOSAL_V1",
+  "approval_status": "NOT_APPROVED",
+  "training_authorized": false,
+  "dimension_authority": "Selected 9/18/27 dimensions; fixed rays proposed in current user instruction",
+  "selection_plan_sha256": "4627e1f866ffdf8276d037cb69f3a37a6fee9331e5853ec8717d41223d5f94a4",
+  "selected_extra_ids": [
+    "R13",
+    "R36"
+  ],
+  "ordered_reference_ids": {
+    "1": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09"
+    ],
+    "2": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R12",
+      "R14",
+      "R18",
+      "R25",
+      "R23",
+      "R21",
+      "R17",
+      "R10",
+      "R13"
+    ],
+    "3": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R12",
+      "R14",
+      "R18",
+      "R25",
+      "R23",
+      "R21",
+      "R17",
+      "R10",
+      "R13",
+      "R29",
+      "R32",
+      "R38",
+      "R49",
+      "R46",
+      "R43",
+      "R37",
+      "R26",
+      "R36"
+    ]
+  },
+  "ordered_offsets": {
+    "1": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ]
+    ],
+    "2": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "3": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        -3,
+        -3
+      ],
+      [
+        -1,
+        3
+      ]
+    ]
+  },
+  "feature_order": "For each ordered position: raw mean USD, raw population SD (ddof=0) USD; model uses the same interleaving after normalization",
+  "private_features": [],
+  "network": {
+    "1": {
+      "input": 18,
+      "hidden": [
+        128,
+        64
+      ],
+      "output_logits": 9,
+      "masked_softmax_count": 1
+    },
+    "2": {
+      "input": 36,
+      "hidden": [
+        128,
+        64
+      ],
+      "output_logits": 9,
+      "masked_softmax_count": 1
+    },
+    "3": {
+      "input": 54,
+      "hidden": [
+        128,
+        64
+      ],
+      "output_logits": 9,
+      "masked_softmax_count": 1
+    }
+  },
+  "output_actions": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "geometry_identity": "59c91e290b8d000ae80e49093e762466a21fcced01eb21835db5813899b9edbe",
+  "candidate_path_and_tie_rule": {
+    "status": "PROPOSED_NOT_APPROVED",
+    "objective": "fewest actual directed graph edges within hop budget",
+    "equal_paths": "lexicographically smallest complete north-first action sequence",
+    "target_utility_tie": "maximum raw U1, then fewest path edges, then lexicographic action sequence; exact unrounded comparison",
+    "execute": "Only the first action of that path; STAY for the origin",
+    "intermediate_cells": "Must exist and follow valid graph edges; need not be selected input positions",
+    "support": "Target and executed first-hop grid must both have causal price support; no price-driven rerouting",
+    "selection_score": "Target support only; first-hop-support counts separately reported; no utility/teacher computations"
+  },
+  "masking": {
+    "geographic": "Valid immediate graph actions",
+    "price": "Finite nonnegative mean/SD at immediate action grid",
+    "utility_evaluable": "Geographic AND causal price support, inherited approved support semantics",
+    "observation": "Selected cell exists, graph-reachable within hop limit and price-supported",
+    "raw_missing": "Both NaN; retain explicit masks and reason; no replacement cell",
+    "model_missing": "Zero encoding with separate mandatory masks; zero is not an observed price",
+    "dimensions": "Keep each explicit feature slot even at a boundary; no padding with fabricated grid identities"
+  },
+  "normalization": {
+    "status": "Reuse E1 January-fitted channel scales proposed; no refit performed",
+    "source": "results_v2/routing_policy/recording_17_eq19_routing_v1/normalization_bounds.json",
+    "sha256": "f2f6ad44479750ae23908870fcb34f37cbd6af6cd137e411527d74303e3d379f",
+    "bounds": [
+      145.0,
+      166.36326585217066
+    ],
+    "out_of_range": "Retain and report, no clipping; higher-hop full-population scale adequacy not evaluated here"
+  },
+  "limitations": [
+    "Directionally asymmetric: one extra off-ray point in each outer ring",
+    "January saved vehicle-occupancy population is not observed taxi request-count weighting",
+    "Historical raster has Jan-Mar lineage; not newly fitted prospective January-only geometry",
+    "Causal completed-trip fare availability is a research assumption",
+    "North-first indexing preserved; master left-first discrepancy and 5720 historical tie-sensitive labels unchanged",
+    "Coverage does not establish utility, learnability or development generalization"
+  ],
+  "fingerprint": "53ff979d5579f078d187725131022ca37b405560ba265f8469977d33f696ec1e"
+}

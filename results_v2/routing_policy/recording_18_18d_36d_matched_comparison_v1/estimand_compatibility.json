@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "contexts": 7384,
+  "identical_timestamps_origins_order": true,
+  "action_order": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "identical_native_masks": true,
+  "mask_difference_contexts": [],
+  "secondary_conditioning": [],
+  "preferences": {
+    "H05": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "H10": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "H15": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "MIXED": [
+      0.5,
+      0.25,
+      0.25
+    ]
+  },
+  "same_raw_immediate_utility": true,
+  "same_sampling_all500_rounds": true,
+  "source_scientific_fingerprints": {
+    "E7": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+    "twohop": "236d1d09ac01a3eede38ea7a17fb596969c2c796201a7af71a75f3207bd320e0"
+  },
+  "teacher_response_distributions_differ": true,
+  "estimand": "Equal public contexts within each teacher/policy pairing",
+  "heldout": "Single frozen round500 February evaluation; no intermediate heldout trajectory available",
+  "model_inference": false,
+  "protected_label_access": false
+}

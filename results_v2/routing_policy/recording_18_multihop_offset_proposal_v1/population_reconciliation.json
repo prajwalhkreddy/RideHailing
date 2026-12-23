@@ -1,0 +1,29 @@
+{
+  "source_client_slot_records": 192000,
+  "clients": 1000,
+  "slots": 192,
+  "unique_time_origin_contexts": 1754,
+  "distinct_training_origin_grids": 142,
+  "multiplicity_sum": 192000,
+  "min_multiplicity": 1,
+  "max_multiplicity": 711,
+  "start_utc": "2026-01-06T05:00:00+00:00",
+  "end_utc": "2026-01-17T12:30:00+00:00",
+  "start_new_york": "2026-01-06T00:00:00-05:00",
+  "end_new_york": "2026-01-17T07:30:00-05:00",
+  "price_window_minutes": 180,
+  "price_units": "USD; raw mean and population SD ddof0",
+  "cutoffs_no_later_than_decisions": true,
+  "decoded_memory_members": [
+    "origins",
+    "times"
+  ],
+  "decoded_price_rows": [
+    0,
+    191
+  ],
+  "ignored_bundle_rows": 624,
+  "teacher_or_private_members_decoded": false,
+  "february_prices_or_labels_used": false,
+  "original_identities_preserved": true
+}

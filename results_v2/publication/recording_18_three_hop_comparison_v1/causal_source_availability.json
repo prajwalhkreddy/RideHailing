@@ -1,0 +1,14 @@
+{
+  "bundle_rows": 816,
+  "grids": 142,
+  "first_utc": "2026-01-06T05:00:00+00:00",
+  "last_utc": "2026-03-01T04:30:00+00:00",
+  "first_local": "2026-01-06T00:00:00-05:00",
+  "last_local": "2026-02-28T23:30:00-05:00",
+  "cutoff_never_after_snapshot": true,
+  "window_minutes": 180,
+  "statistic": "POPULATION_SD_DDOF0",
+  "availability_offsets_minutes": "0/30/60/90 are timestamp-coverage diagnostics ONLY; no edge duration approved",
+  "future_prices_not_available_to_current_decision": true,
+  "source_latency": "Assumed completed-trip availability; not verified operational publication latency"
+}

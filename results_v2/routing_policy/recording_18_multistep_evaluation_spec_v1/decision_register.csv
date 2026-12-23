@@ -1,0 +1,8 @@
+id,status,definition,approval_decision
+M1,DEFINED_BY_REQUEST,Terminal raw U1 and arithmetic step-average raw U1 at each of three prefixes; separate outcomes,None for the outcome definitions; primary directional criterion is M7
+M2,PROPOSED,Use existing15km/h physical travel and30min action intervals with residual hold; STAY occupies30min,Approve this complete timing transfer to standalone evaluation; otherwise exact immediate-arrival snapshots/STAY timing remain blocked
+M3,PROPOSED,A: greedy replanning at each action boundary. B: initial causal teacher target/path commitment followed by STAY,Approve both deterministic execution conventions as distinct estimands
+M4,DEFINED_BY_REQUEST_SCOPE,No monetary cost parameter or net-cost outcome; report distance and physical/hold time only,None; do not equate unestimated cost with zero
+M5,DEFINED_BY_REQUEST_SCOPE,Raw terminal and equal-step-average outcomes; no discount parameter,None; no gamma value is introduced
+M6,PROPOSED,Path-independent common complete-future-support cohort:4948 retained/2436 excluded; fixed for all arms and prefixes,Approve this conservative retrospective cohort and report every excluded identity
+M7,PROPOSED,Directional H3 improvement requires positive mixed terminal AND average contrasts versus18D and no homogeneous-group decrement; daily descriptive variation,"Approve the joint directional criterion without significance, practical-effect or seed-robustness claims"

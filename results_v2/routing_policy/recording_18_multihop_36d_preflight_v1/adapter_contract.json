@@ -1,0 +1,121 @@
+{
+  "version": "RECORDING18_36D_EQ19_IMPLEMENTATION_PREFLIGHT_V1",
+  "status": "IMPLEMENTED_CONVENTION_APPROVAL_PENDING",
+  "membership": "6b50a880cc40ac674bbe16aecb715329163efe4d065dc2c7d5973b7a1c3f456a",
+  "geometry": "59c91e290b8d000ae80e49093e762466a21fcced01eb21835db5813899b9edbe",
+  "architecture": [
+    36,
+    128,
+    64,
+    9
+  ],
+  "parameters": 13577,
+  "actions": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "teacher_rule_options": [
+    "HISTORICAL_MAX_U1_SHORTEST_LEXICOGRAPHIC",
+    "FIRST_MAXIMUM_IN_ORDERED_DESTINATION_LIST_V1"
+  ],
+  "selected_campaign_teacher": null,
+  "observation_set": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R12",
+    "R14",
+    "R18",
+    "R25",
+    "R23",
+    "R21",
+    "R17",
+    "R10",
+    "R13"
+  ],
+  "teacher_candidates": "Same ordered18; approval still required",
+  "execution": "Nine immediate actions; distant target is not physical arrival",
+  "path_rule": {
+    "mode": "HISTORICAL_FEWEST_EDGES_LEXICOGRAPHIC",
+    "status": "PROPOSED_NOT_APPROVED",
+    "definition": "Fewest actual directed graph edges; lexicographic complete north-first action sequence on equal lengths",
+    "execute": "First edge only; STAY at origin",
+    "intermediates": "Existing graph cells; may be outside represented observations",
+    "price_based_rerouting": false
+  },
+  "normalization": {
+    "status": "PROPOSED_MATCH_E7; no refit",
+    "bounds": [
+      145.0,
+      166.36326585217066
+    ],
+    "fit_start": "2026-01-06 05:00:00+00:00",
+    "fit_end": "2026-01-17 12:30:00+00:00",
+    "source": "results_v2/routing_policy/recording_17_eq19_routing_v1/normalization_bounds.json",
+    "sha256": "f2f6ad44479750ae23908870fcb34f37cbd6af6cd137e411527d74303e3d379f",
+    "clipping": false,
+    "quantization": false,
+    "out_of_range": "Retain finite values; report exceedances"
+  },
+  "matched_e7_protocol": {
+    "ce_contract": "MASKED_LOGIT_SPACE_CE_V1",
+    "seed": 42,
+    "clients": 1000,
+    "hidden": [
+      128,
+      64
+    ],
+    "actions": [
+      "STAY",
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+    ],
+    "privacy": "NONPRIVATE",
+    "utilities": [
+      "U1"
+    ],
+    "charging_Z": false,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "local_optimizer_state": "Persistent per-client moments/iterations across global broadcasts",
+    "batch_size": 64,
+    "local_steps_per_round": 1,
+    "round_limit": 500,
+    "source_slots": 192,
+    "aggregation": "Float64 accumulation of equal-client parameters; float32 global broadcast",
+    "loss": "Mean pre-update local masked logit CE; one conditional softmax",
+    "input": "NORMALIZED_ONLY",
+    "minimum_free_bytes": 5368709120,
+    "maximum_rss_bytes": 6442450944,
+    "maximum_output_bytes": 4294967296,
+    "maximum_worker_seconds": 86400,
+    "checkpoint": "Atomic round payload + full learner/RNG checkpoint + current pointer; current and previous retained",
+    "Pbase": 22.354198442390455
+  },
+  "campaign_authorized": false,
+  "technical_only_round_limit": 2,
+  "technical_clients": [
+    4,
+    5,
+    0
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "version": "RECORDING18_EQ05_EQ06_REFERENCE_VALIDATION_V1",
+  "status": "STANDALONE_REFERENCE_VALIDATED_NOT_RUNTIME_ADOPTION",
+  "equations": {
+    "5": "mean_sample=successful_dispatch_revenue/count; mu_new=alpha*mean_sample+(1-alpha)*mu_previous",
+    "6": "deviation_sample=mean(abs(successful_dispatch_price-mu_previous)); sigma_new=beta*deviation_sample+(1-beta)*sigma_previous"
+  },
+  "units": {
+    "mu": "USD",
+    "sigma": "USD: EWMA absolute deviation, not population SD/variance",
+    "revenue": "USD",
+    "count": "successful simulator assignments"
+  },
+  "implementation": {
+    "existing_scalar_reference": "src/simulation/research_observability.py:ewma_reference",
+    "existing_integrated_recurrence": "src/simulation/master_od_contract.py:ewma",
+    "new_validation_boundary": "src/routing_study/ewma_validation.py",
+    "integration_modified": false,
+    "extra_frequency_wait_arguments": "Neutral helper arguments only; no Eq7/Eq8 output or charging-Z implementation"
+  },
+  "zero_dispatch": {
+    "mu": "carry forward",
+    "sigma": "carry forward",
+    "sample_statistics": null,
+    "zero_dispatch": true,
+    "authority": "Proposed implementation convention explicitly requested for standalone validation; not a journal requirement"
+  },
+  "coefficients": {
+    "proposal_only": {
+      "alpha": 0.1,
+      "beta": 0.1
+    },
+    "saved_integrated_evidence": {
+      "alpha": 0.3,
+      "beta": 0.3
+    },
+    "reference_domain": "finite [0,1], including analytical endpoint tests",
+    "integrated_domain_unchanged": "(0,1] via existing SmoothingParameters",
+    "integrated_parameters_overwritten": false
+  },
+  "temporal": {
+    "window": "completed previous half-hour [start,end), elapsed UTC",
+    "update_at": "exactly previous slot end",
+    "outcome_availability": "source-bound completed-slot commit required by caller",
+    "request_timestamp": "source_pickup, not fabricated dispatch event time",
+    "future_or_foreign_records": "reject"
+  },
+  "selection": {
+    "outcome": "ACCEPTED_AND_ASSIGNED",
+    "fare": "recorded P_offer; reconcile to reward_contribution",
+    "excluded": [
+      "PASSENGER_REJECTED",
+      "ACCEPTED_BUT_UNMATCHED"
+    ],
+    "unknown_outcome": "reject"
+  },
+  "historic_statistics": {
+    "routing_onehop": "population SD ddof0 remains unchanged",
+    "legacy_operational_state": "population-SD smoothing remains unchanged"
+  },
+  "geometry": "36D/54D BLOCKED: exact ordered offsets, dimensional definition, indexing/ties, path and boundary support approval required",
+  "sources": [
+    {
+      "path": "notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx",
+      "sha256": "c9598f2ed19b0523cc031d523f36cbdc1f40ce9e8393dbf0abcdd538c50a9664"
+    },
+    {
+      "path": "notebooks/plan/masterdocument/Final_Implementation_Decisions_Six_Pending_Questions.docx",
+      "sha256": "6a2ddcf4dacf6df7508ba6aafdee45904cbc21910ac39edc030e3884117f3a6e"
+    },
+    {
+      "path": "notebooks/plan/masterdocument/Three_Recordings_Detailed_Explanation_Updated.docx",
+      "sha256": "48cac6b0beba4555b2a9ff6db26183349feadeb1c055973a22a7c006bec5922d"
+    }
+  ]
+}

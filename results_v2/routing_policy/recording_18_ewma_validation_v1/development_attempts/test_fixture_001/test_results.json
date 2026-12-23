@@ -1,0 +1,13 @@
+{
+  "run": 41,
+  "failures": 0,
+  "errors": 1,
+  "selection": [
+    "tests.test_recording18_ewma_validation",
+    "tests.test_research_observability",
+    "tests.test_operational_grid_state",
+    "tests.test_statistics",
+    "tests.test_master_od_math.MasterMathTests.test_previous_mean_deviation"
+  ],
+  "scope": "Analytical fixtures, state-update unit tests and legacy statistics; no optimizer, inference or runtime rollout tests"
+}

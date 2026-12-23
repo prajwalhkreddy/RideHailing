@@ -1,0 +1,858 @@
+{
+  "title": "NYC Routing-Policy Research Review",
+  "review_date": "23 December 2026",
+  "pages": [
+    {
+      "title": "Routing policy learning: academic review",
+      "paragraphs": [
+        "Recordings 17, 18, 18(2) and 18(3) | 23 December 2026 | Version 1",
+        "Executive finding. The completed 18D, 36D and 54D 128–64 networks each reached 500 genuine NONPRIVATE FedAvg rounds. Larger observation sets and destination teachers improve some imitation measures, but the 18D policy retains the highest immediate modeled U1 across all tested preferences. Numerical completion does not establish useful convergence, observed satisfaction or real-world dispatch benefit.",
+        "This review consolidates completed evidence only. It does not train models, generate predictions, change teacher labels, run vehicles, inspect protected March labels or alter historical scientific artifacts. The five main E1/E4/E7/36D/54D checkpoints are hash-verified without loading.",
+        "Recording 17 is not fully complete: E2/E3/E5/E6, the four 36D/54D 64–32 normalized and quantized conditions, have no matching validated campaigns in the bounded evidence inventory. Completed 128–64 results are additional capacity experiments. Privacy aggregation and privacy robustness remain pending.",
+        "Reading guide: scope and mathematics (pp.2–3), geometry and memory (pp.4–5), learning evidence (pp.6–11), matched outcomes (pp.12–16), requirements and decisions (pp.17–18). Source IDs S1–S16 are listed at the end. Full-precision CSVs accompany rounded display values."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Policy",
+            "Expected U1",
+            "Greedy U1"
+          ],
+          "rows": [
+            [
+              "18D",
+              "0.774772",
+              "0.797035"
+            ],
+            [
+              "36D",
+              "0.763474",
+              "0.769738"
+            ],
+            [
+              "54D",
+              "0.761441",
+              "0.764252"
+            ]
+          ],
+          "caption": "Table 1. MIXED immediate first-hop utility; identical 7,384 February contexts [S13]. Units: dimensionless modeled U1.",
+          "widths": [
+            2200,
+            3580,
+            3580
+          ]
+        }
+      ],
+      "figures": []
+    },
+    {
+      "title": "Scope within the full research architecture",
+      "paragraphs": [
+        "The Combined Master [S1] defines a coupled NYC ride-hailing system: CNN demand prediction, passenger sensitivity and acceptance, destination-specific pricing DQN, dispatch, private driver repositioning, EV charging and federated routing responses. Aggregate routing probabilities enter later pricing states; they do not replace each driver’s private utility rule.",
+        "The present standalone scope is deliberately narrower: U1-only Y labels, public price mean/population-SD features, nine immediate actions, all 1,000 participating clients and NONPRIVATE equal-client FedAvg. No dispatch, battery dynamics, charging Z or pricing learner is active in these campaigns. The full master uses idle/unassigned participants and richer state variables.",
+        "Integrated evidence already exists [S15–S16]: the corrected MD3 review contains 32 committed slots and 762,176 OD transitions; an older historical MD3 campaign reached 50 episodes with a later-confirmed sensitivity-cluster defect. These are distinct versioned results. Neither proves that the new standalone models have been integrated or that the full master is complete.",
+        "Authority hierarchy: the master defines the full architecture; Recording 17 defines the standalone matrix; Recording 18 defines later validation questions; approved contracts settle executed choices; frozen outputs determine numerical claims. A standalone original journal file was not located in the bounded source collection. Equations are checked against the actual master and meeting transcriptions, not a substitute paper."
+      ],
+      "tables": [],
+      "figures": [
+        {
+          "file": "figures/architecture.png",
+          "caption": "Figure 1. Standalone public/private interface within the broader master. Schematic, no numerical axes. Private simulation preferences remain local; parameter uploads are NONPRIVATE. Sources: S1 §§1,7–8 and S2 §§1,13.",
+          "width": 6.5
+        }
+      ]
+    },
+    {
+      "title": "Raw utility, routing-only loss and aggregation",
+      "paragraphs": [
+        "Private price preference is Pmin_i = c_i × 22.354198442390455 USD, with c_i in {0.5, 1.0, 1.5}. The mixed population contains 500/250/250 clients. Raw unquantized statistics determine teacher utility: U1_i(g) = 0.5 erfc[(Pmin_i − mu_g)/(sqrt(2) max(SD_g, 10⁻⁶))]. This normal-tail model produces a dimensionless opportunity score; it is not a measured satisfaction probability.",
+        "Routing-only Equation (19): C_i = −(1/N_i) Σ_n log p_i(Y_n | s_n). One masked softmax converts nine logits to probabilities; infeasible actions have zero probability. Stable log-sum-exp supplies CE. The full paper indicator includes Y OR charging Z; this study specializes to Y and does not claim to implement the full objective.",
+        "Equation (21): phi_global = (1/M) Σ_i phi_i_local. Each round broadcasts the global weights, each client takes one Adam step on its deterministically sampled chronological memory, and the platform averages local parameters equally. Adam moments persist locally across broadcasts. The scalar plotted loss is an equal-client mean of local pre-update losses, not the frozen global model’s development loss.",
+        "The fixed source population is 192,000 January 6–17 experiences, 192 per client. Development has 7,384 February 16–28 contexts: 52 timestamps × 142 grids. All four preference scenarios use identical public contexts. Raw U1 teacher responses are independent of policy outputs. No private Pmin or client ID is a network feature."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Frozen control",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Clients / preferences",
+              "1,000 / 500–250–250"
+            ],
+            [
+              "Batch / local steps",
+              "64 / one step per client per round"
+            ],
+            [
+              "Adam / rounds",
+              "0.001 / 500 actual aggregations"
+            ],
+            [
+              "Per-arm updates / presentations",
+              "500,000 / 32,000,000"
+            ],
+            [
+              "Normalization scales (USD)",
+              "Mean 145; population SD 166.36326585217066"
+            ],
+            [
+              "Evaluation",
+              "Final frozen checkpoint; zero optimizer updates"
+            ]
+          ],
+          "caption": "Table 2. Core completed-campaign controls [S6, S11–S13]. Learning-rate treatment is separately identified on p.9.",
+          "widths": [
+            3900,
+            5460
+          ]
+        }
+      ],
+      "figures": []
+    },
+    {
+      "title": "Approved geometry changes information and teachers",
+      "paragraphs": [
+        "The raster has 142 valid 3-km grids on a 16×16 index. One-hop uses nine represented positions; two-hop uses 18 including R13; three-hop uses 27 including R36 and contains the two-hop set. They are selected nested memberships, not full 25/49-cell square neighborhoods. Their directional asymmetry is retained and disclosed.",
+        "Each represented position contributes [raw mean USD, raw population SD USD] in the approved order. Normalization preserves interleaving. Boundary/unused cells and missing prices remain explicitly masked; placeholder model values do not mean observed zero fares. Geographic, price-support and utility-evaluable masks remain distinct.",
+        "Higher-hop teachers choose among represented destinations using maximum raw U1, then the approved fewest-edge and lexicographic north-first path conventions. Causal support is required at both the target and executed first-hop grid. The network still returns exactly nine immediate actions. Expanded observations, candidate destinations, labels and input-layer parameter counts change together, so this is not an observation-only ablation.",
+        "Historical action order is STAY,N,NE,E,SE,S,SW,W,NW. The master’s left-first convention would change 5,720 historical labels; no silent remapping occurred. Later approved 36D/54D campaign contracts [S11–S12] supersede earlier geometry proposals, without rewriting them."
+      ],
+      "tables": [],
+      "figures": [
+        {
+          "file": "figures/geometry.png",
+          "caption": "Figure 2. Confirmed 9/18/27 position sets. Axes are relative cells (3 km each); boxed origin, north at negative row. Nine physical output actions remain unchanged. Source: confirmed membership arrays and approved campaign contracts.",
+          "width": 6.5
+        }
+      ]
+    },
+    {
+      "title": "Saved local memories make the teacher auditable",
+      "paragraphs": [
+        "These are genuine saved January experiences from the validated one-hop memory export [S6], not new teacher calculations. Private attributes are synthetic research-client preferences, not actual personal data. NA denotes an unavailable candidate; the corresponding action is excluded. The full original raw/model state, grids, masks, source indices and precision are retained in tables/memory_examples.csv.",
+        "Example A (STAY): client 25, origin 91, 2026-01-06 05:00:00+00:00; Pmin=11.177099 USD. Stored Y=0 (zero based), STAY, next grid 91; gap=0.00258608293; 1 exact best-utility tie(s). Mask=[true, true, false, false, false, true, true, true, true].",
+        "Example B (MOVE): client 4, origin 61, 2026-01-06 05:00:00+00:00; Pmin=11.177099 USD. Stored Y=3 (zero based), E, next grid 62; gap=0.068157125; 1 exact best-utility tie(s). Mask=[true, true, true, true, true, true, true, true, true].",
+        "Example C (TIE): client 21, origin 52, 2026-01-06 05:00:00+00:00; Pmin=11.177099 USD. Stored Y=2 (zero based), NE, next grid 43; gap=0; 3 exact best-utility tie(s). Mask=[true, true, true, true, true, true, true, true, true].",
+        "The selected labels agree with the saved utility maximum and north-first deterministic tie rule. Display rounding does not determine ties. E4 quantizes only model features; its teacher labels and raw U1 remain identical to E1/E7."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Action",
+            "A: mu / SD",
+            "A: U1",
+            "B: mu / SD",
+            "B: U1",
+            "C: mu / SD",
+            "C: U1"
+          ],
+          "rows": [
+            [
+              "STAY",
+              "55.467 / 21.342",
+              "0.9810",
+              "18.581 / 10.800",
+              "0.7535",
+              "21.666 / 14.325",
+              "0.7680"
+            ],
+            [
+              "N",
+              "18.517 / 6.957",
+              "0.8543",
+              "31.647 / 18.888",
+              "0.8608",
+              "21.785 / 18.085",
+              "0.7212"
+            ],
+            [
+              "NE",
+              "NA",
+              "NA",
+              "33.252 / 22.746",
+              "0.8341",
+              "20.020 / 0.000",
+              "1.0000"
+            ],
+            [
+              "E",
+              "NA",
+              "NA",
+              "25.134 / 9.259",
+              "0.9341",
+              "53.500 / 0.000",
+              "1.0000"
+            ],
+            [
+              "SE",
+              "NA",
+              "NA",
+              "27.652 / 14.875",
+              "0.8660",
+              "49.000 / 1.500",
+              "1.0000"
+            ],
+            [
+              "S",
+              "55.869 / 22.099",
+              "0.9784",
+              "28.512 / 15.810",
+              "0.8636",
+              "26.564 / 22.201",
+              "0.7559"
+            ],
+            [
+              "SW",
+              "53.385 / 22.005",
+              "0.9725",
+              "27.309 / 18.222",
+              "0.8120",
+              "47.080 / 33.645",
+              "0.8570"
+            ],
+            [
+              "W",
+              "53.277 / 21.499",
+              "0.9749",
+              "23.340 / 13.444",
+              "0.8172",
+              "26.066 / 13.956",
+              "0.8570"
+            ],
+            [
+              "NW",
+              "55.025 / 21.731",
+              "0.9782",
+              "26.045 / 35.298",
+              "0.6632",
+              "28.966 / 16.389",
+              "0.8611"
+            ]
+          ],
+          "caption": "Table 3. Raw USD statistics and all nine saved U1 values for examples A/B/C. NA is unavailable; full precision and source provenance accompany the report.",
+          "widths": [
+            840,
+            1840,
+            1000,
+            1840,
+            1000,
+            1840,
+            1000
+          ]
+        }
+      ],
+      "figures": []
+    },
+    {
+      "title": "Recording 16: valid implementation, failed behavior",
+      "paragraphs": [
+        "The earlier 1/2/3-hop study used 18D/50D/98D representations and 192 collection slots, with 129 genuine FedAvg rounds and 129,000 local updates per arm. These are historical controls, not the later selected 18D/36D/54D geometry. Each original policy chose STAY on 623,971 of 624,000 frozen rollout decisions [S5].",
+        "Centralized optimization fit the saved training actions much better (83.3198%, 91.5958%, 89.8109%) but generalized poorly in corrected homogeneous-development CE (12.915660, 15.832631, 19.841030 nats). Training-fit ceilings and mixed-development ceilings concern different populations. This evidence does not identify parameter averaging itself as defective.",
+        "MASKED_LOGIT_SPACE_CE_V1 corrected probability-underflow reporting using stable masked logits; it changed reported CE, not saved weights or action decisions. The one-hop Adam-reset control left training and both fixed-development confusion matrices unchanged. Tiny CE changes and floating-point residuals are not improved routing. Repeating reset lacks a new justification.",
+        "Recording 16 causal prices were verified, but its frozen normalizer used data through February 15; prospective January-only normalization was not established there. Recording 17 separately froze January training bounds. Do not merge these contracts or loss curves."
+      ],
+      "tables": [],
+      "figures": [
+        {
+          "file": "figures/stay_dominance.png",
+          "caption": "Figure 3. Original Recording16 greedy STAY behavior, from saved historical decisions. This is a distinct experiment/population from the fixed 7,384-context evaluations [S5].",
+          "width": 6.0
+        }
+      ]
+    },
+    {
+      "title": "E1/E4/E7: quantization did not improve this baseline",
+      "paragraphs": [
+        "E1 and E4 use 18–64–32–9 (3,593 parameters). E7 uses 18–128–64–9 (11,273 parameters). Each completed 500 rounds with matched source examples, preferences, masks and minibatch schedule. Architecture-specific initialization is deterministic; differently shaped weights are not byte-identical.",
+        "E4 replaces normalized public values by ten training-fitted interval midpoints. Bounds are frozen for development, out-of-range inputs are counted, and unavailable cells retain their masks. Raw utility and teacher labels are never quantized. Recording 17 discusses normalization versus quantization as an experiment, not a guaranteed improvement.",
+        "E7 improves action discrimination, distribution matching and modeled utility relative to E1 at seed42. E4 has worse action and probability metrics. These final-checkpoint observations do not establish a stable learning plateau or physical service benefit. The missing 36D/54D 64–32 conditions cannot be represented by the completed capacity arms."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Arm",
+            "Accuracy",
+            "Non-STAY recall",
+            "STAY",
+            "Dev. CE"
+          ],
+          "rows": [
+            [
+              "E1",
+              "20.77%",
+              "7.71%",
+              "70.90%",
+              "1.879179"
+            ],
+            [
+              "E4",
+              "17.08%",
+              "3.31%",
+              "84.99%",
+              "1.996557"
+            ],
+            [
+              "E7",
+              "34.19%",
+              "24.10%",
+              "42.48%",
+              "1.708501"
+            ]
+          ],
+          "caption": "Table 4. One-hop MIXED frozen development; 7,384 contexts and 1,000 responses per context. CE in nats [S6].",
+          "widths": [
+            1100,
+            1950,
+            2410,
+            1500,
+            2400
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "file": "figures/onehop_loss.png",
+          "caption": "Figure 4. E1 versus E7, raw equal-client local routing-only Equation (19) CE. X: actual rounds; Y: nats. Same one-hop teacher, 1,000 clients per round [S6].",
+          "width": 6.3
+        }
+      ]
+    },
+    {
+      "title": "Distribution matching is evaluated on the same context",
+      "paragraphs": [
+        "For each fixed context, p is the model’s nine masked probabilities; q is the frequency of independently utility-selected actions from the 1,000-client population. Homogeneous H05/H10/H15 scenarios evaluate the same mixed-trained model with different private teacher thresholds. They are not separately trained homogeneous networks.",
+        "Primary KL(q||p) = Σ_a q_a log(q_a/p_a), in nats, with zero-q terms equal to zero and no arbitrary smoothing. Stable masked CE obeys KL = CE − H(q). Mean per-context L2 = mean ||p−q||₂; distance between aggregate vectors is a different quantity. MSE per action divides squared L2 by nine.",
+        "The approved primary summary weights each of 7,384 contexts equally. Supplementary legacy vehicle-frequency/occupancy weights are policy dependent; they are not measured external exposure frequencies. Context heterogeneity and aggregate cancellation prevent interpreting a low aggregate distance as universally accurate response prediction.",
+        "The representative saved state below compares every model and teacher using the same timestamp, origin and feasible actions. The model never generates the empirical bars. A common public-state model need not predict each private client’s optimal action; population fit and individual preference identifiability are distinct."
+      ],
+      "tables": [],
+      "figures": [
+        {
+          "file": "figures/response.png",
+          "caption": "Figure 5. Saved context 3692, all nine actions, MIXED preference scenario. Policy probabilities versus utility-response frequencies; 1,000 modeled responses. X: actions; Y: probability. Source: S6 response_distribution_examples.csv.",
+          "width": 6.5
+        }
+      ]
+    },
+    {
+      "title": "The rate control was negative; capacity replicated twice",
+      "paragraphs": [
+        "The controlled learning-rate arm kept E7 architecture, seed42, inputs, labels, client participation and budget fixed while using Adam 0.1/r for actual rounds r=1…500. This is 0.1/(1+t) with zero-based t. It worsened MIXED development KL by 0.400142 nats and expected U1 by 0.020366; greedy STAY reached about 97.43%. It was not promoted [S8].",
+        "A separate matched seed43 replication trained E1 and E7 from fresh architecture-specific weights. E7’s primary KL and expected-U1 advantage reproduced in all four preference scenarios. The MIXED E7−E1 KL changes were −0.170678 (seed42) and −0.137596 (seed43); expected-U1 changes were +0.011384 and +0.009886 [S9].",
+        "Two paired seeds support a descriptive consistency statement, not statistical significance or broad seed robustness. The multi-hop conditions have one main trained seed each. The learning-rate and optimizer diagnostics do not justify a search or repeating failed treatments in this closeout."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Controlled finding",
+            "Seed42",
+            "Seed43"
+          ],
+          "rows": [
+            [
+              "E7−E1 MIXED KL (nats)",
+              "−0.170678",
+              "−0.137596"
+            ],
+            [
+              "E7−E1 expected U1",
+              "+0.011384",
+              "+0.009886"
+            ],
+            [
+              "E7−E1 greedy U1",
+              "+0.035603",
+              "+0.021948"
+            ]
+          ],
+          "caption": "Table 5. Paired capacity effects from saved seed_pair_comparison.csv [S9]. Lower KL and higher U1 are favorable, with different meanings.",
+          "widths": [
+            4480,
+            2440,
+            2440
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "file": "figures/learning_rate.png",
+          "caption": "Figure 6. Constant Adam 0.001 versus inverse-round 0.1/r. Equal-context development KL(q||p), nats, by preference; 7,384 contexts per arm/group [S8].",
+          "width": 6.2
+        }
+      ]
+    },
+    {
+      "title": "EWMA validation is separate from the routing SD feature",
+      "paragraphs": [
+        "Equation (5): mu_t = alpha × mean(successful dispatch prices) + (1−alpha) mu_previous. Equation (6): deviation_t = beta × mean(|successful price−mu_previous|) + (1−beta) deviation_previous. The reference for the absolute deviation is the previous estimate, not the new mean. Both quantities use USD.",
+        "These equations are not a population-variance or population-SD update. Standalone routing retains its historical completed-trip mean/population-SD features. The review does not retrofit EWMA features into trained models. Meeting alpha=beta≈0.1 is a suggestion, not a journal constant; the recorded integrated slot used 0.3/0.3.",
+        "Forty-one frozen tests cover arithmetic, coefficient endpoints, no successful dispatch, zero deviation, time boundaries and finite outputs. In zero-dispatch slots the implementation carries both estimates forward and logs the absence of observations; it does not fabricate a mean zero. Missing charging waits are not observed zeros.",
+        "A genuine corrected-MD3 Episode1 Slot1 comparison used 4,434 eligible requests, 919 assignments and USD 21,306.70 successful-dispatch revenue. Across 142 grids, 57 had successes and 85 retained their previous values. Maximum mean/deviation discrepancies were 7.11×10⁻¹⁵ / 1.78×10⁻¹⁵ USD [S10].",
+        "This is an existing saved-slot arithmetic validation, not a new simulation, full charging-cycle study or proof that EWMA-based routing generalizes. The local slot is March1 00:00–00:30 New York; this closeout reads its frozen aggregate evidence only, never protected March labels."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Grid46 quantity",
+            "Recorded value"
+          ],
+          "rows": [
+            [
+              "Successful assignments",
+              "258"
+            ],
+            [
+              "Revenue (USD)",
+              "5,637.933333"
+            ],
+            [
+              "Prior mean / deviation (USD)",
+              "17.447426937 / 11.638686977"
+            ],
+            [
+              "Sample mean / previous-mean deviation",
+              "21.852454780 / 6.591330947"
+            ],
+            [
+              "Updated mean / deviation (USD)",
+              "18.768935290 / 10.124480168"
+            ]
+          ],
+          "caption": "Table 6. Illustrative saved-grid calculation, alpha=beta=0.3; display rounded [S10].",
+          "widths": [
+            4580,
+            4780
+          ]
+        }
+      ],
+      "figures": []
+    },
+    {
+      "title": "Three 500-round campaigns: lower loss is not convergence",
+      "paragraphs": [
+        "The approved 18D, 36D and 54D campaigns use 128–64 hidden layers, respectively 11,273 / 13,577 / 15,881 parameters. Each has 500 rounds, 500,000 optimizer updates and 32,000,000 presentations. Pilot updates are excluded. Final frozen evaluation has zero updates and identical February contexts.",
+        "All final local losses are lower than their starts. However, continuing late-round slopes, substantial variation across clients and different native teacher labels prevent a useful-convergence claim. Each point is local CE before aggregation, not the development loss of the averaged global model. No intermediate development checkpoint was selected for this comparison.",
+        "The expanded arms jointly change observations and teacher opportunities. A lower native-teacher loss cannot isolate architecture, information or label difficulty. Compare fixed-teacher development distributions separately. Saved gradient scopes differ: 54D maximum-gradient reporting in the consolidated table covers late rounds only, not an invented full-run maximum."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Policy",
+            "Start CE",
+            "Final CE",
+            "Late50 mean",
+            "Final client SD"
+          ],
+          "rows": [
+            [
+              "18D",
+              "1.8828",
+              "0.8973",
+              "0.9119",
+              "0.3850"
+            ],
+            [
+              "36D",
+              "1.8915",
+              "0.8283",
+              "0.8451",
+              "0.3948"
+            ],
+            [
+              "54D",
+              "1.8891",
+              "0.7812",
+              "0.7979",
+              "0.3750"
+            ]
+          ],
+          "caption": "Table 7. Raw client-local routing-only Y CE (nats), 1,000 clients per round [S14].",
+          "widths": [
+            1500,
+            1800,
+            1800,
+            2160,
+            2100
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "file": "figures/threehop_loss.png",
+          "caption": "Figure 7. Unsmoothed 500-round equal-client mean CE and client variation. Different native teachers; 500 observations per curve, 1,000 local losses per round. Source: raw_training_curves.csv [S14].",
+          "width": 6.5
+        }
+      ]
+    },
+    {
+      "title": "Fixed-teacher comparison separates imitation metrics",
+      "paragraphs": [
+        "The complete matrix contains 3 policies × 3 teachers × 4 preference scenarios = 36 comparisons. Each uses the same 7,384 contexts and compatible nine-action support. The full-precision table includes KL, CE, entropy, Euclidean distance, accuracy, balanced accuracy, non-STAY recall and STAY fraction. All 36 rows reconcile exactly with the authoritative matched-source columns [S13].",
+        "Against the fixed three-hop MIXED teacher, 54D has a small KL advantage, but 36D has higher greedy action agreement and non-STAY recall. KL evaluates the full probability vector; accuracy measures only argmax agreement. They need not rank policies identically. Neither is immediate economic utility.",
+        "The 54D−36D mixed KL difference is about −0.002604 nats. Its daily direction varies (nine days better, four worse in the saved paired analysis). A marginal mean advantage does not establish robust superiority. Thirteen temporally related development days are not independent trained seeds."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Policy",
+            "KL(q||p)",
+            "Accuracy",
+            "Non-STAY recall"
+          ],
+          "rows": [
+            [
+              "18D",
+              "1.575167",
+              "29.25%",
+              "22.04%"
+            ],
+            [
+              "36D",
+              "1.411380",
+              "40.99%",
+              "35.38%"
+            ],
+            [
+              "54D",
+              "1.408776",
+              "38.90%",
+              "33.88%"
+            ]
+          ],
+          "caption": "Table 8. Fixed 54D teacher, MIXED population, identical 7,384 contexts. KL in nats; action measures in percent [S13].",
+          "widths": [
+            1400,
+            2600,
+            2600,
+            2760
+          ]
+        }
+      ],
+      "figures": []
+    },
+    {
+      "title": "All 36 matched distribution comparisons",
+      "paragraphs": [
+        "Each panel uses the same 7,384 February contexts. Full-precision source tables accompany this report; visual annotations are rounded display values."
+      ],
+      "tables": [],
+      "figures": [
+        {
+          "file": "figures/matched_kl.png",
+          "caption": "Figure 8. All 36 matched KL comparisons. X: fixed teacher; Y: policy; color: equal-context KL(q||p), nats; four preference panels. Source: matched_distribution_metrics.csv [S13–S14].",
+          "width": 6.3
+        }
+      ]
+    },
+    {
+      "title": "Immediate modeled utility favors the one-hop policy",
+      "paragraphs": [
+        "Expected immediate U1 weights the raw first-hop utilities by all nine model probabilities. Greedy immediate U1 uses the action with maximum model probability. Neither quantity is the teacher’s maximum destination opportunity. All means use the same 7,384 development contexts.",
+        "18D has the highest expected and greedy immediate U1 in every homogeneous group and in the 500/250/250 mixture. The same expected/greedy ordering holds on each of the 13 saved development days. This is a descriptive matched result, not an independent-seed confidence statement.",
+        "U1 decreases as Pmin rises: this is consistent with the fixed normal-tail utility definition. Calling it observed driver satisfaction would overstate the evidence. There are no newly executed physical trajectories, dispatch gains, waiting-time benefits or passenger outcomes in these standalone comparisons."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Group",
+            "18D expected / greedy",
+            "36D expected / greedy",
+            "54D expected / greedy"
+          ],
+          "rows": [
+            [
+              "H05",
+              "0.899477 / 0.918383",
+              "0.892617 / 0.899892",
+              "0.891294 / 0.897208"
+            ],
+            [
+              "H10",
+              "0.748059 / 0.773469",
+              "0.734262 / 0.741261",
+              "0.731540 / 0.734550"
+            ],
+            [
+              "H15",
+              "0.552077 / 0.577903",
+              "0.534400 / 0.537908",
+              "0.531637 / 0.528040"
+            ],
+            [
+              "MIXED",
+              "0.774772 / 0.797035",
+              "0.763474 / 0.769738",
+              "0.761441 / 0.764252"
+            ]
+          ],
+          "caption": "Table 9. Matched first-hop U1, dimensionless. Source: authoritative matched_immediate_utility.csv; six-decimal display [S13].",
+          "widths": [
+            1000,
+            2780,
+            2780,
+            2800
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "file": "figures/immediate_utility.png",
+          "caption": "Figure 9. Expected and greedy immediate modeled U1 by preference. Identical development denominator; no physical rollout. Full source precision is retained in the companion table [S13–S14].",
+          "width": 6.3
+        }
+      ]
+    },
+    {
+      "title": "Distant opportunities do not guarantee a better first move",
+      "paragraphs": [
+        "Increasing the destination set raises native teacher target opportunity: MIXED 0.916595 → 0.959726 → 0.977938. Yet those same teacher choices have first-hop U1 0.916595 → 0.860011 → 0.844917. The destination statistic evaluates a farther current-snapshot option; the executed action remains one neighboring edge.",
+        "Better imitation of an expanded teacher can therefore coexist with lower immediate utility. The teacher labels may direct a vehicle toward a strong farther destination through an unattractive first hop. This horizon mismatch is a possible interpretation of the saved static results, not a demonstrated multi-step outcome or causal mechanism.",
+        "No assumption is made about future prices, speed, travel cost or cumulative reward. These results do not show that the distant benefit will materialize after travel. The separate optional multi-step proposal is outside mandatory Recording17–18 next work and is not advanced in this documentation closeout."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Native teacher",
+            "Target U1",
+            "First-hop U1",
+            "Gap"
+          ],
+          "rows": [
+            [
+              "18D",
+              "0.916595",
+              "0.916595",
+              "0.000000"
+            ],
+            [
+              "36D",
+              "0.959726",
+              "0.860011",
+              "0.099714"
+            ],
+            [
+              "54D",
+              "0.977938",
+              "0.844917",
+              "0.133022"
+            ]
+          ],
+          "caption": "Table 10. MIXED native-teacher opportunities on 7,384 contexts; target and first hop refer to the same teacher decisions [S14].",
+          "widths": [
+            2100,
+            2420,
+            2420,
+            2420
+          ]
+        }
+      ],
+      "figures": []
+    },
+    {
+      "title": "All preference-wise teacher opportunity gaps",
+      "paragraphs": [
+        "Each panel uses the same 7,384 February contexts. Full-precision source tables accompany this report; visual annotations are rounded display values."
+      ],
+      "tables": [],
+      "figures": [
+        {
+          "file": "figures/teacher_gap.png",
+          "caption": "Figure 10. Native teacher destination versus first-hop modeled U1. Current-snapshot opportunities, not a realized trajectory. Source: teacher_opportunity_gap.csv [S14].",
+          "width": 6.3
+        }
+      ]
+    },
+    {
+      "title": "Completion is scoped to the exact requested configurations",
+      "paragraphs": [
+        "The companion requirement_completion_matrix.csv supplies source document/section, exact deliverable, evidence, status, limitation and remaining action for each review item. COMPLETE_VALIDATED means the named bounded deliverable, never completion of the full research architecture.",
+        "The most important remaining experimental gap is source-explicit: Recording17 §7 requires 64–32 normalized and normalized-plus-quantized 36D/54D conditions. Bounded inventory of current Recording17/18 campaign manifests finds no matching completed arms. No curves or outcomes are fabricated from 128–64 campaigns.",
+        "Privacy robustness is a later requirement. The supplied guidance names a privacy aggregation mechanism but does not specify its complete algorithm or parameters. Local data retention and FedAvg alone do not imply differential privacy. Existing code is not a validated private counterpart to these experiments."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Requirement family",
+            "Status",
+            "Verified boundary"
+          ],
+          "rows": [
+            [
+              "E1 / E4 / E7 one-hop",
+              "COMPLETE_VALIDATED",
+              "500 rounds each; matched frozen evaluation"
+            ],
+            [
+              "36D / 54D 128–64",
+              "COMPLETE_VALIDATED",
+              "Approved geometry; 500 rounds each"
+            ],
+            [
+              "E2 / E3 / E5 / E6 64–32",
+              "PENDING",
+              "Four exact missing baseline conditions"
+            ],
+            [
+              "Distribution / preference evaluation",
+              "COMPLETE_VALIDATED",
+              "Independent utility responses; KL and L2"
+            ],
+            [
+              "Rate control / one-hop replication",
+              "COMPLETE_VALIDATED",
+              "Negative rate result; seed42/43 capacity"
+            ],
+            [
+              "EWMA reference / saved slot",
+              "COMPLETE_VALIDATED",
+              "Not standalone population-SD replacement"
+            ],
+            [
+              "Useful convergence",
+              "PARTIAL",
+              "Curves exist; usefulness unproved"
+            ],
+            [
+              "Privacy mechanism / robustness",
+              "BLOCKED / PENDING",
+              "No defined and validated private campaign"
+            ],
+            [
+              "Charging Z / these models in DQN",
+              "PENDING",
+              "Distinct from existing integrated mechanics"
+            ],
+            [
+              "Full Master evaluation",
+              "PARTIAL",
+              "Bounded MD3 evidence; benchmarks remain"
+            ]
+          ],
+          "caption": "Table 11. Concise status sheet. Full row-level source traceability is in requirement_completion_matrix.csv.",
+          "widths": [
+            3250,
+            2500,
+            3610
+          ]
+        }
+      ],
+      "figures": []
+    },
+    {
+      "title": "Research decisions and reproducibility boundary",
+      "paragraphs": [
+        "The next source-required milestone is the four missing 64–32 conditions under existing approved geometry and controls, subject to separate execution authorization. Do not reopen completed geometry, north-first ordering, target/first-hop support or the approved path rule. Do not repeat the negative rate or Adam-reset treatments without new evidence.",
+        "Before DP training, specify the exact aggregation mechanism, protected unit and threat model, clipping/noise, participation sampling, accountant, releases and privacy budget. Then evaluate the documented privacy–mismatch hypothesis under controlled conditions. No privacy cost or guarantee is invented here.",
+        "Broader integration remains separate: the master calls for idle/unassigned participation, charging Z and joint pricing/routing. Existing corrected two-episode and historical 50-episode results are preserved, but they neither validate replacement by these standalone models nor finish EV, charging, final benchmark or privacy evaluation.",
+        "Preservation and reproducibility. The evidence manifest binds source DOCX/CSV/JSON/figures and final checkpoint hashes; no model was deserialized. The build scripts only copy frozen tables, draw source-backed figures and format documents. All 36 matched metric rows reconcile exactly; two prior mixed-utility decimals differ by at most two float64 units, with authoritative matched-source decimals used here and unchanged six-decimal conclusions.",
+        "Limitations: empirical responses are simulated utility choices; source fares proxy opportunities; model selection has development exposure; selected geometry is asymmetric; one multi-hop seed limits robustness; population SD is not EWMA deviation; public inputs cannot identify private individual actions; no physical benefit, causal superiority, significance or convergence is claimed."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Source IDs",
+            "Authority / retained evidence"
+          ],
+          "rows": [
+            [
+              "S1–S4",
+              "Combined Master; Recording17 guide; three Recording18 notes; six-decision document"
+            ],
+            [
+              "S5–S7",
+              "Recording16 diagnostics; E1/E4/E7 review; distribution validation"
+            ],
+            [
+              "S8–S10",
+              "Rate control; seed replication; EWMA validation"
+            ],
+            [
+              "S11–S14",
+              "Approved 36D/54D contracts; matched comparison; scientific consolidation"
+            ],
+            [
+              "S15–S16",
+              "Corrected two-episode review; historical MD3 fifty-episode analysis"
+            ]
+          ],
+          "caption": "Table 12. Exact repository-relative source links and SHA-256 identities are provided in README.md and evidence_provenance.json.",
+          "widths": [
+            1700,
+            7660
+          ]
+        }
+      ],
+      "figures": []
+    }
+  ],
+  "report_figures": 10,
+  "report_tables": 12,
+  "sources": {
+    "S1": [
+      "Combined Master",
+      "notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx"
+    ],
+    "S2": [
+      "Recording 17 guidelines",
+      "notebooks/plan/masterdocument/Final_Routing_Policy_Implementation_Guidelines_Recordings_17_Equation19.docx"
+    ],
+    "S3": [
+      "Recordings 18 / 18(2) / 18(3)",
+      "notebooks/plan/masterdocument/Three_Recordings_Detailed_Explanation_Updated.docx"
+    ],
+    "S4": [
+      "Six-decision document",
+      "notebooks/plan/masterdocument/Final_Implementation_Decisions_Six_Pending_Questions.docx"
+    ],
+    "S5": [
+      "Recording 16 review",
+      "results_v2/publication/recording_16_learning_review_v1/README.md"
+    ],
+    "S6": [
+      "E1/E4/E7 verified review",
+      "results_v2/publication/recording_17_onehop_review_v1/README.md"
+    ],
+    "S7": [
+      "Distribution validation",
+      "results_v2/routing_policy/recording_18_distribution_validation_v1/README.md"
+    ],
+    "S8": [
+      "Controlled learning rate",
+      "results_v2/routing_policy/recording_18_learning_rate_v1/final_validation.json"
+    ],
+    "S9": [
+      "Seed-43 replication",
+      "results_v2/routing_policy/recording_18_seed_replication_v1/final_validation.json"
+    ],
+    "S10": [
+      "EWMA validation",
+      "results_v2/routing_policy/recording_18_ewma_validation_v1/README.md"
+    ],
+    "S11": [
+      "36D approved campaign",
+      "results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/approved_contract.json"
+    ],
+    "S12": [
+      "54D approved campaign",
+      "results_v2/routing_policy/recording_18_multihop_54d_campaign_v1/approved_contract.json"
+    ],
+    "S13": [
+      "Matched three-way evidence",
+      "results_v2/routing_policy/recording_18_18d_36d_54d_matched_comparison_v1/final_validation.json"
+    ],
+    "S14": [
+      "Three-way scientific consolidation",
+      "results_v2/publication/recording_18_three_hop_comparison_v1/README.md"
+    ],
+    "S15": [
+      "Corrected MD3 two-episode evidence",
+      "results_v2/publication/corrected_md3_two_episode_meeting_review/v1/README.md"
+    ],
+    "S16": [
+      "Historical MD3 fifty episodes",
+      "results_v2/publication/md3_fifty_episode_analysis/README.md"
+    ]
+  }
+}

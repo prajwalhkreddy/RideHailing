@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "figures_inspected": 5,
+  "method": "Opened each rendered PNG and inspected labels, scales, values, legends and clipping",
+  "figures": [
+    "immediate_utility.png",
+    "matched_kl.png",
+    "paired_daily_utility.png",
+    "raw_learning_curves.png",
+    "teacher_horizon_gap.png"
+  ],
+  "issues_requiring_correction": []
+}

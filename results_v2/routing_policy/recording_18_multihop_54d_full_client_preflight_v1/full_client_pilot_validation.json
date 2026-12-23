@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "scientific_fingerprint": "65857d8bb003dc069ba1566bd6668fdf1c3e854c67b6b559941887f5d34dec10",
+  "execution_identity": "cccd6d5470051aa545d7a244b45ab7a730ad144df33f90fbbddc444f7b9c814e",
+  "clients": 1000,
+  "preference_counts": [
+    500,
+    250,
+    250
+  ],
+  "architecture": [
+    54,
+    128,
+    64,
+    9
+  ],
+  "parameters": 15881,
+  "logical_technical_rounds": 1,
+  "unique_committed_updates": 1000,
+  "committed_presentations": 64000,
+  "actual_local_updates_including_recovery_replay": 2000,
+  "actual_presentations_including_recovery_replay": 128000,
+  "regression_fixture_updates": "Separate bounded unit tests, excluded from pilot counts; see tests.json",
+  "all_client_updates_finite": true,
+  "exact_equal_client_average": true,
+  "exact_E7_first_round_indices": true,
+  "mean_local_ce": 1.9281756807565689,
+  "sd_local_ce": 0.2075871956830219,
+  "maximum_gradient_l2": 2.7248172760009766,
+  "pilot_initial_seed": 43,
+  "sampling_seed": 42,
+  "pilot_initial_weight_digest": "4fdabacff0d7933af99bebe824e18bfc655b2528c77616a5e41da07c9a600e19",
+  "proposed_seed42_initial_weight_digest": "e707ce23376a97a0a15f1c0da3585facc30fa95b15a003508923bdc971b8b888",
+  "seed42_deterministic_initialization": true,
+  "pilot_checkpoint": {
+    "identity": "cccd6d5470051aa545d7a244b45ab7a730ad144df33f90fbbddc444f7b9c814e",
+    "file": "round_0001.pkl.gz",
+    "sha256": "dedd20c1aad6c509120c8aed9056f4aac21e1611d51db95cf3dedffd316d2f7c",
+    "round": 1,
+    "optimizer_updates": 1000
+  },
+  "pilot_weights_eligible_for_campaign": false,
+  "campaign_rounds": 0,
+  "campaign_authorized": false
+}

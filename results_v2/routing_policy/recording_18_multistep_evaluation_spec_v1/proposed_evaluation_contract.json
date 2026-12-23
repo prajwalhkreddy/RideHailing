@@ -1,0 +1,143 @@
+{
+  "version": "RECORDING18_SLOT_SYNCHRONIZED_THREE_ACTION_EVALUATION_PROPOSAL_V1",
+  "status": "PROPOSED_NOT_APPROVED",
+  "execution_authorized": false,
+  "policies": {
+    "18D": {
+      "scientific_identity": "0ac6941b6b0558c841fd2e2c4e5b9a9970cfb871e5868fb3deae8b3c6350f0af",
+      "checkpoint_sha256": "feda340c291353bb635ef3354a7bcc2aef606dbf2f04141b6109f78868b9aea8",
+      "contract_path": "results_v2/routing_policy/recording_17_eq19_routing_v1/e7_normalized_capacity_128_64_v1/frozen_experiment_contract.json",
+      "contract_sha256": "5b23a20f2c2a05164ec49b206664f06f8518e3f23cf2b5af45d10909686983aa",
+      "dimension": 18,
+      "hidden": [
+        128,
+        64
+      ],
+      "actions": 9,
+      "teacher_rule": "Historical one-hop raw U1; north-first action ties"
+    },
+    "36D": {
+      "scientific_identity": "236d1d09ac01a3eede38ea7a17fb596969c2c796201a7af71a75f3207bd320e0",
+      "checkpoint_sha256": "883a2e723d6ad16d37de1a2bf9cd07e7c4f157e8ff1608e17798f829b2d51288",
+      "contract_path": "results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/approved_contract.json",
+      "contract_sha256": "2cdf8d1ba23420f8ccdcf2faa05bf84289338d49132a59f8917ba53e9d6cb55a",
+      "dimension": 36,
+      "hidden": [
+        128,
+        64
+      ],
+      "actions": 9,
+      "teacher_rule": "HISTORICAL_MAX_U1_SHORTEST_LEXICOGRAPHIC"
+    },
+    "54D": {
+      "scientific_identity": "65857d8bb003dc069ba1566bd6668fdf1c3e854c67b6b559941887f5d34dec10",
+      "checkpoint_sha256": "9351e3e2a83436c9f829caf61960677bfef20f0b40cca78fd6cf0dd4a7518de8",
+      "contract_path": "results_v2/routing_policy/recording_18_multihop_54d_campaign_v1/approved_contract.json",
+      "contract_sha256": "a5cd33948b270b2c13b8cadfc0afe4d4f1625aa4037e5cbafc8889c0957617d9",
+      "dimension": 54,
+      "hidden": [
+        128,
+        64
+      ],
+      "actions": 9,
+      "teacher_rule": "HISTORICAL_MAX_U1_SHORTEST_LEXICOGRAPHIC"
+    }
+  },
+  "source_geometry_identity": "59c91e290b8d000ae80e49093e762466a21fcced01eb21835db5813899b9edbe",
+  "price_source_sha256": "036e9891816dc2777985cd2f9ee5de21094315d8dbae23c4e6f64ac43b78146a",
+  "preference_multipliers": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "preference_counts": [
+    500,
+    250,
+    250
+  ],
+  "Pbase": 22.354198442390455,
+  "max_actions": 3,
+  "reported_prefixes": [
+    1,
+    2,
+    3
+  ],
+  "development_boundary": {
+    "start_inclusive": "2026-02-16T05:00:00+00:00",
+    "end_exclusive": "2026-03-01T05:00:00+00:00"
+  },
+  "timing": {
+    "status": "PROPOSED_TRANSFER_OF_EXISTING_SIMULATOR_PARAMETERS",
+    "speed_kmph": 15.0,
+    "interval_minutes": 30.0,
+    "definition": "Each action is one immediate edge then residual stationary hold to t+30min; STAY holds for the entire30min",
+    "travel": "DistanceMeters/1000/speed_kmph*60 elapsed minutes",
+    "decision": "t_k=t_0+k*30 elapsed minutes",
+    "replanning": "After each full action interval, not at sub-slot physical arrival",
+    "physical_arrival": "Record separately; no new decision or U1 measurement at unsupported intermediate timestamp",
+    "cost_status": "Distance/time recorded only; no monetary cost or net-cost claim"
+  },
+  "snapshots": {
+    "lookup": "Exact decision/evaluation timestamp; observation cutoff<=decision",
+    "no_interpolation": true,
+    "no_forward_fill": true,
+    "no_nearest_or_future_snapshots": true,
+    "missing": "Unavailable, never zero or fabricated",
+    "latency": "Assumed completed-trip availability, not verified publication latency"
+  },
+  "estimands": {
+    "A": "Greedy masked policy action; re-evaluate current state at each action boundary; historical north-first argmax ties",
+    "B": "Independent native historical teacher selects target/path once at initial causal snapshot for each preference; execute successive path edges; STAY after reaching target",
+    "B_tie": "Maximum full-precision raw U1, fewest edges, lexicographic north-first path; preserve existing one-hop tie rule",
+    "B_no_retarget_or_reroute": true,
+    "B_not_learned_policy": true,
+    "B_not_future_optimal_oracle": true
+  },
+  "outcomes": {
+    "raw_u1": "0.5*erfc((Pmin-raw_mean)/(sqrt(2)*max(raw_population_SD,1e-6)))",
+    "terminal": "T_H=U1(x_H,t_H)",
+    "step_average": "A_H=(1/H)*sum_{k=1..H} U1(x_k,t_k)",
+    "exclude_initial": true,
+    "measured_at_action_end": true,
+    "discount_parameter": null,
+    "monetary_cost_parameter": null,
+    "interpretation": "Each U1 is a modeled probability; the arithmetic average is a dimensionless score, not a joint success probability; no cumulative probability"
+  },
+  "population": {
+    "status": "PROPOSED_CONSERVATIVE_PATH_INDEPENDENT_COMMON_COHORT",
+    "original_contexts": 7384,
+    "proposed_eligible": 4948,
+    "excluded": 2436,
+    "rule": "At every k=1,2,3 require finite nonnegative mean/SD at every grid reachable in <=k physical edges including STAY. Reuse identical retained contexts for all arms, preferences, estimands and prefixes.",
+    "initial_rule": "Original identical nonempty support masks; do not require origin price when a valid departure exists",
+    "bias": "Conservative geographic conditioning on future support availability, not future price values or policy performance; retrospective cohort, not representative of all original contexts or known prospectively",
+    "membership_sha256": "d2abc0ff53cf405922e3d54fa719bb2a00b82394080d37d3d7e67d9cea7028db"
+  },
+  "termination": {
+    "normal": "Exactly3 action intervals; report prefixes1/2/3",
+    "early_target": "B stays for remaining intervals",
+    "invalid": "Fail closed on graph, source, timing, support or nonfinite mismatch; report record and invalidate comparative completion",
+    "protected": "Reject decision/outcome at or beyond February boundary before source access",
+    "no_pairwise_deletion": true,
+    "no_fallback": true,
+    "no_auto_experiments": true
+  },
+  "success": {
+    "status": "PROPOSED_DIRECTIONAL_MODEL_UTILITY_CRITERION",
+    "primary": "For A,36D or54D qualifies as directional modeled-utility improvement vs18D only if both paired mean T3 and A3 are >0 for MIXED and >=0 for each H05/H10/H15, with zero validity failures and identical cohort",
+    "secondary": "Report all three arm pairs at H1/H2/H3 and every group for A and B separately, plus paired A-minus-B within each arm; no substitution of teacher performance for policy performance",
+    "no_practical_effect_threshold_defined": true,
+    "no_seed_robustness": true,
+    "no_significance_claim": true,
+    "temporal_uncertainty": "Paired differences first, aggregate by New York calendar day; report equal-context mean plus equal-day mean, SD/IQR/range/sign counts. No independent-context confidence interval."
+  },
+  "pending_decisions": [
+    "M2_TIMING_TRANSFER",
+    "M3_GREEDY_AND_COMMITTED_TEACHER",
+    "M6_COMMON_SUPPORT_COHORT",
+    "M7_DIRECTIONAL_SUCCESS"
+  ],
+  "inherited_science": "Raw U1, Equation19, models, source labels, normalized geometry/action contracts unchanged",
+  "execution_scope": "Specification and static validation only; no rollout runner implemented",
+  "fingerprint": "b53a0a619958aecd1c5a7ddd1e30fc2a271c0a26656b4b49c61ada459b46ce64"
+}

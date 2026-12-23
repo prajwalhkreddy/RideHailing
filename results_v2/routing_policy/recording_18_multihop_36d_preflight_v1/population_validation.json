@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "original_records": 192000,
+  "exact_onehop_labels_matched": 192000,
+  "unique_training_contexts": 1754,
+  "actual_context_preference_pairs": 4801,
+  "clients": 1000,
+  "preferences": {
+    "0.5": 500,
+    "1.0": 250,
+    "1.5": 250
+  },
+  "technical_client_ids": [
+    4,
+    5,
+    0
+  ],
+  "probe_records": 576,
+  "empty_action_masks": 0,
+  "development_contexts_unchanged": 7384,
+  "protected_march_access": false
+}

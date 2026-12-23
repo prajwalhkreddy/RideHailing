@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "matched_results": 36,
+  "source_numeric_discrepancy": 0,
+  "utility_rows": 12,
+  "prior_publication_utility_serialization_delta": 2.220446049250313e-16,
+  "utility_precision_note": "Prior MIXED publication arithmetic differs by at most two float64 ULPs; authoritative matched-source decimals retained here. Tolerance 4e-16, no scientific or six-decimal display effect.",
+  "teacher_gap_rows": 12,
+  "response_examples": 36,
+  "memory_examples": 20,
+  "completed_main_arms": 5,
+  "rounds_per_arm": 500,
+  "updates_per_arm": 500000,
+  "presentations_per_arm": 32000000,
+  "training": false,
+  "inference": false,
+  "new_teacher_labels": false
+}

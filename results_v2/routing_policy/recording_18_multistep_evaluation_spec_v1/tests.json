@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "tests_run": 40,
+  "new_focused_tests": 18,
+  "existing_static_geometry_regressions": 22,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 0.362,
+  "command": "PYTHONDONTWRITEBYTECODE=1 MPLCONFIGDIR=/private/tmp/recording18_spec_mpl OPENBLAS_NUM_THREADS=1 /Users/prajwalhk/miniconda3/envs/ridehailing-phd/bin/python -m unittest tests.test_recording18_multistep_spec tests.test_recording18_multihop_geometry",
+  "test_hashes": {
+    "tests/test_recording18_multistep_spec.py": "55f6a65cfff4bc0e9c276b632db93419b9c38983a51969a214dcb51dd3c308e7",
+    "tests/test_recording18_multihop_geometry.py": "678bbd192a3adaae92c9ec4ed4f8d2e331512a827816f0901767d2fbb0f2bd45"
+  },
+  "scopes": [
+    "exact temporal cutoffs",
+    "no interpolation/forward fill",
+    "physical edge reachability",
+    "travel/hold/STAY separation",
+    "UTC/local February boundary",
+    "common support geometry",
+    "approval rejection",
+    "no source mutation"
+  ],
+  "training": false,
+  "inference": false,
+  "rollouts": false
+}

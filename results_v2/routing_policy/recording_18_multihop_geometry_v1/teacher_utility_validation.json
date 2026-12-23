@@ -1,0 +1,720 @@
+{
+  "status": "PASS_STATIC_ONLY",
+  "saved_window": "2026-01-06 05:00:00+00:00",
+  "observation_cutoff": "2026-01-06 05:00:00+00:00",
+  "source_bundle_sha256": "036e9891816dc2777985cd2f9ee5de21094315d8dbae23c4e6f64ac43b78146a",
+  "existing_builder_comparisons": 36,
+  "comparisons": [
+    {
+      "hop": 1,
+      "origin_grid": 0,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 3,
+      "next_grid": 1,
+      "target_grid": 1,
+      "target_u1": 0.913627500948822,
+      "executed_first_hop_u1": 0.913627500948822,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        3
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 0,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 3,
+      "next_grid": 1,
+      "target_grid": 1,
+      "target_u1": 0.7827634950467871,
+      "executed_first_hop_u1": 0.7827634950467871,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        3
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 0,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 3,
+      "next_grid": 1,
+      "target_grid": 1,
+      "target_u1": 0.5791362135387066,
+      "executed_first_hop_u1": 0.5791362135387066,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        3
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 10,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 4,
+      "next_grid": 17,
+      "target_grid": 17,
+      "target_u1": 0.998816434887823,
+      "executed_first_hop_u1": 0.998816434887823,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 10,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 4,
+      "next_grid": 17,
+      "target_grid": 17,
+      "target_u1": 0.9539266215349979,
+      "executed_first_hop_u1": 0.9539266215349979,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 10,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 4,
+      "next_grid": 17,
+      "target_grid": 17,
+      "target_u1": 0.6287456536731169,
+      "executed_first_hop_u1": 0.6287456536731169,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 61,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 3,
+      "next_grid": 62,
+      "target_grid": 62,
+      "target_u1": 0.9341322819263896,
+      "executed_first_hop_u1": 0.9341322819263896,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        3
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 61,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 1,
+      "next_grid": 48,
+      "target_grid": 48,
+      "target_u1": 0.688634783539835,
+      "executed_first_hop_u1": 0.688634783539835,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        1
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 61,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 2,
+      "next_grid": 49,
+      "target_grid": 49,
+      "target_u1": 0.495101476006125,
+      "executed_first_hop_u1": 0.495101476006125,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        2
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 141,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 2,
+      "next_grid": 135,
+      "target_grid": 135,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 1.0,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        2
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 141,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 2,
+      "next_grid": 135,
+      "target_grid": 135,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 1.0,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        2
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 1,
+      "origin_grid": 141,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 8,
+      "next_grid": 133,
+      "target_grid": 133,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 1.0,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        8
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 0,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 4,
+      "next_grid": 4,
+      "target_grid": 9,
+      "target_u1": 0.9751429973313559,
+      "executed_first_hop_u1": 0.7231418305074953,
+      "immediate_regret": 0.1904856704413267,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.25200116682386065,
+      "path": [
+        4,
+        6
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 0,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 3,
+      "next_grid": 1,
+      "target_grid": 2,
+      "target_u1": 0.8593927254154432,
+      "executed_first_hop_u1": 0.7827634950467871,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0766292303686561,
+      "path": [
+        3,
+        3
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 0,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 3,
+      "next_grid": 1,
+      "target_grid": 2,
+      "target_u1": 0.6653344983559619,
+      "executed_first_hop_u1": 0.5791362135387066,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.08619828481725533,
+      "path": [
+        3,
+        3
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 10,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 2,
+      "next_grid": 5,
+      "target_grid": 12,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 0.0,
+      "immediate_regret": 0.998816434887823,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 1.0,
+      "path": [
+        2,
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 10,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 2,
+      "next_grid": 5,
+      "target_grid": 12,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 0.0,
+      "immediate_regret": 0.9539266215349979,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 1.0,
+      "path": [
+        2,
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 10,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 1,
+      "next_grid": 4,
+      "target_grid": 2,
+      "target_u1": 0.6653344983559619,
+      "executed_first_hop_u1": 0.1790643441119082,
+      "immediate_regret": 0.44968130956120866,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.48627015424405373,
+      "path": [
+        1,
+        2
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 61,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 4,
+      "next_grid": 73,
+      "target_grid": 87,
+      "target_u1": 0.9999970683831495,
+      "executed_first_hop_u1": 0.8659751569304794,
+      "immediate_regret": 0.0681571249959102,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.13402191145267006,
+      "path": [
+        4,
+        5
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 61,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 4,
+      "next_grid": 73,
+      "target_grid": 87,
+      "target_u1": 0.9986414449726579,
+      "executed_first_hop_u1": 0.6391330120814448,
+      "immediate_regret": 0.04950177145839019,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.35950843289121315,
+      "path": [
+        4,
+        5
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 61,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 4,
+      "next_grid": 73,
+      "target_grid": 87,
+      "target_u1": 0.9285180627991212,
+      "executed_first_hop_u1": 0.3463179715256729,
+      "immediate_regret": 0.14878350448045208,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.5822000912734483,
+      "path": [
+        4,
+        5
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 141,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 2,
+      "next_grid": 135,
+      "target_grid": 135,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 1.0,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        2
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 141,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 2,
+      "next_grid": 135,
+      "target_grid": 135,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 1.0,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        2
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 2,
+      "origin_grid": 141,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 8,
+      "next_grid": 133,
+      "target_grid": 133,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 1.0,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        8
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 0,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 3,
+      "next_grid": 1,
+      "target_grid": 12,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 0.913627500948822,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.08637249905117805,
+      "path": [
+        3,
+        4,
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 0,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 3,
+      "next_grid": 1,
+      "target_grid": 12,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 0.7827634950467871,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.2172365049532129,
+      "path": [
+        3,
+        4,
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 0,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 3,
+      "next_grid": 1,
+      "target_grid": 2,
+      "target_u1": 0.6653344983559619,
+      "executed_first_hop_u1": 0.5791362135387066,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.08619828481725533,
+      "path": [
+        3,
+        3
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 10,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 2,
+      "next_grid": 5,
+      "target_grid": 12,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 0.0,
+      "immediate_regret": 0.998816434887823,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 1.0,
+      "path": [
+        2,
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 10,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 2,
+      "next_grid": 5,
+      "target_grid": 12,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 0.0,
+      "immediate_regret": 0.9539266215349979,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 1.0,
+      "path": [
+        2,
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 10,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 2,
+      "next_grid": 5,
+      "target_grid": 19,
+      "target_u1": 0.786786659334587,
+      "executed_first_hop_u1": 0.0,
+      "immediate_regret": 0.6287456536731169,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.786786659334587,
+      "path": [
+        2,
+        4,
+        4
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 61,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 2,
+      "next_grid": 49,
+      "target_grid": 32,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 0.834102453677563,
+      "immediate_regret": 0.10002982824882667,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.16589754632243703,
+      "path": [
+        2,
+        2,
+        2
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 61,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 4,
+      "next_grid": 73,
+      "target_grid": 87,
+      "target_u1": 0.9986414449726579,
+      "executed_first_hop_u1": 0.6391330120814448,
+      "immediate_regret": 0.04950177145839019,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.35950843289121315,
+      "path": [
+        4,
+        5
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 61,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 4,
+      "next_grid": 73,
+      "target_grid": 87,
+      "target_u1": 0.9285180627991212,
+      "executed_first_hop_u1": 0.3463179715256729,
+      "immediate_regret": 0.14878350448045208,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.5822000912734483,
+      "path": [
+        4,
+        5
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 141,
+      "preference_multiplier": 0.5,
+      "pmin_usd": 11.177099221195228,
+      "candidate_label": 2,
+      "next_grid": 135,
+      "target_grid": 135,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 1.0,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        2
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 141,
+      "preference_multiplier": 1.0,
+      "pmin_usd": 22.354198442390455,
+      "candidate_label": 2,
+      "next_grid": 135,
+      "target_grid": 135,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 1.0,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        2
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    },
+    {
+      "hop": 3,
+      "origin_grid": 141,
+      "preference_multiplier": 1.5,
+      "pmin_usd": 33.53129766358568,
+      "candidate_label": 8,
+      "next_grid": 133,
+      "target_grid": 133,
+      "target_u1": 1.0,
+      "executed_first_hop_u1": 1.0,
+      "immediate_regret": 0.0,
+      "target_regret": 0.0,
+      "target_minus_immediate_gap": 0.0,
+      "path": [
+        8
+      ],
+      "status": "PROPOSED_STATIC_TEACHER_ONLY",
+      "historical_equivalent": true
+    }
+  ],
+  "normalized_above_one_position_features": 0,
+  "population": "Four fixed origins x three hops x three existing preferences; no client memories regenerated",
+  "fixtures": "Analytical prices in unit tests are explicitly synthetic arithmetic fixtures, not observed fares or simulation",
+  "no_frozen_teacher_dataset_created": true,
+  "no_physical_utility_improvement_claim": true
+}

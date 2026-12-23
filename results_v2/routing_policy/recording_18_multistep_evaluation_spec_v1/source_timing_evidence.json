@@ -1,0 +1,25 @@
+{
+  "master_path": "notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx",
+  "paragraph_indices_zero_based": {
+    "48": "The manuscript gives a 30-minute time slot as an example. Each slot is subdivided into mini-slots, with 2 minutes given as an example, for request arrivals and dispatch matching.",
+    "580": "The paper allows multiple repositioning decisions during a slot. The meeting transcript offers a practical implementation interpretation: define a repositioning interval T\u2032, with at most one repositioning choice per vehicle at a decision opportunity; after moving, the vehicle may get another decision opportunity in the same slot. Finalize this simulator timing rule explicitly.",
+    "727": "Vehicle speed / travel time",
+    "728": "Use travel time to determine movement, trip arrival and repositioning cost; the four files do not give a numeric speed value",
+    "813": "A periodic repositioning interval is suggested in meeting; paper allows multiple decisions per slot.",
+    "815": "Vehicle speed and costs",
+    "816": "Travel distance and unit travel cost define repositioning cost; travel time determines arrival slot."
+  },
+  "config": {
+    "speed_kmph": 15.0,
+    "main_slot_minutes": 30.0,
+    "mini_slot_minutes": 2
+  },
+  "references": {
+    "physical_duration": "src/routing/operational_interface.py:start_next_hop",
+    "slot_routing_call": "src/simulation/final_production.py:run_slot -> route_idle once per completed slot",
+    "idle_elapsed_time": "src/fleet/fleet.py:advance_time; src/fleet/state.py:advance_idle_wait",
+    "utc": "src/simulation/master_od_contract.py:arrival_slot; src/simulation/utc_od_state.py:instant"
+  },
+  "source_status": "15 km/h is an existing project assumption, not a numerical master requirement or observed speed",
+  "no_recording18_arrival_replanning_timing_approval": true
+}

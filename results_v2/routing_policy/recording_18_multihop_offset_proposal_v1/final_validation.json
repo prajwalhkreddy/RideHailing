@@ -1,0 +1,119 @@
+{
+  "status": "PROPOSAL_STATIC_VALIDATION_PASSED",
+  "approval_status": "NOT_APPROVED",
+  "training_authorized": false,
+  "selected_extra_ids": [
+    "R13",
+    "R36"
+  ],
+  "proposal_fingerprint": "53ff979d5579f078d187725131022ca37b405560ba265f8469977d33f696ec1e",
+  "tests_passed": 34,
+  "source_hashes_unchanged": 83,
+  "preserved_checkpoints_hash_verified": 5,
+  "january_client_records": 192000,
+  "unique_timestamp_origin_contexts": 1754,
+  "all_grid_static_layouts_checked": 426,
+  "unique_ordered_positions": [
+    9,
+    18,
+    27
+  ],
+  "selection_population_month": "January 2026 New York",
+  "february_selection_data_access": false,
+  "teacher_labels_generated": 0,
+  "models_loaded": 0,
+  "inference_calls": 0,
+  "training_runs": 0,
+  "protected_labels_accessed": false,
+  "links_checked": 17,
+  "links": [
+    {
+      "document": "approval_decisions.md",
+      "target": "proposal_contract.json"
+    },
+    {
+      "document": "README.md",
+      "target": "selection_plan.json"
+    },
+    {
+      "document": "README.md",
+      "target": "candidate_support.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "proposal_contract.json"
+    },
+    {
+      "document": "README.md",
+      "target": "ordered_offsets.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "numbered_offset_proposal.pdf"
+    },
+    {
+      "document": "README.md",
+      "target": "january_context_population.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "population_reconciliation.json"
+    },
+    {
+      "document": "README.md",
+      "target": "alternative_coverage.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "approval_decisions.md"
+    },
+    {
+      "document": "README.md",
+      "target": "approval_decisions.csv"
+    },
+    {
+      "document": "README.md",
+      "target": "final_validation.json"
+    },
+    {
+      "document": "README.md",
+      "target": "tests.json"
+    },
+    {
+      "document": "README.md",
+      "target": "tests.log"
+    },
+    {
+      "document": "README.md",
+      "target": "provenance.json"
+    },
+    {
+      "document": "README.md",
+      "target": "pdf_validation.json"
+    },
+    {
+      "document": "README.md",
+      "target": "data_dictionary.md"
+    }
+  ],
+  "pdf_visually_verified": true,
+  "artifacts": {
+    "data_dictionary.md": "8d77893db76c81a85b5a5b8f083e07744cd4120950ce9f910239972d0b203182",
+    "tests.json": "8a51daf70fac6d5dfbf48705d9b9a084e68f5f05f1dfb21e3d2e73c34cb8a99f",
+    "provenance.json": "af7bbf367f5552c7012d8b1ea763dfa8a06b6086fd51be649c92c29544f04a3f",
+    "approval_decisions.md": "770d8437a0ba2c85d897096b59ebd15428855393d3a21a16d2714f0580f4f142",
+    "january_context_population.csv": "035e35b12561809a7bf7111d9224c9687c7be4ec99421cdcf277046983aafbf0",
+    "ordered_offsets.csv": "0c06349c71b69c6b99d75913dec5124337e423176405c87908f4b9517782e9a3",
+    "README.md": "579c24f57f4585f28244402280e5f10b6830feec821f6479712125eadc6ee159",
+    "pdf_validation.json": "006c93f732baf1826565bc1caf4def0a2602a66e43f5b32ccd47b1d1717332ec",
+    "selection_plan.json": "4627e1f866ffdf8276d037cb69f3a37a6fee9331e5853ec8717d41223d5f94a4",
+    "approval_decisions.csv": "bfd44c00bc2ed61a441148f503cc69d41b79bc8d997e875e8dc10b68a367bb01",
+    "population_reconciliation.json": "c80024f0fe5791f85367773fea816010a472c98088fff4eb24f5320fa593d150",
+    "tests.log": "a15b969c914a4537c6d34e69c8fe6d695735f7c5b8da77757a8bb86910696242",
+    "numbered_offset_proposal.pdf": "f19a75b16a2cb50e2e5ccda7449c0c678704f0ed4e7c8d083c2f6198587f67ea",
+    "alternative_coverage.csv": "649bcc3a6039fda5dec8bd171da096a67dd9ddc1746c46e2841d4df18b16b891",
+    "all_reference_support.csv": "35c045a7f6c876af73d13a0fd7ca86e754fafab2b60304b34f461829422a917c",
+    "candidate_support.csv": "a0c4b17f36068432ca9ebfd5263d476e8cae77c25a32bdd5c9f0e37dee90e0c3",
+    "proposal_contract.json": "88d19ac939e5f620d75a7dc065ca1a04753127dccee714191813f68fd753bb86"
+  }
+}

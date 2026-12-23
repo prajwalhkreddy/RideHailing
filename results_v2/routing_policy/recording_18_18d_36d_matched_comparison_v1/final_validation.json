@@ -1,0 +1,32 @@
+{
+  "status": "MATCHED_COMPARISON_VALIDATED",
+  "tests_passed": 139,
+  "source_preservation": true,
+  "linked_files": 12,
+  "artifacts": {
+    "matched_utility.csv": "722055431109234dcc8d438e7a7f691b518496a11c27118959064bae5546e8c7",
+    "per_action_metrics.csv": "e452aec7b5c8d9f54f6df7e578ab2b6486d94803cea06a4017cb391e5c701b14",
+    "preservation_validation.json": "543f7edb5b69ad52c5e83cacd6935a406e929894f936d1240c46c64517740636",
+    "mask_reconciliation.csv": "b3253198799274ec2e1aee0e2dc501ef47814e90e5080fd1d8ea554def3d7370",
+    "tests.json": "d5a33d7f8b2a60d51233e198b63956b37ea8e049e236f756e42ab6fffad310fb",
+    "provenance.json": "bf6f2eff172430e9b8cdac905409a27a0f5143e1a3c607cc9549c3139705580b",
+    "estimand_compatibility.json": "e004d1a7580df0a3c7b45ae9d9876cf052e90711d7040a69c3a4103a755a8b3f",
+    "utility_differences.csv": "cbf5004bc611e21444c648c25cfb58fbdb1dbf80139e11f9cdafdd37fd8d4a75",
+    "source_preservation.json": "fbead4ce3bcdfdc84fe8edd9f67540043a87518a83f9a631f6a0ec291cd58412",
+    "matched_confusion.csv": "f3b9dea405ffb19b1c4205fb6321c650277ccda5339c8d07b041e5e57e55f309",
+    "README.md": "42e2b5710cd776bc8825b512135b30ab0cabf52be5bfe8979d1e87babf7af6cb",
+    "matched_distribution_metrics.csv": "ade2a127c39154dac8199b9440b51831b8cff18078bed8eb275158637f08a9f4",
+    "analysis_validation.json": "a5d30fd679eb55b931172645e13c2533b11b1fd8965121600a4f8b3746b9e78d",
+    "scientific_conclusions.csv": "96d3abf87505ae3ac6ef587da1e6c8907c9947af6370a18364117224e876a164",
+    "tests.log": "1d93d1593432b11188293e1c8f88f0779330b1fe351fc6c7ba3076783fe1c359",
+    "training_diagnostics.csv": "e746be9803ffbf7aba2363d0e3ce25808228652295e49489d393d5f49550432e",
+    "per_round_training_diagnostics.csv": "b6f665b4ec221a56f7d5bb6308e4e884d5f6111251d94e3a15c0561ba8b1eddf"
+  },
+  "protected_data_access": false,
+  "old_model_inference": false,
+  "new_full_campaign_started": false,
+  "contexts": 7384,
+  "teacher_policy_group_pairs": 16,
+  "mask_mismatches": 0,
+  "teacher_utility_preference_coupling_verified": true
+}

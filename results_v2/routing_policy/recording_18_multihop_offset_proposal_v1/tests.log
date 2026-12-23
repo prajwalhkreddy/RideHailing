@@ -1,0 +1,39 @@
+test_all_grid_builder_masks_order_and_reachability (tests.test_recording18_offset_proposal.ProposalTests.test_all_grid_builder_masks_order_and_reachability) ... ok
+test_duplicate_clients_do_not_change_unique_score (tests.test_recording18_offset_proposal.ProposalTests.test_duplicate_clients_do_not_change_unique_score) ... ok
+test_january_boundary_timezone_and_order (tests.test_recording18_offset_proposal.ProposalTests.test_january_boundary_timezone_and_order) ... ok
+test_loader_reads_only_authorized_members (tests.test_recording18_offset_proposal.ProposalTests.test_loader_reads_only_authorized_members) ... ok
+test_missing_zero_boundary_and_firsthop_separation (tests.test_recording18_offset_proposal.ProposalTests.test_missing_zero_boundary_and_firsthop_separation) ... ok
+test_no_private_preference_and_deterministic_output (tests.test_recording18_offset_proposal.ProposalTests.test_no_private_preference_and_deterministic_output) ... ok
+test_numbered_reference_identity (tests.test_recording18_offset_proposal.ProposalTests.test_numbered_reference_identity) ... ok
+test_population_and_exclusion_reconciliation (tests.test_recording18_offset_proposal.ProposalTests.test_population_and_exclusion_reconciliation) ... ok
+test_predeclared_selection_and_numeric_tie (tests.test_recording18_offset_proposal.ProposalTests.test_predeclared_selection_and_numeric_tie) ... ok
+test_prefix_reader_and_label_member_isolation (tests.test_recording18_offset_proposal.ProposalTests.test_prefix_reader_and_label_member_isolation) ... ok
+test_reject_unapproved_selection_and_duplicate_offsets (tests.test_recording18_offset_proposal.ProposalTests.test_reject_unapproved_selection_and_duplicate_offsets) ... ok
+test_unique_nested_dimensions_and_fixed_order (tests.test_recording18_offset_proposal.ProposalTests.test_unique_nested_dimensions_and_fixed_order) ... ok
+test_selected_architecture_not_old_widths (tests.test_recording18_multihop_dimensions.DimensionTests.test_selected_architecture_not_old_widths) ... ok
+test_explicit_order_and_mean_sd_interleaving (tests.test_recording18_multihop_dimensions.DimensionTests.test_explicit_order_and_mean_sd_interleaving) ... ok
+test_no_automatic_subset_or_padding (tests.test_recording18_multihop_dimensions.DimensionTests.test_no_automatic_subset_or_padding) ... ok
+test_duplicate_noninteger_and_out_of_radius_rejected (tests.test_recording18_multihop_dimensions.DimensionTests.test_duplicate_noninteger_and_out_of_radius_rejected) ... ok
+test_firstnine_feature_positions_not_action_assumption (tests.test_recording18_multihop_dimensions.DimensionTests.test_firstnine_feature_positions_not_action_assumption) ... ok
+test_all_grid_boundaries_and_missing_masks (tests.test_recording18_multihop_dimensions.DimensionTests.test_all_grid_boundaries_and_missing_masks) ... ok
+test_zero_observation_and_missing_are_distinct (tests.test_recording18_multihop_dimensions.DimensionTests.test_zero_observation_and_missing_are_distinct) ... ok
+test_path_rule_mandatory (tests.test_recording18_multihop_dimensions.DimensionTests.test_path_rule_mandatory) ... ok
+test_unique_shortest_does_not_resolve_equal_paths (tests.test_recording18_multihop_dimensions.DimensionTests.test_unique_shortest_does_not_resolve_equal_paths) ... ok
+test_explicit_alternative_path_is_respected (tests.test_recording18_multihop_dimensions.DimensionTests.test_explicit_alternative_path_is_respected) ... ok
+test_invalid_or_missing_explicit_path_rejected (tests.test_recording18_multihop_dimensions.DimensionTests.test_invalid_or_missing_explicit_path_rejected) ... ok
+test_identity_and_rng_reproduction (tests.test_recording18_multihop_dimensions.DimensionTests.test_identity_and_rng_reproduction) ... ok
+test_training_gate_dimensions_not_approval (tests.test_recording18_multihop_dimensions.DimensionTests.test_training_gate_dimensions_not_approval) ... ok
+test_exact_historical_offsets (tests.test_recording18_multihop_geometry.GeometryTests.test_exact_historical_offsets) ... ok
+test_dimensions_and_nine_actions (tests.test_recording18_multihop_geometry.GeometryTests.test_dimensions_and_nine_actions) ... ok
+test_all_origins_boundaries_and_graph (tests.test_recording18_multihop_geometry.GeometryTests.test_all_origins_boundaries_and_graph) ... ok
+test_grid0_grid10_alternative_paths (tests.test_recording18_multihop_geometry.GeometryTests.test_grid0_grid10_alternative_paths) ... ok
+test_missing_zero_and_outside_distinct (tests.test_recording18_multihop_geometry.GeometryTests.test_missing_zero_and_outside_distinct) ... ok
+test_invalid_and_future_price_inputs (tests.test_recording18_multihop_geometry.GeometryTests.test_invalid_and_future_price_inputs) ... ok
+test_grid_order_and_geometry_identity_rejection (tests.test_recording18_multihop_geometry.GeometryTests.test_grid_order_and_geometry_identity_rejection) ... ok
+test_wrong_direction_edge_rejected (tests.test_recording18_multihop_geometry.GeometryTests.test_wrong_direction_edge_rejected) ... ok
+test_training_gate_and_unsupported_dimension (tests.test_recording18_multihop_geometry.GeometryTests.test_training_gate_and_unsupported_dimension) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 1.078s
+
+OK

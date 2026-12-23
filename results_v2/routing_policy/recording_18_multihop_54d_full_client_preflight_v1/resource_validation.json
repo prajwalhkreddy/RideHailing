@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "unchanged_36d_limits": {
+    "minimum_free_bytes": 5368709120,
+    "maximum_rss_bytes": 6442450944,
+    "maximum_output_bytes": 4294967296,
+    "maximum_worker_seconds": 86400
+  },
+  "thread_limits": {
+    "TF_NUM_INTEROP_THREADS": "1",
+    "TF_NUM_INTRAOP_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "check_cadence": "Before/after stages and every100 local updates in each pass",
+  "observations": [
+    {
+      "stage": "before_tests",
+      "elapsed_seconds": 0.00020112516358494759,
+      "peak_rss_bytes": 571310080,
+      "output_bytes": 68,
+      "free_bytes": 122162532352
+    },
+    {
+      "stage": "after_tests",
+      "elapsed_seconds": 10.301318292040378,
+      "peak_rss_bytes": 817397760,
+      "output_bytes": 1846,
+      "free_bytes": 122162462720
+    },
+    {
+      "stage": "reference_client_100",
+      "elapsed_seconds": 14.142843208042905,
+      "peak_rss_bytes": 924696576,
+      "output_bytes": 1249727,
+      "free_bytes": 122161102848
+    },
+    {
+      "stage": "reference_client_200",
+      "elapsed_seconds": 14.521820125170052,
+      "peak_rss_bytes": 924696576,
+      "output_bytes": 1249727,
+      "free_bytes": 122161102848
+    },
+    {
+      "stage": "reference_client_300",
+      "elapsed_seconds": 14.894050042144954,
+      "peak_rss_bytes": 924696576,
+      "output_bytes": 1249727,
+      "free_bytes": 122161102848
+    },
+    {
+      "stage": "reference_client_400",
+      "elapsed_seconds": 15.259918708121404,
+      "peak_rss_bytes": 924696576,
+      "output_bytes": 1249727,
+      "free_bytes": 122161102848
+    },
+    {
+      "stage": "reference_client_500",
+      "elapsed_seconds": 15.63249058299698,
+      "peak_rss_bytes": 924696576,
+      "output_bytes": 1249727,
+      "free_bytes": 122147438592
+    },
+    {
+      "stage": "reference_client_600",
+      "elapsed_seconds": 15.994976832997054,
+      "peak_rss_bytes": 924696576,
+      "output_bytes": 1249727,
+      "free_bytes": 122147418112
+    },
+    {
+      "stage": "reference_client_700",
+      "elapsed_seconds": 16.366739958059043,
+      "peak_rss_bytes": 924696576,
+      "output_bytes": 1249727,
+      "free_bytes": 122147409920
+    },
+    {
+      "stage": "reference_client_800",
+      "elapsed_seconds": 16.781994792167097,
+      "peak_rss_bytes": 924696576,
+      "output_bytes": 1249727,
+      "free_bytes": 122147422208
+    },
+    {
+      "stage": "reference_client_900",
+      "elapsed_seconds": 17.153283458203077,
+      "peak_rss_bytes": 925319168,
+      "output_bytes": 1249727,
+      "free_bytes": 122147418112
+    },
+    {
+      "stage": "reference_client_1000",
+      "elapsed_seconds": 17.530871958006173,
+      "peak_rss_bytes": 940343296,
+      "output_bytes": 1249727,
+      "free_bytes": 122147418112
+    },
+    {
+      "stage": "recovery_client_100",
+      "elapsed_seconds": 19.617738417116925,
+      "peak_rss_bytes": 1026768896,
+      "output_bytes": 1249727,
+      "free_bytes": 122147377152
+    },
+    {
+      "stage": "recovery_client_200",
+      "elapsed_seconds": 20.010267042089254,
+      "peak_rss_bytes": 1026768896,
+      "output_bytes": 1249727,
+      "free_bytes": 122147377152
+    },
+    {
+      "stage": "recovery_client_300",
+      "elapsed_seconds": 20.35544633306563,
+      "peak_rss_bytes": 1026768896,
+      "output_bytes": 1249727,
+      "free_bytes": 122147377152
+    },
+    {
+      "stage": "recovery_client_400",
+      "elapsed_seconds": 20.70721820811741,
+      "peak_rss_bytes": 1027047424,
+      "output_bytes": 1249727,
+      "free_bytes": 122147377152
+    },
+    {
+      "stage": "recovery_client_500",
+      "elapsed_seconds": 21.05441425018944,
+      "peak_rss_bytes": 1035386880,
+      "output_bytes": 1249727,
+      "free_bytes": 122147377152
+    },
+    {
+      "stage": "recovery_client_600",
+      "elapsed_seconds": 21.406463250052184,
+      "peak_rss_bytes": 1044889600,
+      "output_bytes": 1249727,
+      "free_bytes": 122147373056
+    },
+    {
+      "stage": "recovery_client_700",
+      "elapsed_seconds": 21.748655417002738,
+      "peak_rss_bytes": 1058324480,
+      "output_bytes": 1249727,
+      "free_bytes": 122147373056
+    },
+    {
+      "stage": "recovery_client_800",
+      "elapsed_seconds": 22.09781804215163,
+      "peak_rss_bytes": 1071251456,
+      "output_bytes": 1249727,
+      "free_bytes": 122147368960
+    },
+    {
+      "stage": "recovery_client_900",
+      "elapsed_seconds": 22.4462246671319,
+      "peak_rss_bytes": 1085702144,
+      "output_bytes": 1249727,
+      "free_bytes": 122147368960
+    },
+    {
+      "stage": "recovery_client_1000",
+      "elapsed_seconds": 22.802543958183378,
+      "peak_rss_bytes": 1097924608,
+      "output_bytes": 1249727,
+      "free_bytes": 122147368960
+    },
+    {
+      "stage": "before_evaluation",
+      "elapsed_seconds": 27.431260750163347,
+      "peak_rss_bytes": 1871183872,
+      "output_bytes": 99715288,
+      "free_bytes": 122059329536
+    },
+    {
+      "stage": "after_evaluation",
+      "elapsed_seconds": 39.14698170800693,
+      "peak_rss_bytes": 1975140352,
+      "output_bytes": 110273037,
+      "free_bytes": 122048360448
+    }
+  ],
+  "final": {
+    "peak_rss_bytes": 1975140352,
+    "output_bytes": 110273037,
+    "free_bytes": 122048360448
+  },
+  "elapsed_seconds": 39.14964533317834,
+  "violation_behavior": "Raise fatal error; preserve committed generation; never auto-restart from scratch"
+}

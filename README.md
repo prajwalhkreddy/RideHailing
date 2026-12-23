@@ -1,10 +1,79 @@
+# Hierarchical OD Pricing and Private-Utility Repositioning for NYC Ride-Hailing
+
+This repository implements an NYC ride-hailing research platform coupling CNN demand prediction, empirical passenger acceptance/sensitivity, OD pricing DQN, dispatch, private vehicle utility, federated routing responses, EV charging and integrated simulation. Differential privacy and full-system effectiveness remain separate unfinished research obligations. Bounded implementation and training evidence do not establish deployment readiness.
+
+## Current Research Status — 23 December 2026
+
+**Authoritative academic review:** [Recording 17–18 review README](results_v2/publication/routing_recordings_17_18_academic_review_v1/README.md) · [PDF](results_v2/publication/routing_recordings_17_18_academic_review_v1/routing_research_review.pdf) · [Word](results_v2/publication/routing_recordings_17_18_academic_review_v1/routing_research_review.docx) · [PowerPoint](results_v2/publication/routing_recordings_17_18_academic_review_v1/routing_research_slides.pptx).
+
+Verified completed work includes Recording16 routing/STAY/optimization investigations; Recording17 E1/E4/E7; Recording18 distribution validation, controlled learning-rate comparison, seed43 E1/E7 replication and EWMA reference validation; the approved 18D/36D/54D 128–64 campaigns; and the fixed-teacher three-way comparison. The current academic closeout consolidates these results without new experiments. Useful convergence is not established.
+
+The corrected MD3 two-episode run is complete with a 32-slot review. The historical 50-episode MD3 run is preserved and has a distinct, later-corrected sensitivity-cluster contract. No completed corrected 50-episode campaign or integration of the new standalone 18/36/54D networks is claimed. CNN underperformance, broader benchmark/EV/charging evaluation and privacy remain limitations.
+
+### Routing experiment matrix
+
+| Experiment | Hop / input | Network | Preprocessing | FedAvg rounds | Scientific status | Evidence |
+|---|---|---|---|---:|---|---|
+| E1 | 1 / 18D | 64-32-9 | Normalized | 500 | COMPLETE_VALIDATED | [Review](results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/final_validation.json) |
+| E4 | 1 / 18D | 64-32-9 | Normalized + ten-bin midpoints | 500 | COMPLETE_VALIDATED | [Review](results_v2/routing_policy/recording_17_eq19_routing_v1/e4_normalized_quantized_10bin_v1/final_validation.json) |
+| E7 | 1 / 18D | 128-64-9 | Normalized | 500 | COMPLETE_VALIDATED | [Review](results_v2/routing_policy/recording_17_eq19_routing_v1/e7_normalized_capacity_128_64_v1/final_validation.json) |
+| 36D | 2 / 36D | 128-64-9 | Normalized | 500 | COMPLETE_VALIDATED | [Review](results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/final_validation.json) |
+| 54D | 3 / 54D | 128-64-9 | Normalized | 500 | COMPLETE_VALIDATED | [Review](results_v2/routing_policy/recording_18_multihop_54d_campaign_v1/final_validation.json) |
+| E2 | 2 / 36D | 64-32-9 | Normalized | 0 | PENDING | [Missing-condition record](results_v2/publication/routing_recordings_17_18_academic_review_v1/requirement_completion_matrix.csv) |
+| E3 | 3 / 54D | 64-32-9 | Normalized | 0 | PENDING | [Missing-condition record](results_v2/publication/routing_recordings_17_18_academic_review_v1/requirement_completion_matrix.csv) |
+| E5 | 2 / 36D | 64-32-9 | Normalized + quantized | 0 | PENDING | [Missing-condition record](results_v2/publication/routing_recordings_17_18_academic_review_v1/requirement_completion_matrix.csv) |
+| E6 | 3 / 54D | 64-32-9 | Normalized + quantized | 0 | PENDING | [Missing-condition record](results_v2/publication/routing_recordings_17_18_academic_review_v1/requirement_completion_matrix.csv) |
+
+Completed main arms use 1,000 clients (500/250/250 private preferences), 500,000 local updates and 32,000,000 presentations per arm. The inverse-round rate control and seed43 E1/E7 replication each retain their own manifests. Historical Recording16 50D/98D models are not the approved 36D/54D conditions.
+
+### Scientific findings
+
+On the same 7,384 February contexts, mixed expected immediate U1 is **0.774772 / 0.763474 / 0.761441** for 18D/36D/54D; greedy U1 is **0.797035 / 0.769738 / 0.764252**. 18D ranks highest in every tested preference group. Against the fixed three-hop MIXED teacher, KL is **1.575167 / 1.411380 / 1.408776 nats**: 54D has a small KL edge, while 36D has stronger action accuracy and non-STAY recall. [Exact matched tables](results_v2/publication/routing_recordings_17_18_academic_review_v1/tables/matched_distribution_metrics.csv) · [Immediate U1](results_v2/publication/routing_recordings_17_18_academic_review_v1/tables/matched_immediate_utility.csv).
+
+Native teacher target opportunity rises with horizon, while its physically executable first-hop U1 falls. Better imitation is therefore distinct from higher immediate modeled utility. All findings are offline modeled outcomes; they do not demonstrate observed vehicle trajectories, dispatch improvements, satisfaction, meaningful convergence or privacy. Multi-hop arms have one primary seed. [Destination/first-hop evidence](results_v2/publication/routing_recordings_17_18_academic_review_v1/tables/teacher_opportunity_gap.csv).
+
+### Remaining required work and implementation boundary
+
+**E2/E3/E5/E6 remain PENDING:** 36D/54D 64–32 normalized and normalized-plus-quantized conditions explicitly requested by Recording17. The 128–64 campaigns are not substitutes. The exact privacy aggregation mechanism/parameters must be specified before privacy-cost robustness training; charging Z and full Equation(19) remain outside these standalone arms. [Requirements matrix](results_v2/publication/routing_recordings_17_18_academic_review_v1/requirement_completion_matrix.csv) · [Outstanding decisions](results_v2/publication/routing_recordings_17_18_academic_review_v1/open_items_and_decisions.md).
+
+Standalone routing uses all-participating 1,000-client NONPRIVATE FedAvg and a U1-only price state. Full master integration involves idle-only participation, pricing feedback, dispatch, EV charging and eventual private aggregation. Existing integrated 169D routing evidence is not proof that the standalone models have been integrated. Approved geometry and ties remain fixed. The optional M1–M7 multi-step workstream is not a mandatory next step in this review.
+
+### Documentation and evidence index
+
+- [S1: Combined Master](notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx)
+- [S2: Recording 17 guidelines](notebooks/plan/masterdocument/Final_Routing_Policy_Implementation_Guidelines_Recordings_17_Equation19.docx)
+- [S3: Recordings 18 / 18(2) / 18(3)](notebooks/plan/masterdocument/Three_Recordings_Detailed_Explanation_Updated.docx)
+- [S4: Six-decision document](notebooks/plan/masterdocument/Final_Implementation_Decisions_Six_Pending_Questions.docx)
+- [S5: Recording 16 review](results_v2/publication/recording_16_learning_review_v1/README.md)
+- [S6: E1/E4/E7 verified review](results_v2/publication/recording_17_onehop_review_v1/README.md)
+- [S7: Distribution validation](results_v2/routing_policy/recording_18_distribution_validation_v1/README.md)
+- [S8: Controlled learning rate](results_v2/routing_policy/recording_18_learning_rate_v1/final_validation.json)
+- [S9: Seed-43 replication](results_v2/routing_policy/recording_18_seed_replication_v1/final_validation.json)
+- [S10: EWMA validation](results_v2/routing_policy/recording_18_ewma_validation_v1/README.md)
+- [S11: 36D approved campaign](results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/approved_contract.json)
+- [S12: 54D approved campaign](results_v2/routing_policy/recording_18_multihop_54d_campaign_v1/approved_contract.json)
+- [S13: Matched three-way evidence](results_v2/routing_policy/recording_18_18d_36d_54d_matched_comparison_v1/final_validation.json)
+- [S14: Three-way scientific consolidation](results_v2/publication/recording_18_three_hop_comparison_v1/README.md)
+- [S15: Corrected MD3 two-episode evidence](results_v2/publication/corrected_md3_two_episode_meeting_review/v1/README.md)
+- [S16: Historical MD3 fifty episodes](results_v2/publication/md3_fifty_episode_analysis/README.md)
+
+- [36D completed campaign](results_v2/routing_policy/recording_18_multihop_36d_campaign_v1/README.md)
+- [54D completed campaign](results_v2/routing_policy/recording_18_multihop_54d_campaign_v1/README.md)
+- [Final academic package validation](results_v2/publication/routing_recordings_17_18_academic_review_v1/final_validation.json)
+
+Repository roles remain: `src/` scientific implementation, `scripts/` entry points, `tests/` checks, `data/` original/versioned inputs, `models/` checkpoints, `results/` historical evidence, and `results_v2/` current versioned research. Preserve existing workflows and historical source links below.
+
+## Historical documentation and execution snapshots
+
+Everything below retains its original dated scientific scope. Older statements about “latest”, pending launches or next steps are historical, not current execution instructions; the dated current-status section above supersedes them. Historical versions are not interchangeable with the corrected MD3 or Recording17–18 contracts.
+
 [Recording 16 academic learning review — latest meeting PDF v1.1 and scientific decisions](results_v2/publication/recording_16_learning_review_v1/README.md) — NONPRIVATE experiments complete; useful routing learning unresolved; normalization readiness PARTIAL; DP pending. Word and slides remain v1.
 
-[Recording 16 causal NYC price bundle and nonprivate readiness](results_v2/routing_policy/recording_16_standalone_study/causal_inputs_v1/README.md) — prepared without training; support/split decisions pending.
+[Recording 16 causal NYC price bundle and nonprivate readiness](results_v2/routing_policy/recording_16_standalone_study/causal_inputs_v1/README.md) — historical preparation snapshot; the later approved standalone campaigns and reviews are linked in the current status above.
 
 [Recording 16 standalone U1 routing study — bounded implementation, launch gates and evidence](results_v2/routing_policy/recording_16_standalone_study/README.md)
 
-[Corrected MD3 two-episode review controller](results_v2/pricing_dqn/corrected_md3_two_episode_review/README.md) — separate 32-slot hard stop and complete recoverable review exports validated; actual two-episode and 50-episode runs not launched.
+[Corrected MD3 two-episode review controller](results_v2/pricing_dqn/corrected_md3_two_episode_review/README.md) — separate 32-slot hard stop and complete recoverable review exports validated; the corrected two-episode run is now complete ([review](results_v2/publication/corrected_md3_two_episode_meeting_review/v1/README.md)); corrected full-50 qualification remains separate.
 
 [Corrected MD3 routing-observation and diagnostic-logging contract](results_v2/simulation/corrected_md3_observability_contract/README.md) — opt-in runtime capture and atomic recovery validated; per-slot checkpoint commits required. No new training launched.
 
@@ -14,7 +83,6 @@ Corrected MD3 adapter: [DST-policy integration resolved — 60 bounded tests pas
 Corrected MD3 campaign: [50-episode launch preflight — NO-GO; no training launched](results_v2/pricing_dqn/corrected_md3_50_episode_preflight/README.md).
 
 
-# Hierarchical OD Pricing and Private-Utility Repositioning for NYC Ride-Hailing
 
 ## December independent driver-routing diagnostics
 
@@ -24,17 +92,17 @@ Corrected MD3 campaign: [50-episode launch preflight — NO-GO; no training laun
 
 [Bounded corrected-sampler runtime acceptance](results_v2/passenger_sensitivity/md3_corrected_runtime_acceptance/README.md) passed: matched four-slot March12 arms, 4,137 eligible requests each, exact corrected repeat/resume and 30 focused tests. All optimizer updates were disabled. This validates runtime integration, not policy superiority or corrected training results.
 
-[Correction and validation](results_v2/passenger_sensitivity/md3_weather_cluster_correction/README.md): explicit time-column access restores11 missing cluster pools under `JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2`. Historical50-episode results retain the confirmed cluster-construction defect;109,825 saved draws would select different pools. The corrected sampler is integrated with a new calibration fingerprint and rejects historical checkpoint continuation. Corrected training results do not yet exist; a separately frozen fresh campaign is required. No training was started.
+[Correction and validation](results_v2/passenger_sensitivity/md3_weather_cluster_correction/README.md): explicit time-column access restores11 missing cluster pools under `JAN_FEB_OBSERVED_TRIP_DISTANCE_EMPIRICAL_CLUSTER_V2`. Historical50-episode results retain the confirmed cluster-construction defect;109,825 saved draws would select different pools. The corrected sampler is integrated with a new calibration fingerprint and rejects historical checkpoint continuation. A fresh corrected two-episode run subsequently completed; see the [corrected review](results_v2/publication/corrected_md3_two_episode_meeting_review/v1/README.md). The preserved historical 50-episode run remains methodologically distinct.
 
 ## December Master Alignment
 
-The governing specification is now [Final Combined Master Document](notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx). The [December reconciliation and decision packet](results_v2/publication/december_master_reconciliation/README.md) distinguishes retained November requirements, December validation requirements and optional experiments. Historical two-episode runs remain complete and preserved; the latest MD3 run is complete through Episode50, with convergence unestablished. The historical13D binned sampler and current18D distance-conditioned sampler are not interchangeable. No scientific code, checkpoints or training were changed. Next gate: exact version-matched conditional sensitivity validation, then price feasibility and independent routing evidence before any revised training.
+The governing specification is now [Final Combined Master Document](notebooks/plan/masterdocument/FINAL_COMBINED_MASTER_DOCUMENT_NO_CONTENT_OMITTED.docx). The [December reconciliation and decision packet](results_v2/publication/december_master_reconciliation/README.md) distinguishes retained November requirements, December validation requirements and optional experiments. Historical two-episode runs remain complete and preserved; the historical uncorrected MD3 run completed Episode50, with convergence unestablished. The historical13D binned sampler and current18D distance-conditioned sampler are not interchangeable. No scientific code, checkpoints or training were changed. That dated next-gate statement is superseded by the later validation and corrected two-episode evidence linked above.
 
 ## Comprehensive research review — 29 November 2026
 
 [Standalone research review](results_v2/publication/research_progress_review_2026_11_29/README.md) · [Complete academic PDF](results_v2/publication/research_progress_review_2026_11_29/research_progress_review.pdf) · [Authoritative 50-episode run](results_v2/pricing_dqn/2026-11-26_md3_episode03_ep50_continuation/README.md) · [Scientific analysis](results_v2/publication/md3_fifty_episode_analysis/README.md).
 
-**Current status: training and post-training analysis complete. CONVERGENCE_NOT_ESTABLISHED.** The current architecture couples 18-feature OD-distance masked DQN pricing to private driver utility and next-slot equal-client routing feedback. The 50-episode run uses historical-average demand, positive distance/weather/time empirical sensitivity, January OD support, successful-dispatch rewards and NONPRIVATE federation. It does not establish deployment readiness or independent policy superiority.
+**29 November historical status: training and post-training analysis complete. CONVERGENCE_NOT_ESTABLISHED.** The current architecture couples 18-feature OD-distance masked DQN pricing to private driver utility and next-slot equal-client routing feedback. The 50-episode run uses historical-average demand, positive distance/weather/time empirical sensitivity, January OD support, successful-dispatch rewards and NONPRIVATE federation. It does not establish deployment readiness or independent policy superiority.
 
 The review traces the feet-to-metres grid correction, CNN causal timing and output-activation corrections, historical sensitivity versions, UTC/EWMA and checkpoint contracts, MD3 distance pricing and the completed continuation. Master requirements and actual implementation differences are explicitly inventoried. The first implementation milestones available in saved documentation are used; no unrecorded inception date is invented.
 

@@ -1,0 +1,146 @@
+{
+  "version": "RECORDING18_36D_EQ19_IMPLEMENTATION_PREFLIGHT_V1",
+  "purpose": "TECHNICAL_PILOT_ONLY",
+  "campaign_authorized": false,
+  "membership": "6b50a880cc40ac674bbe16aecb715329163efe4d065dc2c7d5973b7a1c3f456a",
+  "geometry": "59c91e290b8d000ae80e49093e762466a21fcced01eb21835db5813899b9edbe",
+  "ordered_offsets": [
+    [
+      0,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      -2,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      -2
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      -2,
+      -2
+    ],
+    [
+      -2,
+      1
+    ]
+  ],
+  "dimension": 36,
+  "hidden": [
+    128,
+    64
+  ],
+  "actions": [
+    "STAY",
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "parameter_count": 13577,
+  "teacher_rule": "FIRST_MAXIMUM_IN_ORDERED_DESTINATION_LIST_V1",
+  "path_rule": "HISTORICAL_FEWEST_EDGES_LEXICOGRAPHIC",
+  "convention_status": "PROPOSED_NOT_APPROVED",
+  "candidate_set": "ORDERED_18_OBSERVATIONS",
+  "normalization": {
+    "status": "PROPOSED_MATCH_E7; no refit",
+    "bounds": [
+      145.0,
+      166.36326585217066
+    ],
+    "fit_start": "2026-01-06 05:00:00+00:00",
+    "fit_end": "2026-01-17 12:30:00+00:00",
+    "source": "results_v2/routing_policy/recording_17_eq19_routing_v1/normalization_bounds.json",
+    "sha256": "f2f6ad44479750ae23908870fcb34f37cbd6af6cd137e411527d74303e3d379f",
+    "clipping": false,
+    "quantization": false,
+    "out_of_range": "Retain finite values; report exceedances"
+  },
+  "source_hashes": {
+    "results_v2/routing_policy/recording_16_standalone_study/action_support_v1/activation_v1/fixed_inputs_source_verified.npz": "036e9891816dc2777985cd2f9ee5de21094315d8dbae23c4e6f64ac43b78146a",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/normalization_bounds.json": "f2f6ad44479750ae23908870fcb34f37cbd6af6cd137e411527d74303e3d379f",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/inputs/training_memory.npz": "01b882e30dfc38ac32153c83246996683d202f533f74058d3b612e29168a3d55",
+    "results_v2/routing_policy/recording_18_multihop_contract_v1/scientific_contract.json": "970317db6cd88cbb6d3117dba8b318219ca8d4b6f0bf1e02c514076aa7395d1e",
+    "results_v2/routing_policy/recording_17_eq19_routing_v1/evaluation_recovery_v1/inputs/development_contexts.npz": "30cfa89c581681f631fa1472848d4dcc7079ff734ace0bed71f75e6fbbb63891",
+    "src/routing_study/recording18_multihop.py": "706a46ce5a298f063e7a3862fa1c33baab8722f9f17271f35e48ad3ca06b23b1",
+    "src/routing_study/recording18_multihop_evaluation.py": "3cf70ba11967cb28c388757c2eb1edc2b6efe0f01d8ef882b4bacb0071349b1d",
+    "scripts/validate_recording18_36d.py": "3554fe2292adbe3689b4541fa8c8e7ff9c9242eb0a76bc492dd87e37f2de65df",
+    "tests/test_recording18_multihop_learner.py": "60275078e420f4fd15cef5b57e170200c3ea8df0263a0536d3a9885c72fb278c",
+    "results_v2/routing_policy/recording_18_multihop_36d_preflight_v1/technical_probe_memory.npz": "02d08eb5dad2c6f3f5c5a38cdf89015e6d8ef5feabfc3d9b44b2d6f2ed054260"
+  },
+  "seed": 42,
+  "scientific_clients": 1000,
+  "technical_client_ids": [
+    4,
+    5,
+    0
+  ],
+  "technical_round_limit": 2,
+  "memory_digest": "48d93cb8df69d386a9561ff104c933e3d0799ba05e1f2acf6d474afa246005af",
+  "memory_slots": 192,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "persistent_local_optimizer": true,
+  "aggregation": "EQUAL_CLIENT_FLOAT64_SUM_FLOAT32_BROADCAST",
+  "scientific_round_limit": 500,
+  "privacy": "NONPRIVATE",
+  "charging_Z": false
+}

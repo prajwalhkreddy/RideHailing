@@ -1,0 +1,21 @@
+{
+  "status": "TECHNICAL_PROBES_PASSED_NOT_FINAL_EVALUATION",
+  "development_static_population": 7384,
+  "development_inference": false,
+  "final_evaluation": false,
+  "technical_probe_contexts_per_rule": 8,
+  "groups": [
+    "H05",
+    "H10",
+    "H15",
+    "MIXED"
+  ],
+  "probabilities_and_independent_raw_utility_responses": true,
+  "stable_logit_ce": true,
+  "primary_metric": "KL(q||p), equal public context",
+  "euclidean_and_nine_action_mse": true,
+  "target_opportunity_and_immediate_utility_separate": true,
+  "classwise_confusion": true,
+  "explicit_unicode_utc_timestamp_export": true,
+  "finite_metrics_and_idempotent_export": true
+}

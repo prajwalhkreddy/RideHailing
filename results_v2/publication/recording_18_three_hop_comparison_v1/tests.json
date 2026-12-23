@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "tests_run": 23,
+  "new_focused_tests": 8,
+  "existing_arithmetic_regressions": 15,
+  "failures": 0,
+  "errors": 0,
+  "command": "PYTHONDONTWRITEBYTECODE=1 MPLCONFIGDIR=/private/tmp/recording18_review_mpl OPENBLAS_NUM_THREADS=1 /Users/prajwalhk/miniconda3/envs/ridehailing-phd/bin/python -m unittest tests.test_recording18_threehop_consolidation tests.test_recording18_distribution_validation",
+  "elapsed_seconds": 0.877,
+  "test_sha256": {
+    "tests/test_recording18_threehop_consolidation.py": "35088b4121534b89b141739f36a8ee9a338de4a63b56436964c811d7d5f56d16",
+    "tests/test_recording18_distribution_validation.py": "7d5fb8603fb07203193465f426c325e4b9477412cd537195a04b597b59412449"
+  },
+  "training": false,
+  "inference": false,
+  "campaign_validation_repeated": false
+}

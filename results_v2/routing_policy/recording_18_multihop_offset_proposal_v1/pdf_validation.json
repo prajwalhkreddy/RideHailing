@@ -1,0 +1,14 @@
+{
+  "status": "VISUALLY_VERIFIED",
+  "pages": 2,
+  "pdf_sha256": "f19a75b16a2cb50e2e5ccda7449c0c678704f0ed4e7c8d083c2f6198587f67ea",
+  "rendered_pages": {
+    "/private/tmp/recording18_offset_proposal_pdf_review/page-1.png": "8ee50402c9a98bcf2f919e6d2491ae39ab2e553cedce207416b9697724b065d0",
+    "/private/tmp/recording18_offset_proposal_pdf_review/page-2.png": "4504ba36a2d63266fb8be9180598557889075189226cb52871e1288e2d5338cb"
+  },
+  "numbered_cells_present": 49,
+  "expected_candidate_rows": 24,
+  "table_source_sha256": "a0c4b17f36068432ca9ebfd5263d476e8cae77c25a32bdd5c9f0e37dee90e0c3",
+  "renderer": "PyMuPDF fallback; Poppler unavailable; existing isolated publication dependencies reused",
+  "visual_inspection": "Both rendered pages inspected: numbered 7x7 grid, exact array ordering, 24 candidate rows, margins, captions and pagination are legible; no clipping or overlap."
+}
